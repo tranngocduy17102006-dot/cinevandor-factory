@@ -7,7 +7,9 @@ into its time slot -> mix over the background -> mux with the video.
 import json, os, subprocess, sys, time, pathlib, requests
 
 API = "https://api.elevenlabs.io/v1"
-KEY = os.environ["ELEVENLABS_API_KEY"]
+KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+if not KEY:
+    raise SystemExit("Repo secret ELEVENLABS_API_KEY is empty: add it in Settings > Secrets and variables > Actions")
 
 
 def run(cmd):
@@ -31,6 +33,8 @@ def tts(text, voice, model, lang, dest, fallback):
             dest.write_bytes(r.content)
             return voice
         print(f"TTS error {r.status_code} voice={voice}: {r.text[:300]}", flush=True)
+        if r.status_code == 401:
+            raise SystemExit("ElevenLabs key missing or invalid: set repo secret ELEVENLABS_API_KEY")
         if r.status_code in (400, 404) and voice != fallback:
             voice = fallback  # library voice not usable via API -> fall back, logged
             continue
