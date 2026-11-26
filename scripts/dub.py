@@ -30,7 +30,7 @@ def edge_tts(text, spec, dest):
 _CB = {}
 
 
-def make_refs(job, vocals, work):
+def make_refs(job, vocals, work, min_len=0.0):
     """One reference clip per character, cut from that character's ORIGINAL lines
     in the Demucs vocals stem (so the clone sounds like the source voice)."""
     lines, refs, segs = job["lines"], {}, {}
@@ -47,29 +47,42 @@ def make_refs(job, vocals, work):
         run(["ffmpeg", "-y", "-v", "error", "-i", vocals, "-af",
              f"aselect='{sel}',asetpts=N/SR/TB,silenceremove=stop_periods=-1:stop_duration=0.4:stop_threshold=-40dB,"
              "highpass=f=80,loudnorm=I=-20", "-ac", "1", "-ar", "24000", ref])
+        if min_len and duration(ref) < min_len:  # Turbo wants >5 s: loop short refs
+            looped = work / f"ref_{spk}_loop.wav"
+            run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "4", "-i", ref, "-t", "8", looped])
+            ref = looped
         refs[spk] = ref
         print(f"ref {spk}: {total:.1f}s from {len(picked)} lines", flush=True)
     return refs
 
 
-def chatterbox_tts(text, ref, dest, exaggeration=0.5, cfg=0.4):
-    """Chatterbox (MIT, Resemble AI): zero-shot clone of `ref` + emotion knob, CPU."""
+def chatterbox_tts(text, ref, dest, exaggeration=0.5, cfg=0.4, turbo=False):
+    """Chatterbox (MIT, Resemble AI): zero-shot clone of `ref` + emotion knob, CPU.
+    turbo=True uses Chatterbox-Turbo (350M, faster; no exaggeration knob)."""
     import torch, torchaudio as ta
-    if "m" not in _CB:
-        from chatterbox.tts import ChatterboxTTS
+    key = "turbo" if turbo else "m"
+    if key not in _CB:
         torch.set_num_threads(os.cpu_count() or 4)
-        _CB["m"] = ChatterboxTTS.from_pretrained(device="cpu")
-    m = _CB["m"]
+        if turbo:
+            from chatterbox.tts_turbo import ChatterboxTurboTTS
+            _CB[key] = ChatterboxTurboTTS.from_pretrained(device="cpu")
+        else:
+            from chatterbox.tts import ChatterboxTTS
+            _CB[key] = ChatterboxTTS.from_pretrained(device="cpu")
+    m = _CB[key]
     torch.manual_seed(7)
     t0 = time.time()
-    wav = m.generate(text, audio_prompt_path=str(ref), exaggeration=exaggeration, cfg_weight=cfg)
+    if turbo:
+        wav = m.generate(text, audio_prompt_path=str(ref))
+    else:
+        wav = m.generate(text, audio_prompt_path=str(ref), exaggeration=exaggeration, cfg_weight=cfg)
     wav_path = pathlib.Path(dest).with_suffix(".cb.wav")
     ta.save(str(wav_path), wav, m.sr)
     run(["ffmpeg", "-y", "-v", "error", "-i", wav_path, "-af",
          "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
          "-b:a", "192k", dest])
     print(f"chatterbox {time.time()-t0:.1f}s exag={exaggeration}: {text}", flush=True)
-    return f"chatterbox|clone:{ref.name}|exag={exaggeration}"
+    return f"{key}|clone:{ref.name}" + ("" if turbo else f"|exag={exaggeration}")
 
 
 def run(cmd):
@@ -175,18 +188,21 @@ def main(job_dir):
     if isinstance(engines, str):
         engines = {"en": engines, "vi": engines}
     print("engine:", engines, flush=True)
-    refs = make_refs(job, vocals, work) if "chatterbox" in engines.values() else {}
+    cb = {"chatterbox", "chatterbox-turbo"}
+    refs = make_refs(job, vocals, work, 6.0 if "chatterbox-turbo" in engines.values() else 0.0) \
+        if cb & set(engines.values()) else {}
     report = {}
     for lang in ("en", "vi"):
         engine = engines[lang]
-        voices = job["edge_voices" if engine == "edge" else "voices"][lang] if engine != "chatterbox" else {}
+        voices = job["edge_voices" if engine == "edge" else "voices"][lang] if engine not in cb else {}
         t_lang = time.time()
         clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
-            if engine == "chatterbox":
+            if engine in cb:
                 ex = ln.get("emotion", 0.75 if "!" in ln[lang] else 0.5)
-                used[ln["speaker"]] = chatterbox_tts(ln[lang], refs[ln["speaker"]], raw, exaggeration=ex)
+                used[ln["speaker"]] = chatterbox_tts(ln[lang], refs[ln["speaker"]], raw, exaggeration=ex,
+                                                     turbo=engine == "chatterbox-turbo")
             elif engine == "edge":
                 got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
                 if got is None:
