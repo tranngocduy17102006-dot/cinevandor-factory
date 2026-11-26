@@ -8,8 +8,20 @@ import json, os, subprocess, sys, time, pathlib, requests
 
 API = "https://api.elevenlabs.io/v1"
 KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
-if not KEY:
-    raise SystemExit("Repo secret ELEVENLABS_API_KEY is empty: add it in Settings > Secrets and variables > Actions")
+
+
+def edge_tts(text, spec, dest):
+    """Free Microsoft Edge voices. spec = "voice|rate|pitch"."""
+    import asyncio, edge_tts as et
+    voice, rate, pitch = (spec.split("|") + ["+0%", "+0Hz"])[:3]
+    for attempt in range(4):
+        try:
+            asyncio.run(et.Communicate(text, voice, rate=rate, pitch=pitch).save(str(dest)))
+            return spec
+        except Exception as e:  # network hiccup
+            print("edge-tts error", e, flush=True)
+            time.sleep(3 * (attempt + 1))
+    raise SystemExit(f"edge-tts failed for: {text}")
 
 
 def run(cmd):
@@ -24,6 +36,8 @@ def duration(path):
 
 
 def tts(text, voice, model, lang, dest, fallback):
+    if not KEY:
+        raise SystemExit("Repo secret ELEVENLABS_API_KEY is empty: add it in Settings > Secrets and variables > Actions")
     body = {"text": text, "model_id": model, "language_code": lang,
             "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.5}}
     for attempt in range(4):
@@ -60,14 +74,19 @@ def main(job_dir):
     bg = work / "sep" / "htdemucs" / "orig" / "no_vocals.wav"
 
     lines = job["lines"]
+    engine = job.get("engine", "elevenlabs")
+    print("engine:", engine, flush=True)
     report = {}
     for lang in ("en", "vi"):
-        voices = job["voices"][lang]
+        voices = job["edge_voices" if engine == "edge" else "voices"][lang]
         clips, used = [], {}
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
-            used[ln["speaker"]] = tts(ln[lang], voices[ln["speaker"]], job["model_id"], lang,
-                                      raw, job["fallback_voice"])
+            if engine == "edge":
+                used[ln["speaker"]] = edge_tts(ln[lang], voices[ln["speaker"]], raw)
+            else:
+                used[ln["speaker"]] = tts(ln[lang], voices[ln["speaker"]], job["model_id"], lang,
+                                          raw, job["fallback_voice"])
             nxt = lines[i + 1]["start"] if i + 1 < len(lines) else job["duration"]
             slot = max(nxt - ln["start"] - 0.08, 0.8)
             d = duration(raw)
@@ -92,7 +111,7 @@ def main(job_dir):
              "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final])
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
-        report[lang] = {"voices_used": used,
+        report[lang] = {"engine": engine, "voices_used": used,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))

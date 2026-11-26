@@ -239,5 +239,24 @@
    "en": "…Buggy, Shanks!",
    "vi": "…Buggy, Shanks!"
   }
- ]
+ ],
+ "engine": "edge",
+ "edge_voices": {
+  "en": {
+   "mc": "en-US-ChristopherNeural|+6%|+28Hz",
+   "kidA": "en-US-EricNeural|+8%|+32Hz",
+   "jesse": "en-US-AnaNeural|+4%|+0Hz",
+   "kidB": "en-US-RogerNeural|-4%|+36Hz",
+   "buggy": "en-US-DavisNeural|+10%|+22Hz",
+   "shanks": "en-US-AndrewNeural|+0%|+12Hz"
+  },
+  "vi": {
+   "mc": "vi-VN-NamMinhNeural|+5%|+18Hz",
+   "kidA": "vi-VN-HoaiMyNeural|+6%|+0Hz",
+   "jesse": "vi-VN-HoaiMyNeural|+4%|+30Hz",
+   "kidB": "vi-VN-HoaiMyNeural|-6%|-12Hz",
+   "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz",
+   "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz"
+  }
+ }
 }
