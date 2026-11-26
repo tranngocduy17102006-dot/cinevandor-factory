@@ -1,0 +1,49 @@
+name: dub
+on:
+  push:
+    paths: ["jobs/**"]
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "job folder, e.g. jobs/ep1"
+        required: true
+permissions:
+  contents: write
+concurrency: dub
+jobs:
+  dub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q demucs==4.0.1 soundfile requests
+      - name: Pick job folders
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.job }}" ]; then
+            echo "dirs=${{ github.event.inputs.job }}" >> $GITHUB_OUTPUT
+          else
+            echo "dirs=$(git diff --name-only HEAD~1 HEAD -- jobs | cut -d/ -f1-2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT
+          fi
+      - name: Dub
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          for d in ${{ steps.pick.outputs.dirs }}; do python scripts/dub.py "$d"; done
+      - name: Save results to repo
+        if: always()
+        run: |
+          git config user.name "cinevandor-factory"
+          git config user.email "factory@users.noreply.github.com"
+          git add out || true
+          git commit -m "Dub results" || exit 0
+          git push
