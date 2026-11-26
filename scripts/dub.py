@@ -27,6 +27,51 @@ def edge_tts(text, spec, dest):
     return None
 
 
+_CB = {}
+
+
+def make_refs(job, vocals, work):
+    """One reference clip per character, cut from that character's ORIGINAL lines
+    in the Demucs vocals stem (so the clone sounds like the source voice)."""
+    lines, refs, segs = job["lines"], {}, {}
+    for i, ln in enumerate(lines):
+        nxt = lines[i + 1]["start"] if i + 1 < len(lines) else job["duration"]
+        segs.setdefault(ln["speaker"], []).append((ln["start"], min(nxt, ln["start"] + 4.0)))
+    for spk, parts in segs.items():
+        picked, total = [], 0.0
+        for a, b in parts:
+            if total >= 12: break
+            picked.append((a, b)); total += b - a
+        sel = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in picked)
+        ref = work / f"ref_{spk}.wav"
+        run(["ffmpeg", "-y", "-v", "error", "-i", vocals, "-af",
+             f"aselect='{sel}',asetpts=N/SR/TB,silenceremove=stop_periods=-1:stop_duration=0.4:stop_threshold=-40dB,"
+             "highpass=f=80,loudnorm=I=-20", "-ac", "1", "-ar", "24000", ref])
+        refs[spk] = ref
+        print(f"ref {spk}: {total:.1f}s from {len(picked)} lines", flush=True)
+    return refs
+
+
+def chatterbox_tts(text, ref, dest, exaggeration=0.5, cfg=0.4):
+    """Chatterbox (MIT, Resemble AI): zero-shot clone of `ref` + emotion knob, CPU."""
+    import torch, torchaudio as ta
+    if "m" not in _CB:
+        from chatterbox.tts import ChatterboxTTS
+        torch.set_num_threads(os.cpu_count() or 4)
+        _CB["m"] = ChatterboxTTS.from_pretrained(device="cpu")
+    m = _CB["m"]
+    torch.manual_seed(7)
+    t0 = time.time()
+    wav = m.generate(text, audio_prompt_path=str(ref), exaggeration=exaggeration, cfg_weight=cfg)
+    wav_path = pathlib.Path(dest).with_suffix(".cb.wav")
+    ta.save(str(wav_path), wav, m.sr)
+    run(["ffmpeg", "-y", "-v", "error", "-i", wav_path, "-af",
+         "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+         "-b:a", "192k", dest])
+    print(f"chatterbox {time.time()-t0:.1f}s exag={exaggeration}: {text}", flush=True)
+    return f"chatterbox|clone:{ref.name}|exag={exaggeration}"
+
+
 def run(cmd):
     print("+", " ".join(map(str, cmd)), flush=True)
     subprocess.run(cmd, check=True)
@@ -123,17 +168,26 @@ def main(job_dir):
     run(["ffmpeg", "-y", "-v", "error", "-i", video, "-vn", "-ac", "2", "-ar", "44100", work / "orig.wav"])
     run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", work / "sep", work / "orig.wav"])
     bg = work / "sep" / "htdemucs" / "orig" / "no_vocals.wav"
+    vocals = work / "sep" / "htdemucs" / "orig" / "vocals.wav"
 
     lines = job["lines"]
-    engine = job.get("engine", "elevenlabs")
-    print("engine:", engine, flush=True)
+    engines = job.get("engine", "elevenlabs")
+    if isinstance(engines, str):
+        engines = {"en": engines, "vi": engines}
+    print("engine:", engines, flush=True)
+    refs = make_refs(job, vocals, work) if "chatterbox" in engines.values() else {}
     report = {}
     for lang in ("en", "vi"):
-        voices = job["edge_voices" if engine == "edge" else "voices"][lang]
+        engine = engines[lang]
+        voices = job["edge_voices" if engine == "edge" else "voices"][lang] if engine != "chatterbox" else {}
+        t_lang = time.time()
         clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
-            if engine == "edge":
+            if engine == "chatterbox":
+                ex = ln.get("emotion", 0.75 if "!" in ln[lang] else 0.5)
+                used[ln["speaker"]] = chatterbox_tts(ln[lang], refs[ln["speaker"]], raw, exaggeration=ex)
+            elif engine == "edge":
                 got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
                 if got is None:
                     skipped.append(i)
@@ -177,7 +231,7 @@ def main(job_dir):
                  out_dir / f"{job['episode']}_{lang}_sub.mp4"])
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
-        report[lang] = {"engine": engine, "voices_used": used, "skipped_lines": skipped,
+        report[lang] = {"engine": engine, "tts_seconds": round(time.time() - t_lang), "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
