@@ -1,7 +1,7 @@
 name: dub
 on:
   push:
-    paths: ["jobs/**"]
+    paths: ["jobs/**", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
       job:
@@ -32,7 +32,9 @@ jobs:
           if [ -n "${{ github.event.inputs.job }}" ]; then
             echo "dirs=${{ github.event.inputs.job }}" >> $GITHUB_OUTPUT
           else
-            echo "dirs=$(git diff --name-only HEAD~1 HEAD -- jobs | cut -d/ -f1-2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT
+            dirs=""
+            for d in jobs/*/; do d=${d%/}; [ -f "out/$(basename $d)/report.json" ] || dirs="$dirs $d"; done
+            echo "dirs=$dirs" >> $GITHUB_OUTPUT
           fi
       - name: Dub
         env:
