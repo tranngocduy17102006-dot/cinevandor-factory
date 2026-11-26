@@ -23,7 +23,8 @@ def edge_tts(text, spec, dest):
         except Exception as e:  # network hiccup or retired voice
             print("edge-tts error", v, e, flush=True)
             time.sleep(2 * (attempt + 1))
-    raise SystemExit(f"edge-tts failed for: {text}")
+    print(f"WARNING edge-tts refused this line, left silent: {text}", flush=True)
+    return None
 
 
 def run(cmd):
@@ -81,11 +82,15 @@ def main(job_dir):
     report = {}
     for lang in ("en", "vi"):
         voices = job["edge_voices" if engine == "edge" else "voices"][lang]
-        clips, used, prev_end = [], {}, 0.0
+        clips, used, prev_end, skipped = [], {}, 0.0, []
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
             if engine == "edge":
-                used[ln["speaker"]] = edge_tts(ln[lang], voices[ln["speaker"]], raw)
+                got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
+                if got is None:
+                    skipped.append(i)
+                    continue
+                used[ln["speaker"]] = got
             else:
                 used[ln["speaker"]] = tts(ln[lang], voices[ln["speaker"]], job["model_id"], lang,
                                           raw, job["fallback_voice"])
@@ -115,7 +120,7 @@ def main(job_dir):
              "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final])
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
-        report[lang] = {"engine": engine, "voices_used": used,
+        report[lang] = {"engine": engine, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
