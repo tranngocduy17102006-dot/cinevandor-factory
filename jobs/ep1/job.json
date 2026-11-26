@@ -26,92 +26,92 @@
   {
    "start": 0,
    "speaker": "mc",
-   "en": "My whole last life, nearly thirty years, and I never found out what the One Piece really was.",
-   "vi": "Kiếp trước chờ gần ba mươi năm mà vẫn chẳng biết Kho Báu Vĩ Đại là cái gì."
+   "en": "Last life, I never found the One Piece.",
+   "vi": "Kiếp trước chờ ba mươi năm vẫn chẳng thấy kho báu."
   },
   {
    "start": 3,
    "speaker": "mc",
-   "en": "Now I get to see it with my own eyes.",
-   "vi": "Giờ có cơ hội tận mắt nhìn rồi đây."
+   "en": "Now I can see it myself.",
+   "vi": "Giờ được tận mắt nhìn rồi."
   },
   {
    "start": 6,
    "speaker": "mc",
-   "en": "I have to find Roger.",
-   "vi": "Phải đi tìm Roger thôi."
+   "en": "Find Roger.",
+   "vi": "Tìm Roger thôi."
   },
   {
    "start": 7,
    "speaker": "kidA",
-   "en": "Jesse, you're eight and you still wet the bed?",
-   "vi": "Jesse, tám tuổi rồi mà vẫn tè dầm à?"
+   "en": "Jesse, eight and still wetting the bed?",
+   "vi": "Jesse, tám tuổi còn tè dầm à?"
   },
   {
    "start": 10,
    "speaker": "mc",
-   "en": "Don't want everyone finding out, huh?",
-   "vi": "Không muốn cả làng biết chứ gì?"
+   "en": "Keeping it secret, huh?",
+   "vi": "Sợ cả làng biết hả?"
   },
   {
    "start": 12,
    "speaker": "jesse",
-   "en": "H-how do you know that?!",
-   "vi": "S-sao mày biết?!"
+   "en": "H-how'd you know?!",
+   "vi": "Sao mày biết?!"
   },
   {
    "start": 14,
    "speaker": "mc",
-   "en": "Nothing gets past these eyes.",
-   "vi": "Chẳng gì qua được mắt tao đâu."
+   "en": "Nothing gets past me.",
+   "vi": "Chẳng gì qua mắt tao."
   },
   {
    "start": 16,
    "speaker": "kidB",
-   "en": "That kid beat a wild boar to death when he was six.",
-   "vi": "Thằng đấy sáu tuổi đã đập chết lợn rừng đấy."
+   "en": "He killed a boar at six.",
+   "vi": "Sáu tuổi nó đập chết lợn rừng."
   },
   {
    "start": 18,
    "speaker": "kidB",
-   "en": "He's a born monster.",
-   "vi": "Đúng là quái vật bẩm sinh."
+   "en": "Born monster.",
+   "vi": "Quái vật bẩm sinh."
   },
   {
    "start": 21,
    "speaker": "mc",
-   "en": "Year nine in the One Piece world.",
-   "vi": "Năm thứ chín ở thế giới One Piece."
+   "en": "Year nine in One Piece.",
+   "vi": "Năm thứ chín ở One Piece."
   },
   {
    "start": 23,
    "speaker": "mc",
-   "en": "Abandoned as a baby, raised by the old mayor.",
-   "vi": "Bị bỏ rơi từ bé, ông trưởng làng nuôi tôi lớn."
+   "en": "Abandoned, raised by the old mayor.",
+   "vi": "Bị bỏ rơi, ông trưởng làng nuôi lớn."
   },
   {
    "start": 27,
    "speaker": "mc",
-   "en": "No family next door, either.",
-   "vi": "Hàng xóm cũng chẳng có ai."
+   "en": "No neighbors, either.",
+   "vi": "Hàng xóm cũng chẳng có."
   },
   {
    "start": 29,
    "speaker": "mc",
-   "en": "I ate the Brain-Brain Fruit…",
-   "vi": "Tôi là người ăn trái Não Não…"
+   "en": "Brain-Brain Fruit…",
+   "vi": "Trái Não Não…"
   },
   {
    "start": 30,
    "speaker": "mc",
-   "en": "…so I can check my brain at the door.",
-   "vi": "…nên có thể gửi não ở ngoài cửa."
+   "en": "…so my brain's on vacation.",
+   "vi": "…nên não tôi đi nghỉ phép."
   },
   {
    "start": 35,
    "speaker": "mc",
-   "en": "\"Roger Pirates spotted near Sandrilla Island.\"",
-   "vi": "\"Băng Roger nghi xuất hiện gần đảo Sandrilla.\""
+   "en": "\"Roger Pirates near Sandrilla!\"",
+   "vi": "\"Băng Roger xuất hiện gần Sandrilla!\""
   },
   {
    "start": 38,
@@ -122,8 +122,8 @@
   {
    "start": 40,
    "speaker": "mc",
-   "en": "That's only a few dozen miles away!",
-   "vi": "Chỉ cách đây mấy chục hải lý!"
+   "en": "That's right next door!",
+   "vi": "Ngay sát vách luôn!"
   },
   {
    "start": 42,
@@ -134,104 +134,104 @@
   {
    "start": 44,
    "speaker": "mc",
-   "en": "Thirty years last life, and I never learned what the treasure was…",
-   "vi": "Ba mươi năm kiếp trước, vẫn chẳng biết kho báu là gì…"
+   "en": "Thirty years, never saw the treasure…",
+   "vi": "Ba mươi năm chưa thấy kho báu…"
   },
   {
    "start": 47,
    "speaker": "mc",
-   "en": "Now's my shot to see it myself.",
-   "vi": "Giờ là cơ hội tận mắt chứng kiến."
+   "en": "Now's my chance.",
+   "vi": "Giờ là cơ hội."
   },
   {
    "start": 50,
    "speaker": "mc",
-   "en": "If I can sneak onto— I mean, join the Roger Pirates…",
-   "vi": "Nếu trà trộn được vào— à nhầm, gia nhập băng Roger…"
+   "en": "If I sneak— er, join Roger…",
+   "vi": "Trà trộn— à, gia nhập Roger…"
   },
   {
    "start": 52,
    "speaker": "mc",
-   "en": "…even picking up a trick or two is a huge win.",
-   "vi": "…học lỏm vài chiêu thôi cũng lãi to."
+   "en": "Even one trick's a win.",
+   "vi": "Học lỏm vài chiêu cũng lãi."
   },
   {
    "start": 54,
    "speaker": "mc",
-   "en": "\"Former Roger crewmate.\"",
-   "vi": "\"Cựu thuyền viên băng Roger.\""
+   "en": "Roger's crewmate!",
+   "vi": "Cựu thuyền viên Roger!"
   },
   {
    "start": 55,
    "speaker": "mc",
-   "en": "People will respect me anywhere I go.",
-   "vi": "Đi đâu cũng có mặt mũi."
+   "en": "Instant respect.",
+   "vi": "Oai chưa."
   },
   {
    "start": 56.5,
    "speaker": "mc",
-   "en": "Old man, I'm off to join the Roger Pirates.",
-   "vi": "Ông ơi, cháu đi theo băng Roger đây."
+   "en": "Old man, I'm joining Roger.",
+   "vi": "Ông ơi, cháu theo Roger đây."
   },
   {
    "start": 58.5,
    "speaker": "mc",
-   "en": "When I come home rich and famous, I'll pay you back.",
-   "vi": "Đợi cháu áo gấm về làng sẽ báo đáp ông."
+   "en": "I'll come home rich and pay you back.",
+   "vi": "Áo gấm về làng cháu báo đáp ông."
   },
   {
    "start": 64,
    "speaker": "mc",
-   "en": "I'll make every stray dog in the village a police dog…",
-   "vi": "Lúc đấy cháu cho hết chó hoang trong làng đi làm chó nghiệp vụ…"
+   "en": "Our strays become police dogs…",
+   "vi": "Chó hoang thành chó nghiệp vụ…"
   },
   {
    "start": 66,
    "speaker": "mc",
-   "en": "…eating government food!",
-   "vi": "…ăn cơm nhà nước luôn!"
+   "en": "…with government meals!",
+   "vi": "…ăn cơm nhà nước!"
   },
   {
    "start": 81,
    "speaker": "mc",
    "en": "So that's Gol D. Roger.",
-   "vi": "Thì ra đây là Gol D. Roger."
+   "vi": "Đây là Gol D. Roger."
   },
   {
    "start": 87,
    "speaker": "buggy",
-   "en": "Who're you calling Red Nose?!",
-   "vi": "Đứa nào bảo tao mũi đỏ?!"
+   "en": "Who's Red Nose?!",
+   "vi": "Ai mũi đỏ?!"
   },
   {
    "start": 88.5,
    "speaker": "buggy",
-   "en": "Say it again, I dare you!",
-   "vi": "Nói lại lần nữa xem nào!"
+   "en": "Say it again!",
+   "vi": "Nói lại xem!"
   },
   {
    "start": 90,
    "speaker": "shanks",
-   "en": "Nobody said \"red nose,\" Buggy.",
-   "vi": "Có ai nói mũi đỏ đâu, Buggy."
+   "en": "Nobody said that, Buggy.",
+   "vi": "Có ai nói đâu, Buggy."
   },
   {
    "start": 92,
    "speaker": "mc",
-   "en": "Wait… did he sense \"red nose\" with Observation Haki?",
-   "vi": "Chẳng lẽ nó dùng Kiến Văn Sắc cảm nhận được chữ \"mũi đỏ\"?"
+   "en": "Wait… he sensed it with Haki?",
+   "vi": "Nó dùng Kiến Văn Sắc à?"
   },
   {
    "start": 96,
    "speaker": "buggy",
-   "en": "Hey! Was that you over there?",
-   "vi": "Ê! Là mày đằng kia à?"
+   "en": "Hey! Was that you?",
+   "vi": "Ê! Mày đấy à?"
   },
   {
    "start": 99,
    "speaker": "mc",
-   "en": "Hahaha! Long time no see…",
-   "vi": "Hahaha! Lâu lắm không gặp…"
+   "en": "Hahaha! Long time…",
+   "vi": "Hahaha! Lâu quá…"
   },
   {
    "start": 101.5,
