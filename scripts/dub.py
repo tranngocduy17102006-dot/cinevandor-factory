@@ -62,6 +62,54 @@ def tts(text, voice, model, lang, dest, fallback):
     raise SystemExit(f"TTS failed for: {text}")
 
 
+def ts_srt(t):
+    ms = int(round(t * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s, ms = divmod(ms, 1000)
+    return f"{h:02}:{m:02}:{s:02},{ms:03}"
+
+
+def ts_ass(t):
+    cs = int(round(t * 100)); h, cs = divmod(cs, 360000); m, cs = divmod(cs, 6000); s, cs = divmod(cs, 100)
+    return f"{h}:{m:02}:{s:02}.{cs:02}"
+
+
+def write_srt(timeline, path):
+    rows = []
+    for i, (a, b, text) in enumerate(timeline):
+        nxt = timeline[i + 1][0] if i + 1 < len(timeline) else b + 1
+        end = min(b + 0.25, nxt - 0.02) if nxt > a else b
+        rows.append(f"{i + 1}\n{ts_srt(a)} --> {ts_srt(end)}\n{text}\n")
+    pathlib.Path(path).write_text("\n".join(rows), encoding="utf-8")
+
+
+def write_ass(timeline, path, video):
+    """Subtitles sit where the partner's burned-in Chinese subtitles were (bottom band)."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                          "stream=width,height", "-of", "csv=p=0:s=x", str(video)],
+                         capture_output=True, text=True, check=True).stdout.strip()
+    w, h = map(int, out.split("x"))
+    size, mv = round(h * 0.06), round(h * 0.075)
+    head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {w}
+PlayResY: {h}
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,{size},&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{max(2, round(size*0.09))},1,2,{round(w*0.06)},{round(w*0.06)},{mv},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    ev = []
+    for i, (a, b, text) in enumerate(timeline):
+        nxt = timeline[i + 1][0] if i + 1 < len(timeline) else b + 1
+        end = min(b + 0.25, nxt - 0.02) if nxt > a else b
+        t = text.replace("{", "(").replace("}", ")")
+        ev.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(end)},Default,,0,0,0,,{t}")
+    pathlib.Path(path).write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
+
+
 def main(job_dir):
     job_dir = pathlib.Path(job_dir)
     job = json.loads((job_dir / "job.json").read_text())
@@ -82,7 +130,7 @@ def main(job_dir):
     report = {}
     for lang in ("en", "vi"):
         voices = job["edge_voices" if engine == "edge" else "voices"][lang]
-        clips, used, prev_end, skipped = [], {}, 0.0, []
+        clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
             if engine == "edge":
@@ -104,6 +152,7 @@ def main(job_dir):
                  "-ar", "44100", "-ac", "2", fit])
             prev_end = start + d / speed
             clips.append((start, fit, round(prev_end - nxt, 2)))
+            timeline.append((start, prev_end, ln[lang]))
         # 2) mix voices over background
         inputs, filt = ["-i", str(bg)], ["[0:a]volume=0.85[bg]"]
         for k, (st, f, _) in enumerate(clips, start=1):
@@ -118,6 +167,14 @@ def main(job_dir):
         final = out_dir / f"{job['episode']}_{lang}.mp4"
         run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a",
              "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final])
+        srt = out_dir / f"{job['episode']}_{lang}.srt"
+        write_srt(timeline, srt)
+        if job.get("burn_subtitles", True):
+            ass = work / f"{lang}.ass"
+            write_ass(timeline, ass, video)
+            run(["ffmpeg", "-y", "-v", "error", "-i", final, "-vf", f"ass={ass}",
+                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy",
+                 out_dir / f"{job['episode']}_{lang}_sub.mp4"])
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
         report[lang] = {"engine": engine, "voices_used": used, "skipped_lines": skipped,
