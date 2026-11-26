@@ -14,13 +14,15 @@ def edge_tts(text, spec, dest):
     """Free Microsoft Edge voices. spec = "voice|rate|pitch"."""
     import asyncio, edge_tts as et
     voice, rate, pitch = (spec.split("|") + ["+0%", "+0Hz"])[:3]
-    for attempt in range(4):
+    fallback = "en-US-GuyNeural" if voice.startswith("en-") else "vi-VN-NamMinhNeural"
+    tries = [(voice, rate, pitch), (voice, rate, pitch), (fallback, rate, pitch), (fallback, "+0%", "+0Hz")]
+    for attempt, (v, r, p) in enumerate(tries):
         try:
-            asyncio.run(et.Communicate(text, voice, rate=rate, pitch=pitch).save(str(dest)))
-            return spec
-        except Exception as e:  # network hiccup
-            print("edge-tts error", e, flush=True)
-            time.sleep(3 * (attempt + 1))
+            asyncio.run(et.Communicate(text, v, rate=r, pitch=p).save(str(dest)))
+            return f"{v}|{r}|{p}"
+        except Exception as e:  # network hiccup or retired voice
+            print("edge-tts error", v, e, flush=True)
+            time.sleep(2 * (attempt + 1))
     raise SystemExit(f"edge-tts failed for: {text}")
 
 
@@ -79,7 +81,7 @@ def main(job_dir):
     report = {}
     for lang in ("en", "vi"):
         voices = job["edge_voices" if engine == "edge" else "voices"][lang]
-        clips, used = [], {}
+        clips, used, prev_end = [], {}, 0.0
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
             if engine == "edge":
@@ -88,13 +90,15 @@ def main(job_dir):
                 used[ln["speaker"]] = tts(ln[lang], voices[ln["speaker"]], job["model_id"], lang,
                                           raw, job["fallback_voice"])
             nxt = lines[i + 1]["start"] if i + 1 < len(lines) else job["duration"]
-            slot = max(nxt - ln["start"] - 0.08, 0.8)
+            start = max(ln["start"], prev_end + 0.05)
+            slot = max(nxt - start - 0.08, 0.8)
             d = duration(raw)
-            speed = min(max(d / slot, 1.0), 1.35)
+            speed = min(max(d / slot, 1.0), 1.2)
             fit = work / f"{lang}_{i:03d}.wav"
             run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", f"atempo={speed:.3f}",
                  "-ar", "44100", "-ac", "2", fit])
-            clips.append((ln["start"], fit, round(d / speed - slot, 2)))
+            prev_end = start + d / speed
+            clips.append((start, fit, round(prev_end - nxt, 2)))
         # 2) mix voices over background
         inputs, filt = ["-i", str(bg)], ["[0:a]volume=0.85[bg]"]
         for k, (st, f, _) in enumerate(clips, start=1):
