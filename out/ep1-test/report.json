@@ -1,0 +1,67 @@
+{
+ "en": {
+  "engine": "chatterbox-turbo",
+  "tts_seconds": 665,
+  "voices_used": {
+   "mc": "turbo|clone:ref_mc.wav",
+   "kidA": "turbo|clone:ref_kidA.wav",
+   "jesse": "turbo|clone:ref_jesse.wav",
+   "kidB": "turbo|clone:ref_kidB.wav",
+   "buggy": "turbo|clone:ref_buggy.wav",
+   "shanks": "turbo|clone:ref_shanks.wav"
+  },
+  "skipped_lines": [],
+  "overruns": []
+ },
+ "vi": {
+  "engine": "edge",
+  "tts_seconds": 48,
+  "voices_used": {
+   "mc": "vi-VN-NamMinhNeural|+5%|+18Hz",
+   "kidA": "vi-VN-HoaiMyNeural|+6%|+0Hz",
+   "jesse": "vi-VN-HoaiMyNeural|+4%|+30Hz",
+   "kidB": "vi-VN-HoaiMyNeural|-6%|-12Hz",
+   "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz",
+   "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 2,
+    "over_s": 0.62
+   },
+   {
+    "line": 7,
+    "over_s": 0.4
+   },
+   {
+    "line": 12,
+    "over_s": 0.56
+   },
+   {
+    "line": 20,
+    "over_s": 0.68
+   },
+   {
+    "line": 21,
+    "over_s": 0.83
+   },
+   {
+    "line": 22,
+    "over_s": 1.66
+   },
+   {
+    "line": 23,
+    "over_s": 1.77
+   },
+   {
+    "line": 24,
+    "over_s": 2.08
+   },
+   {
+    "line": 31,
+    "over_s": 0.42
+   }
+  ]
+ }
+}
