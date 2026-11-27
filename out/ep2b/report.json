@@ -1,0 +1,336 @@
+{
+ "en": {
+  "windows": [
+   [
+    0.39,
+    3.3
+   ],
+   [
+    3.3,
+    4.76
+   ],
+   [
+    7.2,
+    12.3
+   ],
+   [
+    12.3,
+    14.35
+   ],
+   [
+    14.35,
+    16.56
+   ],
+   [
+    17.58,
+    20.3
+   ],
+   [
+    20.3,
+    22.3
+   ],
+   [
+    22.3,
+    25.3
+   ],
+   [
+    26.81,
+    30.3
+   ],
+   [
+    30.3,
+    31.3
+   ],
+   [
+    31.74,
+    33.76
+   ],
+   [
+    34.57,
+    37.12
+   ],
+   [
+    38.37,
+    41.3
+   ],
+   [
+    41.3,
+    42.72
+   ],
+   [
+    46.2,
+    50.9
+   ],
+   [
+    51.3,
+    53.3
+   ],
+   [
+    53.67,
+    56.3
+   ],
+   [
+    56.3,
+    56.62
+   ],
+   [
+    64.08,
+    64.96
+   ],
+   [
+    68.15,
+    71.22
+   ],
+   [
+    71.78,
+    74.02
+   ],
+   [
+    74.39,
+    76.3
+   ],
+   [
+    76.3,
+    78.3
+   ],
+   [
+    78.3,
+    81.2
+   ],
+   [
+    81.99,
+    83.35
+   ],
+   [
+    84.78,
+    86.3
+   ],
+   [
+    86.3,
+    87.54
+   ],
+   [
+    90.48,
+    91.94
+   ],
+   [
+    92.66,
+    93.61
+   ]
+  ],
+  "engine": "chatterbox",
+  "voices_used": {
+   "roger": "chatterbox(clone of original line)",
+   "mc": "chatterbox(clone of character)",
+   "buggy": "chatterbox(clone of original line)",
+   "rayleigh": "chatterbox(clone of character)",
+   "crew": "chatterbox(clone of character)",
+   "elder": "chatterbox(clone of character)",
+   "shanks": "chatterbox(clone of character)"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 13,
+    "over_s": 0.33
+   },
+   {
+    "line": 15,
+    "over_s": 0.34
+   },
+   {
+    "line": 17,
+    "over_s": 0.94
+   },
+   {
+    "line": 24,
+    "over_s": 1.12
+   },
+   {
+    "line": 26,
+    "over_s": 0.58
+   },
+   {
+    "line": 27,
+    "over_s": 0.69
+   },
+   {
+    "line": 28,
+    "over_s": 0.51
+   }
+  ]
+ },
+ "vi": {
+  "windows": [
+   [
+    0.39,
+    3.3
+   ],
+   [
+    3.3,
+    4.76
+   ],
+   [
+    7.2,
+    12.3
+   ],
+   [
+    12.3,
+    14.35
+   ],
+   [
+    14.35,
+    16.56
+   ],
+   [
+    17.58,
+    20.3
+   ],
+   [
+    20.3,
+    22.3
+   ],
+   [
+    22.3,
+    25.3
+   ],
+   [
+    26.81,
+    30.3
+   ],
+   [
+    30.3,
+    31.3
+   ],
+   [
+    31.74,
+    33.76
+   ],
+   [
+    34.57,
+    37.12
+   ],
+   [
+    38.37,
+    41.3
+   ],
+   [
+    41.3,
+    42.72
+   ],
+   [
+    46.2,
+    50.9
+   ],
+   [
+    51.3,
+    53.3
+   ],
+   [
+    53.67,
+    56.3
+   ],
+   [
+    56.3,
+    56.62
+   ],
+   [
+    64.08,
+    64.96
+   ],
+   [
+    68.15,
+    71.22
+   ],
+   [
+    71.78,
+    74.02
+   ],
+   [
+    74.39,
+    76.3
+   ],
+   [
+    76.3,
+    78.3
+   ],
+   [
+    78.3,
+    81.2
+   ],
+   [
+    81.99,
+    83.35
+   ],
+   [
+    84.78,
+    86.3
+   ],
+   [
+    86.3,
+    87.54
+   ],
+   [
+    90.48,
+    91.94
+   ],
+   [
+    92.66,
+    93.61
+   ]
+  ],
+  "engine": "edge+vc",
+  "voices_used": {
+   "roger": "vi-VN-NamMinhNeural|-4%|-22Hz -> vc(original voice)",
+   "mc": "vi-VN-NamMinhNeural|+5%|+18Hz -> vc(original voice)",
+   "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz -> vc(original voice)",
+   "rayleigh": "vi-VN-NamMinhNeural|-10%|-12Hz -> vc(original voice)",
+   "crew": "vi-VN-NamMinhNeural|+6%|-8Hz -> vc(original voice)",
+   "elder": "vi-VN-NamMinhNeural|-12%|-28Hz -> vc(original voice)",
+   "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz -> vc(original voice)"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 1,
+    "over_s": 0.42
+   },
+   {
+    "line": 9,
+    "over_s": 0.75
+   },
+   {
+    "line": 10,
+    "over_s": 0.83
+   },
+   {
+    "line": 13,
+    "over_s": 0.46
+   },
+   {
+    "line": 17,
+    "over_s": 1.22
+   },
+   {
+    "line": 18,
+    "over_s": 1.07
+   },
+   {
+    "line": 24,
+    "over_s": 1.4
+   },
+   {
+    "line": 26,
+    "over_s": 0.79
+   },
+   {
+    "line": 27,
+    "over_s": 0.32
+   },
+   {
+    "line": 28,
+    "over_s": 0.57
+   }
+  ]
+ }
+}
