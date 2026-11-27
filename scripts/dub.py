@@ -134,6 +134,65 @@ def polish(src, dst, hook):
         f.unlink()
 
 
+_CB = {}
+
+
+def cut(src, a, b, dst):
+    run(["ffmpeg", "-y", "-v", "error", "-ss", f"{max(a,0):.2f}", "-to", f"{b:.2f}", "-i", str(src),
+         "-ac", "1", "-ar", "24000", str(dst)])
+
+
+def build_refs(job, vocals, work):
+    """Per-line and per-character voice references cut from the ORIGINAL voices (Demucs vocals stem)."""
+    refs = work / "refs"; refs.mkdir(exist_ok=True)
+    line_refs, by_spk = {}, {}
+    for i, ln in enumerate(job["lines"]):
+        a, b = ln["start"], ln.get("zh_end", ln["start"] + 2.0)
+        f = refs / f"line_{i:03d}.wav"; cut(vocals, a, b, f)
+        line_refs[i] = (f, b - a)
+        by_spk.setdefault(ln["speaker"], []).append((b - a, f))
+    char_refs = {}
+    for spk, items in by_spk.items():
+        items.sort(reverse=True)
+        chosen, total = [], 0.0
+        for d, f in items:
+            chosen.append(f); total += d
+            if total >= 9: break
+        lst = refs / f"{spk}.txt"
+        lst.write_text("".join(f"file '{c.resolve()}'\n" for c in chosen))
+        out = refs / f"char_{spk}.wav"
+        run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
+        char_refs[spk] = out
+    return line_refs, char_refs
+
+
+def chatterbox_tts(text, ref, dest, exaggeration):
+    import torchaudio as ta
+    if "tts" not in _CB:
+        from chatterbox.tts import ChatterboxTTS
+        _CB["tts"] = ChatterboxTTS.from_pretrained(device="cpu")
+    m = _CB["tts"]
+    wav = m.generate(text, audio_prompt_path=str(ref), exaggeration=exaggeration, cfg_weight=0.5)
+    ta.save(str(dest), wav, m.sr)
+
+
+def chatterbox_vc(src, ref, dest):
+    import torchaudio as ta
+    if "vc" not in _CB:
+        from chatterbox.vc import ChatterboxVC
+        _CB["vc"] = ChatterboxVC.from_pretrained("cpu")
+    m = _CB["vc"]
+    wav = m.generate(audio=str(src), target_voice_path=str(ref))
+    ta.save(str(dest), wav, m.sr)
+
+
+def keep_non_dialogue(vocals, job, dst):
+    """Original laughs/shouts/breaths outside the dialogue windows are kept."""
+    wins = "+".join(f"between(t,{max(l['start']-0.15,0):.2f},{l.get('zh_end', l['start']+2)+0.25:.2f})"
+                    for l in job["lines"])
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(vocals), "-af", f"volume=0:enable='{wins}'", str(dst)])
+
+
 def main(job_dir):
     job_dir = pathlib.Path(job_dir)
     job = json.loads((job_dir / "job.json").read_text())
@@ -147,22 +206,46 @@ def main(job_dir):
     run(["ffmpeg", "-y", "-v", "error", "-i", video, "-vn", "-ac", "2", "-ar", "44100", work / "orig.wav"])
     run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", work / "sep", work / "orig.wav"])
     bg = work / "sep" / "htdemucs" / "orig" / "no_vocals.wav"
+    vocals = work / "sep" / "htdemucs" / "orig" / "vocals.wav"
+    engines = job.get("engines", {})
+    if job.get("keep_laughs", False):
+        kept = work / "kept_vocals.wav"
+        keep_non_dialogue(vocals, job, kept)
+        bg2 = work / "bg_plus_laughs.wav"
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(bg), "-i", str(kept), "-filter_complex",
+             "[0:a][1:a]amix=inputs=2:normalize=0:duration=first[a]", "-map", "[a]", str(bg2)])
+        bg = bg2
+    line_refs, char_refs = ({}, {})
+    if any(e.startswith("chatterbox") or e.endswith("+vc") for e in engines.values()):
+        line_refs, char_refs = build_refs(job, vocals, work)
 
     lines = job["lines"]
     engine = job.get("engine", "elevenlabs")
     print("engine:", engine, flush=True)
     report = {}
     for lang in ("en", "vi"):
-        voices = job["edge_voices" if engine == "edge" else "voices"][lang]
+        eng = engines.get(lang, engine)
+        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng != "chatterbox" else {}
         clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
-            if engine == "edge":
+            if eng == "chatterbox":
+                lref, ldur = line_refs[i]
+                ref = lref if ldur >= 2.5 else char_refs[ln["speaker"]]
+                raw = raw.with_suffix(".wav")
+                chatterbox_tts(ln[lang], ref, raw, job.get("exaggeration", 0.6))
+                used[ln["speaker"]] = "chatterbox(clone of original line)" if ref == lref else "chatterbox(clone of character)"
+            elif eng.startswith("edge"):
                 got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
                 if got is None:
                     skipped.append(i)
                     continue
                 used[ln["speaker"]] = got
+                if eng.endswith("+vc"):
+                    conv = raw.with_name(raw.stem + "_vc.wav")
+                    chatterbox_vc(raw, char_refs[ln["speaker"]], conv)
+                    raw = conv
+                    used[ln["speaker"]] = got + " -> vc(original voice)"
             else:
                 used[ln["speaker"]] = tts(ln[lang], voices[ln["speaker"]], job["model_id"], lang,
                                           raw, job["fallback_voice"])
@@ -203,7 +286,7 @@ def main(job_dir):
                out_dir / f"{job['episode']}_{lang}_final.mp4", job.get("hook"))
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
-        report[lang] = {"engine": engine, "voices_used": used, "skipped_lines": skipped,
+        report[lang] = {"engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))

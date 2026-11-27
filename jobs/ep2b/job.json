@@ -1,0 +1,263 @@
+{
+ "episode": "ep2b",
+ "video": "video.mp4",
+ "duration": 93.87,
+ "model_id": "eleven_v3",
+ "engine": "edge",
+ "voices": {
+  "en": {
+   "mc": "ujcXHLWtGPYXnqBoMBgg",
+   "kidA": "Pc8v3DjQV7T6YEsmz5IE",
+   "jesse": "DGqQmo441r9TwJq0migX",
+   "kidB": "mgZYFBDKPJGhiZEAcf4X",
+   "buggy": "SOYHLrjzK2X1ezoPC6cr",
+   "shanks": "ataV0GNgfIus2NWdTJP0"
+  },
+  "vi": {
+   "mc": "WnNS4zlYd1VXynGbdq4M",
+   "kidA": "SlIbvAdjmZF2ISXRI3SJ",
+   "jesse": "2aEB6mkT4Y9WXONkxqxk",
+   "kidB": "0LaAsXsT37yFLfYl1fZr",
+   "buggy": "OHy1K8BPA6QhMuuaY5XU",
+   "shanks": "fcHGrO8EMa0xlapsDUbr"
+  }
+ },
+ "fallback_voice": "SOYHLrjzK2X1ezoPC6cr",
+ "edge_voices": {
+  "en": {
+   "mc": "en-US-ChristopherNeural|+6%|+28Hz",
+   "kidA": "en-US-EricNeural|+8%|+32Hz",
+   "jesse": "en-US-AnaNeural|+4%|+0Hz",
+   "kidB": "en-US-RogerNeural|-4%|+36Hz",
+   "buggy": "en-US-GuyNeural|+12%|+30Hz",
+   "shanks": "en-US-AndrewNeural|+0%|+12Hz",
+   "roger": "en-US-BrianNeural|+0%|-10Hz",
+   "rayleigh": "en-US-SteffanNeural|-6%|-6Hz",
+   "crew": "en-US-GuyNeural|+6%|-4Hz",
+   "elder": "en-GB-RyanNeural|-8%|-8Hz"
+  },
+  "vi": {
+   "mc": "vi-VN-NamMinhNeural|+5%|+18Hz",
+   "kidA": "vi-VN-HoaiMyNeural|+6%|+0Hz",
+   "jesse": "vi-VN-HoaiMyNeural|+4%|+30Hz",
+   "kidB": "vi-VN-HoaiMyNeural|-6%|-12Hz",
+   "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz",
+   "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz",
+   "roger": "vi-VN-NamMinhNeural|-4%|-22Hz",
+   "rayleigh": "vi-VN-NamMinhNeural|-10%|-12Hz",
+   "crew": "vi-VN-NamMinhNeural|+6%|-8Hz",
+   "elder": "vi-VN-NamMinhNeural|-12%|-28Hz"
+  }
+ },
+ "lines": [
+  {
+   "start": 0,
+   "speaker": "roger",
+   "en": "Why do you want aboard so badly?",
+   "vi": "Sao nhóc nhất quyết đòi lên tàu?",
+   "zh_end": 2.95
+  },
+  {
+   "start": 3,
+   "speaker": "mc",
+   "en": "To turn this whole world upside down!",
+   "vi": "Để đảo lộn cả thế giới này!",
+   "zh_end": 4.95
+  },
+  {
+   "start": 8,
+   "speaker": "roger",
+   "en": "If you're not scared of dying, climb aboard!",
+   "vi": "Không sợ chết thì cứ lên tàu!",
+   "zh_end": 11.95
+  },
+  {
+   "start": 12,
+   "speaker": "buggy",
+   "en": "What the—?! Do we even know you?",
+   "vi": "Cái gì?! Bọn tao quen mày à?",
+   "zh_end": 13.95
+  },
+  {
+   "start": 15,
+   "speaker": "buggy",
+   "en": "And you say 'long time no see'?!",
+   "vi": "Tự nhiên bảo 'lâu quá không gặp'!",
+   "zh_end": 16.95
+  },
+  {
+   "start": 18,
+   "speaker": "mc",
+   "en": "Don't be mad, Buggy.",
+   "vi": "Đừng giận mà, Buggy.",
+   "zh_end": 19.95
+  },
+  {
+   "start": 20,
+   "speaker": "mc",
+   "en": "My Haki is never wrong.",
+   "vi": "Kiến Văn Sắc của tao không sai đâu.",
+   "zh_end": 21.95
+  },
+  {
+   "start": 22,
+   "speaker": "mc",
+   "en": "We're gonna be best friends!",
+   "vi": "Tụi mình sẽ thành bạn thân!",
+   "zh_end": 24.95
+  },
+  {
+   "start": 25,
+   "speaker": "rayleigh",
+   "en": "Observation Haki, at his age?",
+   "vi": "Nhỏ vậy đã thức tỉnh Kiến Văn Sắc?",
+   "zh_end": 29.95
+  },
+  {
+   "start": 30,
+   "speaker": "rayleigh",
+   "en": "A rare kind, too.",
+   "vi": "Lại còn rất đặc biệt.",
+   "zh_end": 30.95
+  },
+  {
+   "start": 31,
+   "speaker": "roger",
+   "en": "Hey, kid. What are you doing here?",
+   "vi": "Này nhóc. Tới đây làm gì?",
+   "zh_end": 33.95
+  },
+  {
+   "start": 34,
+   "speaker": "mc",
+   "en": "Joining your crew, obviously!",
+   "vi": "Tất nhiên là để làm đồng đội các chú!",
+   "zh_end": 37.95
+  },
+  {
+   "start": 38,
+   "speaker": "roger",
+   "en": "Why do you want aboard so badly?",
+   "vi": "Sao nhất quyết đòi lên tàu?",
+   "zh_end": 40.95
+  },
+  {
+   "start": 41,
+   "speaker": "mc",
+   "en": "To turn this world upside down!",
+   "vi": "Để đảo lộn cả thế giới này!",
+   "zh_end": 42.95
+  },
+  {
+   "start": 47,
+   "speaker": "roger",
+   "en": "Not scared of dying? Then climb aboard!",
+   "vi": "Không sợ chết thì cứ lên tàu!",
+   "zh_end": 50.95
+  },
+  {
+   "start": 51,
+   "speaker": "crew",
+   "en": "Captain, are we a daycare now?",
+   "vi": "Thuyền trưởng, tàu mình giữ trẻ à?",
+   "zh_end": 52.95
+  },
+  {
+   "start": 53,
+   "speaker": "mc",
+   "en": "No wonder the Golden Lion's obsessed with him.",
+   "vi": "Bảo sao Sư Tử Vàng cũng mê ông ấy.",
+   "zh_end": 55.95
+  },
+  {
+   "start": 56,
+   "speaker": "mc",
+   "en": "What charisma.",
+   "vi": "Đúng là có sức hút.",
+   "zh_end": 57.95
+  },
+  {
+   "start": 64,
+   "speaker": "elder",
+   "en": "That Roger…!",
+   "vi": "Cái thằng Roger này…!",
+   "zh_end": 64.95
+  },
+  {
+   "start": 68,
+   "speaker": "mc",
+   "en": "Bye! I'll be fine!",
+   "vi": "Tạm biệt! Cháu sẽ ổn mà!",
+   "zh_end": 70.95
+  },
+  {
+   "start": 71,
+   "speaker": "mc",
+   "en": "Old man, you'll miss me, huh?",
+   "vi": "Ông già nhớ cháu rồi hả?",
+   "zh_end": 73.95
+  },
+  {
+   "start": 75,
+   "speaker": "shanks",
+   "en": "Don't be sad.",
+   "vi": "Đừng buồn.",
+   "zh_end": 75.95
+  },
+  {
+   "start": 76,
+   "speaker": "shanks",
+   "en": "We're family now—brothers!",
+   "vi": "Từ giờ ta là anh em!",
+   "zh_end": 77.95
+  },
+  {
+   "start": 78,
+   "speaker": "buggy",
+   "en": "Boys don't cry, geez.",
+   "vi": "Con trai đừng có khóc nhè!",
+   "zh_end": 80.95
+  },
+  {
+   "start": 81,
+   "speaker": "crew",
+   "en": "Hey, Oars! Put a coat on, don't catch cold!",
+   "vi": "Ê Oars! Mặc áo vào kẻo cảm!",
+   "zh_end": 82.95
+  },
+  {
+   "start": 85,
+   "speaker": "mc",
+   "en": "Honestly,",
+   "vi": "Nói thật,",
+   "zh_end": 85.95
+  },
+  {
+   "start": 86,
+   "speaker": "mc",
+   "en": "life at sea is more boring than I thought.",
+   "vi": "trên biển chán hơn tôi tưởng.",
+   "zh_end": 87.95
+  },
+  {
+   "start": 90,
+   "speaker": "mc",
+   "en": "If not for these two,",
+   "vi": "Nếu không có hai đứa này,",
+   "zh_end": 91.95
+  },
+  {
+   "start": 92,
+   "speaker": "mc",
+   "en": "I wouldn't last.",
+   "vi": "chắc tôi không trụ nổi.",
+   "zh_end": 93.8
+  }
+ ],
+ "engines": {
+  "en": "chatterbox",
+  "vi": "edge+vc"
+ },
+ "keep_laughs": true,
+ "exaggeration": 0.6
+}
