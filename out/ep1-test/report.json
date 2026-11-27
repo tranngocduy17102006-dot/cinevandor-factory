@@ -1,0 +1,70 @@
+{
+ "en": {
+  "windows": null,
+  "engine": "edge",
+  "voices_used": {
+   "mc": "en-US-ChristopherNeural|+6%|+28Hz",
+   "kidA": "en-US-EricNeural|+8%|+32Hz",
+   "jesse": "en-US-AnaNeural|+4%|+0Hz",
+   "kidB": "en-US-RogerNeural|-4%|+36Hz",
+   "buggy": "en-US-GuyNeural|+12%|+30Hz",
+   "shanks": "en-US-AndrewNeural|+0%|+12Hz"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 2,
+    "over_s": 0.56
+   },
+   {
+    "line": 12,
+    "over_s": 0.68
+   },
+   {
+    "line": 20,
+    "over_s": 0.54
+   },
+   {
+    "line": 21,
+    "over_s": 0.45
+   },
+   {
+    "line": 22,
+    "over_s": 1.18
+   },
+   {
+    "line": 23,
+    "over_s": 1.35
+   },
+   {
+    "line": 24,
+    "over_s": 1.68
+   },
+   {
+    "line": 26,
+    "over_s": 0.36
+   }
+  ],
+  "seconds": 157.6
+ },
+ "vi": {
+  "windows": null,
+  "engine": "vieneu",
+  "voices_used": {
+   "mc": "vieneu(clone of character)",
+   "kidA": "vieneu(Trúc Ly)",
+   "jesse": "vieneu(Ngọc Huyền)",
+   "kidB": "vieneu(Hải Đăng)",
+   "buggy": "vieneu(clone of character)",
+   "shanks": "vieneu(Thiện Minh)"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 22,
+    "over_s": 0.8
+   }
+  ],
+  "seconds": 224.4
+ }
+}
