@@ -1,0 +1,72 @@
+{
+ "en": {
+  "engine": "edge",
+  "voices_used": {
+   "roger": "en-US-BrianNeural|+0%|-10Hz",
+   "mc": "en-US-ChristopherNeural|+6%|+28Hz",
+   "buggy": "en-US-GuyNeural|+12%|+30Hz",
+   "rayleigh": "en-US-SteffanNeural|-6%|-6Hz",
+   "crew": "en-US-GuyNeural|+6%|-4Hz",
+   "elder": "en-GB-RyanNeural|-8%|-8Hz",
+   "shanks": "en-US-AndrewNeural|+0%|+12Hz"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 9,
+    "over_s": 0.9
+   },
+   {
+    "line": 21,
+    "over_s": 0.56
+   },
+   {
+    "line": 25,
+    "over_s": 0.56
+   }
+  ]
+ },
+ "vi": {
+  "engine": "edge",
+  "voices_used": {
+   "roger": "vi-VN-NamMinhNeural|-4%|-22Hz",
+   "mc": "vi-VN-NamMinhNeural|+5%|+18Hz",
+   "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz",
+   "rayleigh": "vi-VN-NamMinhNeural|-10%|-12Hz",
+   "crew": "vi-VN-NamMinhNeural|+6%|-8Hz",
+   "elder": "vi-VN-NamMinhNeural|-12%|-28Hz",
+   "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 6,
+    "over_s": 0.41
+   },
+   {
+    "line": 9,
+    "over_s": 1.12
+   },
+   {
+    "line": 10,
+    "over_s": 1.19
+   },
+   {
+    "line": 15,
+    "over_s": 0.34
+   },
+   {
+    "line": 21,
+    "over_s": 0.56
+   },
+   {
+    "line": 22,
+    "over_s": 0.57
+   },
+   {
+    "line": 25,
+    "over_s": 0.56
+   }
+  ]
+ }
+}
