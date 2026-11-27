@@ -196,40 +196,53 @@ def keep_non_dialogue(vocals, job, dst):
 def speech_windows(vocals, job):
     """Find where each original line is actually spoken (onset/offset, 10 ms precision) from the vocals stem."""
     import numpy as np
-    sr = 16000
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(vocals), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(vocals), "-ac", "1", "-ar", "16000",
+                          "-af", "highpass=f=200,lowpass=f=4000", "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     x = np.frombuffer(raw, dtype=np.float32)
-    hop = int(sr * 0.01)
+    hop = 160
     n = len(x) // hop
-    rms = np.sqrt(np.mean(x[: n * hop].reshape(n, hop) ** 2, axis=1) + 1e-12)
-    db = 20 * np.log10(rms)
-    db = np.convolve(db, np.ones(5) / 5, mode="same")
-    floor = np.percentile(db, 15)
-    thr = max(floor + 14, np.percentile(db, 97) - 32)
+    db = 20 * np.log10(np.sqrt((x[: n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
+    db = np.convolve(db, np.ones(3) / 3, mode="same")
+    thr = np.percentile(db, 55) + 3
     voiced = db > thr
-    # fill tiny gaps (< 0.25 s) between syllables
-    gap = 0
-    for i in range(n):
-        if voiced[i]:
-            if 0 < gap < 25:
-                voiced[i - gap:i] = True
-            gap = 0
+    # bridge pauses shorter than 0.3 s inside a sentence
+    i = 0
+    while i < n:
+        if not voiced[i]:
+            j = i
+            while j < n and not voiced[j]:
+                j += 1
+            if 0 < i and j < n and j - i < 30:
+                voiced[i:j] = True
+            i = j
         else:
-            gap += 1
+            i += 1
+    # runs of speech
+    runs, i = [], 0
+    while i < n:
+        if voiced[i]:
+            j = i
+            while j < n and voiced[j]:
+                j += 1
+            if j - i >= 12:
+                runs.append((i / 100, j / 100))
+            i = j
+        else:
+            i += 1
     wins, prev_end = [], 0.0
     lines = job["lines"]
-    for i, ln in enumerate(lines):
-        lo = max(ln["start"] - 1.0, prev_end)
-        nxt = lines[i + 1]["start"] if i + 1 < len(lines) else n / 100
-        hi = min(ln.get("zh_end", ln["start"] + 2) + 0.3, nxt + 0.2)
-        a, b = int(lo * 100), int(hi * 100)
-        idx = np.nonzero(voiced[a:b])[0]
-        if len(idx) >= 30:
-            on, off = (a + idx[0]) / 100, (a + idx[-1]) / 100
+    for k, ln in enumerate(lines):
+        lo = max(ln["start"] - 0.8, prev_end)
+        nxt = lines[k + 1]["start"] if k + 1 < len(lines) else n / 100
+        hi = min(ln.get("zh_end", ln["start"] + 2) + 0.4, nxt + 0.3)
+        inside = [(max(a, lo), min(b, hi)) for a, b in runs if b > lo and a < hi]
+        inside = [(a, b) for a, b in inside if b - a >= 0.12]
+        if inside and inside[-1][1] - inside[0][0] >= 0.3:
+            on, off = inside[0][0], inside[-1][1]
         else:
             on, off = ln["start"], ln.get("zh_end", ln["start"] + 2)
-        wins.append((round(on, 2), round(off, 2)))
+        wins.append((round(float(on), 2), round(float(off), 2)))
         prev_end = off
     return wins
 
