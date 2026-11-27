@@ -248,6 +248,10 @@ def main(job_dir):
     run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", work / "sep", work / "orig.wav"])
     bg = work / "sep" / "htdemucs" / "orig" / "no_vocals.wav"
     vocals = work / "sep" / "htdemucs" / "orig" / "vocals.wav"
+    if job.get("analyze_only"):
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(vocals), "-ac", "1", "-ar", "16000", out_dir / "vocals_16k.flac"])
+        (out_dir / "report.json").write_text(json.dumps({"analyze_only": True}))
+        return
     engines = job.get("engines", {})
     if job.get("keep_laughs", False):
         kept = work / "kept_vocals.wav"
