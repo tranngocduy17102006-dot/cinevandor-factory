@@ -1,0 +1,41 @@
+name: vsr-test
+# R&D only: try video-subtitle-remover (Apache-2.0) on a COPY of EP1 to replace the blurred text bands.
+on:
+  push:
+    branches: ["improve/*-vsr"]
+    paths: [".github/workflows/vsr.yml"]
+permissions:
+  contents: write
+jobs:
+  vsr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove text bands (STTN, CPU, fixed areas = top band + bottom band)
+        run: |
+          mkdir -p out/vsr-test
+          ffmpeg -version | head -1 || sudo apt-get install -y -qq ffmpeg
+          cp jobs/ep1/video.mp4 /tmp/ep1.mp4
+          docker pull -q eritpchy/video-subtitle-remover:1.4.0-cpu
+          start=$(date +%s)
+          docker run --rm -v /tmp:/w eritpchy/video-subtitle-remover:1.4.0-cpu \
+            python backend/main.py -i /w/ep1.mp4 -o /w/ep1_clean.mp4 \
+            -c 0 52 0 1026 -c 438 570 36 990 --inpaint-mode sttn-auto 2>&1 | tail -40
+          echo "VSR seconds: $(( $(date +%s) - start ))"
+          ls -la /tmp/*.mp4
+      - name: Comparison clips
+        run: |
+          c=/tmp/ep1_clean.mp4
+          ffmpeg -v error -y -i jobs/ep1/video.mp4 -i $c -filter_complex "[0:v]scale=1026:576[a];[1:v]scale=1026:576[b];[a][b]vstack" -map 1:a? -t 40 -c:v libx264 -preset veryfast -crf 23 -c:a aac out/vsr-test/ep1_before_after_40s.mp4
+          for t in 4 30 60 90; do ffmpeg -v error -y -ss $t -i jobs/ep1/video.mp4 -frames:v 1 out/vsr-test/before_$t.jpg; ffmpeg -v error -y -ss $t -i $c -frames:v 1 out/vsr-test/after_$t.jpg; done
+          ffmpeg -v error -y -i $c -c:v libx264 -preset veryfast -crf 20 -c:a copy out/vsr-test/ep1_clean.mp4 || cp $c out/vsr-test/ep1_clean.mp4
+          ls -la out/vsr-test
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "cinevandor-factory"
+          git config user.email "factory@users.noreply.github.com"
+          git add out/vsr-test || true
+          git commit -m "VSR test results" || exit 0
+          git push
