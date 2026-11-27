@@ -187,7 +187,7 @@ def chatterbox_vc(src, ref, dest):
 
 
 def vieneu_tts(text, spec, ref, dest):
-    """Free VieNeu-TTS v3 Turbo (Apache-2.0, ONNX on CPU). spec = preset name (Binh/Tuyen/Ly/Ngoc = Northern)
+    """Free VieNeu-TTS v3 Turbo (Apache-2.0, ONNX on CPU). spec = preset name (e.g. "Hải Đăng", "Trúc Ly", "Thiện Minh", "Ngọc Huyền" = Northern)
     or "clone" = clone the character's ORIGINAL voice cut from the Demucs vocals stem."""
     import soundfile as sf
     if "vn" not in _CB:
