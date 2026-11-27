@@ -232,7 +232,7 @@ def main(job_dir):
             if eng == "chatterbox":
                 lref, ldur = line_refs[i]
                 ref = lref if ldur >= 2.5 else char_refs[ln["speaker"]]
-                raw = raw.with_suffix(".wav")
+                raw = raw.with_name(raw.stem + "_tts.wav")
                 chatterbox_tts(ln[lang], ref, raw, job.get("exaggeration", 0.6))
                 used[ln["speaker"]] = "chatterbox(clone of original line)" if ref == lref else "chatterbox(clone of character)"
             elif eng.startswith("edge"):
