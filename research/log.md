@@ -25,3 +25,28 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) matrix song song cho Turbo để chạy tập dài; (2) clone tiếng Việt bằng VieNeu-TTS/valtec-tts sau khi xác minh giấy phép; (3) WhisperX/pyannote để tự lấy mốc thời gian + người nói.
 
 **Nguồn**: https://pypi.org/project/chatterbox-tts/ · https://huggingface.co/ResembleAI/chatterbox · https://resemble.ai/chatterbox-turbo · https://github.com/pnnbao97/VieNeu-TTS · https://github.com/tronghieuit/valtec-tts · https://huggingface.co/Pragmaticl/ZeroTTS · https://pypi.org/project/korvatts/ · https://github.com/Softcatala/open-dubbing · https://raw.githubusercontent.com/jianchang512/pyvideotrans/HEAD/README.md · https://raw.githubusercontent.com/Huanshere/VideoLingo/HEAD/README.md
+
+## 2026-11-28 — VieNeu-TTS v3 Turbo cho tiếng Việt (THÀNH CÔNG) + thử xoá dải chữ (hỏng)
+
+**Phát hiện**
+1. VieNeu-TTS v3 Turbo — https://github.com/pnnbao97/VieNeu-TTS · pip `vieneu` 3.8.5 (19/11/2026), commit mới nhất 26/11/2026. Mã: Apache-2.0 (file LICENSE); README ghi "License: Apache 2.0 (Free to use)". Trang HF model card (pnnbao-ump/VieNeu-TTS-v3-Turbo) chưa đọc được trực tiếp → nên xác nhận thêm. Lưu ý: v4 là bản đóng (chỉ qua API trả phí), v3 Turbo là bản mở mới nhất. Chạy ONNX trên CPU không cần torch, clone giọng từ 3–8 s, 25 giọng có sẵn (17 giọng Bắc: Adam bựa, Trúc Ly, Thiện Minh, Mai Anh, Hải Đăng, Thiền Tâm Đức, Ngọc Huyền, Minh Đức, Phạm Tuyên, Xuân Vĩnh, Thanh Bình, Ngọc Linh, Đoan Trang, Quỳnh Anh, Quốc Tuấn...). Thẻ cảm xúc thử nghiệm [cười] [thở dài] [hắng giọng]. Đánh giá: GIÁ TRỊ CAO cho kênh Mr.sacred beast.
+2. video-subtitle-remover (YaoFANGUK) — https://github.com/YaoFANGUK/video-subtitle-remover · Apache-2.0, commit cuối 30/06/2026, trọng số nằm sẵn trong repo (602 MB: STTN, LAMA, ProPainter). CLI: `backend/main.py -i -o -c YMIN YMAX XMIN XMAX --inpaint-mode sttn-auto|lama|...`. Phát hiện quan trọng: video gốc của đối tác ĐÃ bị làm mờ sẵn 2 dải (trên y≈0–52, dưới y≈438–570, x≈36–990) → không còn chữ để "xoá", chỉ có thể vẽ lại (inpaint) cả dải cao ~130 px → chất lượng không chắc. Giá trị: trung bình.
+3. OpenShorts — https://github.com/mutonby/openshorts · MIT, commit 26/11/2026. Tự cắt video dài thành Shorts 9:16 (chọn đoạn hay bằng Gemini — key miễn phí — hoặc LLM local; reframe theo khuôn mặt; phụ đề). CPU 5–8 phút cho video 8 phút → chạy được trên Actions. Chưa thử. Giá trị: trung bình-cao cho quảng bá.
+4. Đã xem, bỏ qua: các công cụ chấm CTR thumbnail trên Product Hunt (đóng/trả phí); YouTube MCP server mã nguồn mở (người dùng đã có connector vidIQ + Windsor.ai làm được phần lớn việc này).
+
+**Thử nghiệm 1 — VieNeu (nhánh `improve/2026-11-28-vieneu`, job `jobs/ep1-test`, EN = Edge như cũ, VI = VieNeu)**
+- Engine tuỳ chọn mới: `"engines": {"vi": "vieneu"}` + `"vieneu_voices": {"vi": {nhân vật: "<tên giọng có sẵn>" | "clone"}}`. "clone" = clone giọng gốc của nhân vật cắt từ stem vocals Demucs (dùng lại build_refs).
+- Cấu hình thử: mc + buggy = clone giọng gốc; shanks = Thiện Minh; kidA = Trúc Ly; jesse = Ngọc Huyền; kidB = Hải Đăng.
+- Run 46049421316: hỏng do mình đặt sai tên giọng ("Ly" không tồn tại) — tên thật lấy từ log.
+- Run 46050681431: OK. Tốc độ TTS ≈ 1.0 s cho mỗi câu ~1.5 s audio (nhanh hơn thời gian thực; Chatterbox gốc ~41 s/câu). Lần nạp đầu ~20 s. Cả bước VI (TTS + trộn + xuất 3 video) 224 s.
+- Câu trễ VI: 1 câu / 0.8 s (Edge cũ trên EP1: 9 câu / 9.02 s). Không câu nào bị bỏ.
+- Kết quả: `out/ep1-test/ep1-test_vi_sub.mp4` (+ _final, _audio.mp3). Chưa nghe bằng tai — cần người dùng nghe.
+- Ghi chú: file *_final.mp4 ~52 MB vượt mức khuyến nghị 50 MB của GitHub (chỉ cảnh báo).
+
+**Thử nghiệm 2 — VSR (nhánh `improve/2026-11-28-vsr`, workflow riêng `vsr.yml`, chỉ đọc bản sao jobs/ep1/video.mp4, ghi ra out/vsr-test)**
+- Run 46049636853: hỏng sau ~2.5 phút ở bước chạy docker `eritpchy/video-subtitle-remover:1.4.0-cpu`; không đọc được log từ môi trường này (log tải qua tên miền bị chặn). Nghi do kéo image/cấu hình docker. Lần sau: cài từ mã nguồn (pip paddlepaddle CPU + torch CPU + requirements) thay vì docker, và in lỗi ra report.
+- dub.yml trên nhánh này có `branches-ignore` để không chạy lại dub.
+
+**Lần sau nên thử**: (1) VieNeu clone cho TẤT CẢ nhân vật vs giọng có sẵn — người dùng nghe chọn; thêm thẻ [cười]/[thở dài] cho câu cảm xúc; (2) VSR cài từ mã nguồn, chỉ thử 20 s, so sánh LAMA vs STTN; (3) OpenShorts cắt Shorts từ tập đã lồng tiếng; (4) WhisperX/pyannote cho video không phụ đề.
+
+**Nguồn**: https://github.com/pnnbao97/VieNeu-TTS · https://pypi.org/project/vieneu/ · https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo · https://github.com/YaoFANGUK/video-subtitle-remover · https://hub.docker.com/r/eritpchy/video-subtitle-remover · https://github.com/mutonby/openshorts
