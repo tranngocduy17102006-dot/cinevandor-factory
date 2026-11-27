@@ -110,6 +110,30 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     pathlib.Path(path).write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
+def polish(src, dst, hook):
+    """Cold-open hook (best moment first) + 1080p upscale with sharpening. Low-memory: encode parts, then join."""
+    up = "scale=1920:1080:flags=lanczos,unsharp=5:5:0.7:5:5:0.0,eq=saturation=1.08:contrast=1.04,format=yuv420p,fps=30"
+    enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
+    dst = pathlib.Path(dst)
+    main_part = dst.with_name(dst.stem + "_main.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-i", src, "-vf", up, *enc, main_part])
+    if not hook:
+        main_part.replace(dst)
+        return
+    a, b = float(hook["start"]), float(hook["end"])
+    d = b - a
+    hook_part = dst.with_name(dst.stem + "_hook.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a}", "-t", f"{d}", "-i", src,
+         "-vf", f"{up},fade=t=out:st={d-0.25:.2f}:d=0.25:color=white",
+         "-af", f"afade=t=out:st={d-0.3:.2f}:d=0.3", *enc, hook_part])
+    lst = dst.with_name(dst.stem + "_list.txt")
+    lst.write_text(f"file '{hook_part.name}'\nfile '{main_part.name}'\n")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy",
+         "-movflags", "+faststart", dst])
+    for f in (hook_part, main_part, lst):
+        f.unlink()
+
+
 def main(job_dir):
     job_dir = pathlib.Path(job_dir)
     job = json.loads((job_dir / "job.json").read_text())
@@ -175,6 +199,8 @@ def main(job_dir):
             run(["ffmpeg", "-y", "-v", "error", "-i", final, "-vf", f"ass={ass}",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy",
                  out_dir / f"{job['episode']}_{lang}_sub.mp4"])
+        polish(out_dir / f"{job['episode']}_{lang}_sub.mp4" if job.get("burn_subtitles", True) else final,
+               out_dir / f"{job['episode']}_{lang}_final.mp4", job.get("hook"))
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
         report[lang] = {"engine": engine, "voices_used": used, "skipped_lines": skipped,

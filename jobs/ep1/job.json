@@ -258,5 +258,9 @@
    "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz",
    "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz"
   }
+ },
+ "hook": {
+  "start": 87.0,
+  "end": 92.6
  }
 }
