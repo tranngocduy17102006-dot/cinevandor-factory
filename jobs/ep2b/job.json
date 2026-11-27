@@ -259,5 +259,6 @@
   "vi": "edge+vc"
  },
  "keep_laughs": true,
- "exaggeration": 0.6
+ "exaggeration": 0.6,
+ "lip_timing": true
 }

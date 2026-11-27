@@ -193,6 +193,47 @@ def keep_non_dialogue(vocals, job, dst):
     run(["ffmpeg", "-y", "-v", "error", "-i", str(vocals), "-af", f"volume=0:enable='{wins}'", str(dst)])
 
 
+def speech_windows(vocals, job):
+    """Find where each original line is actually spoken (onset/offset, 10 ms precision) from the vocals stem."""
+    import numpy as np
+    sr = 16000
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(vocals), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, dtype=np.float32)
+    hop = int(sr * 0.01)
+    n = len(x) // hop
+    rms = np.sqrt(np.mean(x[: n * hop].reshape(n, hop) ** 2, axis=1) + 1e-12)
+    db = 20 * np.log10(rms)
+    db = np.convolve(db, np.ones(5) / 5, mode="same")
+    floor = np.percentile(db, 15)
+    thr = max(floor + 14, np.percentile(db, 97) - 32)
+    voiced = db > thr
+    # fill tiny gaps (< 0.25 s) between syllables
+    gap = 0
+    for i in range(n):
+        if voiced[i]:
+            if 0 < gap < 25:
+                voiced[i - gap:i] = True
+            gap = 0
+        else:
+            gap += 1
+    wins, prev_end = [], 0.0
+    lines = job["lines"]
+    for i, ln in enumerate(lines):
+        lo = max(ln["start"] - 1.0, prev_end)
+        nxt = lines[i + 1]["start"] if i + 1 < len(lines) else n / 100
+        hi = min(ln.get("zh_end", ln["start"] + 2) + 0.3, nxt + 0.2)
+        a, b = int(lo * 100), int(hi * 100)
+        idx = np.nonzero(voiced[a:b])[0]
+        if len(idx) >= 30:
+            on, off = (a + idx[0]) / 100, (a + idx[-1]) / 100
+        else:
+            on, off = ln["start"], ln.get("zh_end", ln["start"] + 2)
+        wins.append((round(on, 2), round(off, 2)))
+        prev_end = off
+    return wins
+
+
 def main(job_dir):
     job_dir = pathlib.Path(job_dir)
     job = json.loads((job_dir / "job.json").read_text())
@@ -215,6 +256,7 @@ def main(job_dir):
         run(["ffmpeg", "-y", "-v", "error", "-i", str(bg), "-i", str(kept), "-filter_complex",
              "[0:a][1:a]amix=inputs=2:normalize=0:duration=first[a]", "-map", "[a]", str(bg2)])
         bg = bg2
+    wins = speech_windows(vocals, job) if job.get("lip_timing", False) else None
     line_refs, char_refs = ({}, {})
     if any(e.startswith("chatterbox") or e.endswith("+vc") for e in engines.values()):
         line_refs, char_refs = build_refs(job, vocals, work)
@@ -250,15 +292,25 @@ def main(job_dir):
                 used[ln["speaker"]] = tts(ln[lang], voices[ln["speaker"]], job["model_id"], lang,
                                           raw, job["fallback_voice"])
             nxt = lines[i + 1]["start"] if i + 1 < len(lines) else job["duration"]
-            start = max(ln["start"], prev_end + 0.05)
-            slot = max(nxt - start - 0.08, 0.8)
             d = duration(raw)
-            speed = min(max(d / slot, 1.0), 1.2)
+            if wins:
+                on, off = wins[i]
+                nxt_on = wins[i + 1][0] if i + 1 < len(lines) else job["duration"]
+                start = max(on, prev_end + 0.03)
+                target = max(off - start, 0.35)
+                # stretch or squeeze to fill the original speaking time; never run into the next line
+                speed = min(max(d / target, 0.82), 1.3)
+                if start + d / speed > nxt_on - 0.03:
+                    speed = min(max(d / max(nxt_on - 0.03 - start, 0.3), speed), 1.45)
+            else:
+                start = max(ln["start"], prev_end + 0.05)
+                slot = max(nxt - start - 0.08, 0.8)
+                speed = min(max(d / slot, 1.0), 1.2)
             fit = work / f"{lang}_{i:03d}.wav"
-            run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", f"atempo={speed:.3f}",
-                 "-ar", "44100", "-ac", "2", fit])
+            filt = f"atempo={speed:.3f}" if speed >= 0.5 else "atempo=0.5"
+            run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", filt, "-ar", "44100", "-ac", "2", fit])
             prev_end = start + d / speed
-            clips.append((start, fit, round(prev_end - nxt, 2)))
+            clips.append((start, fit, round(prev_end - (wins[i][1] if wins else nxt), 2)))
             timeline.append((start, prev_end, ln[lang]))
         # 2) mix voices over background
         inputs, filt = ["-i", str(bg)], ["[0:a]volume=0.85[bg]"]
@@ -286,7 +338,7 @@ def main(job_dir):
                out_dir / f"{job['episode']}_{lang}_final.mp4", job.get("hook"))
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
-        report[lang] = {"engine": eng, "voices_used": used, "skipped_lines": skipped,
+        report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
