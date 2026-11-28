@@ -1,0 +1,185 @@
++ ffmpeg -v error -y -i /tmp/ep1-copy/video.mp4 -vn -ac 2 -ar 44100 /tmp/asr/orig.wav
++ /opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m demucs --two-stems=vocals -n htdemucs -o /tmp/asr/sep /tmp/asr/orig.wav
+Downloading: "https://dl.fbaipublicfiles.com/demucs/hybrid_transformer/955717e8-8726e21a.th" to /home/runner/.cache/torch/hub/checkpoints/955717e8-8726e21a.th
+  0%|          | 0.00/80.2M [00:00<?, ?B/s] 18%|█▊        | 14.5M/80.2M [00:00<00:00, 152MB/s] 77%|███████▋  | 61.8M/80.2M [00:00<00:00, 354MB/s]100%|██████████| 80.2M/80.2M [00:00<00:00, 365MB/s]
+Selected model is a bag of 1 models. You will see that many progress bars per track.
+Separated tracks will be stored in /tmp/asr/sep/htdemucs
+Separating track /tmp/asr/orig.wav
+  0%|                                                                     | 0.0/111.14999999999999 [00:00<?, ?seconds/s]  5%|███▏                                                        | 5.85/111.14999999999999 [00:16<04:54,  2.80s/seconds] 11%|██████▎                                                     | 11.7/111.14999999999999 [00:21<02:44,  1.65s/seconds] 16%|███████▎                                      | 17.549999999999997/111.14999999999999 [00:26<02:00,  1.29s/seconds] 21%|████████████▋                                               | 23.4/111.14999999999999 [00:31<01:39,  1.13s/seconds] 26%|███████████████▌                                           | 29.25/111.14999999999999 [00:36<01:24,  1.03s/seconds] 32%|██████████████▌                               | 35.099999999999994/111.14999999999999 [00:41<01:14,  1.03seconds/s] 37%|████████████████▉                             | 40.949999999999996/111.14999999999999 [00:46<01:05,  1.07seconds/s] 42%|█████████████████████████▎                                  | 46.8/111.14999999999999 [00:51<00:58,  1.10seconds/s] 47%|███████████████████████████▉                               | 52.65/111.14999999999999 [00:56<00:52,  1.11seconds/s] 53%|███████████████████████████████▌                            | 58.5/111.14999999999999 [01:01<00:46,  1.13seconds/s] 58%|██████████████████████████████████▏                        | 64.35/111.14999999999999 [01:06<00:41,  1.14seconds/s] 63%|█████████████████████████████▋                 | 70.19999999999999/111.14999999999999 [01:11<00:35,  1.15seconds/s] 68%|████████████████████████████████████████▎                  | 76.05/111.14999999999999 [01:16<00:30,  1.16seconds/s] 74%|██████████████████████████████████▋            | 81.89999999999999/111.14999999999999 [01:21<00:25,  1.16seconds/s] 79%|██████████████████████████████████████████████▌            | 87.75/111.14999999999999 [01:26<00:20,  1.16seconds/s] 84%|██████████████████████████████████████████████████▌         | 93.6/111.14999999999999 [01:31<00:15,  1.16seconds/s] 89%|██████████████████████████████████████████     | 99.44999999999999/111.14999999999999 [01:36<00:10,  1.16seconds/s] 95%|███████████████████████████████████████████████████████▉   | 105.3/111.14999999999999 [01:42<00:05,  1.16seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:47<00:00,  1.16seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:47<00:00,  1.04seconds/s]
++ ffmpeg -v error -y -i /tmp/asr/sep/htdemucs/orig/vocals.wav -ac 1 -ar 16000 /tmp/asr/voc16.wav
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-11-28 18:37:22.963298527 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+{
+ "demucs_s": 111.8,
+ "asr": {
+  "large-v3-turbo": {
+   "seconds": 77.2,
+   "segments": 26,
+   "lines": 36,
+   "matched": 25,
+   "median_offset_s": 0.34,
+   "mean_abs_offset_s": 0.61
+  }
+ },
+ "diar": {
+  "th=0.5": {
+   "seconds": 25.3,
+   "turns": 24,
+   "clusters": 8,
+   "purity": 0.89,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 3,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "3": {
+     "jesse": 1,
+     "kidB": 2
+    },
+    "2": {
+     "mc": 1
+    },
+    "4": {
+     "mc": 7
+    },
+    "7": {
+     "mc": 1
+    },
+    "8": {
+     "buggy": 2
+    },
+    "9": {
+     "buggy": 1,
+     "mc": 2
+    }
+   }
+  },
+  "th=0.6": {
+   "seconds": 25.3,
+   "turns": 24,
+   "clusters": 6,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 3,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "3": {
+     "jesse": 1,
+     "kidB": 2,
+     "buggy": 1,
+     "mc": 2
+    },
+    "2": {
+     "mc": 1
+    },
+    "4": {
+     "mc": 8
+    },
+    "7": {
+     "buggy": 2
+    }
+   }
+  },
+  "th=0.7": {
+   "seconds": 25.0,
+   "turns": 22,
+   "clusters": 4,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 4,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "2": {
+     "jesse": 1,
+     "kidB": 2,
+     "mc": 10,
+     "buggy": 1
+    },
+    "5": {
+     "buggy": 2
+    }
+   }
+  },
+  "th=0.8": {
+   "seconds": 25.3,
+   "turns": 22,
+   "clusters": 3,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 18,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "1": {
+     "jesse": 1,
+     "kidB": 2,
+     "mc": 10,
+     "buggy": 1
+    },
+    "4": {
+     "buggy": 2
+    }
+   }
+  },
+  "th=0.9": {
+   "seconds": 25.2,
+   "turns": 22,
+   "clusters": 2,
+   "purity": 0.78,
+   "cluster_map": {
+    "0": {
+     "mc": 18,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "1": {
+     "jesse": 1,
+     "kidB": 2,
+     "mc": 10,
+     "buggy": 3
+    }
+   }
+  },
+  "n=6": {
+   "seconds": 25.1,
+   "turns": 22,
+   "clusters": 4,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 4,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "2": {
+     "jesse": 1,
+     "kidB": 2,
+     "mc": 10,
+     "buggy": 1
+    },
+    "5": {
+     "buggy": 2
+    }
+   }
+  }
+ },
+ "best_diar": "th=0.5"
+}
