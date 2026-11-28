@@ -1,6 +1,7 @@
 name: dub
 on:
   push:
+    branches-ignore: ["improve/*-asr"]
     paths: ["jobs/**", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:

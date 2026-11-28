@@ -1,0 +1,42 @@
+name: asr-test
+# R&D only: listen to the Chinese audio of a COPY of EP1 (read-only) -> transcript + speakers. Writes only out/asr-test.
+on:
+  push:
+    branches: ["improve/*-asr"]
+    paths: [".github/workflows/asr.yml", "scripts/asr.py"]
+permissions:
+  contents: write
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q demucs==4.0.1 soundfile faster-whisper sherpa-onnx numpy --extra-index-url https://download.pytorch.org/whl/cpu
+          pip list 2>/dev/null | grep -iE "faster|sherpa|ctranslate|onnx" || true
+          mkdir -p models && cd models
+          curl -sSLO https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-segmentation-models/sherpa-onnx-pyannote-segmentation-3-0.tar.bz2
+          tar xjf sherpa-onnx-pyannote-segmentation-3-0.tar.bz2
+          curl -sSLO https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_eres2net_base_sv_zh-cn_3dspeaker_16k.onnx
+          ls -la . sherpa-onnx-pyannote-segmentation-3-0
+      - name: ASR + diarization on EP1 copy
+        run: |
+          cp -r jobs/ep1 /tmp/ep1-copy
+          python scripts/asr.py /tmp/ep1-copy out/asr-test large-v3-turbo small 2>&1 | tee /tmp/asr.log | grep -vE "^\s*[0-9]+%|it/s" | tail -150
+          cp /tmp/asr.log out/asr-test/log.txt || true
+      - name: Save results
+        if: always()
+        run: |
+          mkdir -p out/asr-test; tail -300 /tmp/asr.log > out/asr-test/log.txt 2>/dev/null || true
+          git config user.name "cinevandor-factory"
+          git config user.email "factory@users.noreply.github.com"
+          git add out/asr-test || true
+          git commit -m "ASR test results" || exit 0
+          git push
