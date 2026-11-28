@@ -50,3 +50,30 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) VieNeu clone cho TẤT CẢ nhân vật vs giọng có sẵn — người dùng nghe chọn; thêm thẻ [cười]/[thở dài] cho câu cảm xúc; (2) VSR cài từ mã nguồn, chỉ thử 20 s, so sánh LAMA vs STTN; (3) OpenShorts cắt Shorts từ tập đã lồng tiếng; (4) WhisperX/pyannote cho video không phụ đề.
 
 **Nguồn**: https://github.com/pnnbao97/VieNeu-TTS · https://pypi.org/project/vieneu/ · https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo · https://github.com/YaoFANGUK/video-subtitle-remover · https://hub.docker.com/r/eritpchy/video-subtitle-remover · https://github.com/mutonby/openshorts
+
+## 2026-11-29 — Tự "nghe" tiếng Trung: faster-whisper + nhận diện người nói sherpa-onnx (thử trên bản sao EP1)
+
+**Phát hiện**
+1. faster-whisper (SYSTRAN) — https://github.com/SYSTRAN/faster-whisper · MIT; trọng số Whisper MIT. Chạy CPU int8. ĐÃ THỬ (xem dưới). Giá trị: CAO cho video không có phụ đề (tự ra lời thoại gốc + mốc thời gian).
+2. sherpa-onnx (k2-fsa) — https://github.com/k2-fsa/sherpa-onnx · Apache-2.0, bản 2.0.3 (~23/11/2026, có sửa phân cụm người nói #4240). Model: pyannote segmentation-3.0 (MIT) + 3D-Speaker eres2net zh-cn (Apache-2.0), tải từ GitHub releases, KHÔNG cần token HF. ĐÃ THỬ. Giá trị: thấp-trung bình (chỉ làm gợi ý).
+3. Fun-ASR-Nano-2512 (Tongyi/Alibaba) — https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512 · model card ghi Apache-2.0; toolkit funasr 1.4.29 (PyPI, ~23/11/2026, MIT). Chuyên tiếng Trung + Nhật + phương ngữ; chạy CPU qua llama.cpp/GGUF; mốc thời gian chỉ có ở bản checkpoint ModelScope; không tự nhận người nói. SenseVoiceSmall: chưa đọc được giấy phép (trang HF bị chặn) → chưa dùng. Giá trị: trung bình, ứng viên nếu Whisper nghe sai tên riêng. Chưa thử.
+4. IndexTTS-2.5 (Bilibili, 10/08/2026) — https://github.com/index-tts/index-tts · "bilibili Model Use License Agreement": cho dùng thương mại (trừ công ty >100 triệu MAU hoặc >1 tỷ NDT doanh thu), phải giữ thông báo bản quyền. Cảm xúc điều khiển bằng vector 8 chiều, có chỉnh tốc độ. Ngôn ngữ: zh/en/ja/es/ar — KHÔNG có tiếng Việt. Cần GPU NVIDIA ~6 GB → không chạy được trên Actions CPU; chỉ có thể Colab T4. Giá trị: thấp lúc này (Chatterbox-Turbo đã đủ cho EN).
+5. Video2X 6.4.0 — https://github.com/k4yt3x/video2x · AGPL-3.0 (dùng công cụ cho video của mình thì OK). Real-ESRGAN/Real-CUGAN/Anime4K/RIFE nhưng cần GPU Vulkan → không chạy trên Actions CPU; có sổ Colab (T4 miễn phí). REAL-Video-Enhancer 2.4.1 (AGPL-3.0) cũng cần GPU. Giá trị: trung bình cho việc nâng 1026x576, chỉ qua Colab. Chưa thử.
+- Đã xem, bỏ qua: các tiện ích tạo chapter/thumbnail (đóng hoặc trả phí; connector vidIQ đã có generate_video_chapters / score_thumbnail); MiniMax-Remover (xoá vật thể video, cần GPU).
+
+**Thử nghiệm** (nhánh `improve/2026-11-29-asr`, workflow riêng `asr.yml`, chỉ đọc bản sao jobs/ep1 trong /tmp, ghi ra out/asr-test*, dub.yml có `branches-ignore` cho nhánh này; script `scripts/asr.py` độc lập, dub.py không đổi)
+- Quy trình: Demucs tách giọng (87 s) → faster-whisper trên stem giọng 16 kHz (ép tiếng Trung, VAD) → sherpa-onnx phân người nói với 6 cấu hình → so với 36 câu làm tay trong jobs/ep1/job.json.
+- Run 46175858210 (OK, tổng ~5 phút gồm cài đặt): 
+  - large-v3-turbo: 50 s cho 105 s audio; 36 đoạn; khớp 31/36 câu làm tay; lệch đầu câu trung vị +0.26 s, trung bình tuyệt đối 0.52 s. Lời Trung chính xác (sai nhẹ tên riêng: 大蜜堡/大米宝 = One Piece).
+  - small: 26 s; khớp 31/36; lệch trung vị +0.16 s, TB 0.54 s; chất lượng chữ kém hơn một chút.
+  - Phát hiện: đoạn 7–20 s (bọn trẻ trêu Jesse) là TIẾNG NHẬT, Whisper vẫn chép đúng ý bằng tiếng Nhật. Đoạn 87–101 s (Buggy la hét, cười) không bắt được.
+  - Người nói: nhanh (14 s) nhưng yếu: độ thuần 0.83 (mốc "tất cả là mc" đã là 0.72); mc bị tách 3 cụm, các nhân vật phụ (jesse/kidB/buggy) bị gộp chung. → chỉ dùng làm gợi ý, phân vai vẫn cần người/Claude.
+  - Mốc trong job.json làm tay là số tròn (0, 3, 6...) → mốc ASR (có cả giờ kết thúc = `zh_end`, dub.py đã hỗ trợ) chính xác hơn ~0.5 s.
+- Run 2 (tự nhận ngôn ngữ + VAD mềm 0.3): TỆ HƠN — khớp 25/36, bỏ mất đoạn tiếng Nhật. Giữ cấu hình ép "zh".
+- File: out/asr-test/{report.json, transcript_*.json, draft_job_lines.json, matched_vs_handmade.json}.
+
+**Đánh giá**: Nên đưa vào nhà máy dạng bước tuỳ chọn "nháp lời thoại": video mới không phụ đề → Actions tự ra draft_job_lines.json (lời gốc + start/zh_end) trong ~3 phút → Claude dịch EN/VI + gán vai → job.json. Tiết kiệm khâu gõ mốc tay và giảm câu trễ. Không dùng diarization để tự gán vai.
+
+**Lần sau nên thử**: (1) điền `zh_end` từ ASR vào bản sao job EP1 rồi chạy dub để đo số câu trễ; (2) Fun-ASR-Nano GGUF so với Whisper về tên riêng; (3) Video2X qua Colab cho 1 đoạn 20 s; (4) OpenShorts (từ 28/11) vẫn chưa thử.
+
+**Nguồn**: https://github.com/SYSTRAN/faster-whisper · https://github.com/k2-fsa/sherpa-onnx · https://pub.dev/packages/sherpa_onnx/changelog · https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512 · https://raw.githubusercontent.com/QwenAudio/Fun-ASR/main/README.md · https://pypi.org/project/funasr/ · https://huggingface.co/IndexTeam/IndexTTS-2.5 · https://github.com/index-tts/index-tts · https://scancode-licensedb.aboutcode.org/bilibili-model-ula-2025-09-09.html · https://github.com/k4yt3x/video2x · https://github.com/TNTwise/REAL-Video-Enhancer
