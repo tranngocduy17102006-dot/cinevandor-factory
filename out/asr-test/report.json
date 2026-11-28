@@ -1,0 +1,183 @@
+{
+ "demucs_s": 87.1,
+ "asr": {
+  "large-v3-turbo": {
+   "seconds": 49.8,
+   "segments": 36,
+   "lines": 36,
+   "matched": 31,
+   "median_offset_s": 0.26,
+   "mean_abs_offset_s": 0.52
+  },
+  "small": {
+   "seconds": 26.0,
+   "segments": 35,
+   "lines": 36,
+   "matched": 31,
+   "median_offset_s": 0.16,
+   "mean_abs_offset_s": 0.54
+  }
+ },
+ "diar": {
+  "th=0.5": {
+   "seconds": 13.7,
+   "turns": 24,
+   "clusters": 7,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 3,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "3": {
+     "jesse": 1,
+     "kidB": 2,
+     "buggy": 1,
+     "mc": 2
+    },
+    "2": {
+     "mc": 1
+    },
+    "4": {
+     "mc": 7
+    },
+    "7": {
+     "mc": 1
+    },
+    "8": {
+     "buggy": 2
+    }
+   }
+  },
+  "th=0.6": {
+   "seconds": 13.9,
+   "turns": 24,
+   "clusters": 6,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 3,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "3": {
+     "jesse": 1,
+     "kidB": 2,
+     "buggy": 1,
+     "mc": 2
+    },
+    "2": {
+     "mc": 1
+    },
+    "4": {
+     "mc": 8
+    },
+    "7": {
+     "buggy": 2
+    }
+   }
+  },
+  "th=0.7": {
+   "seconds": 13.8,
+   "turns": 22,
+   "clusters": 5,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 4,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "2": {
+     "jesse": 1,
+     "kidB": 2,
+     "buggy": 1,
+     "mc": 2
+    },
+    "3": {
+     "mc": 8
+    },
+    "6": {
+     "buggy": 2
+    }
+   }
+  },
+  "th=0.8": {
+   "seconds": 14.0,
+   "turns": 22,
+   "clusters": 3,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 18,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "1": {
+     "jesse": 1,
+     "kidB": 2,
+     "mc": 10,
+     "buggy": 1
+    },
+    "4": {
+     "buggy": 2
+    }
+   }
+  },
+  "th=0.9": {
+   "seconds": 13.9,
+   "turns": 22,
+   "clusters": 2,
+   "purity": 0.78,
+   "cluster_map": {
+    "0": {
+     "mc": 18,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "1": {
+     "jesse": 1,
+     "kidB": 2,
+     "mc": 10,
+     "buggy": 3
+    }
+   }
+  },
+  "n=6": {
+   "seconds": 14.2,
+   "turns": 22,
+   "clusters": 4,
+   "purity": 0.83,
+   "cluster_map": {
+    "0": {
+     "mc": 14
+    },
+    "1": {
+     "mc": 4,
+     "kidA": 1,
+     "shanks": 1
+    },
+    "2": {
+     "jesse": 1,
+     "kidB": 2,
+     "mc": 10,
+     "buggy": 1
+    },
+    "5": {
+     "buggy": 2
+    }
+   }
+  }
+ },
+ "best_diar": "th=0.6"
+}

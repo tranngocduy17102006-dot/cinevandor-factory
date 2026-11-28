@@ -1,0 +1,290 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "asr_start": 0.0,
+  "asr_end": 2.7,
+  "zh": "前世等了快三十年都没弄清大蜜堡到底是什么?",
+  "speaker": "mc"
+ },
+ {
+  "i": 1,
+  "start": 3.0,
+  "asr_start": 3.0,
+  "asr_end": 4.46,
+  "zh": "现在不就有机会亲眼看看?",
+  "speaker": "mc"
+ },
+ {
+  "i": 2,
+  "start": 6.0,
+  "asr_start": 5.84,
+  "asr_end": 6.8,
+  "zh": "我得去找罗杰?",
+  "speaker": "mc"
+ },
+ {
+  "i": 3,
+  "start": 7.0,
+  "asr_start": 7.36,
+  "asr_end": 9.78,
+  "zh": "Jesse,八岁になっても鬼子してるって。",
+  "speaker": "kidA"
+ },
+ {
+  "i": 4,
+  "start": 10.0,
+  "asr_start": 10.16,
+  "asr_end": 11.4,
+  "zh": "みんなにバラされたくないだろ?",
+  "speaker": "mc"
+ },
+ {
+  "i": 5,
+  "start": 12.0,
+  "asr_start": 11.72,
+  "asr_end": 13.94,
+  "zh": "どうしてそれ...",
+  "speaker": "jesse"
+ },
+ {
+  "i": 6,
+  "start": 14.0,
+  "asr_start": 13.94,
+  "asr_end": 15.86,
+  "zh": "俺の目から逃れられることなんてない。",
+  "speaker": "mc"
+ },
+ {
+  "i": 7,
+  "start": 16.0,
+  "asr_start": 16.34,
+  "asr_end": 18.34,
+  "zh": "あいつ、六歳でイノシリを殴り殺したんだ。",
+  "speaker": "kidB"
+ },
+ {
+  "i": 8,
+  "start": 18.0,
+  "asr_start": 18.6,
+  "asr_end": 19.72,
+  "zh": "生まれつきの化け物だよ。",
+  "speaker": "kidB"
+ },
+ {
+  "i": 9,
+  "start": 21.0,
+  "asr_start": 22.22,
+  "asr_end": 23.74,
+  "zh": "来到海贼王世界第九年。",
+  "speaker": "mc"
+ },
+ {
+  "i": 10,
+  "start": 23.0,
+  "asr_start": 22.22,
+  "asr_end": 23.74,
+  "zh": "来到海贼王世界第九年。",
+  "speaker": "mc"
+ },
+ {
+  "i": 11,
+  "start": 27.0,
+  "asr_start": 27.72,
+  "asr_end": 28.52,
+  "zh": "隔壁也没人。",
+  "speaker": "mc"
+ },
+ {
+  "i": 12,
+  "start": 29.0,
+  "asr_start": 29.92,
+  "asr_end": 31.14,
+  "zh": "我是挠挠果实能力者",
+  "speaker": "mc"
+ },
+ {
+  "i": 13,
+  "start": 30.0,
+  "asr_start": 29.92,
+  "asr_end": 31.14,
+  "zh": "我是挠挠果实能力者",
+  "speaker": "mc"
+ },
+ {
+  "i": 14,
+  "start": 35.0,
+  "asr_start": 35.82,
+  "asr_end": 36.78,
+  "zh": "罗杰海贼团",
+  "speaker": "mc"
+ },
+ {
+  "i": 15,
+  "start": 38.0,
+  "asr_start": 39.26,
+  "asr_end": 40.12,
+  "zh": "桑德里拉岛",
+  "speaker": "mc"
+ },
+ {
+  "i": 16,
+  "start": 40.0,
+  "asr_start": 40.12,
+  "asr_end": 41.68,
+  "zh": "不就在隔壁几十海里",
+  "speaker": "mc"
+ },
+ {
+  "i": 17,
+  "start": 42.0,
+  "asr_start": 43.24,
+  "asr_end": 44.24,
+  "zh": "我得去找罗杰",
+  "speaker": "mc"
+ },
+ {
+  "i": 18,
+  "start": 44.0,
+  "asr_start": 43.24,
+  "asr_end": 44.24,
+  "zh": "我得去找罗杰",
+  "speaker": "mc"
+ },
+ {
+  "i": 19,
+  "start": 47.0,
+  "asr_start": 48.14,
+  "asr_end": 49.66,
+  "zh": "现在不就有机会亲眼看看",
+  "speaker": "mc"
+ },
+ {
+  "i": 20,
+  "start": 50.0,
+  "asr_start": 50.44,
+  "asr_end": 52.14,
+  "zh": "要是能混上罗杰海贼团",
+  "speaker": "mc"
+ },
+ {
+  "i": 21,
+  "start": 52.0,
+  "asr_start": 52.14,
+  "asr_end": 54.0,
+  "zh": "随便学两招也赚大了",
+  "speaker": "mc"
+ },
+ {
+  "i": 22,
+  "start": 54.0,
+  "asr_start": 54.48,
+  "asr_end": 55.76,
+  "zh": "当过罗杰团船员",
+  "speaker": "mc"
+ },
+ {
+  "i": 23,
+  "start": 55.0,
+  "asr_start": 54.48,
+  "asr_end": 55.76,
+  "zh": "当过罗杰团船员",
+  "speaker": "mc"
+ },
+ {
+  "i": 24,
+  "start": 56.5,
+  "asr_start": 55.76,
+  "asr_end": 57.24,
+  "zh": "以后走到哪儿也有面子",
+  "speaker": "mc"
+ },
+ {
+  "i": 25,
+  "start": 58.5,
+  "asr_start": 59.24,
+  "asr_end": 60.78,
+  "zh": "等我一锦怀箱再报答你",
+  "speaker": "mc"
+ },
+ {
+  "i": 26,
+  "start": 64.0,
+  "asr_start": 64.26,
+  "asr_end": 65.86,
+  "zh": "到时候我把村里的野狗",
+  "speaker": "mc"
+ },
+ {
+  "i": 27,
+  "start": 66.0,
+  "asr_start": 65.86,
+  "asr_end": 66.84,
+  "zh": "都送去当警犬",
+  "speaker": "mc"
+ },
+ {
+  "i": 28,
+  "start": 81.0,
+  "asr_start": 81.38,
+  "asr_end": 82.94,
+  "zh": "这就是哥尔蒂罗杰",
+  "speaker": "mc"
+ },
+ {
+  "i": 29,
+  "start": 87.0,
+  "asr_start": null,
+  "asr_end": null,
+  "zh": null,
+  "speaker": "buggy"
+ },
+ {
+  "i": 30,
+  "start": 88.5,
+  "asr_start": null,
+  "asr_end": null,
+  "zh": null,
+  "speaker": "buggy"
+ },
+ {
+  "i": 31,
+  "start": 90.0,
+  "asr_start": 91.12,
+  "asr_end": 91.92,
+  "zh": "谁也说了赤鱼",
+  "speaker": "shanks"
+ },
+ {
+  "i": 32,
+  "start": 92.0,
+  "asr_start": 91.92,
+  "asr_end": 92.74,
+  "zh": "谁也说了赤鱼",
+  "speaker": "mc"
+ },
+ {
+  "i": 33,
+  "start": 96.0,
+  "asr_start": null,
+  "asr_end": null,
+  "zh": null,
+  "speaker": "buggy"
+ },
+ {
+  "i": 34,
+  "start": 99.0,
+  "asr_start": null,
+  "asr_end": null,
+  "zh": null,
+  "speaker": "mc"
+ },
+ {
+  "i": 35,
+  "start": 101.5,
+  "asr_start": null,
+  "asr_end": null,
+  "zh": null,
+  "speaker": "mc"
+ }
+]
