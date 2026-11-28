@@ -6,7 +6,7 @@ If the job already has hand-made lines, also scores how close the machine got.
 
 Usage: python scripts/asr.py <job_dir> <out_dir>
 """
-import json, subprocess, sys, time, pathlib, collections
+import json, os, subprocess, sys, time, pathlib, collections
 import numpy as np, soundfile as sf
 
 
@@ -19,8 +19,11 @@ def transcribe(wav, model_name):
     from faster_whisper import WhisperModel
     t = time.time()
     m = WhisperModel(model_name, device="cpu", compute_type="int8", cpu_threads=4)
-    segs, info = m.transcribe(str(wav), language="zh", vad_filter=True, word_timestamps=True,
-                              initial_prompt="以下是普通话的句子。", condition_on_previous_text=False)
+    lang = os.environ.get("ASR_LANG", "zh") or None  # "" = auto-detect (EP1 mixes Chinese + Japanese)
+    vad = {"threshold": float(os.environ.get("ASR_VAD", "0.5")), "min_silence_duration_ms": 400}
+    segs, info = m.transcribe(str(wav), language=lang, vad_filter=True, vad_parameters=vad, word_timestamps=True,
+                              multilingual=lang is None,
+                              initial_prompt="以下是普通话的句子。" if lang == "zh" else None, condition_on_previous_text=False)
     out = [{"start": round(s.start, 2), "end": round(s.end, 2), "zh": s.text.strip()} for s in segs]
     return out, round(time.time() - t, 1)
 

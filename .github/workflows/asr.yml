@@ -29,14 +29,14 @@ jobs:
       - name: ASR + diarization on EP1 copy
         run: |
           cp -r jobs/ep1 /tmp/ep1-copy
-          python scripts/asr.py /tmp/ep1-copy out/asr-test large-v3-turbo small 2>&1 | tee /tmp/asr.log | grep -vE "^\s*[0-9]+%|it/s" | tail -150
-          cp /tmp/asr.log out/asr-test/log.txt || true
+          ASR_LANG="" ASR_VAD=0.3 python scripts/asr.py /tmp/ep1-copy out/asr-test-auto large-v3-turbo 2>&1 | tee /tmp/asr.log | grep -vE "^\s*[0-9]+%|it/s" | tail -150
+          cp /tmp/asr.log out/asr-test-auto/log.txt || true
       - name: Save results
         if: always()
         run: |
-          mkdir -p out/asr-test; tail -300 /tmp/asr.log > out/asr-test/log.txt 2>/dev/null || true
+          mkdir -p out/asr-test-auto; tail -300 /tmp/asr.log > out/asr-test-auto/log.txt 2>/dev/null || true
           git config user.name "cinevandor-factory"
           git config user.email "factory@users.noreply.github.com"
-          git add out/asr-test || true
+          git add out/asr-test-auto || true
           git commit -m "ASR test results" || exit 0
           git push
