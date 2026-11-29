@@ -195,8 +195,16 @@ def moss_tts(text, ref, dest, seed=None):
         sys.path.insert(0, os.environ.get("MOSS_TTS_DIR", "MOSS-TTS-Nano"))
         from onnx_tts_runtime import OnnxTtsRuntime
         _MOSS["rt"] = OnnxTtsRuntime(model_dir=None, thread_count=4)
-    _MOSS["rt"].synthesize(text=text, prompt_audio_path=str(ref), output_audio_path=str(dest),
-                           enable_wetext=False, seed=seed)
+    # codec runs at 12.5 frames/s; cap length by word count so the model cannot ramble past the line
+    cap = int(12.5 * (0.45 * len(text.split()) + 1.0))
+    tmp = pathlib.Path(dest).with_suffix(".raw.wav")
+    _MOSS["rt"].synthesize(text=text, prompt_audio_path=str(ref), output_audio_path=str(tmp),
+                           enable_wetext=False, seed=seed, max_new_frames=cap)
+    # trim leading/trailing silence
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-af",
+         "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+         "silenceremove=start_periods=1:start_threshold=-45dB,areverse", str(dest)])
+    _MOSS.setdefault("dur", []).append((round(duration(tmp), 2), round(duration(dest), 2), cap))
 
 
 def keep_non_dialogue(vocals, job, dst):
@@ -376,7 +384,8 @@ def main(job_dir):
                out_dir / f"{job['episode']}_{lang}_final.mp4", job.get("hook"))
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
-        report[lang] = {"windows": wins, "engine": eng, "tts_seconds": tts_seconds, "voices_used": used, "skipped_lines": skipped,
+        report[lang] = {"windows": wins, "engine": eng, "tts_seconds": tts_seconds,
+                        "moss_raw_trim_cap": _MOSS.pop("dur", None), "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
