@@ -194,7 +194,7 @@ def moss_tts(text, ref, dest, seed=None):
     if "rt" not in _MOSS:
         sys.path.insert(0, os.environ.get("MOSS_TTS_DIR", "MOSS-TTS-Nano"))
         from onnx_tts_runtime import OnnxTtsRuntime
-        _MOSS["rt"] = OnnxTtsRuntime(model_dir=None, thread_count=os.cpu_count() or 4)
+        _MOSS["rt"] = OnnxTtsRuntime(model_dir=None, thread_count=4)
     _MOSS["rt"].synthesize(text=text, prompt_audio_path=str(ref), output_audio_path=str(dest),
                            enable_wetext=False, seed=seed)
 

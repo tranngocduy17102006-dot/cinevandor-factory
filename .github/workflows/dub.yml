@@ -29,6 +29,12 @@ jobs:
           # R&D 2026-11-30: MOSS-TTS-Nano (Apache-2.0) ONNX CPU, pinned commit
           git clone -q https://github.com/OpenMOSS/MOSS-TTS-Nano.git MOSS-TTS-Nano && git -C MOSS-TTS-Nano checkout -q dc75ef90620157bc73cd2950614c79b4eba3ee01
           pip install -q "onnxruntime>=1.20.0" sentencepiece huggingface_hub
+      - name: Smoke test MOSS-TTS-Nano (R&D)
+        timeout-minutes: 15
+        run: |
+          ( while sleep 15; do echo "MEM $(free -m | awk 'NR==2{print $3"/"$2" MB"}') DISK $(df -h . | awk 'NR==2{print $4}')"; done ) &
+          cd MOSS-TTS-Nano && time python -u infer_onnx.py --cpu-threads 4 --disable-wetext-processing --prompt-audio-path assets/audio/$(ls assets/audio | head -1) --text "Last life, I never found the One Piece. Now I can see it myself." --output-audio-path ../smoke.wav
+          ls -la models/* ../smoke.wav || true
       - name: Pick job folders
         id: pick
         run: |
@@ -47,7 +53,8 @@ jobs:
           set -o pipefail
           for d in ${{ steps.pick.outputs.dirs }}; do
             e=$(basename $d); mkdir -p out/$e
-            python scripts/dub.py "$d" 2>&1 | tail -c 200000 | tee out/$e/run.log
+            ( while sleep 30; do echo "MEM $(free -m | awk 'NR==2{print $3"/"$2" MB"}')"; done ) &
+            python -u scripts/dub.py "$d" 2>&1 | tee out/$e/run.log
           done
       - name: Save results to repo
         if: always()
