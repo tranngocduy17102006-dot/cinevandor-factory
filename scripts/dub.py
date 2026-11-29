@@ -186,6 +186,19 @@ def chatterbox_vc(src, ref, dest):
     ta.save(str(dest), wav, m.sr)
 
 
+_MOSS = {}
+
+
+def moss_tts(text, ref, dest, seed=None):
+    """MOSS-TTS-Nano (Apache-2.0, ONNX CPU) voice clone from a reference clip. Repo path in MOSS_TTS_DIR."""
+    if "rt" not in _MOSS:
+        sys.path.insert(0, os.environ.get("MOSS_TTS_DIR", "MOSS-TTS-Nano"))
+        from onnx_tts_runtime import OnnxTtsRuntime
+        _MOSS["rt"] = OnnxTtsRuntime(model_dir=None, thread_count=os.cpu_count() or 4)
+    _MOSS["rt"].synthesize(text=text, prompt_audio_path=str(ref), output_audio_path=str(dest),
+                           enable_wetext=False, seed=seed)
+
+
 def keep_non_dialogue(vocals, job, dst):
     """Original laughs/shouts/breaths outside the dialogue windows are kept."""
     wins = "+".join(f"between(t,{max(l['start']-0.15,0):.2f},{l.get('zh_end', l['start']+2)+0.25:.2f})"
@@ -275,16 +288,17 @@ def main(job_dir):
         bg = bg2
     wins = speech_windows(vocals, job) if job.get("lip_timing", False) else None
     line_refs, char_refs = ({}, {})
-    if any(e.startswith("chatterbox") or e.endswith("+vc") for e in engines.values()):
+    if any(e.startswith("chatterbox") or e.startswith("moss") or e.endswith("+vc") for e in engines.values()):
         line_refs, char_refs = build_refs(job, vocals, work)
 
     lines = job["lines"]
     engine = job.get("engine", "elevenlabs")
     print("engine:", engine, flush=True)
     report = {}
-    for lang in ("en", "vi"):
+    for lang in job.get("langs", ("en", "vi")):
+        t_tts = time.time()
         eng = engines.get(lang, engine)
-        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng != "chatterbox" else {}
+        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "moss") else {}
         clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
@@ -294,6 +308,12 @@ def main(job_dir):
                 raw = raw.with_name(raw.stem + "_tts.wav")
                 chatterbox_tts(ln[lang], ref, raw, job.get("exaggeration", 0.6))
                 used[ln["speaker"]] = "chatterbox(clone of original line)" if ref == lref else "chatterbox(clone of character)"
+            elif eng == "moss":
+                lref, ldur = line_refs[i]
+                ref = lref if ldur >= 3.0 else char_refs[ln["speaker"]]
+                raw = raw.with_name(raw.stem + "_tts.wav")
+                moss_tts(ln[lang], ref, raw, seed=job.get("seed", 1234))
+                used[ln["speaker"]] = "moss-nano(clone of original line)" if ref == lref else "moss-nano(clone of character)"
             elif eng.startswith("edge"):
                 got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
                 if got is None:
@@ -329,6 +349,7 @@ def main(job_dir):
             prev_end = start + d / speed
             clips.append((start, fit, round(prev_end - (wins[i][1] if wins else nxt), 2)))
             timeline.append((start, prev_end, ln[lang]))
+        tts_seconds = round(time.time() - t_tts, 1)
         # 2) mix voices over background
         inputs, filt = ["-i", str(bg)], ["[0:a]volume=0.85[bg]"]
         for k, (st, f, _) in enumerate(clips, start=1):
@@ -355,7 +376,7 @@ def main(job_dir):
                out_dir / f"{job['episode']}_{lang}_final.mp4", job.get("hook"))
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
-        report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
+        report[lang] = {"windows": wins, "engine": eng, "tts_seconds": tts_seconds, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))

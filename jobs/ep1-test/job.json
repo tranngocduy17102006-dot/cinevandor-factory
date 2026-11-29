@@ -1,0 +1,273 @@
+{
+ "episode": "ep1-test",
+ "video": "video.mp4",
+ "duration": 105.47,
+ "model_id": "eleven_v3",
+ "voices": {
+  "en": {
+   "mc": "ujcXHLWtGPYXnqBoMBgg",
+   "kidA": "Pc8v3DjQV7T6YEsmz5IE",
+   "jesse": "DGqQmo441r9TwJq0migX",
+   "kidB": "mgZYFBDKPJGhiZEAcf4X",
+   "buggy": "SOYHLrjzK2X1ezoPC6cr",
+   "shanks": "ataV0GNgfIus2NWdTJP0"
+  },
+  "vi": {
+   "mc": "WnNS4zlYd1VXynGbdq4M",
+   "kidA": "SlIbvAdjmZF2ISXRI3SJ",
+   "jesse": "2aEB6mkT4Y9WXONkxqxk",
+   "kidB": "0LaAsXsT37yFLfYl1fZr",
+   "buggy": "OHy1K8BPA6QhMuuaY5XU",
+   "shanks": "fcHGrO8EMa0xlapsDUbr"
+  }
+ },
+ "fallback_voice": "SOYHLrjzK2X1ezoPC6cr",
+ "lines": [
+  {
+   "start": 0,
+   "speaker": "mc",
+   "en": "Last life, I never found the One Piece.",
+   "vi": "Kiếp trước chờ ba mươi năm vẫn chẳng thấy kho báu."
+  },
+  {
+   "start": 3,
+   "speaker": "mc",
+   "en": "Now I can see it myself.",
+   "vi": "Giờ được tận mắt nhìn rồi."
+  },
+  {
+   "start": 6,
+   "speaker": "mc",
+   "en": "Find Roger.",
+   "vi": "Tìm Roger thôi."
+  },
+  {
+   "start": 7,
+   "speaker": "kidA",
+   "en": "Jesse, eight and still wetting the bed?",
+   "vi": "Jesse, tám tuổi còn tè dầm à?"
+  },
+  {
+   "start": 10,
+   "speaker": "mc",
+   "en": "Keeping it secret, huh?",
+   "vi": "Sợ cả làng biết hả?"
+  },
+  {
+   "start": 12,
+   "speaker": "jesse",
+   "en": "H-how'd you know?!",
+   "vi": "Sao mày biết?!"
+  },
+  {
+   "start": 14,
+   "speaker": "mc",
+   "en": "Nothing gets past me.",
+   "vi": "Chẳng gì qua mắt tao."
+  },
+  {
+   "start": 16,
+   "speaker": "kidB",
+   "en": "He killed a boar at six.",
+   "vi": "Sáu tuổi nó đập chết lợn rừng."
+  },
+  {
+   "start": 18,
+   "speaker": "kidB",
+   "en": "Born monster.",
+   "vi": "Quái vật bẩm sinh."
+  },
+  {
+   "start": 21,
+   "speaker": "mc",
+   "en": "Year nine in One Piece.",
+   "vi": "Năm thứ chín ở One Piece."
+  },
+  {
+   "start": 23,
+   "speaker": "mc",
+   "en": "Abandoned, raised by the old mayor.",
+   "vi": "Bị bỏ rơi, ông trưởng làng nuôi lớn."
+  },
+  {
+   "start": 27,
+   "speaker": "mc",
+   "en": "No neighbors, either.",
+   "vi": "Hàng xóm cũng chẳng có."
+  },
+  {
+   "start": 29,
+   "speaker": "mc",
+   "en": "Brain-Brain Fruit…",
+   "vi": "Trái Não Não…"
+  },
+  {
+   "start": 30,
+   "speaker": "mc",
+   "en": "…so my brain's on vacation.",
+   "vi": "…nên não tôi đi nghỉ phép."
+  },
+  {
+   "start": 35,
+   "speaker": "mc",
+   "en": "\"Roger Pirates near Sandrilla!\"",
+   "vi": "\"Băng Roger xuất hiện gần Sandrilla!\""
+  },
+  {
+   "start": 38,
+   "speaker": "mc",
+   "en": "Sandrilla?",
+   "vi": "Sandrilla á?"
+  },
+  {
+   "start": 40,
+   "speaker": "mc",
+   "en": "That's right next door!",
+   "vi": "Ngay sát vách luôn!"
+  },
+  {
+   "start": 42,
+   "speaker": "mc",
+   "en": "I have to find Roger.",
+   "vi": "Phải đi tìm Roger."
+  },
+  {
+   "start": 44,
+   "speaker": "mc",
+   "en": "Thirty years, never saw the treasure…",
+   "vi": "Ba mươi năm chưa thấy kho báu…"
+  },
+  {
+   "start": 47,
+   "speaker": "mc",
+   "en": "Now's my chance.",
+   "vi": "Giờ là cơ hội."
+  },
+  {
+   "start": 50,
+   "speaker": "mc",
+   "en": "If I sneak— er, join Roger…",
+   "vi": "Trà trộn— à, gia nhập Roger…"
+  },
+  {
+   "start": 52,
+   "speaker": "mc",
+   "en": "Even one trick's a win.",
+   "vi": "Học lỏm vài chiêu cũng lãi."
+  },
+  {
+   "start": 54,
+   "speaker": "mc",
+   "en": "Roger's crewmate!",
+   "vi": "Cựu thuyền viên Roger!"
+  },
+  {
+   "start": 55,
+   "speaker": "mc",
+   "en": "Instant respect.",
+   "vi": "Oai chưa."
+  },
+  {
+   "start": 56.5,
+   "speaker": "mc",
+   "en": "Old man, I'm joining Roger.",
+   "vi": "Ông ơi, cháu theo Roger đây."
+  },
+  {
+   "start": 58.5,
+   "speaker": "mc",
+   "en": "I'll come home rich and pay you back.",
+   "vi": "Áo gấm về làng cháu báo đáp ông."
+  },
+  {
+   "start": 64,
+   "speaker": "mc",
+   "en": "Our strays become police dogs…",
+   "vi": "Chó hoang thành chó nghiệp vụ…"
+  },
+  {
+   "start": 66,
+   "speaker": "mc",
+   "en": "…with government meals!",
+   "vi": "…ăn cơm nhà nước!"
+  },
+  {
+   "start": 81,
+   "speaker": "mc",
+   "en": "So that's Gol D. Roger.",
+   "vi": "Đây là Gol D. Roger."
+  },
+  {
+   "start": 87,
+   "speaker": "buggy",
+   "en": "Who's Red Nose?!",
+   "vi": "Ai mũi đỏ?!"
+  },
+  {
+   "start": 88.5,
+   "speaker": "buggy",
+   "en": "Say it again!",
+   "vi": "Nói lại xem!"
+  },
+  {
+   "start": 90,
+   "speaker": "shanks",
+   "en": "Nobody said that, Buggy.",
+   "vi": "Có ai nói đâu, Buggy."
+  },
+  {
+   "start": 92,
+   "speaker": "mc",
+   "en": "Wait… he sensed it with Haki?",
+   "vi": "Nó dùng Kiến Văn Sắc à?"
+  },
+  {
+   "start": 96,
+   "speaker": "buggy",
+   "en": "Hey! Was that you?",
+   "vi": "Ê! Mày đấy à?"
+  },
+  {
+   "start": 99,
+   "speaker": "mc",
+   "en": "Hahaha! Long time…",
+   "vi": "Hahaha! Lâu quá…"
+  },
+  {
+   "start": 101.5,
+   "speaker": "mc",
+   "en": "…Buggy, Shanks!",
+   "vi": "…Buggy, Shanks!"
+  }
+ ],
+ "engine": "edge",
+ "edge_voices": {
+  "en": {
+   "mc": "en-US-ChristopherNeural|+6%|+28Hz",
+   "kidA": "en-US-EricNeural|+8%|+32Hz",
+   "jesse": "en-US-AnaNeural|+4%|+0Hz",
+   "kidB": "en-US-RogerNeural|-4%|+36Hz",
+   "buggy": "en-US-GuyNeural|+12%|+30Hz",
+   "shanks": "en-US-AndrewNeural|+0%|+12Hz"
+  },
+  "vi": {
+   "mc": "vi-VN-NamMinhNeural|+5%|+18Hz",
+   "kidA": "vi-VN-HoaiMyNeural|+6%|+0Hz",
+   "jesse": "vi-VN-HoaiMyNeural|+4%|+30Hz",
+   "kidB": "vi-VN-HoaiMyNeural|-6%|-12Hz",
+   "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz",
+   "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz"
+  }
+ },
+ "hook": {
+  "start": 87.0,
+  "end": 92.6
+ },
+ "engines": {
+  "en": "moss"
+ },
+ "langs": [
+  "en"
+ ],
+ "seed": 1234
+}
