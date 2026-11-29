@@ -77,3 +77,24 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) điền `zh_end` từ ASR vào bản sao job EP1 rồi chạy dub để đo số câu trễ; (2) Fun-ASR-Nano GGUF so với Whisper về tên riêng; (3) Video2X qua Colab cho 1 đoạn 20 s; (4) OpenShorts (từ 28/11) vẫn chưa thử.
 
 **Nguồn**: https://github.com/SYSTRAN/faster-whisper · https://github.com/k2-fsa/sherpa-onnx · https://pub.dev/packages/sherpa_onnx/changelog · https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512 · https://raw.githubusercontent.com/QwenAudio/Fun-ASR/main/README.md · https://pypi.org/project/funasr/ · https://huggingface.co/IndexTeam/IndexTTS-2.5 · https://github.com/index-tts/index-tts · https://scancode-licensedb.aboutcode.org/bilibili-model-ula-2025-09-09.html · https://github.com/k4yt3x/video2x · https://github.com/TNTwise/REAL-Video-Enhancer
+
+## 2026-11-30 — MOSS-TTS-Nano (ONNX CPU) làm engine EN thay Chatterbox-Turbo (chưa đạt)
+
+**Phát hiện**
+1. MOSS-TTS-Nano (OpenMOSS) — https://github.com/OpenMOSS/MOSS-TTS-Nano · mã Apache-2.0 (file LICENSE), model card HF `apache-2.0`. 100M tham số, bản ONNX chạy CPU không cần torch lúc suy luận, clone giọng từ file mẫu, 48 kHz stereo. 20 ngôn ngữ (có EN, zh, ja) — KHÔNG có tiếng Việt. Commit mới nhất 28/11/2026. ĐÃ THỬ (xem dưới). Giá trị: trung bình-thấp lúc này.
+2. AutoClip (zhouxiaoka) — https://github.com/zhouxiaoka/autoclip · MIT, commit 30/11/2026. "OpusClip mã nguồn mở": cắt video dài thành Shorts, phụ đề, ảnh bìa, tiêu đề, có MCP server. Ứng dụng desktop (cần máy tính) → chỉ chạy được trên Actions nếu tách phần CLI. Đối thủ của OpenShorts (28/11, vẫn chưa thử). Chưa thử.
+3. TheAnimeScripter 2.x — https://github.com/NevermindNilas/TheAnimeScripter · AGPL-3.0, commit 29/11/2026. Nâng độ phân giải anime bằng model nhẹ (SPAN, ShuffleCUGAN...) + khôi phục (DeJPEG/DeH264); trên Linux có đường OpenVINO chạy CPU → có thể thử trên Actions cho 1 đoạn 20 s (chậm). Chưa thử. Giá trị: trung bình cho video 1026x576.
+4. videowipe (KKenny0) — https://github.com/KKenny0/videowipe · GPL-3.0, commit 29/11/2026, có Docker CPU, STTN/ProPainter. Cùng hạn chế như VSR: video gốc đã bị làm mờ sẵn, chỉ có thể vẽ lại cả dải. Chưa thử.
+5. Bỏ qua: v-tts (tronghieuit, tiếng Việt clone giọng CPU) — giấy phép CC BY-NC 4.0 = KHÔNG dùng thương mại. Các YouTube MCP server mã nguồn mở — đã có connector vidIQ/Windsor.ai.
+
+**Thử nghiệm** (nhánh `improve/2026-11-30-moss-nano`, job `jobs/ep1-test` = bản sao EP1, chỉ EN, `"engines":{"en":"moss"}`, `"langs":["en"]`; engine mới tuỳ chọn trong dub.py, mẫu giọng = build_refs như Chatterbox; MOSS ghim commit dc75ef9)
+- Run 46294795488: hỏng — runner nhận "shutdown signal" ~4 phút sau khi bắt đầu Dub (không có log vì tail đệm). RAM ở các run sau chỉ ~5.4/7.9 GB → nguyên nhân chưa rõ (có thể do thread_count=cpu_count). Đã đổi sang 4 luồng + ghi log trực tiếp.
+- Run 46295562592: OK. Smoke 1 câu: 41 s (gồm tải model). TTS 36 câu: 413 s (~11.5 s/câu, ~3.9× thời lượng; Chatterbox-Turbo 665 s). NHƯNG model hay "nói lan man" không dừng (vd "Find Roger." ra 7.7 s) → 27/36 câu trễ, dồn tới 9 s. Không dùng được.
+- Run 3 (sửa: giới hạn số frame theo số từ, 12.5 frame/s × (0.45 s/từ + 1 s), cắt khoảng lặng đầu/cuối): OK. TTS 352 s (~3.3×). Câu trễ >0.3 s: 8 câu, tổng ~8.6 s (Edge cũ 8 câu/6.8 s; Chatterbox-Turbo 0). 17/36 câu chạm trần → có thể bị cắt cụt cuối câu. Kết quả: `out/ep1-test/` trên nhánh.
+- RAM đỉnh ~5.4 GB / 7.9 GB.
+
+**Đánh giá**: Nhanh hơn Chatterbox-Turbo ~2× nhưng không tự dừng đúng lúc → câu bị cụt/lan man, trễ nhiều hơn. Chưa nên đưa vào nhà máy; EN vẫn nên dùng Chatterbox-Turbo (hoặc Edge). Có thể xem lại khi MOSS ra bản mới hoặc nếu người dùng nghe thấy giọng hay hơn hẳn.
+
+**Lần sau nên thử**: (1) điền `zh_end` từ ASR (29/11) vào bản sao EP1 rồi đo câu trễ với lip_timing của main; (2) OpenShorts/AutoClip cắt Shorts từ tập đã lồng tiếng; (3) TheAnimeScripter OpenVINO CPU nâng 1 đoạn 20 s; (4) Chatterbox-Turbo chạy song song (matrix) cho tập dài.
+
+**Nguồn**: https://github.com/OpenMOSS/MOSS-TTS-Nano · https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M · https://github.com/zhouxiaoka/autoclip · https://github.com/NevermindNilas/TheAnimeScripter · https://github.com/KKenny0/videowipe · https://github.com/tronghieuit/v-tts
