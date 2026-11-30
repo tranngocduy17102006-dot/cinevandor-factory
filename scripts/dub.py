@@ -275,7 +275,7 @@ def main(job_dir):
         bg = bg2
     wins = speech_windows(vocals, job) if job.get("lip_timing", False) else None
     line_refs, char_refs = ({}, {})
-    if any(e.startswith("chatterbox") or e.endswith("+vc") for e in engines.values()):
+    if any(e.startswith("chatterbox") or "+vc" in e for e in engines.values()):
         line_refs, char_refs = build_refs(job, vocals, work)
 
     lines = job["lines"]
@@ -300,7 +300,16 @@ def main(job_dir):
                     skipped.append(i)
                     continue
                 used[ln["speaker"]] = got
-                if eng.endswith("+vc"):
+                if eng.endswith("+vcline"):
+                    conv = raw.with_name(raw.stem + "_vc.wav")
+                    lref, ldur = line_refs[i]
+                    if ldur < 1.5:
+                        lref = work / "refs" / f"wide_{i:03d}.wav"
+                        cut(vocals, ln["start"] - 0.4, ln.get("zh_end", ln["start"] + 1) + 0.4, lref)
+                    chatterbox_vc(raw, lref, conv)
+                    raw = conv
+                    used[ln["speaker"]] = got + " -> vc(original line voice)"
+                elif eng.endswith("+vc"):
                     conv = raw.with_name(raw.stem + "_vc.wav")
                     chatterbox_vc(raw, char_refs[ln["speaker"]], conv)
                     raw = conv
