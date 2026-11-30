@@ -1,11 +1,11 @@
 + ffmpeg -y -v error -i jobs/ep1-test/video.mp4 -vn -ac 2 -ar 44100 work/ep1-test/orig.wav
 + /opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m demucs --two-stems=vocals -n htdemucs -o work/ep1-test/sep work/ep1-test/orig.wav
 Downloading: "https://dl.fbaipublicfiles.com/demucs/hybrid_transformer/955717e8-8726e21a.th" to /home/runner/.cache/torch/hub/checkpoints/955717e8-8726e21a.th
-  0%|          | 0.00/80.2M [00:00<?, ?B/s] 14%|█▎        | 10.9M/80.2M [00:00<00:00, 114MB/s] 67%|██████▋   | 53.8M/80.2M [00:00<00:00, 311MB/s]100%|██████████| 80.2M/80.2M [00:00<00:00, 331MB/s]
+  0%|          | 0.00/80.2M [00:00<?, ?B/s] 34%|███▍      | 27.6M/80.2M [00:00<00:00, 290MB/s] 86%|████████▌ | 69.0M/80.2M [00:00<00:00, 374MB/s]100%|██████████| 80.2M/80.2M [00:00<00:00, 358MB/s]
 Selected model is a bag of 1 models. You will see that many progress bars per track.
 Separated tracks will be stored in /home/runner/work/cinevandor-factory/cinevandor-factory/work/ep1-test/sep/htdemucs
 Separating track work/ep1-test/orig.wav
-  0%|                                                                     | 0.0/111.14999999999999 [00:00<?, ?seconds/s]  5%|███▏                                                        | 5.85/111.14999999999999 [00:17<05:11,  2.96s/seconds] 11%|██████▎                                                     | 11.7/111.14999999999999 [00:23<02:59,  1.80s/seconds] 16%|███████▎                                      | 17.549999999999997/111.14999999999999 [00:28<02:14,  1.44s/seconds] 21%|████████████▋                                               | 23.4/111.14999999999999 [00:35<01:52,  1.28s/seconds] 26%|███████████████▌                                           | 29.25/111.14999999999999 [00:40<01:36,  1.18s/seconds] 32%|██████████████▌                               | 35.099999999999994/111.14999999999999 [00:46<01:25,  1.12s/seconds] 37%|████████████████▉                             | 40.949999999999996/111.14999999999999 [00:52<01:16,  1.09s/seconds] 42%|█████████████████████████▎                                  | 46.8/111.14999999999999 [00:58<01:08,  1.07s/seconds] 47%|███████████████████████████▉                               | 52.65/111.14999999999999 [01:04<01:01,  1.05s/seconds] 53%|███████████████████████████████▌                            | 58.5/111.14999999999999 [01:10<00:54,  1.04s/seconds] 58%|██████████████████████████████████▏                        | 64.35/111.14999999999999 [01:16<00:48,  1.03s/seconds] 63%|█████████████████████████████▋                 | 70.19999999999999/111.14999999999999 [01:22<00:41,  1.02s/seconds] 68%|████████████████████████████████████████▎                  | 76.05/111.14999999999999 [01:28<00:35,  1.02s/seconds] 74%|██████████████████████████████████▋            | 81.89999999999999/111.14999999999999 [01:34<00:29,  1.02s/seconds] 79%|██████████████████████████████████████████████▌            | 87.75/111.14999999999999 [01:40<00:23,  1.02s/seconds] 84%|██████████████████████████████████████████████████▌         | 93.6/111.14999999999999 [01:46<00:17,  1.01s/seconds] 89%|██████████████████████████████████████████     | 99.44999999999999/111.14999999999999 [01:51<00:11,  1.01s/seconds] 95%|███████████████████████████████████████████████████████▉   | 105.3/111.14999999999999 [01:57<00:05,  1.00s/seconds]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [02:03<00:00,  1.00seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [02:03<00:00,  1.11s/seconds]
+  0%|                                                                     | 0.0/111.14999999999999 [00:00<?, ?seconds/s]  5%|███▏                                                        | 5.85/111.14999999999999 [00:17<05:23,  3.07s/seconds] 11%|██████▎                                                     | 11.7/111.14999999999999 [00:23<02:56,  1.77s/seconds] 16%|███████▎                                      | 17.549999999999997/111.14999999999999 [00:28<02:07,  1.36s/seconds] 21%|████████████▋                                               | 23.4/111.14999999999999 [00:33<01:42,  1.17s/seconds] 26%|███████████████▌                                           | 29.25/111.14999999999999 [00:38<01:26,  1.06s/seconds] 32%|██████████████▌                               | 35.099999999999994/111.14999999999999 [00:43<01:15,  1.00seconds/s] 37%|████████████████▉                             | 40.949999999999996/111.14999999999999 [00:48<01:07,  1.05seconds/s] 42%|█████████████████████████▎                                  | 46.8/111.14999999999999 [00:53<01:00,  1.07seconds/s] 47%|███████████████████████████▉                               | 52.65/111.14999999999999 [00:58<00:53,  1.09seconds/s] 53%|███████████████████████████████▌                            | 58.5/111.14999999999999 [01:04<00:47,  1.10seconds/s] 58%|██████████████████████████████████▏                        | 64.35/111.14999999999999 [01:09<00:42,  1.11seconds/s] 63%|█████████████████████████████▋                 | 70.19999999999999/111.14999999999999 [01:14<00:37,  1.10seconds/s] 68%|████████████████████████████████████████▎                  | 76.05/111.14999999999999 [01:19<00:31,  1.11seconds/s] 74%|██████████████████████████████████▋            | 81.89999999999999/111.14999999999999 [01:24<00:26,  1.12seconds/s] 79%|██████████████████████████████████████████████▌            | 87.75/111.14999999999999 [01:30<00:21,  1.11seconds/s] 84%|██████████████████████████████████████████████████▌         | 93.6/111.14999999999999 [01:35<00:15,  1.12seconds/s] 89%|██████████████████████████████████████████     | 99.44999999999999/111.14999999999999 [01:40<00:10,  1.12seconds/s] 95%|███████████████████████████████████████████████████████▉   | 105.3/111.14999999999999 [01:45<00:05,  1.12seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:51<00:00,  1.11seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:51<00:00,  1.00s/seconds]
 + ffmpeg -y -v error -ss 0.00 -to 2.00 -i work/ep1-test/sep/htdemucs/orig/vocals.wav -ac 1 -ar 24000 work/ep1-test/refs/line_000.wav
 + ffmpeg -y -v error -ss 3.00 -to 5.00 -i work/ep1-test/sep/htdemucs/orig/vocals.wav -ac 1 -ar 24000 work/ep1-test/refs/line_001.wav
 + ffmpeg -y -v error -ss 6.00 -to 8.00 -i work/ep1-test/sep/htdemucs/orig/vocals.wav -ac 1 -ar 24000 work/ep1-test/refs/line_002.wav
@@ -50,12 +50,74 @@ Separating track work/ep1-test/orig.wav
 + ffmpeg -y -v error -f concat -safe 0 -i work/ep1-test/refs/shanks.txt -c copy work/ep1-test/refs/char_shanks.wav
 engine: edge
 Traceback (most recent call last):
-  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 419, in <module>
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 499, in _make_request
+    conn.request(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 567, in request
+    self.endheaders()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1346, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1106, in _send_output
+    self.send(msg)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1044, in send
+    self.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 398, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 254, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='127.0.0.1', port=1919): Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=1919): Max retries exceeded with url: /v2/generate (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=1919): Failed to establish a new connection: [Errno 111] Connection refused"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 410, in <module>
     main(sys.argv[1])
-  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 329, in main
-    zonos_tts(ln[lang], ref, raw, job.get("zonos_lang", {"en": "en-us", "vi": "vi"})[lang])
+  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 320, in main
+    zonos_tts(ln[lang], ref, raw, job.get("zonos_lang", {"en": "en_us", "vi": "vi"})[lang])
   File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 196, in zonos_tts
-    from zonos.model import Zonos
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/zonos/model.py", line 11, in <module>
-    from zonos.backbone import BACKBONES
-ModuleNotFoundError: No module named 'zonos.backbone'
+    r = requests.post(url + "/v2/generate", json=body, timeout=600)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=1919): Max retries exceeded with url: /v2/generate (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=1919): Failed to establish a new connection: [Errno 111] Connection refused"))
