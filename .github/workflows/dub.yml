@@ -53,27 +53,36 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q demucs==4.0.1 soundfile requests edge-tts chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
-          sudo apt-get install -y -qq espeak-ng
-          pip install -q "git+https://github.com/Zyphra/Zonos.git" --extra-index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -20 || true
-      - name: Zonos smoke test
+      - name: ZONOS3 ggml CPU server
         continue-on-error: true
         run: |
-          mkdir -p out/ep1-test
-          ( pip show zonos torch | grep -E "Name|Version"
-            git clone -q --depth 1 https://github.com/Zyphra/ZONOS3-Mini /tmp/z3 && head -c 6000 /tmp/z3/README.md && ls /tmp/z3
-            ffmpeg -v error -y -f lavfi -i "sine=f=180:d=4" -ar 24000 /tmp/ref.wav
-            python - <<'PY'
-          import time, torchaudio as ta
-          t=time.time()
-          from zonos.model import Zonos
-          from zonos.conditioning import make_cond_dict
-          m = Zonos.from_pretrained("Zyphra/ZONOS3-Mini", device="cpu"); print("load", time.time()-t)
-          w, sr = ta.load("/tmp/ref.wav"); spk = m.make_speaker_embedding(w, sr)
-          for lang, txt in [("en-us","Now I can see it myself."),("vi","Giờ được tận mắt nhìn rồi.")]:
-              t=time.time(); c = m.generate(m.prepare_conditioning(make_cond_dict(text=txt, speaker=spk, language=lang)))
-              a = m.autoencoder.decode(c)[0].cpu(); print(lang, "gen", time.time()-t, "dur", a.shape[-1]/m.autoencoder.sampling_rate)
-          PY
-          ) > out/ep1-test/smoke.txt 2>&1; tail -c 3000 out/ep1-test/smoke.txt
+          mkdir -p out/ep1-test; L=out/ep1-test/smoke.txt
+          {
+          set -x
+          git clone -q --depth 1 https://github.com/Zyphra/ZONOS3-Mini /tmp/z3 && cd /tmp/z3
+          cat .gitmodules
+          git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm || git submodule update --init --depth 1
+          cat servers/ggml/README.md | head -c 9000
+          ls servers/ggml servers/ggml/scripts || true
+          pip install -q "huggingface_hub[cli]"
+          hf download Zyphra/ZONOS3-Mini --include 'gguf/*' --local-dir servers/ggml
+          ls -la servers/ggml/gguf | head -40
+          if [ -x servers/ggml/scripts/serve.sh ]; then
+            (nohup servers/ggml/scripts/serve.sh > /tmp/zserver.log 2>&1 &)
+          else
+            cmake -S servers/ggml -B /tmp/zb -DCMAKE_BUILD_TYPE=Release && cmake --build /tmp/zb -j4
+            find /tmp/zb -maxdepth 3 -type f -executable | head
+          fi
+          for i in $(seq 1 150); do curl -sf http://127.0.0.1:1919/v2/speakers >/dev/null && break; sleep 10; done
+          tail -60 /tmp/zserver.log
+          ffmpeg -v error -y -ss 3 -t 6 -i $GITHUB_WORKSPACE/jobs/ep1-test/video.mp4 -vn -ac 1 -ar 24000 /tmp/ref.wav
+          for t in "en_us|Now I can see it myself." "vi|Giờ được tận mắt nhìn rồi."; do
+            lg=${t%%|*}; tx=${t#*|}
+            python3 -c "import base64,json,sys;print(json.dumps({'text':sys.argv[2],'language':sys.argv[1],'stream':False,'format':'wav','speaker_audio_base64':base64.b64encode(open('/tmp/ref.wav','rb').read()).decode()}))" "$lg" "$tx" > /tmp/b.json
+            /usr/bin/time -f "$lg %e s" curl -s -o /tmp/smoke_$lg.wav -w "%{http_code}\n" -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
+            ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_$lg.wav; head -c 300 /tmp/smoke_$lg.wav | strings | head -3
+          done
+          } > $GITHUB_WORKSPACE/$L 2>&1; tail -c 4000 $GITHUB_WORKSPACE/$L
       - name: Dub
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}

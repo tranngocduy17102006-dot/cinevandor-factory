@@ -186,26 +186,17 @@ def chatterbox_vc(src, ref, dest):
     ta.save(str(dest), wav, m.sr)
 
 
-_ZN = {}
-
-
 def zonos_tts(text, ref, dest, lang_code):
-    """ZONOS3-Mini (Zyphra, Apache-2.0 weights): zero-shot clone of the original voice, CPU."""
-    import torchaudio as ta
-    if "m" not in _ZN:
-        from zonos.model import Zonos
-        _ZN["m"] = Zonos.from_pretrained(_ZN.get("id", "Zyphra/ZONOS3-Mini"), device="cpu")
-    m = _ZN["m"]
-    key = str(ref)
-    if key not in _ZN:
-        wav, sr = ta.load(key)
-        _ZN[key] = m.make_speaker_embedding(wav, sr)
-    from zonos.conditioning import make_cond_dict
-    cond = make_cond_dict(text=text, speaker=_ZN[key], language=lang_code)
-    codes = m.generate(m.prepare_conditioning(cond))
-    audio = m.autoencoder.decode(codes)[0].cpu()
-    ta.save(str(dest), audio, m.autoencoder.sampling_rate)
-    # trim leading/trailing silence
+    """ZONOS3-Mini (Zyphra, Apache-2.0 weights) via its local C++/ggml CPU server (127.0.0.1:1919):
+    zero-shot clone of the original voice."""
+    import base64
+    url = os.environ.get("ZONOS_URL", "http://127.0.0.1:1919")
+    body = {"text": text, "language": lang_code, "stream": False, "format": "wav",
+            "speaker_audio_base64": base64.b64encode(pathlib.Path(ref).read_bytes()).decode()}
+    r = requests.post(url + "/v2/generate", json=body, timeout=600)
+    if r.status_code != 200:
+        raise RuntimeError(f"zonos {r.status_code}: {r.text[:500]}")
+    pathlib.Path(dest).write_bytes(r.content)
     tmp = pathlib.Path(str(dest) + ".t.wav")
     run(["ffmpeg", "-y", "-v", "error", "-i", str(dest), "-af",
          "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
@@ -326,7 +317,7 @@ def main(job_dir):
                 ref = lref if ldur >= 3.0 else char_refs[ln["speaker"]]
                 raw = raw.with_name(raw.stem + "_zn.wav")
                 t0 = time.time()
-                zonos_tts(ln[lang], ref, raw, job.get("zonos_lang", {"en": "en-us", "vi": "vi"})[lang])
+                zonos_tts(ln[lang], ref, raw, job.get("zonos_lang", {"en": "en_us", "vi": "vi"})[lang])
                 print(f"zonos {lang} line {i}: {time.time()-t0:.1f}s", flush=True)
                 used[ln["speaker"]] = "zonos3(clone of original line)" if ref == lref else "zonos3(clone of character)"
             elif eng.startswith("edge"):
