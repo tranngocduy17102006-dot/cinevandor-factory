@@ -186,6 +186,33 @@ def chatterbox_vc(src, ref, dest):
     ta.save(str(dest), wav, m.sr)
 
 
+_ZN = {}
+
+
+def zonos_tts(text, ref, dest, lang_code):
+    """ZONOS3-Mini (Zyphra, Apache-2.0 weights): zero-shot clone of the original voice, CPU."""
+    import torchaudio as ta
+    if "m" not in _ZN:
+        from zonos.model import Zonos
+        _ZN["m"] = Zonos.from_pretrained(_ZN.get("id", "Zyphra/ZONOS3-Mini"), device="cpu")
+    m = _ZN["m"]
+    key = str(ref)
+    if key not in _ZN:
+        wav, sr = ta.load(key)
+        _ZN[key] = m.make_speaker_embedding(wav, sr)
+    from zonos.conditioning import make_cond_dict
+    cond = make_cond_dict(text=text, speaker=_ZN[key], language=lang_code)
+    codes = m.generate(m.prepare_conditioning(cond))
+    audio = m.autoencoder.decode(codes)[0].cpu()
+    ta.save(str(dest), audio, m.autoencoder.sampling_rate)
+    # trim leading/trailing silence
+    tmp = pathlib.Path(str(dest) + ".t.wav")
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(dest), "-af",
+         "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+         str(tmp)])
+    tmp.replace(dest)
+
+
 def keep_non_dialogue(vocals, job, dst):
     """Original laughs/shouts/breaths outside the dialogue windows are kept."""
     wins = "+".join(f"between(t,{max(l['start']-0.15,0):.2f},{l.get('zh_end', l['start']+2)+0.25:.2f})"
@@ -275,7 +302,7 @@ def main(job_dir):
         bg = bg2
     wins = speech_windows(vocals, job) if job.get("lip_timing", False) else None
     line_refs, char_refs = ({}, {})
-    if any(e.startswith("chatterbox") or "+vc" in e for e in engines.values()):
+    if any(e.startswith("chatterbox") or "+vc" in e or e == "zonos" for e in engines.values()):
         line_refs, char_refs = build_refs(job, vocals, work)
 
     lines = job["lines"]
@@ -284,7 +311,7 @@ def main(job_dir):
     report = {}
     for lang in ("en", "vi"):
         eng = engines.get(lang, engine)
-        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng != "chatterbox" else {}
+        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "zonos") else {}
         clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
@@ -294,6 +321,14 @@ def main(job_dir):
                 raw = raw.with_name(raw.stem + "_tts.wav")
                 chatterbox_tts(ln[lang], ref, raw, job.get("exaggeration", 0.6))
                 used[ln["speaker"]] = "chatterbox(clone of original line)" if ref == lref else "chatterbox(clone of character)"
+            elif eng == "zonos":
+                lref, ldur = line_refs[i]
+                ref = lref if ldur >= 3.0 else char_refs[ln["speaker"]]
+                raw = raw.with_name(raw.stem + "_zn.wav")
+                t0 = time.time()
+                zonos_tts(ln[lang], ref, raw, job.get("zonos_lang", {"en": "en-us", "vi": "vi"})[lang])
+                print(f"zonos {lang} line {i}: {time.time()-t0:.1f}s", flush=True)
+                used[ln["speaker"]] = "zonos3(clone of original line)" if ref == lref else "zonos3(clone of character)"
             elif eng.startswith("edge"):
                 got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
                 if got is None:
