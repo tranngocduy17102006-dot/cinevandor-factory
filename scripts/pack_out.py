@@ -1,7 +1,8 @@
 """Before committing: drop bulky intermediates and split anything over 90 MB (GitHub limit is 100 MB)."""
 import pathlib, sys
 LIMIT = 90 * 1024 * 1024
-for d in pathlib.Path("out").iterdir():
+targets = [pathlib.Path(a) for a in sys.argv[1:]] or [d for d in pathlib.Path("out").iterdir() if d.is_dir()]
+for d in targets:
     if not d.is_dir():
         continue
     finals = list(d.glob("*_final.mp4"))
