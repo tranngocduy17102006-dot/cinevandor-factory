@@ -194,6 +194,13 @@ def zonos_tts(text, ref, dest, lang_code):
     body = {"text": text, "language": lang_code, "stream": False, "format": "wav",
             "speaker_audio_base64": base64.b64encode(pathlib.Path(ref).read_bytes()).decode()}
     r = requests.post(url + "/v2/generate", json=body, timeout=600)
+    if r.status_code != 200 and lang_code == "vi":
+        for alt in ("vi_vn", "vie"):
+            body["language"] = alt
+            r = requests.post(url + "/v2/generate", json=body, timeout=600)
+            if r.status_code == 200:
+                print("zonos: vietnamese code =", alt, flush=True)
+                break
     if r.status_code != 200:
         raise RuntimeError(f"zonos {r.status_code}: {r.text[:500]}")
     pathlib.Path(dest).write_bytes(r.content)

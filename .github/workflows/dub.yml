@@ -62,19 +62,16 @@ jobs:
           git clone -q --depth 1 https://github.com/Zyphra/ZONOS3-Mini /tmp/z3 && cd /tmp/z3
           cat .gitmodules
           git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm || git submodule update --init --depth 1
-          cat servers/ggml/README.md | head -c 9000
-          ls servers/ggml servers/ggml/scripts || true
-          pip install -q "huggingface_hub[cli]"
-          hf download Zyphra/ZONOS3-Mini --include 'gguf/*' --local-dir servers/ggml
-          ls -la servers/ggml/gguf | head -40
-          if [ -x servers/ggml/scripts/serve.sh ]; then
-            (nohup servers/ggml/scripts/serve.sh > /tmp/zserver.log 2>&1 &)
-          else
-            cmake -S servers/ggml -B /tmp/zb -DCMAKE_BUILD_TYPE=Release && cmake --build /tmp/zb -j4
-            find /tmp/zb -maxdepth 3 -type f -executable | head
-          fi
+          grep -n -i -B2 -A12 "language" docs/api.md | head -120
+          cd servers/ggml
+          pip install -q huggingface_hub
+          hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir . 2>&1 | grep -v Fetching | tail -5
+          ls -la gguf; df -h / | tail -1
+          cmake -B build -DCMAKE_BUILD_TYPE=Release > /tmp/cm.log 2>&1 && cmake --build build -j4 >> /tmp/cm.log 2>&1; echo "build rc=$?"; tail -25 /tmp/cm.log
+          ls build | head -30
+          (ZONOS3_SERVER_BIN="$PWD/build/zonos3-server" ZONOS3_MODEL_DIR="$PWD/gguf" nohup bash ./scripts/start-zonos3.sh -y --no-browser > /tmp/zserver.log 2>&1 &)
           for i in $(seq 1 150); do curl -sf http://127.0.0.1:1919/v2/speakers >/dev/null && break; sleep 10; done
-          tail -60 /tmp/zserver.log
+          tail -60 /tmp/zserver.log; curl -s http://127.0.0.1:1919/v2/speakers | head -c 300; echo
           ffmpeg -v error -y -ss 3 -t 6 -i $GITHUB_WORKSPACE/jobs/ep1-test/video.mp4 -vn -ac 1 -ar 24000 /tmp/ref.wav
           for t in "en_us|Now I can see it myself." "vi|Giờ được tận mắt nhìn rồi."; do
             lg=${t%%|*}; tx=${t#*|}
