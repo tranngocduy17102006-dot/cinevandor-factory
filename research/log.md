@@ -98,3 +98,24 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) điền `zh_end` từ ASR (29/11) vào bản sao EP1 rồi đo câu trễ với lip_timing của main; (2) OpenShorts/AutoClip cắt Shorts từ tập đã lồng tiếng; (3) TheAnimeScripter OpenVINO CPU nâng 1 đoạn 20 s; (4) Chatterbox-Turbo chạy song song (matrix) cho tập dài.
 
 **Nguồn**: https://github.com/OpenMOSS/MOSS-TTS-Nano · https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M · https://github.com/zhouxiaoka/autoclip · https://github.com/NevermindNilas/TheAnimeScripter · https://github.com/KKenny0/videowipe · https://github.com/tronghieuit/v-tts
+
+## 2026-12-01 — ZONOS3-Mini (Zyphra): 1 model clone giọng cả EN + VI, chạy CPU — dựng được server trên Actions, CHƯA ra tiếng
+
+**Phát hiện**
+1. ZONOS3-Mini (Zyphra, blog HF 12/11/2026) — https://huggingface.co/Zyphra/ZONOS3-Mini · https://github.com/Zyphra/ZONOS3-Mini · mã MIT, trọng số Apache-2.0 (dùng thương mại OK). 800M tổng/~100M hoạt động (MoE), 43 ngôn ngữ CÓ tiếng Việt + Anh, clone giọng từ mẫu (tới 60 s), 44.1 kHz, có điều khiển cảm xúc/giọng qua steer.gguf (tuỳ chọn). Có server C++/ggml chạy CPU không cần Python. ~239k lượt tải/tháng. ĐÃ THỬ (dưới). Giá trị: CAO nếu chạy được — một model thay cả Edge+VC cho EN lẫn VI, mỗi nhân vật giọng riêng.
+2. VoxCPM2 (OpenBMB) — https://github.com/OpenBMB/VoxCPM · Apache-2.0, 2B, 30 ngôn ngữ có tiếng Việt, clone + thiết kế giọng; có `--device cpu` nhưng không công bố tốc độ CPU (2B → chắc chậm). Chưa thử. Ứng viên dự phòng cho ZONOS3.
+3. OmniVoice Vietnamese (termanteus) — https://huggingface.co/termanteus/omnivoice-vietnamese · dữ liệu huấn luyện CC-BY-NC-SA-4.0 (research only), không ghi giấy phép trọng số → coi như KHÔNG dùng thương mại; cần CUDA. Bỏ qua.
+4. opensource-clipping (NaufalRizqullah) — https://github.com/NaufalRizqullah/opensource-clipping · MIT, ~400 sao. Cắt Shorts tự động, Whisper có chế độ CPU, mặc định cần key Gemini (miễn phí có giới hạn). Thêm 1 ứng viên cạnh OpenShorts/AutoClip; chưa thử.
+5. Đã xem, bỏ qua: VoiceStudio (debpalash, AGPL-3.0; số sao 117k trông bất thường → độ tin cậy chưa rõ, là app desktop); QualityScaler 2026.2 (app Windows, CPU rất chậm, chưa rõ giấy phép); các YouTube Studio MCP mã nguồn mở (đã có vidIQ/Windsor.ai).
+- Ghi chú: main giờ dùng `edge+vcline` (Edge → Chatterbox VC theo từng câu) + `lip_timing` + chạy matrix song song.
+
+**Thử nghiệm** (nhánh `improve/2026-12-01-zonos3`, job `jobs/ep1-test` = bản sao EP1, `"engines":{"en":"zonos","vi":"zonos"}`, `lip_timing: true`. dub.yml trên nhánh: chỉ chạy khi push nhánh này, lưu kết quả về CHÍNH nhánh này — không đụng main. Log: out/ep1-test/smoke.txt, dub_log.txt)
+- Run 46484715627: hỏng — đoạn code mẫu trên model card HF (`pip install git+https://github.com/Zyphra/Zonos.git`, `from zonos.model import Zonos`) là thư viện Zonos cũ, không chạy với ZONOS3 (`No module named zonos.backbone`).
+- Run 46486569930: hỏng — `hf download --include 'gguf/*'` tải cả thư mục 9.3 GB → lỗi ghi (đĩa runner chỉ còn ~7 GB sau khi cài torch).
+- Run 46488029336: server dựng THÀNH CÔNG trên runner CPU: chỉ tải 3 file (backbone-ptq.gguf 0.66 GB + zac-keep2.gguf 0.45 GB + spk-encoder.gguf 45 MB), `cmake -B build && cmake --build build -j4` OK (cần Rust — runner có sẵn), khởi động bằng `scripts/start-zonos3.sh -y --no-browser`, sẵn sàng sau ~30 s, warmup 8.9 s. Bộ giải mã warmup RTF ~3 (4.7 s cho 1.5 s âm thanh) → có thể chậm. NHƯNG mọi yêu cầu bị 400: "reference-mode cloning of audio requires zac-encoder.gguf and ssl-teacher.gguf" — mặc định server clone kiểu "raw reference".
+- Đã sửa (chưa chạy vì hết 3 lượt/ngày): thêm `"speaker_mode": "embedding"` vào yêu cầu /v2/generate (dùng spk-encoder.gguf đã có). Ngôn ngữ: EN = `en_us`; VI thử `vi` rồi `vi_vn`/`vie` (mã đúng nằm trong model/src/zonos3/registries/languages.json, chưa đọc được).
+- Chưa có số liệu tốc độ/câu trễ/chất lượng.
+
+**Lần sau nên thử**: (1) chạy lại nhánh zonos3 (đã có sửa speaker_mode) — đo s/câu, câu trễ, nghe thử EN+VI; nếu chậm, tăng threads hoặc chỉ dùng cho VI; (2) nếu cảm xúc cần, tải thêm steer.gguf (nhỏ?) và thử `controls`; (3) VoxCPM2 làm phương án B; (4) các mục cũ: zh_end từ ASR, Shorts (OpenShorts/AutoClip/opensource-clipping), TheAnimeScripter CPU.
+
+**Nguồn**: https://huggingface.co/blog/Zyphra/zonos3-mini · https://huggingface.co/Zyphra/ZONOS3-Mini · https://github.com/Zyphra/ZONOS3-Mini · https://github.com/OpenBMB/VoxCPM · https://huggingface.co/termanteus/omnivoice-vietnamese · https://github.com/NaufalRizqullah/opensource-clipping · https://github.com/debpalash/voicestudio · https://github.com/Djdefrag/QualityScaler/releases/tag/2026.2
