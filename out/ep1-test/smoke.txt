@@ -81,11 +81,11 @@ To update, run: hf update[0m
   path: /tmp/z3/servers/ggml
 + ls -la gguf
 total 1133680
-drwxr-xr-x  2 runner runner      4096 Nov 30 18:51 .
-drwxr-xr-x 12 runner runner      4096 Nov 30 18:50 ..
--rw-r--r--  1 runner runner 663150624 Nov 30 18:50 backbone-ptq.gguf
--rw-r--r--  1 runner runner  45385728 Nov 30 18:50 spk-encoder.gguf
--rw-r--r--  1 runner runner 452325440 Nov 30 18:50 zac-keep2.gguf
+drwxr-xr-x  2 runner runner      4096 Nov 30 19:06 .
+drwxr-xr-x 12 runner runner      4096 Nov 30 19:06 ..
+-rw-r--r--  1 runner runner 663150624 Nov 30 19:06 backbone-ptq.gguf
+-rw-r--r--  1 runner runner  45385728 Nov 30 19:06 spk-encoder.gguf
+-rw-r--r--  1 runner runner 452325440 Nov 30 19:06 zac-keep2.gguf
 + df -h /
 + tail -1
 /dev/root        72G   65G  7.0G  91% /
@@ -96,8 +96,8 @@ build rc=0
 + tail -25 /tmp/cm.log
 [ 81%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/http.cpp.o
 [ 82%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/schema.cpp.o
-[ 83%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/workers.cpp.o
-[ 84%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/util.cpp.o
+[ 83%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/util.cpp.o
+[ 84%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/workers.cpp.o
 [ 85%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/textnorm.cpp.o
 [ 86%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/scheduler.cpp.o
 [ 86%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/speakers.cpp.o
@@ -198,13 +198,13 @@ repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
 repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
-zonos3: backend = CPU | INTEL(R) XEON(R) PLATINUM 8573C; loaded 190 tensors, 0.58 GiB
+zonos3: backend = CPU | AMD EPYC 7763 64-Core Processor; loaded 190 tensors, 0.58 GiB
 zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.66s (RTF 3.041)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.85s (RTF 3.161)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.89s (RTF 3.191)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.99s (RTF 3.256)
-zonos3-server: backbone warmup (4 ladder widths) in 8902 ms
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 5.77s (RTF 3.763)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 5.82s (RTF 3.793)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 5.86s (RTF 3.820)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 6.06s (RTF 3.951)
+zonos3-server: backbone warmup (4 ladder widths) in 9978 ms
 zonos3-server: backbone=/tmp/z3/servers/ggml/gguf/backbone-ptq.gguf decoders=[keep2_plain=/tmp/z3/servers/ggml/gguf/zac-keep2.gguf] spk-encoder=/tmp/z3/servers/ggml/gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=(none) backend=CPU batch=8 zac-threads=4 python-src=/tmp/z3/model/src
 zonos3-server: listening on http://127.0.0.1:1919  (studio: /tmp/z3/studio/dist)
 zonos3: ready -> http://127.0.0.1:1919/
@@ -220,6 +220,6 @@ Press Ctrl-C (or close this window) to stop the server.
 + python3 -c 'import base64,json,sys;print(json.dumps({'\''text'\'':sys.argv[2],'\''language'\'':sys.argv[1],'\''stream'\'':False,'\''format'\'':'\''wav'\'','\''speaker_audio_base64'\'':base64.b64encode(open('\''/tmp/ref.wav'\'','\''rb'\'').read()).decode()}))' en_us 'Now I can see it myself.'
 + /usr/bin/time -f 'en_us %e s' curl -s -o /tmp/smoke_en_us.wav -w '%{http_code}\n' -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
 400
-en_us 0.06 s
+en_us 0.07 s
 + ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_en_us.wav
 /tmp/smoke_en_us.wav: Invalid data found when processing input

@@ -1,11 +1,11 @@
 + ffmpeg -y -v error -i jobs/ep1-test/video.mp4 -vn -ac 2 -ar 44100 work/ep1-test/orig.wav
 + /opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m demucs --two-stems=vocals -n htdemucs -o work/ep1-test/sep work/ep1-test/orig.wav
 Downloading: "https://dl.fbaipublicfiles.com/demucs/hybrid_transformer/955717e8-8726e21a.th" to /home/runner/.cache/torch/hub/checkpoints/955717e8-8726e21a.th
-  0%|          | 0.00/80.2M [00:00<?, ?B/s] 41%|████      | 33.0M/80.2M [00:00<00:00, 345MB/s] 91%|█████████▏| 73.2M/80.2M [00:00<00:00, 390MB/s]100%|██████████| 80.2M/80.2M [00:00<00:00, 395MB/s]
+  0%|          | 0.00/80.2M [00:00<?, ?B/s] 49%|████▉     | 39.2M/80.2M [00:00<00:00, 411MB/s]100%|██████████| 80.2M/80.2M [00:00<00:00, 446MB/s]
 Selected model is a bag of 1 models. You will see that many progress bars per track.
 Separated tracks will be stored in /home/runner/work/cinevandor-factory/cinevandor-factory/work/ep1-test/sep/htdemucs
 Separating track work/ep1-test/orig.wav
-  0%|                                                                     | 0.0/111.14999999999999 [00:00<?, ?seconds/s]  5%|███▏                                                        | 5.85/111.14999999999999 [00:18<05:30,  3.14s/seconds] 11%|██████▎                                                     | 11.7/111.14999999999999 [00:23<03:00,  1.81s/seconds] 16%|███████▎                                      | 17.549999999999997/111.14999999999999 [00:28<02:10,  1.39s/seconds] 21%|████████████▋                                               | 23.4/111.14999999999999 [00:34<01:45,  1.20s/seconds] 26%|███████████████▌                                           | 29.25/111.14999999999999 [00:39<01:29,  1.09s/seconds] 32%|██████████████▌                               | 35.099999999999994/111.14999999999999 [00:44<01:18,  1.03s/seconds] 37%|████████████████▉                             | 40.949999999999996/111.14999999999999 [00:49<01:09,  1.01seconds/s] 42%|█████████████████████████▎                                  | 46.8/111.14999999999999 [00:55<01:01,  1.04seconds/s] 47%|███████████████████████████▉                               | 52.65/111.14999999999999 [01:00<00:55,  1.06seconds/s] 53%|███████████████████████████████▌                            | 58.5/111.14999999999999 [01:05<00:49,  1.06seconds/s] 58%|██████████████████████████████████▏                        | 64.35/111.14999999999999 [01:11<00:43,  1.08seconds/s] 63%|█████████████████████████████▋                 | 70.19999999999999/111.14999999999999 [01:16<00:37,  1.09seconds/s] 68%|████████████████████████████████████████▎                  | 76.05/111.14999999999999 [01:21<00:32,  1.09seconds/s] 74%|██████████████████████████████████▋            | 81.89999999999999/111.14999999999999 [01:27<00:26,  1.09seconds/s] 79%|██████████████████████████████████████████████▌            | 87.75/111.14999999999999 [01:32<00:21,  1.10seconds/s] 84%|██████████████████████████████████████████████████▌         | 93.6/111.14999999999999 [01:37<00:15,  1.10seconds/s] 89%|██████████████████████████████████████████     | 99.44999999999999/111.14999999999999 [01:42<00:10,  1.11seconds/s] 95%|███████████████████████████████████████████████████████▉   | 105.3/111.14999999999999 [01:48<00:05,  1.11seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:53<00:00,  1.11seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:53<00:00,  1.02s/seconds]
+  0%|                                                                     | 0.0/111.14999999999999 [00:00<?, ?seconds/s]  5%|███▏                                                        | 5.85/111.14999999999999 [00:15<04:42,  2.69s/seconds] 11%|██████▎                                                     | 11.7/111.14999999999999 [00:21<02:46,  1.68s/seconds] 16%|███████▎                                      | 17.549999999999997/111.14999999999999 [00:27<02:06,  1.36s/seconds] 21%|████████████▋                                               | 23.4/111.14999999999999 [00:32<01:45,  1.20s/seconds] 26%|███████████████▌                                           | 29.25/111.14999999999999 [00:38<01:33,  1.15s/seconds] 32%|██████████████▌                               | 35.099999999999994/111.14999999999999 [00:44<01:22,  1.09s/seconds] 37%|████████████████▉                             | 40.949999999999996/111.14999999999999 [00:50<01:13,  1.05s/seconds] 42%|█████████████████████████▎                                  | 46.8/111.14999999999999 [00:55<01:05,  1.02s/seconds] 47%|███████████████████████████▉                               | 52.65/111.14999999999999 [01:01<00:59,  1.02s/seconds] 53%|███████████████████████████████▌                            | 58.5/111.14999999999999 [01:07<00:52,  1.00s/seconds] 58%|██████████████████████████████████▏                        | 64.35/111.14999999999999 [01:13<00:46,  1.01seconds/s] 63%|█████████████████████████████▋                 | 70.19999999999999/111.14999999999999 [01:18<00:40,  1.02seconds/s] 68%|████████████████████████████████████████▎                  | 76.05/111.14999999999999 [01:24<00:34,  1.02seconds/s] 74%|██████████████████████████████████▋            | 81.89999999999999/111.14999999999999 [01:30<00:28,  1.02seconds/s] 79%|██████████████████████████████████████████████▌            | 87.75/111.14999999999999 [01:36<00:23,  1.01seconds/s] 84%|██████████████████████████████████████████████████▌         | 93.6/111.14999999999999 [01:41<00:17,  1.01seconds/s] 89%|██████████████████████████████████████████     | 99.44999999999999/111.14999999999999 [01:47<00:11,  1.01seconds/s] 95%|███████████████████████████████████████████████████████▉   | 105.3/111.14999999999999 [01:53<00:05,  1.02seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:59<00:00,  1.02seconds/s]100%|██████████████████████████████████████████████| 111.14999999999999/111.14999999999999 [01:59<00:00,  1.07s/seconds]
 + ffmpeg -y -v error -ss 0.00 -to 2.00 -i work/ep1-test/sep/htdemucs/orig/vocals.wav -ac 1 -ar 24000 work/ep1-test/refs/line_000.wav
 + ffmpeg -y -v error -ss 3.00 -to 5.00 -i work/ep1-test/sep/htdemucs/orig/vocals.wav -ac 1 -ar 24000 work/ep1-test/refs/line_001.wav
 + ffmpeg -y -v error -ss 6.00 -to 8.00 -i work/ep1-test/sep/htdemucs/orig/vocals.wav -ac 1 -ar 24000 work/ep1-test/refs/line_002.wav
@@ -49,11 +49,114 @@ Separating track work/ep1-test/orig.wav
 + ffmpeg -y -v error -f concat -safe 0 -i work/ep1-test/refs/buggy.txt -c copy work/ep1-test/refs/char_buggy.wav
 + ffmpeg -y -v error -f concat -safe 0 -i work/ep1-test/refs/shanks.txt -c copy work/ep1-test/refs/char_shanks.wav
 engine: edge
++ ffmpeg -y -v error -i work/ep1-test/en_000_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_000_zn.wav.t.wav
+zonos en line 0: 21.0s
++ ffmpeg -y -v error -i work/ep1-test/en_000_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_000.wav
++ ffmpeg -y -v error -i work/ep1-test/en_001_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_001_zn.wav.t.wav
+zonos en line 1: 21.3s
++ ffmpeg -y -v error -i work/ep1-test/en_001_zn.wav -af atempo=1.300 -ar 44100 -ac 2 work/ep1-test/en_001.wav
++ ffmpeg -y -v error -i work/ep1-test/en_002_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_002_zn.wav.t.wav
+zonos en line 2: 24.2s
++ ffmpeg -y -v error -i work/ep1-test/en_002_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_002.wav
++ ffmpeg -y -v error -i work/ep1-test/en_003_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_003_zn.wav.t.wav
+zonos en line 3: 6.5s
++ ffmpeg -y -v error -i work/ep1-test/en_003_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_003.wav
++ ffmpeg -y -v error -i work/ep1-test/en_004_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_004_zn.wav.t.wav
+zonos en line 4: 20.2s
++ ffmpeg -y -v error -i work/ep1-test/en_004_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_004.wav
++ ffmpeg -y -v error -i work/ep1-test/en_005_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_005_zn.wav.t.wav
+zonos en line 5: 5.3s
++ ffmpeg -y -v error -i work/ep1-test/en_005_zn.wav -af atempo=0.897 -ar 44100 -ac 2 work/ep1-test/en_005.wav
++ ffmpeg -y -v error -i work/ep1-test/en_006_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_006_zn.wav.t.wav
+zonos en line 6: 22.3s
++ ffmpeg -y -v error -i work/ep1-test/en_006_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_006.wav
++ ffmpeg -y -v error -i work/ep1-test/en_007_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_007_zn.wav.t.wav
+zonos en line 7: 10.6s
++ ffmpeg -y -v error -i work/ep1-test/en_007_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_007.wav
++ ffmpeg -y -v error -i work/ep1-test/en_008_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_008_zn.wav.t.wav
+zonos en line 8: 10.1s
++ ffmpeg -y -v error -i work/ep1-test/en_008_zn.wav -af atempo=1.300 -ar 44100 -ac 2 work/ep1-test/en_008.wav
++ ffmpeg -y -v error -i work/ep1-test/en_009_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_009_zn.wav.t.wav
+zonos en line 9: 19.7s
++ ffmpeg -y -v error -i work/ep1-test/en_009_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_009.wav
++ ffmpeg -y -v error -i work/ep1-test/en_010_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_010_zn.wav.t.wav
+zonos en line 10: 21.0s
++ ffmpeg -y -v error -i work/ep1-test/en_010_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_010.wav
++ ffmpeg -y -v error -i work/ep1-test/en_011_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_011_zn.wav.t.wav
+zonos en line 11: 20.1s
++ ffmpeg -y -v error -i work/ep1-test/en_011_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_011.wav
++ ffmpeg -y -v error -i work/ep1-test/en_012_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_012_zn.wav.t.wav
+zonos en line 12: 17.6s
++ ffmpeg -y -v error -i work/ep1-test/en_012_zn.wav -af atempo=0.820 -ar 44100 -ac 2 work/ep1-test/en_012.wav
++ ffmpeg -y -v error -i work/ep1-test/en_013_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_013_zn.wav.t.wav
+zonos en line 13: 23.6s
++ ffmpeg -y -v error -i work/ep1-test/en_013_zn.wav -af atempo=1.300 -ar 44100 -ac 2 work/ep1-test/en_013.wav
++ ffmpeg -y -v error -i work/ep1-test/en_014_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_014_zn.wav.t.wav
+zonos en line 14: 19.1s
++ ffmpeg -y -v error -i work/ep1-test/en_014_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_014.wav
++ ffmpeg -y -v error -i work/ep1-test/en_015_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_015_zn.wav.t.wav
+zonos en line 15: 24.0s
++ ffmpeg -y -v error -i work/ep1-test/en_015_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_015.wav
++ ffmpeg -y -v error -i work/ep1-test/en_016_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_016_zn.wav.t.wav
+zonos en line 16: 21.6s
++ ffmpeg -y -v error -i work/ep1-test/en_016_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_016.wav
++ ffmpeg -y -v error -i work/ep1-test/en_017_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_017_zn.wav.t.wav
+zonos en line 17: 20.3s
++ ffmpeg -y -v error -i work/ep1-test/en_017_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_017.wav
++ ffmpeg -y -v error -i work/ep1-test/en_018_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_018_zn.wav.t.wav
+zonos en line 18: 22.0s
++ ffmpeg -y -v error -i work/ep1-test/en_018_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_018.wav
++ ffmpeg -y -v error -i work/ep1-test/en_019_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_019_zn.wav.t.wav
+zonos en line 19: 22.7s
++ ffmpeg -y -v error -i work/ep1-test/en_019_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_019.wav
++ ffmpeg -y -v error -i work/ep1-test/en_020_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_020_zn.wav.t.wav
+zonos en line 20: 21.1s
++ ffmpeg -y -v error -i work/ep1-test/en_020_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_020.wav
++ ffmpeg -y -v error -i work/ep1-test/en_021_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_021_zn.wav.t.wav
+zonos en line 21: 19.8s
++ ffmpeg -y -v error -i work/ep1-test/en_021_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_021.wav
++ ffmpeg -y -v error -i work/ep1-test/en_022_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_022_zn.wav.t.wav
+zonos en line 22: 23.5s
++ ffmpeg -y -v error -i work/ep1-test/en_022_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_022.wav
++ ffmpeg -y -v error -i work/ep1-test/en_023_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_023_zn.wav.t.wav
+zonos en line 23: 27.7s
++ ffmpeg -y -v error -i work/ep1-test/en_023_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_023.wav
++ ffmpeg -y -v error -i work/ep1-test/en_024_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_024_zn.wav.t.wav
+zonos en line 24: 21.6s
++ ffmpeg -y -v error -i work/ep1-test/en_024_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_024.wav
++ ffmpeg -y -v error -i work/ep1-test/en_025_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_025_zn.wav.t.wav
+zonos en line 25: 20.8s
++ ffmpeg -y -v error -i work/ep1-test/en_025_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_025.wav
++ ffmpeg -y -v error -i work/ep1-test/en_026_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_026_zn.wav.t.wav
+zonos en line 26: 20.2s
++ ffmpeg -y -v error -i work/ep1-test/en_026_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_026.wav
++ ffmpeg -y -v error -i work/ep1-test/en_027_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_027_zn.wav.t.wav
+zonos en line 27: 22.0s
++ ffmpeg -y -v error -i work/ep1-test/en_027_zn.wav -af atempo=1.300 -ar 44100 -ac 2 work/ep1-test/en_027.wav
++ ffmpeg -y -v error -i work/ep1-test/en_028_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_028_zn.wav.t.wav
+zonos en line 28: 22.8s
++ ffmpeg -y -v error -i work/ep1-test/en_028_zn.wav -af atempo=1.300 -ar 44100 -ac 2 work/ep1-test/en_028.wav
++ ffmpeg -y -v error -i work/ep1-test/en_029_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_029_zn.wav.t.wav
+zonos en line 29: 12.8s
++ ffmpeg -y -v error -i work/ep1-test/en_029_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_029.wav
++ ffmpeg -y -v error -i work/ep1-test/en_030_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_030_zn.wav.t.wav
+zonos en line 30: 12.9s
++ ffmpeg -y -v error -i work/ep1-test/en_030_zn.wav -af atempo=1.450 -ar 44100 -ac 2 work/ep1-test/en_030.wav
++ ffmpeg -y -v error -i work/ep1-test/en_031_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_031_zn.wav.t.wav
+zonos en line 31: 5.5s
++ ffmpeg -y -v error -i work/ep1-test/en_031_zn.wav -af atempo=1.431 -ar 44100 -ac 2 work/ep1-test/en_031.wav
++ ffmpeg -y -v error -i work/ep1-test/en_032_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_032_zn.wav.t.wav
+zonos en line 32: 19.1s
++ ffmpeg -y -v error -i work/ep1-test/en_032_zn.wav -af atempo=0.969 -ar 44100 -ac 2 work/ep1-test/en_032.wav
++ ffmpeg -y -v error -i work/ep1-test/en_033_zn.wav -af silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse work/ep1-test/en_033_zn.wav.t.wav
+zonos en line 33: 9.7s
 Traceback (most recent call last):
   File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 417, in <module>
     main(sys.argv[1])
-  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 327, in main
-    zonos_tts(ln[lang], ref, raw, job.get("zonos_lang", {"en": "en_us", "vi": "vi"})[lang])
-  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 205, in zonos_tts
-    raise RuntimeError(f"zonos {r.status_code}: {r.text[:500]}")
-RuntimeError: zonos 400: {"detail":"reference-mode cloning of audio requires zac-encoder.gguf and ssl-teacher.gguf; supply --zac-encoder and --ssl-teacher"}
+  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 354, in main
+    d = duration(raw)
+        ^^^^^^^^^^^^^
+  File "/home/runner/work/cinevandor-factory/cinevandor-factory/scripts/dub.py", line 38, in duration
+    return float(out.stdout.strip())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'N/A'
