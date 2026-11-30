@@ -191,7 +191,7 @@ def zonos_tts(text, ref, dest, lang_code):
     zero-shot clone of the original voice."""
     import base64
     url = os.environ.get("ZONOS_URL", "http://127.0.0.1:1919")
-    body = {"text": text, "language": lang_code, "stream": False, "format": "wav",
+    body = {"text": text, "language": lang_code, "stream": False, "format": "wav", "speaker_mode": "embedding",
             "speaker_audio_base64": base64.b64encode(pathlib.Path(ref).read_bytes()).decode()}
     r = requests.post(url + "/v2/generate", json=body, timeout=600)
     if r.status_code != 200 and lang_code == "vi":
