@@ -21,7 +21,7 @@
  },
  "fallback_voice": "",
  "model_id": "",
- "keep_laughs": true,
+ "keep_laughs": false,
  "lip_timing": true,
  "lines": [
   {

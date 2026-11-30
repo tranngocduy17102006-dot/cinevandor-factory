@@ -346,6 +346,16 @@ def main(job_dir):
             filt.append(f"[{k}:a]adelay={ms}|{ms}[v{k}]")
         mixin = "[bg]" + "".join(f"[v{k}]" for k in range(1, len(clips) + 1))
         filt.append(f"{mixin}amix=inputs={len(clips)+1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        vin, vfc = [], []
+        for k, (st, f, _) in enumerate(clips):
+            vin += ["-i", str(f)]
+            ms = int(st * 1000)
+            vfc.append(f"[{k}:a]adelay={ms}|{ms}[w{k}]")
+        if clips:
+            vfc.append("".join(f"[w{k}]" for k in range(len(clips))) +
+                       f"amix=inputs={len(clips)}:normalize=0,apad=whole_dur={job['duration']}[v]")
+            run(["ffmpeg", "-y", "-v", "error", *vin, "-filter_complex", ";".join(vfc), "-map", "[v]",
+                 "-ac", "1", "-ar", "24000", str(out_dir / f"{job['episode']}_{lang}_voice.flac")])
         mix = work / f"mix_{lang}.wav"
         run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[a]", mix])
         # 3) final video
