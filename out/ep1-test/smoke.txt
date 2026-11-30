@@ -1,0 +1,146 @@
+Name: zonos
+Version: 0.1.0
+Name: torch
+Version: 2.6.0+cpu
+# ZONOS3-Mini
+
+<div align="center">
+  <a href="https://arxiv.org/abs/2611.16525" target="_blank">
+    <img src="https://img.shields.io/badge/arXiv-2611.16525-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv">
+  </a>
+  <a href="https://huggingface.co/Zyphra/ZONOS3-Mini" target="_blank">
+    <img src="https://img.shields.io/badge/Hugging%20Face-ZONOS3--Mini-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
+  </a>
+  <a href="https://discord.gg/gTW9JwST8q" target="_blank">
+    <img src="https://img.shields.io/badge/Join%20Our%20Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+  </a>
+</div>
+
+Inference runtime for **ZONOS3-Mini**, Zyphra's multilingual text-to-speech model: HTTP servers that serve the Zonos
+Voice Studio, an in-browser WebGPU build and an offline Python API. Model details are in
+[About ZONOS3-Mini](#about-zonos3-mini).
+
+[Blog post](https://www.zyphra.com/our-work/zonos3-mini) ·
+[Weights](https://huggingface.co/Zyphra/ZONOS3-Mini) ·
+[Run in your browser](https://zyphra.com/zonos3-mini/localplayground) (no install) ·
+[Zyphra Cloud](https://cloud.zyphra.com/models/zyphra/ZONOS3-Mini) ·
+[ZTTS2-Eval](https://zyphra.github.io/ZTTS2-Eval/)
+
+## Quick start
+
+### 1. Choose a backend
+
+| Machine | Backend | Setup |
+| --- | --- | --- |
+| Linux x86_64 with an NVIDIA GPU (tested on H100) | CUDA server on [Mini-SGLang](https://github.com/sgl-project/mini-sglang) (`servers/sgl`) | below |
+| Apple Silicon Mac | MLX server (`servers/mlx`) | below; details in [servers/mlx/README.md](servers/mlx/README.md) |
+| CPU, CUDA, Metal or Vulkan, no Python at runtime | C++/ggml server and CLI (`servers/ggml`) | [servers/ggml/README.md](servers/ggml/README.md) |
+| A browser with WebGPU, no server | In-browser server (`servers/web`, the studio's `?api=web`) | nothing to install: [run it in your browser](https://zyphra.com/zonos3-mini/localplayground); to build it, [servers/web/README.md](servers/web/README.md) |
+
+Every server implements the same HTTP API and serves the same studio.
+
+### 2. Prerequisites
+
+- [uv](https://docs.astral.sh/uv/getting-started/installation/); the project pins Python 3.12.
+- ggml server: a Rust toolchain ([rustup](https://rustup.rs), stable). Its CMake build compiles the text normalizer's C
+  library from the [zyphra-textnorm](https://github.com/Zyphra/zyphra-textnorm) submodule with cargo; the Python servers
+  install the same normalizer's wheel from PyPI.
+- The weights come from the public Hugging Face repo [`Zyphra/ZONOS3-Mini`](https://huggingface.co/Zyphra/ZONOS3-Mini);
+  no token is needed.
+  - CUDA server: the PyTorch weights (`lm/`, `autoencoder/`, `speaker_encoders/`, about 9 GB with the default decoder),
+    downloaded into the Hugging Face cache on first use.
+  - MLX, ggml and in-browser servers: the `gguf/` and `web/` folders.
+- CUDA server: the CUDA 12.8 toolkit (`CUDA_HOME`, default `/usr/local/cuda-12.8`).
+
+### 3. Install
+
+```bash
+git clone --recurse-submodules git@github.com:Zyphra/ZONOS3.git
+cd ZONOS3
+uv sync --locked --all-packages          # Linux with an NVIDIA GPU
+uv sync --locked --package zonos3-mlx    # Apple Silicon
+```
+
+In an existing checkout, `git submodule update --init third_party/fusealign-multilingual` fetches the FuseAlign
+aligner; the ggml server also needs `servers/ggml/ggml` and the text normalizer, `third_party/zyphra-textnorm`.
+
+### 4. Start a server
+
+```bash
+# Linux with an NVIDIA GPU: the release LM on 127.0.0.1:1919
+servers/sgl/scripts/serve.sh
+
+# Apple Silicon: fetch the GGUF files once (servers/ggml/gguf/), then serve on 127.0.0.1:1919
+hf download Zyphra/ZONOS3-Mini --include 'gguf/*' --local-dir servers/ggml
+servers/mlx/scripts/serve.sh
+```
+
+The first CUDA start JIT-compiles kernels, which takes several minutes.
+Ports, voices, steering and other settings are in [Server configuration](#server-configuration).
+
+### 5. Speak
+
+Open `http://127.0.0.1:1919/` and pick an app: **Zonos Voice Studio** (`/studio`) or the lightweight voice-cloning
+page `/lite` (pick, upload, record or load a voice embedding, then speak with it; see
+[studio/README.md](studio/README.md#lite-ui)).
+
+Or from the command line, with the first default voice and the OpenAI-compatible endpoint:
+
+```bash
+VOICE=$(curl -s http://127.0.0.1:1919/v2/speakers | python3 -c 'import json, sys; print(json.load(sys.stdin)["speakers"][0]["id"])')
+curl -X POST http://127.0.0.1:1919/v1/audio/speech -H 'Content-Type: application/json' \
+  -d "{\"model\": \"zonos3\", \"input\": \"Hello from ZONOS3.\", \"voice\": \"$VOICE\", \"response_format\": \"wav\"}" \
+  --output hello.wav
+```
+
+`voice` is a speaker id of `GET /v2/speakers`; `response_format` is `pcm` (default) or `wav`.
+
+## Generate
+
+`POST /v2/generate` is the native endpoint. Every request should carry a voice: a reference clip
+(`speaker_audio_base64`) or the id of a voice listed by `GET /v2/speakers` (`speaker_embedding_id`). Without one,
+generation is unconditioned.
+
+```bash
+# Request body with a reference clip
+python3 - <<'EOF' > body.json
+import base64, json
+print(json.dumps({"text": "Hello from ZONOS3.", "language": "en_us", "stream": False,
+                  "speaker_audio_base64": base64.b64encode(open("assets/default_voices/AmericanFemale.mp3", "rb").read()).decode()}))
+EOF
+
+# Whole utterance: raw float32 little-endian PCM, 44.1 kHz mono (the seed used comes back in X-Seed)
+curl -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @body.json --output hello.pcm
+ffmpeg -f f32le -ar 44100 -ac 1 -i hello.pcm hello.wav
+```
+
+`stream: true` returns the audio progressively (an incremental decode of the causal decoder); `"format": "wav"` returns a
+buffered 16-bit WAV instead of raw PCM (with `stream: false`). The API guide is [docs/api.md](docs/api.md); the
+schemas are in [servers/api/openapi.yaml](servers/api/openapi.yaml).
+
+## Offline Python API
+
+```bash
+source servers/sgl/scripts/env.sh
+uv run --locked --package zonos3-sgl python
+`LICENSE
+NOTICE
+README.md
+assets
+constraints.txt
+docs
+model
+package.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+pyproject.toml
+servers
+studio
+third_party
+tools
+uv.lock
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/zonos/model.py", line 11, in <module>
+    from zonos.backbone import BACKBONES
+ModuleNotFoundError: No module named 'zonos.backbone'
