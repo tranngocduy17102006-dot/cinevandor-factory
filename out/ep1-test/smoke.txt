@@ -23,229 +23,203 @@ Submodule path 'servers/ggml/ggml': checked out 'a05c9922613c6a2230dbb1d0de67951
 From https://github.com/Zyphra/zyphra-textnorm
  * branch            170c571e75034c9a9f3bece9885c36d8dae77df2 -> FETCH_HEAD
 Submodule path 'third_party/zyphra-textnorm': checked out '170c571e75034c9a9f3bece9885c36d8dae77df2'
-+ cat servers/ggml/README.md
-+ head -c 9000
-# zonos3.cpp
-
-Native ggml/GGUF inference for **ZONOS3 Mini** ([Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini), LM `lm/zonos3_mini`; the previous `lm/mect_60k` still loads). The 11-layer, 1024-wide backbone mixes Gated DeltaNet and global attention with Full AttnRes and top-2/64-expert latent MoE. SuperBPE-8192 text plus a speaker prompt and three condition rows produce ten delayed 4096-entry codebooks at 15 Hz; the multi-resolution iSTFT decoder renders 44.1 kHz mono audio.
-
-Voice cloning has two modes:
-
-- **Speaker embedding** (default): a native MECT-B2 speaker encoder (`spk-encoder.gguf`) turns up to 60 s of reference audio into a 192-d vector that the backbone's `speaker_projection` maps onto one prompt row. Saved embeddings need no encoder and no ffmpeg.
-- **Raw reference** (opt-in): the reference is encoded to ordinary codec codes (`zac-encoder.gguf` + `ssl-teacher.gguf`) and prepended to the prompt. Saved codes need no encoder and no ffmpeg.
-
-Every prompt also carries three **condition rows** (loudness, bandwidth `fmax`, speaking rate; each a bucket class with the checkpoint's per-table count n, ids `0..n-1`, `n` = unknown), an optional **speaker CFG** twin pass, and a **codec-silence prefill** after the text.
-
-CLI/server synthesis and reference encoding run natively without Python. Python is needed for conversion and numerical reference checks; text normalization is built in (the Rust library of the `third_party/zyphra-textnorm` submodule, which CMake builds with cargo: a Rust toolchain is required). All project interfaces use `zonos3`/`ZONOS3`; obsolete binaries, flags, environment aliases, and GGUF schemas (including the earlier 375k backbone and the conv-tail decoder) are rejected.
-
-## Build
-
-```bash
-# In a ZONOS3 checkout (from its root, the ggml submodule only: git submodule update --init servers/ggml/ggml)
-cd servers/ggml
-cmake -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build -j
-
-# CUDA:
-cmake -B build-cuda -DGGML_CUDA=ON -DCMAKE_BUILD_TYPE=Release
-cmake --build build-cuda -j
-```
-
-The optional desktop shell uses `-DZONOS3_APP=ON`, CMake >= 3.31, a compatible C++23 compiler, and platform webview dependencies. CPU/CUDA numerical checks are described in [internals](docs/INTERNALS.md#reference-comparison); Metal, Vulkan, and Windows builds depend on the installed toolchain and backend operators.
-
-## Prepare models
-
-The default backbone is the Q4_0-expert/Q8_0-mixer post-training-quantized model `backbone-ptq.gguf` (0.66 GB, `lm/zonos3_mini`). The converted files are the `gguf/` folder of [Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini); run these from `servers/ggml`:
-
-```bash
-hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir .
-# Optional raw-reference cloning companions:
-hf download Zyphra/ZONOS3-Mini gguf/zac-encoder.gguf gguf/ssl-teacher.gguf --local-dir .
-# Optional voice-direction steering bundle (request `controls`: voice design, emotion, accent directions; the
-# studio's design controls; tempo-steered speaking-rate buckets; hidden-state directions fitted on lm/mect_60k):
-hf download Zyphra/ZONOS3-Mini gguf/steer.gguf --local-dir .
-# Optional default voices (clips with their shipped reference codes and speaker embeddings; --tts-default-voices-dir):
-hf download Zyphra/ZONOS3-Mini --include 'gguf/voices/*' --local-dir .
-# Optional speech editing (/v2/edit; also needs spk-encoder.gguf, the encoder companions above and --worker-python):
-# the release LM with the speech-edit LoRA's vocabulary, and the LoRA as an edit adapter bank. Keep edit/accents.gguf
-# where it lands: as gguf/accents.gguf it would be picked up by backbone-ptq.gguf, which refuses it.
-hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq-edit.gguf gguf/edit/accents.gguf --local-dir .
-./build/zonos3-server gguf/backbone-ptq-edit.gguf --accent-adapters gguf/edit/accents.gguf --worker-python <PY>
-```
-
-`hf download Zyphra/ZONOS3-Mini --include 'gguf/*' --local-dir .` fetches the whole folder (9.3 GB, with the full-size
-decoder `zac.gguf`). `backbone-qat.gguf` (the previous `lm/mect_60k` QAT backbone, `--quant qat`) is not published there;
-convert it as below.
-
-The server picks up every companion it finds next to the backbone. Backbones were named `zonos3-*.gguf` before
-2026-11-11; rename local copies to `backbone-*.gguf` (the launcher looks for `backbone-<quant>.gguf`).
-`backbone-ptq.gguf` carries per-table condition bucket
-counts (`zonos3.condition.bucket_counts`) and needs a build that reads them. Backbones downloaded before 2026-11-01 lack
-`zonos3.text_tokenizer_spec` and are refused: re-download `backbone-qat.gguf`. A `steer.gguf` without
-`zonos3_steer.set.calibrations` (converted before 2026-11-03) is refused as well: re-download or reconvert it. Files
-downloaded before 2026-10-27 are the previous fullenc_120k release; re-download
-`backbone-qat.gguf` and `spk-encoder.gguf` together (the backbone expects embeddings from the matching speaker encoder).
-
-Or convert the checkpoints locally as below.
-
-### Convert the release
-
-Download the PyTorch weights of [Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) or use a local copy:
-
-```bash
-R=release
-hf download Zyphra/ZONOS3-Mini --include 'lm/*' --include 'autoencoder/*' --include 'speaker_encoders/*' \
-  --include 'registries/*' --local-dir "$R"
-
-T="uv run --package zonos3-tools python ../../tools/convert_gguf.py"   # from servers/ggml
-mkdir -p gguf
-# F16 reference backbone:
-$T lm "$R/lm/zonos3_mini" --outtype f16 -o gguf/backbone-f16.gguf
-# Default backbone: the same LM quantized post-training (round to nearest): Q4_0 experts, Q8_0 mixers.
-$T lm "$R/lm/zonos3_mini" --outtype q4_0-exp-q8_0-mix -o gguf/backbone-ptq.gguf
-# Previous backbone (--quant qat): mect_60k QAT directory (same layout as the release LM plus bake.json; step 3462;
-# not published). Q4_0 experts and Q8_0 mixers are stored bit-exactly, so there is no outtype to choose.
-$T lm QAT/lm/mect_60k_q4q8_qat \
-  --silence-frame "$R/registries/silence_frame_opus_dual_3n_600k_sched600k_r4096_step600000.json" \
-  -o gguf/backbone-qat.gguf
-$T codec-decoder "$R/autoencoder/generator.pt" --head "$R/autoencoder/heads/keep2_plain" -o gguf/zac-keep2.gguf
-$T speaker-encoder "$R/speaker_encoders/ownmect_s2/ckpt_0037.pth" -o gguf/spk-encoder.gguf
-
-# Optional: raw-reference cloning companions.
-$T codec-encoder "$R/autoencoder/generator.pt" --outtype f32 -o gguf/zac-encoder.gguf
-$T ssl-teacher "$R/autoencoder/teacher" --outtype f32 -o gguf/ssl-teacher.gguf
-
-# Optional: the steering bundle (the repo's assets/steering/).
-$T steer ../../assets/steering/studio_bundle_mect60k_x10.json -o gguf/steer.gguf
-
-# Optional: the full-size full_mr decoder (32/12/12/12/12 layers per transformer stage; select with --zac gguf/zac.gguf;
-# zonos3-server and the launcher also serve it next to zac-keep2.gguf as a request-selectable decoder).
-$T codec-decoder "$R/autoencoder/generator.pt" --head "$R/autoencoder/heads/full_mr" -o gguf/zac.gguf
-```
-
-```text
-gguf/
-  backbone-ptq.gguf     default backbone (Q4_0 experts, Q8_0 mixers) + embedded tokenizer, condition edges and silence frame
-  backbone-qat.gguf     optional previous mect_60k QAT backbone (select with --quant qat)
-  backbone-f16.gguf     optional F16 reference backbone (select with --quant f16)
-  zac-keep2.gguf      default MR-iSTFT waveform decoder (keep2_plain: 2 layers per stage); needed for WAV/PCM output
-  zac.gguf            optional full-size decoder (full_mr; CLI: select with --zac; server: an extra decoder requests pick with `decoder`)
-  spk-encoder.gguf    speaker encoder; speaker-embedding cloning from audio
-  zac-encoder.gguf    optional acoustic/semantic encoder + RVQ
-  ssl-teacher.gguf    optional frozen SSL teacher; raw-reference audio cloning needs both
-  steer.gguf          optional steering bundle (voice design, emotion and accent directions); convert_gguf.py steer
-  accents.gguf        optional accent adapters; convert_gguf.py accents <adapter dir>
-```
-
-`tools/convert_gguf.py` validates the source architecture, tensor shapes and checksums and loads every checkpoint strictly into its PyTorch module. The backbone embeds the pinned tokenizer and its spec, so a separate tokenizer is unnecessary at inference. Older GGUFs (375k backbone, conv-tail `zac.gguf`) fail with a reconvert message. See [conversion details](docs/INTERNALS.md#convert-the-release).
-
-## Launch
-
-```bash
-ZONOS3_SERVER_BIN="$PWD/build/zonos3-server" ZONOS3_MODEL_DIR="$PWD/gguf" \
-  bash ./scripts/start-zonos3.sh -y --no-browser
-```
-
-Extracted releases place the server beside `start-zonos3.sh` or `start-zonos3.bat`. The launcher defaults to `backbone-ptq.gguf`; `--quant qat` selects the previous mect_60k backbone `backbone-qat.gguf`, `--quant f16` selects `backbone-f16.gguf` and `--quant q8_0` selects `backbone-q8_0.gguf`. `--zac Z` picks the default decoder `models/Z.gguf` (default `zac-keep2`; `zac` = the full-size one); the other of `zac-keep2+ ls servers/ggml servers/ggml/scripts
-servers/ggml:
-CMakeLists.txt
-README.md
-assets
-docs
-ggml
-patches
-scripts
-src
-tests
-vendor
-
-servers/ggml/scripts:
-eval_gen_divergence.py
-gen-unicode-data.py
-gen_trace_corpus.sh
-make-app-icon.py
-make-dummy-accents.py
-make-dummy-model.py
-make-dummy-steer.py
-make-dummy-zac.py
-start-zonos3.bat
-start-zonos3.ps1
-start-zonos3.sh
-+ pip install -q 'huggingface_hub[cli]'
-WARNING: huggingface-hub 1.33.0 does not provide the extra 'cli'
-+ hf download Zyphra/ZONOS3-Mini --include 'gguf/*' --local-dir servers/ggml
++ grep -n -i -B2 -A12 language docs/api.md
++ head -120
+42-  an error, not a no-op).
+43-- **400** `{"detail": "..."}`: state- or semantics-dependent errors — an unknown voice, a feature this server or
+44:  checkpoint lacks, a CFG combination, LACI without heads for the language, `stream: true` with `format: "wav"`.
+45-- **404**: unknown resources on resource paths (speakers, projects, media) and features the server was not started
+46-  with (`/v2/controls`, `/v2/phonemize`).
+47-- Project errors add `missing`, `revision` or `sha256` to the 400 / 409 body.
+48-
+49-## Headers
+50-
+51-| Header | Direction | Meaning |
+52-| --- | --- | --- |
+53-| `X-TTS-Session-ID` | request | Scopes the speaker cache: `POST /v2/speakers` writes into the session (required there), reads see the session's voices plus the defaults |
+54-| `X-Keepalive: 1` | request | On `/v2/edit*` and the POST paths a plugin lists: 200 at once, a space byte every 10 s, then the JSON body; errors arrive in the body as `{detail, status_code}` |
+55-| `Authorization: Bearer <token>` | request | Needed when the server runs with `ZONOS3_ACCESS_TOKEN` (alternatives: the `zonos3_access` cookie, set once by `GET /?access_token=<token>`); a failure is 403 `Access denied` |
+56-| `X-Audio-Sample-Rate`, `X-Audio-Channels`, `X-Audio-Format` | response | `44100`, `1`, `float32` on PCM audio |
+--
+67-| Field | Default | Meaning |
+68-| --- | --- | --- |
+69:| `language` | `en_us` | Text-normalization language: `en_us`, `en_gb`, `fr_fr`, `pt_br`, `cmn`, or any of the other 39 codes in `model/src/zonos3/registries/languages.json` (`server`, 43 languages; `/v2/capabilities` `text_norm_languages`) |
+70-| `text_normalization` | `true` | Verbalize numbers, dates and currency first |
+71-| `stream` | `true` | Chunked PCM; `stream_decode` (`prefix` / `whole`, null = server default) picks the decode |
+72-| `stream_codebooks`, `stream_codebooks_scope` | `1`, `first` | Prefix decode (every server): decode a frame once its first k codebooks arrived (missing residual codebooks left out), first audio up to 9 rows earlier; scope `first` (default) only for the first chunk, `all` for every chunk; k = n_codebooks waits for complete frames (defaults: `generation.json` `stream_codebooks`) |
+73-| `format` | `pcm` | `pcm`: float32 LE mono 44.1 kHz; `wav`: buffered 16-bit WAV (samples NaN → 0, clipped to [-1, 1], × 32767, rounded half to even; the same encoder in every server), needs `stream: false` |
+74-| `seed` | `null` | 0..4294967295; echoed in `X-Seed` |
+75-| `temperature`, `topk`, `top_p`, `min_p` | `0.75`, `80`, `0.69`, `0` | Sampling (the defaults of `model/src/zonos3/registries/generation.json`) |
+76-| `repetition_window`, `repetition_penalty`, `repetition_codebooks` | `96`, `2.4`, `6` | Per-codebook repetition penalty |
+77-| `max_tokens` | `null` | Frame budget (null = the server's: the checkpoint's context on sgl, `--max` on the GGUF servers); shrunk to the context the prompt leaves |
+78-| `speaker_audio_base64` / `speaker_embedding_base64` / `speaker_embedding_id` / `speaker_reference_codes` | `null` | The voice: a clip, a `.npy`/`.npz` embedding, a speaker id, or pre-encoded reference codes; `speaker_mode` picks embedding or raw-reference cloning on checkpoints with both |
+79-| `speaker_blend_embedding_id_a`, `_b`, `speaker_blend_t` | `null` | Slerp between two voices |
+80-| `speaker_cfg_scale` | `1.0` | Reference CFG (1 = off) |
+81-| `condition_buckets` / `condition_values` | `null` | Condition rows (`loudness`, `fmax`, `speaking_rate`) by bucket or raw value |
+--
+130-
+131-Available when the server runs with `--tts-phoneme-lexicon`. Body:
+132:`{"text": "...", "language": "en_us", "guess": true}` (a Text Norm language code,
+133:or a lexicon code such as `rus`). Returns `{"language": "eng", "segments": [...]}`;
+134-the segment texts concatenate back to the input, and each word segment has
+135-`status` `ok` (with `ipa`), `guessed` (espeak-ng, with `ipa`), `ambiguous`,
+136-`unknown`, `skipped` (Japanese/Chinese characters outside any multi-character
+137-word) or, on a phoneme-token checkpoint, `unsupported` (a symbol the model has no
+138-token for). `GET /v2/capabilities` reports `phonemize_enabled`,
+139:`phonemize_languages`, `phonemize_guess_languages` and `phoneme_tokens`
+140-(`null`, or the group markers and the phone symbols), and `start_token` / `pause_tokens` (`null`, or the start marker /
+141-the pause markers with their nominal seconds).
++ cd servers/ggml
++ pip install -q huggingface_hub
++ hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir .
++ grep -v Fetching
++ tail -5
 [90mHint: A new version of huggingface_hub (2.5.0) is available! You are using version 1.33.0.
 To update, run: hf update[0m
 [90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
-Fetching 91 files:   0%|          | 0/91 [00:00<?, ?it/s]Fetching 91 files:   1%|          | 1/91 [00:00<00:21,  4.10it/s]Fetching 91 files:   4%|▍         | 4/91 [00:00<00:07, 11.26it/s]Fetching 91 files:   7%|▋         | 6/91 [00:00<00:12,  7.08it/s]Fetching 91 files:   8%|▊         | 7/91 [00:01<00:13,  6.09it/s]Fetching 91 files:   9%|▉         | 8/91 [00:02<00:38,  2.16it/s]Fetching 91 files:  10%|▉         | 9/91 [00:02<00:38,  2.11it/s]Fetching 91 files:  13%|█▎        | 12/91 [00:03<00:23,  3.30it/s]Fetching 91 files:  16%|█▋        | 15/91 [00:03<00:14,  5.31it/s]Fetching 91 files:  19%|█▊        | 17/91 [00:03<00:11,  6.20it/s]Fetching 91 files:  22%|██▏       | 20/91 [00:03<00:08,  8.66it/s]Fetching 91 files:  24%|██▍       | 22/91 [00:04<00:08,  7.85it/s]Fetching 91 files:  27%|██▋       | 25/91 [00:04<00:06,  9.99it/s]Fetching 91 files:  32%|███▏      | 29/91 [00:04<00:06,  8.96it/s]Fetching 91 files:  36%|███▋      | 33/91 [00:05<00:06,  9.01it/s]Fetching 91 files:  41%|████      | 37/91 [00:05<00:05, 10.25it/s]Fetching 91 files:  45%|████▌     | 41/91 [00:05<00:04, 12.38it/s]Fetching 91 files:  48%|████▊     | 44/91 [00:05<00:03, 13.90it/s]Fetching 91 files:  52%|█████▏    | 47/91 [00:06<00:03, 14.04it/s]Fetching 91 files:  54%|█████▍    | 49/91 [00:06<00:03, 12.99it/s]Fetching 91 files:  57%|█████▋    | 52/91 [00:06<00:03,  9.83it/s]Fetching 91 files:  62%|██████▏   | 56/91 [00:06<00:02, 12.54it/s]Fetching 91 files:  64%|██████▎   | 58/91 [00:07<00:02, 11.80it/s]Fetching 91 files:  66%|██████▌   | 60/91 [00:07<00:02, 12.94it/s]Fetching 91 files:  70%|███████   | 64/91 [00:07<00:02,  9.86it/s]Fetching 91 files:  75%|███████▍  | 68/91 [00:08<00:02, 10.94it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Fetching 91 files:  80%|████████  | 73/91 [00:08<00:01, 13.54it/s]Fetching 91 files:  84%|████████▎ | 76/91 [00:08<00:01, 14.80it/s]Fetching 91 files:  86%|████████▌ | 78/91 [00:08<00:00, 15.06it/s]Fetching 91 files:  88%|████████▊ | 80/91 [00:08<00:00, 12.03it/s]Fetching 91 files:  92%|█████████▏| 84/91 [00:09<00:00, 10.05it/s]Fetching 91 files:  93%|█████████▎| 85/91 [00:20<00:00, 10.05it/s]Fetching 91 files:  95%|█████████▍| 86/91 [00:30<00:11,  2.34s/it]Fetching 91 files:  96%|█████████▌| 87/91 [00:33<00:09,  2.41s/it]Fetching 91 files:  97%|█████████▋| 88/91 [00:36<00:07,  2.49s/it]Fetching 91 files:  98%|█████████▊| 89/91 [01:09<00:16,  8.20s/it]Fetching 91 files:  99%|█████████▉| 90/91 [01:15<00:07,  7.66s/it]Fetching 91 files:  99%|█████████▉| 90/91 [01:37<00:01,  1.08s/it]
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/bin/hf", line 6, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/cli/hf.py", line 173, in main
-    app()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/click/core.py", line 1653, in __call__
-    return self.main(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/click/core.py", line 1560, in main
-    rv = self.invoke(ctx)
-         ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/cli/_cli_utils.py", line 132, in invoke
-    return super().invoke(ctx)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/click/core.py", line 2054, in invoke
-    return _process_result(sub_ctx.command.invoke(sub_ctx))
-                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/click/core.py", line 1414, in invoke
-    return ctx.invoke(self.callback, **ctx.params)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/click/core.py", line 911, in invoke
-    return callback(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/cli/_framework.py", line 365, in handler
-    return func(**call_kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/cli/download.py", line 228, in download
-    _print_result(run_download())
-                  ^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/cli/download.py", line 187, in run_download
-    return snapshot_download(
-           ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
-    return fn(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 266, in _inner
-    return fn(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 532, in snapshot_download
-    hf_thread_map(
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/tqdm.py", line 441, in hf_thread_map
-    results[future_to_index[future]] = future.result()
-                                       ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/concurrent/futures/_base.py", line 449, in result
-    return self.__get_result()
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
-    raise self._exception
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/concurrent/futures/thread.py", line 58, in run
-    result = self.fn(*self.args, **self.kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 512, in _inner_hf_hub_download
-    hf_hub_download(  # type: ignore
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
-    return fn(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 266, in _inner
-    return fn(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1026, in hf_hub_download
-    return _hf_hub_download_to_local_dir(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1505, in _hf_hub_download_to_local_dir
-    _download_to_tmp_and_move(
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 2016, in _download_to_tmp_and_move
-    xet_get(
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 589, in xet_get
-    with session.new_file_download_group(
-RuntimeError: Task error: File reconstruction error: Internal Writer Error: Background writer channel closed
+[32m✓ Downloaded[0m
+  path: /tmp/z3/servers/ggml
++ ls -la gguf
+total 1133680
+drwxr-xr-x  2 runner runner      4096 Nov 30 18:51 .
+drwxr-xr-x 12 runner runner      4096 Nov 30 18:50 ..
+-rw-r--r--  1 runner runner 663150624 Nov 30 18:50 backbone-ptq.gguf
+-rw-r--r--  1 runner runner  45385728 Nov 30 18:50 spk-encoder.gguf
+-rw-r--r--  1 runner runner 452325440 Nov 30 18:50 zac-keep2.gguf
++ df -h /
++ tail -1
+/dev/root        72G   65G  7.0G  91% /
++ cmake -B build -DCMAKE_BUILD_TYPE=Release
++ cmake --build build -j4
++ echo 'build rc=0'
+build rc=0
++ tail -25 /tmp/cm.log
+[ 81%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/http.cpp.o
+[ 82%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/schema.cpp.o
+[ 83%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/workers.cpp.o
+[ 84%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/util.cpp.o
+[ 85%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/textnorm.cpp.o
+[ 86%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/scheduler.cpp.o
+[ 86%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/speakers.cpp.o
+[ 87%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/generate.cpp.o
+[ 88%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/capabilities.cpp.o
+[ 89%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/projects.cpp.o
+[ 90%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/phonemize.cpp.o
+[ 91%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/pyhost.cpp.o
+[ 91%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/edit.cpp.o
+[ 92%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/plugins.cpp.o
+[ 93%] Linking CXX static library libzonos3-server-core.a
+[ 93%] Built target zonos3-server-core
+[ 94%] Building CXX object CMakeFiles/zonos3-cli.dir/src/main.cpp.o
+[ 95%] Building CXX object CMakeFiles/prefix-stream.dir/tests/prefix-stream.cpp.o
+[ 96%] Building CXX object CMakeFiles/zonos3-server.dir/src/server/main.cpp.o
+[ 97%] Linking CXX executable zonos3-server
+[ 97%] Built target zonos3-server
+[ 98%] Linking CXX executable prefix-stream
+[ 98%] Built target prefix-stream
+[100%] Linking CXX executable zonos3-cli
+[100%] Built target zonos3-cli
++ ls build
++ head -30
+CMakeCache.txt
+CMakeFiles
+CTestTestfile.cmake
+DartConfiguration.tcl
+Makefile
+Testing
+cmake_install.cmake
+compile_commands.json
+edit-replay
+generated
+ggml
+graph-features
+laci-replay
+libzonos3-audio.a
+libzonos3-json-schema.a
+libzonos3-lmdb.a
+libzonos3-server-core.a
+libzonos3-text.a
+libzonos3.a
+output-limit
+prefix-stream
+prune-cli
+prune-policy
+quantize-cli
+raw-reference-state
+spk-encoder-cli
+ssl-encoder-cli
+ssl-reference-state
+steering
+text-wav
++ ZONOS3_SERVER_BIN=/tmp/z3/servers/ggml/build/zonos3-server
++ ZONOS3_MODEL_DIR=/tmp/z3/servers/ggml/gguf
++ nohup bash ./scripts/start-zonos3.sh -y --no-browser
+++ seq 1 150
++ for i in $(seq 1 150)
++ curl -sf http://127.0.0.1:1919/v2/speakers
++ sleep 10
++ for i in $(seq 1 150)
++ curl -sf http://127.0.0.1:1919/v2/speakers
++ sleep 10
++ for i in $(seq 1 150)
++ curl -sf http://127.0.0.1:1919/v2/speakers
++ break
++ tail -60 /tmp/zserver.log
+note: zac-encoder.gguf not found — raw-reference cloning needs both zac-encoder.gguf and ssl-teacher.gguf
+note: ssl-teacher.gguf not found — raw-reference cloning needs both zac-encoder.gguf and ssl-teacher.gguf
+zonos3: CPU_REPACK weights: 30 tensors, 405.0 MiB
+repack: repack tensor blk.1.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
+zonos3: backend = CPU | INTEL(R) XEON(R) PLATINUM 8573C; loaded 190 tensors, 0.58 GiB
+zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.66s (RTF 3.041)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.85s (RTF 3.161)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.89s (RTF 3.191)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.99s (RTF 3.256)
+zonos3-server: backbone warmup (4 ladder widths) in 8902 ms
+zonos3-server: backbone=/tmp/z3/servers/ggml/gguf/backbone-ptq.gguf decoders=[keep2_plain=/tmp/z3/servers/ggml/gguf/zac-keep2.gguf] spk-encoder=/tmp/z3/servers/ggml/gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=(none) backend=CPU batch=8 zac-threads=4 python-src=/tmp/z3/model/src
+zonos3-server: listening on http://127.0.0.1:1919  (studio: /tmp/z3/studio/dist)
+zonos3: ready -> http://127.0.0.1:1919/
+Press Ctrl-C (or close this window) to stop the server.
++ curl -s http://127.0.0.1:1919/v2/speakers
++ head -c 300
+{"speakers":[]}+ echo
+
++ ffmpeg -v error -y -ss 3 -t 6 -i /home/runner/work/cinevandor-factory/cinevandor-factory/jobs/ep1-test/video.mp4 -vn -ac 1 -ar 24000 /tmp/ref.wav
++ for t in "en_us|Now I can see it myself." "vi|Giờ được tận mắt nhìn rồi."
++ lg=en_us
++ tx='Now I can see it myself.'
++ python3 -c 'import base64,json,sys;print(json.dumps({'\''text'\'':sys.argv[2],'\''language'\'':sys.argv[1],'\''stream'\'':False,'\''format'\'':'\''wav'\'','\''speaker_audio_base64'\'':base64.b64encode(open('\''/tmp/ref.wav'\'','\''rb'\'').read()).decode()}))' en_us 'Now I can see it myself.'
++ /usr/bin/time -f 'en_us %e s' curl -s -o /tmp/smoke_en_us.wav -w '%{http_code}\n' -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
+400
+en_us 0.06 s
++ ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_en_us.wav
+/tmp/smoke_en_us.wav: Invalid data found when processing input
