@@ -1,0 +1,833 @@
+{
+ "episode": "ds1p4",
+ "video": "video.mp4",
+ "duration": 281.0,
+ "engine": "edge",
+ "engines": {
+  "en": "edge+vcline",
+  "vi": "edge+vcline"
+ },
+ "edge_voices": {
+  "en": {
+   "auto": "en-US-AndrewNeural|+6%|+0Hz"
+  },
+  "vi": {
+   "auto": "vi-VN-NamMinhNeural|+4%|+0Hz"
+  }
+ },
+ "voices": {
+  "en": {},
+  "vi": {}
+ },
+ "fallback_voice": "",
+ "model_id": "",
+ "keep_laughs": true,
+ "lip_timing": true,
+ "lines": [
+  {
+   "start": 6.25,
+   "zh_end": 8.5,
+   "speaker": "auto",
+   "en": "Did Master bring out all the food?",
+   "vi": "Sư phụ mang hết đồ ăn ra rồi à?"
+  },
+  {
+   "start": 9.0,
+   "zh_end": 9.75,
+   "speaker": "auto",
+   "en": "No,",
+   "vi": "Không,"
+  },
+  {
+   "start": 10.0,
+   "zh_end": 12.5,
+   "speaker": "auto",
+   "en": "I'd actually heard of Haruto before.",
+   "vi": "Thật ra ta nghe tên Haruto từ trước."
+  },
+  {
+   "start": 12.75,
+   "zh_end": 14.0,
+   "speaker": "auto",
+   "en": "They say at ten,",
+   "vi": "Nghe nói năm mười tuổi,"
+  },
+  {
+   "start": 14.25,
+   "zh_end": 16.0,
+   "speaker": "auto",
+   "en": "he ate a whole pig.",
+   "vi": "cậu ấy ăn hết cả một con lợn."
+  },
+  {
+   "start": 17.5,
+   "zh_end": 18.75,
+   "speaker": "auto",
+   "en": "If there's a lotus pond nearby,",
+   "vi": "Nếu gần đây có ao sen,"
+  },
+  {
+   "start": 18.75,
+   "zh_end": 19.75,
+   "speaker": "auto",
+   "en": "wrap the fish in lotus leaves.",
+   "vi": "lấy lá sen gói cá."
+  },
+  {
+   "start": 20.25,
+   "zh_end": 20.75,
+   "speaker": "auto",
+   "en": "Then?",
+   "vi": "Rồi sao?"
+  },
+  {
+   "start": 21.0,
+   "zh_end": 22.5,
+   "speaker": "auto",
+   "en": "Coat it in pond mud, toss it in the fire.",
+   "vi": "Trát bùn ao rồi ném vào lửa."
+  },
+  {
+   "start": 22.75,
+   "zh_end": 24.0,
+   "speaker": "auto",
+   "en": "When the mud cracks, open it,",
+   "vi": "Bùn nứt thì đập ra,"
+  },
+  {
+   "start": 24.25,
+   "zh_end": 25.5,
+   "speaker": "auto",
+   "en": "and the fish is so tender.",
+   "vi": "thịt cá mềm ngọt lắm."
+  },
+  {
+   "start": 25.5,
+   "zh_end": 27.25,
+   "speaker": "auto",
+   "en": "A cooking trick from my hometown.",
+   "vi": "Đây là cách nấu ở quê tôi."
+  },
+  {
+   "start": 28.75,
+   "zh_end": 29.75,
+   "speaker": "auto",
+   "en": "You're listening so closely.",
+   "vi": "Cậu nghe chăm chú ghê."
+  },
+  {
+   "start": 30.75,
+   "zh_end": 31.5,
+   "speaker": "auto",
+   "en": "Got it.",
+   "vi": "Hiểu rồi."
+  },
+  {
+   "start": 31.75,
+   "zh_end": 32.75,
+   "speaker": "auto",
+   "en": "I can make it later.",
+   "vi": "Sau này làm được."
+  },
+  {
+   "start": 33.5,
+   "zh_end": 34.5,
+   "speaker": "auto",
+   "en": "When it comes to cooking,",
+   "vi": "Chuyện nấu ăn,"
+  },
+  {
+   "start": 34.5,
+   "zh_end": 35.75,
+   "speaker": "auto",
+   "en": "Giyu gets very serious.",
+   "vi": "Giyu nghiêm túc lắm."
+  },
+  {
+   "start": 44.25,
+   "zh_end": 45.0,
+   "speaker": "auto",
+   "en": "I came to Mount Sagiri",
+   "vi": "Tôi tới núi Sagiri"
+  },
+  {
+   "start": 45.0,
+   "zh_end": 46.5,
+   "speaker": "auto",
+   "en": "to ask for your guidance.",
+   "vi": "để xin ngài chỉ dạy."
+  },
+  {
+   "start": 46.5,
+   "zh_end": 47.25,
+   "speaker": "auto",
+   "en": "Sabito said",
+   "vi": "Sabito nói"
+  },
+  {
+   "start": 47.25,
+   "zh_end": 48.5,
+   "speaker": "auto",
+   "en": "your swordsmanship is good,",
+   "vi": "kiếm thuật của cậu rất tốt,"
+  },
+  {
+   "start": 48.75,
+   "zh_end": 49.5,
+   "speaker": "auto",
+   "en": "but your breathing isn't.",
+   "vi": "nhưng hơi thở thì không."
+  },
+  {
+   "start": 50.0,
+   "zh_end": 50.5,
+   "speaker": "auto",
+   "en": "My sword works,",
+   "vi": "Kiếm thì dùng được,"
+  },
+  {
+   "start": 50.75,
+   "zh_end": 52.75,
+   "speaker": "auto",
+   "en": "but Flame Breathing keeps rejecting my body.",
+   "vi": "nhưng Viêm Hô Hấp cứ bài xích cơ thể tôi."
+  },
+  {
+   "start": 53.0,
+   "zh_end": 54.5,
+   "speaker": "auto",
+   "en": "The Flame Breathing forms—",
+   "vi": "Các thức Viêm Hô Hấp,"
+  },
+  {
+   "start": 54.5,
+   "zh_end": 55.75,
+   "speaker": "auto",
+   "en": "have you mastered them?",
+   "vi": "cậu nắm hết chưa?"
+  },
+  {
+   "start": 55.75,
+   "zh_end": 57.0,
+   "speaker": "auto",
+   "en": "Only five so far.",
+   "vi": "Hiện mới được năm thức."
+  },
+  {
+   "start": 60.0,
+   "zh_end": 63.25,
+   "speaker": "auto",
+   "en": "Using Flame in front of Water users is a bit awkward.",
+   "vi": "Dùng Viêm trước một đám kiếm sĩ Thuỷ hơi ngại."
+  },
+  {
+   "start": 64.25,
+   "zh_end": 66.75,
+   "speaker": "auto",
+   "en": "Unknowing Fire, Rising Sun, Blazing Universe!",
+   "vi": "Bất Tri Hoả, Thăng Viêm, Viêm Thiên!"
+  },
+  {
+   "start": 68.75,
+   "zh_end": 70.5,
+   "speaker": "auto",
+   "en": "Fifth Form: Flame Tiger!",
+   "vi": "Thức Thứ Năm: Viêm Hổ!"
+  },
+  {
+   "start": 80.0,
+   "zh_end": 81.75,
+   "speaker": "auto",
+   "en": "But I think you should give up Flame Breathing.",
+   "vi": "Nhưng ta nghĩ cậu nên bỏ Viêm Hô Hấp."
+  },
+  {
+   "start": 84.25,
+   "zh_end": 86.0,
+   "speaker": "auto",
+   "en": "You've met Kyojuro, right?",
+   "vi": "Cậu gặp Kyojuro rồi chứ?"
+  },
+  {
+   "start": 86.25,
+   "zh_end": 86.75,
+   "speaker": "auto",
+   "en": "He's fiery.",
+   "vi": "Cậu ta nhiệt huyết."
+  },
+  {
+   "start": 89.75,
+   "zh_end": 91.0,
+   "speaker": "auto",
+   "en": "Flame Breathing needs passion and warmth,",
+   "vi": "Viêm Hô Hấp cần nhiệt huyết, cởi mở,"
+  },
+  {
+   "start": 91.25,
+   "zh_end": 92.75,
+   "speaker": "auto",
+   "en": "a conviction burning like fire.",
+   "vi": "niềm tin rực cháy như lửa."
+  },
+  {
+   "start": 92.75,
+   "zh_end": 94.0,
+   "speaker": "auto",
+   "en": "I don't see that in you.",
+   "vi": "Ta không thấy điều đó ở cậu."
+  },
+  {
+   "start": 94.0,
+   "zh_end": 95.25,
+   "speaker": "auto",
+   "en": "Did I choose the wrong path?",
+   "vi": "Tôi chọn sai đường sao?"
+  },
+  {
+   "start": 96.25,
+   "zh_end": 97.75,
+   "speaker": "auto",
+   "en": "It can't lead you to success.",
+   "vi": "Nó không đưa cậu tới thành công."
+  },
+  {
+   "start": 97.75,
+   "zh_end": 99.25,
+   "speaker": "auto",
+   "en": "Your swordsmanship rivals a Hashira,",
+   "vi": "Kiếm thuật của cậu sánh ngang Trụ Cột,"
+  },
+  {
+   "start": 99.25,
+   "zh_end": 100.75,
+   "speaker": "auto",
+   "en": "but it barely meshes with your breathing.",
+   "vi": "nhưng hoà hợp với hơi thở quá kém."
+  },
+  {
+   "start": 100.75,
+   "zh_end": 102.5,
+   "speaker": "auto",
+   "en": "Find a conviction that lights your fire,",
+   "vi": "Hãy tìm niềm tin thắp lửa trong cậu,"
+  },
+  {
+   "start": 102.5,
+   "zh_end": 103.25,
+   "speaker": "auto",
+   "en": "or join the Kakushi.",
+   "vi": "hoặc gia nhập Ẩn."
+  },
+  {
+   "start": 103.25,
+   "zh_end": 104.5,
+   "speaker": "auto",
+   "en": "It's less dangerous there.",
+   "vi": "Ở đó đỡ nguy hiểm hơn."
+  },
+  {
+   "start": 104.75,
+   "zh_end": 106.0,
+   "speaker": "auto",
+   "en": "Thank you for your honesty.",
+   "vi": "Đa tạ ngài thẳng thắn chỉ dạy."
+  },
+  {
+   "start": 106.25,
+   "zh_end": 107.25,
+   "speaker": "auto",
+   "en": "Don't lose heart.",
+   "vi": "Đừng nản lòng."
+  },
+  {
+   "start": 107.5,
+   "zh_end": 108.5,
+   "speaker": "auto",
+   "en": "I'm sure there's a way.",
+   "vi": "Ta tin sẽ có cách."
+  },
+  {
+   "start": 109.25,
+   "zh_end": 113.0,
+   "speaker": "auto",
+   "en": "I'm home!",
+   "vi": "Tôi về rồi!"
+  },
+  {
+   "start": 120.0,
+   "zh_end": 121.25,
+   "speaker": "auto",
+   "en": "You can call me Haruto.",
+   "vi": "Cứ gọi tôi là Haruto."
+  },
+  {
+   "start": 121.25,
+   "zh_end": 122.5,
+   "speaker": "auto",
+   "en": "Nameless Kakushi lady.",
+   "vi": "Cô Ẩn không biết tên."
+  },
+  {
+   "start": 122.75,
+   "zh_end": 124.75,
+   "speaker": "auto",
+   "en": "I'll enjoy it, Haruto.",
+   "vi": "Tôi sẽ ăn thật ngon, Haruto."
+  },
+  {
+   "start": 125.25,
+   "zh_end": 126.25,
+   "speaker": "auto",
+   "en": "Thanks for your trouble.",
+   "vi": "Đi đường vất vả rồi."
+  },
+  {
+   "start": 126.25,
+   "zh_end": 128.0,
+   "speaker": "auto",
+   "en": "Is the food at Urokodaki's good?",
+   "vi": "Cơm nhà Urokodaki ngon không?"
+  },
+  {
+   "start": 128.75,
+   "zh_end": 129.5,
+   "speaker": "auto",
+   "en": "Not much in supplies,",
+   "vi": "Đồ ăn không nhiều lắm,"
+  },
+  {
+   "start": 129.75,
+   "zh_end": 131.25,
+   "speaker": "auto",
+   "en": "but the spring fish are fresh.",
+   "vi": "nhưng cá suối tươi lắm."
+  },
+  {
+   "start": 131.5,
+   "zh_end": 133.0,
+   "speaker": "auto",
+   "en": "I ate twenty-four myself.",
+   "vi": "Một mình tôi ăn hai mươi bốn con."
+  },
+  {
+   "start": 133.0,
+   "zh_end": 134.75,
+   "speaker": "auto",
+   "en": "And there's a girl at his place,",
+   "vi": "Mà nhà ông ấy có một cô bé,"
+  },
+  {
+   "start": 134.75,
+   "zh_end": 135.75,
+   "speaker": "auto",
+   "en": "really cute.",
+   "vi": "đáng yêu lắm."
+  },
+  {
+   "start": 140.0,
+   "zh_end": 141.0,
+   "speaker": "auto",
+   "en": "A swordsman-in-training too?",
+   "vi": "Cũng là kiếm sĩ dự bị à?"
+  },
+  {
+   "start": 145.25,
+   "zh_end": 147.75,
+   "speaker": "auto",
+   "en": "You only remember eating twenty-four fish?",
+   "vi": "Cậu chỉ nhớ mình ăn hai mươi bốn con cá?"
+  },
+  {
+   "start": 148.0,
+   "zh_end": 150.25,
+   "speaker": "auto",
+   "en": "First meeting—how could I ask her birthday?",
+   "vi": "Mới gặp lần đầu sao dám hỏi ngày sinh?"
+  },
+  {
+   "start": 151.75,
+   "zh_end": 153.75,
+   "speaker": "auto",
+   "en": "Go spend your life with your rice bucket.",
+   "vi": "Cậu sống cả đời với thùng cơm đi."
+  },
+  {
+   "start": 155.0,
+   "zh_end": 156.5,
+   "speaker": "auto",
+   "en": "I just passed the Selection!",
+   "vi": "Tôi mới qua tuyển chọn thôi mà!"
+  },
+  {
+   "start": 156.75,
+   "zh_end": 159.0,
+   "speaker": "auto",
+   "en": "Passing doesn't mean you skip living.",
+   "vi": "Qua tuyển chọn cũng phải biết sống chứ."
+  },
+  {
+   "start": 159.25,
+   "zh_end": 160.75,
+   "speaker": "auto",
+   "en": "Haganezuka's waiting for you.",
+   "vi": "Haganezuka đang đợi cậu."
+  },
+  {
+   "start": 161.0,
+   "zh_end": 163.0,
+   "speaker": "auto",
+   "en": "You had your crow say you'd be late,",
+   "vi": "Cậu bảo quạ đưa tin là về trễ,"
+  },
+  {
+   "start": 163.25,
+   "zh_end": 164.25,
+   "speaker": "auto",
+   "en": "he's furious.",
+   "vi": "ông ấy giận lắm."
+  },
+  {
+   "start": 164.5,
+   "zh_end": 165.75,
+   "speaker": "auto",
+   "en": "Says you wasted his time.",
+   "vi": "Nói cậu phí thời gian của ông."
+  },
+  {
+   "start": 168.25,
+   "zh_end": 168.75,
+   "speaker": "auto",
+   "en": "I brought lots of dango.",
+   "vi": "Tôi mang nhiều dango."
+  },
+  {
+   "start": 171.75,
+   "zh_end": 172.5,
+   "speaker": "auto",
+   "en": "These are for Master.",
+   "vi": "Phần này cho sư phụ."
+  },
+  {
+   "start": 176.0,
+   "zh_end": 176.75,
+   "speaker": "auto",
+   "en": "Good.",
+   "vi": "Vậy thì tốt."
+  },
+  {
+   "start": 177.0,
+   "zh_end": 178.75,
+   "speaker": "auto",
+   "en": "The Takanashi line is in your hands.",
+   "vi": "Nối dõi nhà Takanashi giao cho cậu."
+  },
+  {
+   "start": 184.25,
+   "zh_end": 186.25,
+   "speaker": "auto",
+   "en": "This face is the problem.",
+   "vi": "Chính cái mặt này mới phiền."
+  },
+  {
+   "start": 187.5,
+   "zh_end": 188.5,
+   "speaker": "auto",
+   "en": "Always says half,",
+   "vi": "Lúc nào cũng nói nửa chừng,"
+  },
+  {
+   "start": 188.5,
+   "zh_end": 189.75,
+   "speaker": "auto",
+   "en": "so annoying.",
+   "vi": "phiền thật."
+  },
+  {
+   "start": 191.5,
+   "zh_end": 192.25,
+   "speaker": "auto",
+   "en": "Operation Dango Appeasement.",
+   "vi": "Kế hoạch trấn áp bằng dango."
+  },
+  {
+   "start": 195.0,
+   "zh_end": 195.75,
+   "speaker": "auto",
+   "en": "To make it sharper,",
+   "vi": "Để kiếm sắc hơn,"
+  },
+  {
+   "start": 195.75,
+   "zh_end": 197.25,
+   "speaker": "auto",
+   "en": "I have to thin the blade,",
+   "vi": "chỉ có thể mài mỏng thân kiếm,"
+  },
+  {
+   "start": 197.25,
+   "zh_end": 198.5,
+   "speaker": "auto",
+   "en": "but too thin and it snaps.",
+   "vi": "mỏng quá lại dễ gãy."
+  },
+  {
+   "start": 198.5,
+   "zh_end": 199.0,
+   "speaker": "auto",
+   "en": "Ugh.",
+   "vi": "Đau đầu thật."
+  },
+  {
+   "start": 199.75,
+   "zh_end": 201.0,
+   "speaker": "auto",
+   "en": "Blame that white-haired brat,",
+   "vi": "Tại cái thằng tóc trắng đó,"
+  },
+  {
+   "start": 201.75,
+   "zh_end": 202.75,
+   "speaker": "auto",
+   "en": "his breathing's so bad.",
+   "vi": "hơi thở lại tệ thế."
+  },
+  {
+   "start": 207.25,
+   "zh_end": 207.75,
+   "speaker": "auto",
+   "en": "Mr. Kanamori,",
+   "vi": "Ông Kanamori,"
+  },
+  {
+   "start": 207.75,
+   "zh_end": 208.5,
+   "speaker": "auto",
+   "en": "Mr. Haganezuka.",
+   "vi": "Ông Haganezuka."
+  },
+  {
+   "start": 208.75,
+   "zh_end": 210.0,
+   "speaker": "auto",
+   "en": "You're finally back,",
+   "vi": "Cuối cùng cậu cũng về,"
+  },
+  {
+   "start": 210.0,
+   "zh_end": 211.25,
+   "speaker": "auto",
+   "en": "young Takanashi.",
+   "vi": "cậu Takanashi."
+  },
+  {
+   "start": 217.25,
+   "zh_end": 218.25,
+   "speaker": "auto",
+   "en": "This is my sword?",
+   "vi": "Đây là kiếm của tôi?"
+  },
+  {
+   "start": 218.75,
+   "zh_end": 219.5,
+   "speaker": "auto",
+   "en": "The blade's different.",
+   "vi": "Thân kiếm khác rồi."
+  },
+  {
+   "start": 219.75,
+   "zh_end": 221.75,
+   "speaker": "auto",
+   "en": "It's built to play to your swordsmanship.",
+   "vi": "Làm vậy để phát huy kiếm thuật của cậu."
+  },
+  {
+   "start": 222.0,
+   "zh_end": 223.25,
+   "speaker": "auto",
+   "en": "Don't mind his tough talk.",
+   "vi": "Đừng nghe ông ấy cứng miệng."
+  },
+  {
+   "start": 223.25,
+   "zh_end": 225.25,
+   "speaker": "auto",
+   "en": "He was thrilled to forge your sword.",
+   "vi": "Nghe được rèn kiếm cho cậu, ông ấy vui lắm."
+  },
+  {
+   "start": 225.25,
+   "zh_end": 226.75,
+   "speaker": "auto",
+   "en": "Drew this plan overnight,",
+   "vi": "Thức đêm vẽ bản thiết kế này,"
+  },
+  {
+   "start": 226.75,
+   "zh_end": 227.75,
+   "speaker": "auto",
+   "en": "revised it many times.",
+   "vi": "sửa đi sửa lại nhiều lần."
+  },
+  {
+   "start": 228.25,
+   "zh_end": 229.75,
+   "speaker": "auto",
+   "en": "You're the experts on forging.",
+   "vi": "Về rèn kiếm, các ông là chuyên gia."
+  },
+  {
+   "start": 230.5,
+   "zh_end": 231.5,
+   "speaker": "auto",
+   "en": "I've no useful input.",
+   "vi": "Tôi chẳng góp ý được gì."
+  },
+  {
+   "start": 231.75,
+   "zh_end": 232.75,
+   "speaker": "auto",
+   "en": "Then what else is there?",
+   "vi": "Vậy cậu còn muốn nói gì?"
+  },
+  {
+   "start": 233.25,
+   "zh_end": 234.0,
+   "speaker": "auto",
+   "en": "Just this part—",
+   "vi": "Chỉ là chỗ này,"
+  },
+  {
+   "start": 234.5,
+   "zh_end": 235.75,
+   "speaker": "auto",
+   "en": "could it look nicer?",
+   "vi": "làm đẹp hơn chút được không?"
+  },
+  {
+   "start": 236.0,
+   "zh_end": 237.5,
+   "speaker": "auto",
+   "en": "I kind of doubt your taste.",
+   "vi": "Tôi hơi nghi ngờ gu của ông."
+  },
+  {
+   "start": 242.5,
+   "zh_end": 243.5,
+   "speaker": "auto",
+   "en": "You dare look down on me!",
+   "vi": "Dám coi thường ta!"
+  },
+  {
+   "start": 243.5,
+   "zh_end": 244.75,
+   "speaker": "auto",
+   "en": "I'll kill you!",
+   "vi": "Ta giết ngươi!"
+  },
+  {
+   "start": 244.75,
+   "zh_end": 246.0,
+   "speaker": "auto",
+   "en": "Unforgivable!",
+   "vi": "Không thể tha thứ!"
+  },
+  {
+   "start": 247.0,
+   "zh_end": 249.25,
+   "speaker": "auto",
+   "en": "Didn't the dango already bribe you?",
+   "vi": "Dango chẳng phải đã mua chuộc ông rồi sao?"
+  },
+  {
+   "start": 249.25,
+   "zh_end": 250.0,
+   "speaker": "auto",
+   "en": "Thirteen days.",
+   "vi": "Mười ba ngày."
+  },
+  {
+   "start": 250.0,
+   "zh_end": 251.25,
+   "speaker": "auto",
+   "en": "Forged for you.",
+   "vi": "Rèn xong cho cậu."
+  },
+  {
+   "start": 251.5,
+   "zh_end": 252.5,
+   "speaker": "auto",
+   "en": "Smaller guard,",
+   "vi": "Chắn kiếm thu nhỏ,"
+  },
+  {
+   "start": 252.5,
+   "zh_end": 253.75,
+   "speaker": "auto",
+   "en": "longer hilt.",
+   "vi": "chuôi kiếm dài ra."
+  },
+  {
+   "start": 256.75,
+   "zh_end": 258.5,
+   "speaker": "auto",
+   "en": "Mr. Haganezuka really took it to heart.",
+   "vi": "Ông Haganezuka bị khích thật rồi."
+  },
+  {
+   "start": 258.5,
+   "zh_end": 259.5,
+   "speaker": "auto",
+   "en": "Treat it well,",
+   "vi": "Đối xử tốt với nó,"
+  },
+  {
+   "start": 259.5,
+   "zh_end": 261.0,
+   "speaker": "auto",
+   "en": "or I'll kill you myself.",
+   "vi": "không thì ta tự tay giết ngươi."
+  },
+  {
+   "start": 269.25,
+   "zh_end": 270.5,
+   "speaker": "auto",
+   "en": "A blade this beautiful…",
+   "vi": "Thanh kiếm đẹp thế này…"
+  },
+  {
+   "start": 270.5,
+   "zh_end": 271.75,
+   "speaker": "auto",
+   "en": "wasted on you.",
+   "vi": "giao cho cậu thật phí."
+  },
+  {
+   "start": 273.25,
+   "zh_end": 274.25,
+   "speaker": "auto",
+   "en": "Tough talk's a swordsmith tradition.",
+   "vi": "Cứng miệng cũng là truyền thống thợ rèn."
+  },
+  {
+   "start": 274.75,
+   "zh_end": 275.25,
+   "speaker": "auto",
+   "en": "Why no mission yet?",
+   "vi": "Sao chưa có nhiệm vụ?"
+  },
+  {
+   "start": 278.0,
+   "zh_end": 279.75,
+   "speaker": "auto",
+   "en": "I've had the sword ten days.",
+   "vi": "Có kiếm mười mấy ngày rồi."
+  },
+  {
+   "start": 280.0,
+   "zh_end": 281.0,
+   "speaker": "auto",
+   "en": "Where's my mission?",
+   "vi": "Nhiệm vụ đâu?"
+  }
+ ]
+}
