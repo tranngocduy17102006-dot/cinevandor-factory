@@ -267,5 +267,9 @@
   "en": "zonos",
   "vi": "zonos"
  },
- "lip_timing": true
+ "lip_timing": true,
+ "langs": [
+  "vi"
+ ],
+ "zonos_workers": 4
 }

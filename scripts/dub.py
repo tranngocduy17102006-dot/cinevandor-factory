@@ -211,6 +211,44 @@ def zonos_tts(text, ref, dest, lang_code):
     tmp.replace(dest)
 
 
+def valid_audio(path):
+    try:
+        return duration(path) > 0.2
+    except Exception:
+        return False
+
+
+def zonos_batch(job, lines, lang, line_refs, char_refs, work):
+    """Generate every line in parallel (server batches requests); bad/empty output -> retry once -> Edge fallback."""
+    from concurrent.futures import ThreadPoolExecutor
+    code = job.get("zonos_lang", {"en": "en_us", "vi": "vi"})[lang]
+
+    def one(i):
+        ln = lines[i]
+        lref, ldur = line_refs[i]
+        ref = lref if ldur >= 3.0 else char_refs[ln["speaker"]]
+        raw = work / f"{lang}_{i:03d}_zn.wav"
+        t0 = time.time()
+        for attempt in range(2):
+            try:
+                zonos_tts(ln[lang], ref, raw, code)
+                if valid_audio(raw):
+                    print(f"zonos {lang} line {i}: {time.time()-t0:.1f}s ({duration(raw):.2f}s audio)", flush=True)
+                    return raw, "zonos3(clone of original line)" if ref == lref else "zonos3(clone of character)"
+                print(f"zonos {lang} line {i}: invalid audio, attempt {attempt}", flush=True)
+            except Exception as e:
+                print(f"zonos {lang} line {i}: error {e}", flush=True)
+        fb = work / f"{lang}_{i:03d}_fb.mp3"
+        got = edge_tts(ln[lang], job["edge_voices"][lang][ln["speaker"]], fb)
+        return (fb, f"{got} (fallback)") if got else (None, None)
+
+    t0 = time.time()
+    with ThreadPoolExecutor(job.get("zonos_workers", 4)) as ex:
+        res = dict(zip(range(len(lines)), ex.map(one, range(len(lines)))))
+    print(f"zonos {lang}: {len(lines)} lines in {time.time()-t0:.0f}s", flush=True)
+    return res
+
+
 def keep_non_dialogue(vocals, job, dst):
     """Original laughs/shouts/breaths outside the dialogue windows are kept."""
     wins = "+".join(f"between(t,{max(l['start']-0.15,0):.2f},{l.get('zh_end', l['start']+2)+0.25:.2f})"
@@ -307,8 +345,9 @@ def main(job_dir):
     engine = job.get("engine", "elevenlabs")
     print("engine:", engine, flush=True)
     report = {}
-    for lang in ("en", "vi"):
+    for lang in job.get("langs", ["en", "vi"]):
         eng = engines.get(lang, engine)
+        zpre = zonos_batch(job, lines, lang, line_refs, char_refs, work) if eng == "zonos" else {}
         voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "zonos") else {}
         clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
         for i, ln in enumerate(lines):
@@ -320,13 +359,11 @@ def main(job_dir):
                 chatterbox_tts(ln[lang], ref, raw, job.get("exaggeration", 0.6))
                 used[ln["speaker"]] = "chatterbox(clone of original line)" if ref == lref else "chatterbox(clone of character)"
             elif eng == "zonos":
-                lref, ldur = line_refs[i]
-                ref = lref if ldur >= 3.0 else char_refs[ln["speaker"]]
-                raw = raw.with_name(raw.stem + "_zn.wav")
-                t0 = time.time()
-                zonos_tts(ln[lang], ref, raw, job.get("zonos_lang", {"en": "en_us", "vi": "vi"})[lang])
-                print(f"zonos {lang} line {i}: {time.time()-t0:.1f}s", flush=True)
-                used[ln["speaker"]] = "zonos3(clone of original line)" if ref == lref else "zonos3(clone of character)"
+                raw, how = zpre[i]
+                if raw is None:
+                    skipped.append(i)
+                    continue
+                used[ln["speaker"]] = how
             elif eng.startswith("edge"):
                 got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
                 if got is None:

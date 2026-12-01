@@ -1,7 +1,7 @@
 name: dub
 on:
   push:
-    branches: ["improve/2026-12-01-zonos3"]
+    branches: ["improve/2026-12-02-zonos3-vi"]
     paths: ["jobs/**", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
@@ -62,7 +62,7 @@ jobs:
           git clone -q --depth 1 https://github.com/Zyphra/ZONOS3-Mini /tmp/z3 && cd /tmp/z3
           cat .gitmodules
           git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm || git submodule update --init --depth 1
-          grep -n -i -B2 -A12 "language" docs/api.md | head -120
+          find . -name languages.json | head; grep -n -i -B2 -A3 "viet" $(find . -name languages.json | head -1) | head -20
           cd servers/ggml
           pip install -q huggingface_hub
           hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir . 2>&1 | grep -v Fetching | tail -5
@@ -73,11 +73,10 @@ jobs:
           for i in $(seq 1 150); do curl -sf http://127.0.0.1:1919/v2/speakers >/dev/null && break; sleep 10; done
           tail -60 /tmp/zserver.log; curl -s http://127.0.0.1:1919/v2/speakers | head -c 300; echo
           ffmpeg -v error -y -ss 3 -t 6 -i $GITHUB_WORKSPACE/jobs/ep1-test/video.mp4 -vn -ac 1 -ar 24000 /tmp/ref.wav
-          for t in "en_us|Now I can see it myself." "vi|Giờ được tận mắt nhìn rồi."; do
-            lg=${t%%|*}; tx=${t#*|}
-            python3 -c "import base64,json,sys;print(json.dumps({'text':sys.argv[2],'language':sys.argv[1],'stream':False,'format':'wav','speaker_audio_base64':base64.b64encode(open('/tmp/ref.wav','rb').read()).decode()}))" "$lg" "$tx" > /tmp/b.json
+          for lg in vi vi_vn vie; do
+            python3 -c "import base64,json,sys;print(json.dumps({'text':'Giờ được tận mắt nhìn rồi.','language':sys.argv[1],'stream':False,'format':'wav','speaker_mode':'embedding','speaker_audio_base64':base64.b64encode(open('/tmp/ref.wav','rb').read()).decode()}))" "$lg" > /tmp/b.json
             /usr/bin/time -f "$lg %e s" curl -s -o /tmp/smoke_$lg.wav -w "%{http_code}\n" -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
-            ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_$lg.wav; head -c 300 /tmp/smoke_$lg.wav | strings | head -3
+            ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_$lg.wav || head -c 300 /tmp/smoke_$lg.wav
           done
           } > $GITHUB_WORKSPACE/$L 2>&1; tail -c 4000 $GITHUB_WORKSPACE/$L
       - name: Dub
