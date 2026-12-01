@@ -119,3 +119,34 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) chạy lại nhánh zonos3 (đã có sửa speaker_mode) — đo s/câu, câu trễ, nghe thử EN+VI; nếu chậm, tăng threads hoặc chỉ dùng cho VI; (2) nếu cảm xúc cần, tải thêm steer.gguf (nhỏ?) và thử `controls`; (3) VoxCPM2 làm phương án B; (4) các mục cũ: zh_end từ ASR, Shorts (OpenShorts/AutoClip/opensource-clipping), TheAnimeScripter CPU.
 
 **Nguồn**: https://huggingface.co/blog/Zyphra/zonos3-mini · https://huggingface.co/Zyphra/ZONOS3-Mini · https://github.com/Zyphra/ZONOS3-Mini · https://github.com/OpenBMB/VoxCPM · https://huggingface.co/termanteus/omnivoice-vietnamese · https://github.com/NaufalRizqullah/opensource-clipping · https://github.com/debpalash/voicestudio · https://github.com/Djdefrag/QualityScaler/releases/tag/2026.2
+
+## 2026-12-02 — ZONOS3 tiếng Việt (chạy được nhưng KHÔNG dùng được) + Anime4KCPP nâng nét trên CPU (chạy được, lợi ích nhỏ)
+
+**Phát hiện**
+1. Anime4KCPP v3 (TianZerL) — https://github.com/TianZerL/Anime4KCPP · lõi MIT, module video GPL-3.0 (dùng cho video của mình OK), ~2k sao, commit cuối 05/07/2026. CLI `ac_cli` chạy CPU (AVX512 trên runner), model ACNet/ARNet. ĐÃ THỬ (dưới). Lưu ý build: thư viện stb đã chuyển `stb_image_resize2.h` vào `deprecated/` (19/11/2026) → phải clone stb rồi chép file ra và truyền `-DAC_PATH_STB`.
+2. OmniVoice (k2-fsa) — https://github.com/k2-fsa/OmniVoice · 17.6k sao, mã Apache-2.0, pip `omnivoice` 0.2.1 (16/07/2026), 600+ ngôn ngữ, clone giọng, thẻ [laughter]/[sigh]. NHƯNG model card chính thức ghi trọng số "CC-BY-NC" → KHÔNG dùng thương mại. (Bản GGUF CC-TM/Serveurperso tự ghi apache-2.0 — không tin, vì bản gốc là NC.) Bỏ qua.
+3. Kokoro-Vietnamese (anphunl / contextboxai) — https://huggingface.co/anphunl/Kokoro-Vietnamese · card ghi apache-2.0 nhưng dữ liệu (LarVoice) không rõ giấy phép; 14 giọng cố định, không clone, không ghi giọng Bắc/Nam. Giá trị thấp (VieNeu đã hơn). Chưa thử.
+4. Shorts tự động: thêm ứng viên OpenClipper (GrepCut), podcli, vidpipe, clipping-cli — chưa xác minh giấy phép/độ tin cậy; OpenShorts (28/11) vẫn là ứng viên chính, chưa thử (cần key Gemini).
+5. YouTube MCP mã nguồn mở (youtube-mcp, youtube-uploader-mcp, YouTube Studio MCP…): bỏ qua — đã có connector vidIQ/Windsor.ai.
+
+**Thử nghiệm 1 — ZONOS3-Mini tiếng Việt** (nhánh `improve/2026-12-02-zonos3-vi`, từ nhánh zonos3 hôm qua; job `jobs/ep1-test`, `"langs":["vi"]`, `"engines":{"vi":"zonos"}`, 4 yêu cầu song song, lỗi âm thanh → thử lại → Edge dự phòng)
+- Ghi chú: run sau sửa `speaker_mode` hôm qua ĐÃ chạy (EN): ~20 s/câu, chết ở câu 34 do file âm thanh hỏng (duration N/A) → hôm nay thêm kiểm tra + thử lại.
+- Run 46713659033: OK. Mã tiếng Việt đúng là `vi` (vi_vn/vie → 400). Smoke 1 câu: 13.5 s cho 2.27 s âm thanh.
+- 36 câu VI: 556 s (4 luồng song song; mỗi yêu cầu chậm lại còn ~60 s → song song gần như không lợi). Không câu nào lỗi/bỏ.
+- VẤN ĐỀ LỚN: model "nói lan man" như MOSS — câu 19 ra 24 s, câu 34 ra 25.7 s, nhiều câu 8–10 s → 35/36 câu trễ, dồn tới 38 s. Không dùng được nếu không giới hạn độ dài (server không có tham số max frames rõ ràng).
+- Mọi nhân vật dùng mẫu giọng cả nhân vật (mẫu câu < 3 s).
+- File: out/ep1-test/ep1-test_vi_final.mp4 trên nhánh (54 MB, timing hỏng — chỉ để nghe chất giọng).
+
+**Thử nghiệm 2 — Anime4KCPP** (nhánh `improve/2026-12-02-anime4k`, workflow riêng `upscale.yml`, dub.yml có `branches-ignore` cho nhánh này; chỉ đọc bản sao jobs/ep1/video.mp4, 10 s từ giây 30)
+- Run 46714950052: hỏng build (thiếu stb_image_resize2.h — xem trên).
+- Run 46717717277: OK. Build ~3 phút. Ảnh 1026x576→2052x1152: acnet-f8b8-hdn 0.17 s, arnet-f8b16-hdn 0.43 s, acnet-f8b18-hdn 0.28 s. Video 10 s (300 khung, 30 fps): 47.9 s (~6.3 khung/s, ~4.8× thời lượng) → tập 20 phút ≈ 1.6 giờ CPU, RAM ~0.75 GB.
+- Chất lượng: độ nét cạnh (phương sai bộ lọc cạnh) tăng chỉ ~3–4% so với phóng lanczos thường (72.9 → 75.5–76.0). Nhìn: chữ/viền hơi gọn hơn, không khác biệt lớn — video gốc là phong cách AI bán-thực, không phải anime nét phẳng nên ACNet ít tác dụng.
+- File: out/upscale-test/{compare_left-lanczos_right-a4k.mp4, frame_left-lanczos_right-*.png, clip_a4k_1080p.mp4, log.txt}.
+
+**Đánh giá**
+- ZONOS3: dừng hướng này. Chậm (~15 s/câu hiệu dụng) + độ dài câu không kiểm soát. VI tiếp tục dùng VieNeu (28/11: ~1 s/câu, 1 câu trễ).
+- Anime4KCPP: miễn phí, chạy được trên Actions, nhưng lợi ích nhỏ → chỉ nên thêm dạng tuỳ chọn nếu người dùng thấy khác biệt khi xem; nâng cấp thật sự cần Real-ESRGAN/Video2X qua Colab GPU.
+
+**Lần sau nên thử**: (1) đưa VieNeu (nhánh 28/11) lên bản main hiện tại (edge+vcline, lip_timing, matrix) — đây là cải tiến VI đáng nhất; (2) Real-ESRGAN animevideov3 qua ncnn-vulkan trên CPU (lavapipe) hoặc Colab cho 10 s để so với Anime4K; (3) zh_end từ ASR; (4) Shorts (OpenShorts).
+
+**Nguồn**: https://github.com/TianZerL/Anime4KCPP · https://github.com/nothings/stb · https://github.com/k2-fsa/OmniVoice · https://huggingface.co/k2-fsa/OmniVoice · https://pypi.org/project/omnivoice/ · https://huggingface.co/CC-TM/OmniVoice-GGUF · https://huggingface.co/anphunl/Kokoro-Vietnamese · https://github.com/GrepCut/OpenClipper · https://github.com/mutonby/openshorts · https://github.com/Zyphra/ZONOS3-Mini
