@@ -17,7 +17,7 @@ jobs:
         run: |
           O=$GITHUB_WORKSPACE/out/upscale-test; mkdir -p $O; L=$O/log.txt
           {
-          set -x
+          set +e; set -x
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg cmake build-essential pkg-config libavcodec-dev libavformat-dev libavutil-dev libswscale-dev
           cp jobs/ep1/video.mp4 /tmp/src.mp4
           ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -of csv=p=0 /tmp/src.mp4
@@ -38,7 +38,7 @@ jobs:
         run: |
           O=out/upscale-test
           {
-          set -x
+          set +e; set -x
           ffmpeg -v error -y -i /tmp/clip.mp4 -vf "scale=1920:1080:flags=lanczos" -c:v libx264 -crf 18 -preset veryfast /tmp/clip_lanczos.mp4
           if [ -f /tmp/clip_a4k.mp4 ]; then
             ffmpeg -v error -y -i /tmp/clip_a4k.mp4 -vf "scale=1920:1080:flags=lanczos" -c:v libx264 -crf 18 -preset veryfast $O/clip_a4k_1080p.mp4
