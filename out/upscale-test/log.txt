@@ -422,31 +422,23 @@ aac,0/0
 + cd /tmp/a4k
 + git log -1 '--format=%H %ci'
 fe187e020c8e57c6885511344a8705c292a92612 2026-07-05 01:01:27 +0800
-+ cmake -B build -DCMAKE_BUILD_TYPE=Release -DAC_BUILD_VIDEO=ON
++ git clone -q --depth 1 https://github.com/nothings/stb /tmp/stb
++ cp /tmp/stb/deprecated/stb_image_resize2.h /tmp/stb/
++ cmake -B build -DCMAKE_BUILD_TYPE=Release -DAC_BUILD_VIDEO=ON -DAC_PATH_STB=/tmp/stb
 + cmake --build build -j4
-+ echo 'build rc=2'
-build rc=2
++ echo 'build rc=0'
+build rc=0
 + tail -30 /tmp/cm.log
--- Build files have been written to: /tmp/a4k/build
-[  3%] Building CXX object core/CMakeFiles/dep_fpng.dir/__/_deps/fpng-src/src/fpng.cpp.o
-[  3%] Built target CLI11
-[  7%] Building CXX object video/CMakeFiles/ac_video.dir/src/Filter.cpp.o
-[ 11%] Building CXX object video/CMakeFiles/ac_video.dir/src/Pipeline.cpp.o
-[ 14%] Linking CXX static library libac_video.a
-[ 18%] Linking CXX static library libdep_fpng.a
-[ 18%] Built target dep_fpng
-[ 18%] Built target ac_video
-[ 22%] Building CXX object core/CMakeFiles/ac.dir/src/ImageIO.cpp.o
-[ 25%] Building CXX object core/CMakeFiles/ac.dir/src/Alloc.cpp.o
-[ 29%] Building CXX object core/CMakeFiles/ac.dir/src/Image.cpp.o
+[ 29%] Building CXX object core/CMakeFiles/ac.dir/src/ImageIO.cpp.o
 [ 33%] Building CXX object core/CMakeFiles/ac.dir/src/ImageProcess.cpp.o
 [ 37%] Building CXX object core/CMakeFiles/ac.dir/src/ImageResize.cpp.o
-/tmp/a4k/core/src/ImageResize.cpp:6:10: fatal error: stb_image_resize2.h: No such file or directory
-    6 | #include <stb_image_resize2.h>
-      |          ^~~~~~~~~~~~~~~~~~~~~
-compilation terminated.
-gmake[2]: *** [core/CMakeFiles/ac.dir/build.make:135: core/CMakeFiles/ac.dir/src/ImageResize.cpp.o] Error 1
-gmake[2]: *** Waiting for unfinished jobs....
+[ 40%] Building CXX object core/CMakeFiles/ac.dir/src/Model.cpp.o
+[ 44%] Building CXX object core/CMakeFiles/ac.dir/src/SIMD.cpp.o
+[ 48%] Building CXX object core/CMakeFiles/ac.dir/src/processor/Processor.cpp.o
+[ 51%] Building CXX object core/CMakeFiles/ac.dir/src/processor/cpu/CPUProcessor.cpp.o
+[ 55%] Building CXX object core/CMakeFiles/ac.dir/src/processor/cpu/Generic.cpp.o
+[ 59%] Building CXX object core/CMakeFiles/ac.dir/src/processor/cpu/x86/SSE.cpp.o
+[ 62%] Building CXX object core/CMakeFiles/ac.dir/src/processor/cpu/x86/AVX.cpp.o
 In file included from /tmp/a4k/core/src/ImageIO.cpp:16:
 /tmp/a4k/build/_deps/fpng-src/src/stb_image.h: In function ‘int stbi__parse_png_file(stbi__png*, int, int)’:
 /tmp/a4k/build/_deps/fpng-src/src/stb_image.h:5166:56: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
@@ -455,55 +447,193 @@ In file included from /tmp/a4k/core/src/ImageIO.cpp:16:
 /tmp/a4k/build/_deps/fpng-src/src/stb_image.h:5082:25: note: at offset 3 into destination object ‘tc’ of size 3
  5082 |    stbi_uc has_trans=0, tc[3]={0};
       |                         ^~
-gmake[1]: *** [CMakeFiles/Makefile2:431: core/CMakeFiles/ac.dir/all] Error 2
-gmake: *** [Makefile:136: all] Error 2
+[ 66%] Building CXX object core/CMakeFiles/ac.dir/src/processor/cpu/x86/FMA.cpp.o
+[ 70%] Building CXX object core/CMakeFiles/ac.dir/src/processor/cpu/x86/AVX512.cpp.o
+[ 74%] Building CXX object core/CMakeFiles/ac.dir/src/simd/ImageResizeSSE2.cpp.o
+[ 77%] Building CXX object core/CMakeFiles/ac.dir/src/simd/ImageResizeAVX.cpp.o
+[ 81%] Building CXX object core/CMakeFiles/ac.dir/src/simd/ImageResizeAVX2.cpp.o
+[ 85%] Linking CXX static library libac.a
+[ 85%] Built target ac
+[ 88%] Building CXX object cli/CMakeFiles/ac_cli.dir/src/Main.cpp.o
+[ 92%] Building CXX object cli/CMakeFiles/ac_cli.dir/src/ProgressBar.cpp.o
+[ 96%] Building CXX object cli/CMakeFiles/ac_cli.dir/src/Options.cpp.o
+[100%] Linking CXX executable ../bin/ac_cli
+[100%] Built target ac_cli
 ++ find build -type f -name ac_cli
 ++ head -1
-+ B=
-+ echo bin=
-bin=
-+ B=/tmp/a4k/
-+ /tmp/a4k/ -v
-/home/runner/work/_temp/f0b667ba-905b-451e-8265-cd2275381db1.sh: line 11: /tmp/a4k/: Is a directory
-+ /tmp/a4k/ --lp
-/home/runner/work/_temp/f0b667ba-905b-451e-8265-cd2275381db1.sh: line 11: /tmp/a4k/: Is a directory
-+ /tmp/a4k/ -h
-/home/runner/work/_temp/f0b667ba-905b-451e-8265-cd2275381db1.sh: line 11: /tmp/a4k/: Is a directory
-+ /tmp/a4k/ video -h
-/home/runner/work/_temp/f0b667ba-905b-451e-8265-cd2275381db1.sh: line 11: /tmp/a4k/: Is a directory
++ B=build/bin/ac_cli
++ echo bin=build/bin/ac_cli
+bin=build/bin/ac_cli
++ B=/tmp/a4k/build/bin/ac_cli
++ /tmp/a4k/build/bin/ac_cli -v
+Anime4KCPP CLI:
+  core version: 3.2.0 (generic sse sse2 avx fma avx2 avx512)
+  video module: enabled
+  build date: 2026-12-01
+  toolchain: GNU (15.2.0)
+  license: GPLv3
+
+Copyright (c) 2020-2026 the Anime4KCPP project
+
+https://github.com/TianZerL/Anime4KCPP
++ /tmp/a4k/build/bin/ac_cli --lp
+Processors:
+  auto              Auto-detect reasonable processor and device.
+  cpu               General-purpose CPU processing with optional SIMD acceleration.
++ /tmp/a4k/build/bin/ac_cli -h
+Anime4KCPP: A high performance anime upscaler.
+
+
+ac_cli [OPTIONS] [input...] [SUBCOMMANDS]
+
+
+POSITIONALS:
+  input TEXT ...              Input files.
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -i,     --input TEXT ...    Input files.
+  -o,     --output TEXT ...   Output files.
+  -m,     --model TEXT [acnet-f8b8-hdn]  
+                              Model name, use '--lm' to list
+  -p,     --processor TEXT [auto]  
+                              Processor for upscaling, use `--lp` to list.
+  -d,     --device INT [0]    Device index for processor, use `--ld` to list.
+  -f,     --factor FLOAT [2]  Factor for upscaling.
+  -t,     --threads UINT [0]  Threads for video or multi-input image processing.
+          --lm, --models      List models.
+          --lp, --processors  List processor info.
+  -l,     --ld, --devices     List device info.
+  -v,     --lv, --version     Show version info.
+
+SUBCOMMANDS:
+  video                       Video processing
+
+Use 'ac_cli video -h' to get help for video processing.
++ /tmp/a4k/build/bin/ac_cli video -h
+Video processing
+
+
+ac_cli video [OPTIONS] [input...]
+
+
+POSITIONALS:
+  input TEXT ...              Input files.
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --vd, --decoder TEXT 
+                              Decoder to use
+          --vf, --format TEXT Decode format
+          --ve, --encoder TEXT 
+                              Encoder to use
+          --vb, --bitrate INT Bitrate for encoding, kbit/s
+  -i,     --input TEXT ...    Input files.
+  -o,     --output TEXT ...   Output files.
+  -m,     --model TEXT [acnet-f8b8-hdn]  
+                              Model name, use '--lm' to list
+  -p,     --processor TEXT [auto]  
+                              Processor for upscaling, use `--lp` to list.
+  -d,     --device INT [0]    Device index for processor, use `--ld` to list.
+  -f,     --factor FLOAT [2]  Factor for upscaling.
+  -t,     --threads UINT [0]  Threads for video or multi-input image processing.
+          --lm, --models      List models.
+          --lp, --processors  List processor info.
+  -l,     --ld, --devices     List device info.
+  -v,     --lv, --version     Show version info.
 + cd /tmp
 + ffmpeg -v error -y -ss 4 -i /tmp/clip.mp4 -frames:v 1 /tmp/f.png
 + for m in acnet-f8b8-hdn arnet-f8b16-hdn acnet-f8b18-hdn
-+ /usr/bin/time -f 'image acnet-f8b8-hdn %e s %M KB' /tmp/a4k/ -i /tmp/f.png -o /tmp/f_acnet-f8b8-hdn.png -m acnet-f8b8-hdn -f 2 -p cpu
-/usr/bin/time: cannot run /tmp/a4k/: Permission denied
-Command exited with non-zero status 126
-image acnet-f8b8-hdn 0.00 s 904 KB
++ /usr/bin/time -f 'image acnet-f8b8-hdn %e s %M KB' /tmp/a4k/build/bin/ac_cli -i /tmp/f.png -o /tmp/f_acnet-f8b8-hdn.png -m acnet-f8b8-hdn -f 2 -p cpu
+Model: acnet-f8b8-hdn
+Processor: CPU AVX512
+
+Load image from /tmp/f.png
+[>                              ]   0.00% [00m00s < 00m00s][===============================] 100.00% [00m00s < 00m00s][===============================] 100.00% [00m00s < 00m00s]
+Saved image to /tmp/f_acnet-f8b8-hdn.png
+
+Processed 1 files in 0.157245s (00m00s)
+image acnet-f8b8-hdn 0.17 s 92520 KB
 + for m in acnet-f8b8-hdn arnet-f8b16-hdn acnet-f8b18-hdn
-+ /usr/bin/time -f 'image arnet-f8b16-hdn %e s %M KB' /tmp/a4k/ -i /tmp/f.png -o /tmp/f_arnet-f8b16-hdn.png -m arnet-f8b16-hdn -f 2 -p cpu
-/usr/bin/time: cannot run /tmp/a4k/: Permission denied
-Command exited with non-zero status 126
-image arnet-f8b16-hdn 0.00 s 904 KB
++ /usr/bin/time -f 'image arnet-f8b16-hdn %e s %M KB' /tmp/a4k/build/bin/ac_cli -i /tmp/f.png -o /tmp/f_arnet-f8b16-hdn.png -m arnet-f8b16-hdn -f 2 -p cpu
+Model: arnet-f8b16-hdn
+Processor: CPU AVX512
+
+Load image from /tmp/f.png
+[>                              ]   0.00% [00m00s < 00m00s][===============================] 100.00% [00m00s < 00m00s][===============================] 100.00% [00m00s < 00m00s]
+Saved image to /tmp/f_arnet-f8b16-hdn.png
+
+Processed 1 files in 0.407511s (00m00s)
+image arnet-f8b16-hdn 0.43 s 111052 KB
 + for m in acnet-f8b8-hdn arnet-f8b16-hdn acnet-f8b18-hdn
-+ /usr/bin/time -f 'image acnet-f8b18-hdn %e s %M KB' /tmp/a4k/ -i /tmp/f.png -o /tmp/f_acnet-f8b18-hdn.png -m acnet-f8b18-hdn -f 2 -p cpu
-/usr/bin/time: cannot run /tmp/a4k/: Permission denied
-Command exited with non-zero status 126
-image acnet-f8b18-hdn 0.00 s 904 KB
++ /usr/bin/time -f 'image acnet-f8b18-hdn %e s %M KB' /tmp/a4k/build/bin/ac_cli -i /tmp/f.png -o /tmp/f_acnet-f8b18-hdn.png -m acnet-f8b18-hdn -f 2 -p cpu
+Model: acnet-f8b18-hdn
+Processor: CPU AVX512
+
+Load image from /tmp/f.png
+[>                              ]   0.00% [00m00s < 00m00s][===============================] 100.00% [00m00s < 00m00s][===============================] 100.00% [00m00s < 00m00s]
+Saved image to /tmp/f_acnet-f8b18-hdn.png
+
+Processed 1 files in 0.261677s (00m00s)
+image acnet-f8b18-hdn 0.28 s 92676 KB
 + cp /tmp/f_acnet-f8b8-hdn.png /tmp/f_a4k.png
-cp: cannot stat '/tmp/f_acnet-f8b8-hdn.png': No such file or directory
-+ true
-+ /usr/bin/time -f 'video %e s %M KB' /tmp/a4k/ -i /tmp/clip.mp4 -o /tmp/clip_a4k.mp4 -m acnet-f8b8-hdn -f 2 -p cpu -t 4 video --ve libx264 --vb 8000
-/usr/bin/time: cannot run /tmp/a4k/: Permission denied
-Command exited with non-zero status 126
-video 0.00 s 904 KB
-+ true
++ /usr/bin/time -f 'video %e s %M KB' /tmp/a4k/build/bin/ac_cli -i /tmp/clip.mp4 -o /tmp/clip_a4k.mp4 -m acnet-f8b8-hdn -f 2 -p cpu -t 4 video --ve libx264 --vb 8000
+[libx264 @ 0x5c02a9f0b000] using SAR=1/1
+[libx264 @ 0x5c02a9f0b000] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x5c02a9f0b000] profile High, level 5.0, 4:2:0, 8-bit
+[libx264 @ 0x5c02a9f0b000] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=300 keyint_min=30 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=abr mbtree=1 bitrate=8000 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=16000 vbv_bufsize=80000 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00
+Model: acnet-f8b8-hdn
+Processor: CPU AVX512
+
+Load video from /tmp/clip.mp4
+[>                              ]   0.00% [00m00s < 00m00s][===>                           ]  10.67% [00m04s < 00m31s][======>                        ]  21.33% [00m08s < 00m29s][=========>                     ]  32.00% [00m13s < 00m27s][=============>                 ]  42.67% [00m17s < 00m23s][================>              ]  53.33% [00m23s < 00m20s][===================>           ]  64.00% [00m29s < 00m16s][=======================>       ]  74.67% [00m35s < 00m12s][==========================>    ]  85.33% [00m40s < 00m07s][=============================> ]  96.00% [00m45s < 00m02s][===============================] 100.00% [00m48s < 00m00s][libx264 @ 0x5c02a9f0b000] frame I:3     Avg QP: 8.42  size:201278
+[libx264 @ 0x5c02a9f0b000] frame P:87    Avg QP:10.05  size: 63657
+[libx264 @ 0x5c02a9f0b000] frame B:163   Avg QP:13.52  size: 12018
+[libx264 @ 0x5c02a9f0b000] consecutive B-frames:  2.8% 31.5%  5.9% 59.8%
+[libx264 @ 0x5c02a9f0b000] mb I  I16..4: 19.9% 55.1% 25.0%
+[libx264 @ 0x5c02a9f0b000] mb P  I16..4:  6.4% 15.0%  5.9%  P16..4: 26.1%  9.9%  7.2%  0.0%  0.0%    skip:29.5%
+[libx264 @ 0x5c02a9f0b000] mb B  I16..4:  0.6%  1.3%  0.5%  B16..8: 18.8%  3.4%  0.6%  direct: 3.8%  skip:71.0%  L0:41.2% L1:44.2% BI:14.6%
+[libx264 @ 0x5c02a9f0b000] final ratefactor: 11.93
+[libx264 @ 0x5c02a9f0b000] 8x8 transform intra:55.0% inter:58.2%
+[libx264 @ 0x5c02a9f0b000] coded y,uvDC,uvAC intra: 63.0% 52.5% 30.0% inter: 11.9% 10.9% 2.0%
+[libx264 @ 0x5c02a9f0b000] i16 v,h,dc,p: 29% 37% 14% 19%
+[libx264 @ 0x5c02a9f0b000] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 33% 15%  3%  4%  4%  5%  5%  5%
+[libx264 @ 0x5c02a9f0b000] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 33% 17%  3%  4%  3%  4%  2%  2%
+[libx264 @ 0x5c02a9f0b000] i8c dc,h,v,p: 42% 33% 21%  4%
+[libx264 @ 0x5c02a9f0b000] Weighted P-Frames: Y:1.1% UV:0.0%
+[libx264 @ 0x5c02a9f0b000] ref P L0: 76.1%  7.0% 13.8%  3.2%  0.0%
+[libx264 @ 0x5c02a9f0b000] ref B L0: 90.8%  7.8%  1.4%
+[libx264 @ 0x5c02a9f0b000] ref B L1: 99.5%  0.5%
+[libx264 @ 0x5c02a9f0b000] kb/s:7684.68
+
+Saved video to /tmp/clip_a4k.mp4
+
+Processed 1 files in 47.868286s (00m48s)
+video 47.90 s 746476 KB
 + ffprobe -v error -show_entries stream=width,height -of csv=p=0 /tmp/clip_a4k.mp4
-/tmp/clip_a4k.mp4: No such file or directory
-+ true
+2052,1152
 + ffmpeg -v error -y -i /tmp/clip.mp4 -vf scale=1920:1080:flags=lanczos -c:v libx264 -crf 18 -preset veryfast /tmp/clip_lanczos.mp4
 + '[' -f /tmp/clip_a4k.mp4 ']'
++ ffmpeg -v error -y -i /tmp/clip_a4k.mp4 -vf scale=1920:1080:flags=lanczos -c:v libx264 -crf 18 -preset veryfast out/upscale-test/clip_a4k_1080p.mp4
++ ffmpeg -v error -y -i /tmp/clip_lanczos.mp4 -i out/upscale-test/clip_a4k_1080p.mp4 -filter_complex '[0:v]crop=960:1080:480:0[a];[1:v]crop=960:1080:480:0[b];[a][b]hstack' -c:v libx264 -crf 20 -preset veryfast -t 10 out/upscale-test/compare_left-lanczos_right-a4k.mp4
++ ffmpeg -v error -y -ss 4 -i out/upscale-test/compare_left-lanczos_right-a4k.mp4 -frames:v 1 out/upscale-test/compare_frame.png
 + '[' -f /tmp/f_a4k.png ']'
++ ffmpeg -v error -y -i /tmp/f.png -vf 'scale=iw*2:ih*2:flags=lanczos' /tmp/f_l.png
++ for m in arnet-f8b16-hdn acnet-f8b18-hdn
++ '[' -f /tmp/f_arnet-f8b16-hdn.png ']'
++ ffmpeg -v error -y -i /tmp/f_l.png -i /tmp/f_arnet-f8b16-hdn.png -filter_complex '[0:v]crop=800:700:600:200[a];[1:v]scale=2052:1152,crop=800:700:600:200[b];[a][b]hstack' out/upscale-test/frame_left-lanczos_right-arnet-f8b16-hdn.png
++ for m in arnet-f8b16-hdn acnet-f8b18-hdn
++ '[' -f /tmp/f_acnet-f8b18-hdn.png ']'
++ ffmpeg -v error -y -i /tmp/f_l.png -i /tmp/f_acnet-f8b18-hdn.png -filter_complex '[0:v]crop=800:700:600:200[a];[1:v]scale=2052:1152,crop=800:700:600:200[b];[a][b]hstack' out/upscale-test/frame_left-lanczos_right-acnet-f8b18-hdn.png
++ ffmpeg -v error -y -i /tmp/f_l.png -i /tmp/f_a4k.png -filter_complex '[0:v]crop=800:700:600:200[a];[1:v]scale=2052:1152,crop=800:700:600:200[b];[a][b]hstack' out/upscale-test/frame_left-lanczos_right-a4k.png
 + ls -la out/upscale-test
-total 40
-drwxr-xr-x  2 runner runner  4096 Dec  1 18:28 .
-drwxr-xr-x 10 runner runner  4096 Dec  1 18:28 ..
--rw-r--r--  1 runner runner 29132 Dec  1 18:29 log.txt
+total 10308
+drwxr-xr-x  2 runner runner    4096 Dec  1 18:46 .
+drwxr-xr-x 10 runner runner    4096 Dec  1 18:42 ..
+-rw-r--r--  1 runner runner 3740952 Dec  1 18:46 clip_a4k_1080p.mp4
+-rw-r--r--  1 runner runner  979048 Dec  1 18:46 compare_frame.png
+-rw-r--r--  1 runner runner 3477701 Dec  1 18:46 compare_left-lanczos_right-a4k.mp4
+-rw-r--r--  1 runner runner  764509 Dec  1 18:46 frame_left-lanczos_right-a4k.png
+-rw-r--r--  1 runner runner  760449 Dec  1 18:46 frame_left-lanczos_right-acnet-f8b18-hdn.png
+-rw-r--r--  1 runner runner  767271 Dec  1 18:46 frame_left-lanczos_right-arnet-f8b16-hdn.png
+-rw-r--r--  1 runner runner   37029 Dec  1 18:46 log.txt
