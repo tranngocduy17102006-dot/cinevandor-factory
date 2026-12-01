@@ -23,7 +23,8 @@ jobs:
           ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -of csv=p=0 /tmp/src.mp4
           ffmpeg -v error -y -ss 30 -t 10 -i /tmp/src.mp4 -c:v libx264 -crf 12 -an /tmp/clip.mp4
           git clone -q --depth 1 https://github.com/TianZerL/Anime4KCPP /tmp/a4k && cd /tmp/a4k && git log -1 --format='%H %ci'
-          cmake -B build -DCMAKE_BUILD_TYPE=Release -DAC_BUILD_VIDEO=ON > /tmp/cm.log 2>&1 && cmake --build build -j4 >> /tmp/cm.log 2>&1; echo "build rc=$?"; tail -30 /tmp/cm.log
+          git clone -q --depth 1 https://github.com/nothings/stb /tmp/stb && cp /tmp/stb/deprecated/stb_image_resize2.h /tmp/stb/
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DAC_BUILD_VIDEO=ON -DAC_PATH_STB=/tmp/stb > /tmp/cm.log 2>&1 && cmake --build build -j4 >> /tmp/cm.log 2>&1; echo "build rc=$?"; tail -30 /tmp/cm.log
           B=$(find build -type f -name ac_cli | head -1); echo "bin=$B"
           B=/tmp/a4k/$B; $B -v; $B --lp; $B -h; $B video -h
           cd /tmp
