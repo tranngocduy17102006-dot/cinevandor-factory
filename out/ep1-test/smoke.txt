@@ -23,52 +23,26 @@ Submodule path 'servers/ggml/ggml': checked out 'a05c9922613c6a2230dbb1d0de67951
 From https://github.com/Zyphra/zyphra-textnorm
  * branch            170c571e75034c9a9f3bece9885c36d8dae77df2 -> FETCH_HEAD
 Submodule path 'third_party/zyphra-textnorm': checked out '170c571e75034c9a9f3bece9885c36d8dae77df2'
-+ grep -n -i -B2 -A12 language docs/api.md
-+ head -120
-42-  an error, not a no-op).
-43-- **400** `{"detail": "..."}`: state- or semantics-dependent errors — an unknown voice, a feature this server or
-44:  checkpoint lacks, a CFG combination, LACI without heads for the language, `stream: true` with `format: "wav"`.
-45-- **404**: unknown resources on resource paths (speakers, projects, media) and features the server was not started
-46-  with (`/v2/controls`, `/v2/phonemize`).
-47-- Project errors add `missing`, `revision` or `sha256` to the 400 / 409 body.
-48-
-49-## Headers
-50-
-51-| Header | Direction | Meaning |
-52-| --- | --- | --- |
-53-| `X-TTS-Session-ID` | request | Scopes the speaker cache: `POST /v2/speakers` writes into the session (required there), reads see the session's voices plus the defaults |
-54-| `X-Keepalive: 1` | request | On `/v2/edit*` and the POST paths a plugin lists: 200 at once, a space byte every 10 s, then the JSON body; errors arrive in the body as `{detail, status_code}` |
-55-| `Authorization: Bearer <token>` | request | Needed when the server runs with `ZONOS3_ACCESS_TOKEN` (alternatives: the `zonos3_access` cookie, set once by `GET /?access_token=<token>`); a failure is 403 `Access denied` |
-56-| `X-Audio-Sample-Rate`, `X-Audio-Channels`, `X-Audio-Format` | response | `44100`, `1`, `float32` on PCM audio |
++ find . -name languages.json
++ head
+./model/src/zonos3/registries/languages.json
++ head -20
+++ find . -name languages.json
+++ head -1
++ grep -n -i -B2 -A3 viet ./model/src/zonos3/registries/languages.json
+45-    {"code": "uk", "label": "Ukrainian", "nemo": "uk", "lexicon": "ukr", "speech": "uk"},
+46-    {"code": "ur", "label": "Urdu", "nemo": "ur", "lexicon": "urd", "speech": "ur"},
+47:    {"code": "vi", "label": "Vietnamese", "nemo": "vi", "lexicon": "vie", "speech": "vi"}
+48-  ],
+49-  "spoken": [
+50-    {"code": "en", "name": "English", "tts": "en_us"},
 --
-67-| Field | Default | Meaning |
-68-| --- | --- | --- |
-69:| `language` | `en_us` | Text-normalization language: `en_us`, `en_gb`, `fr_fr`, `pt_br`, `cmn`, or any of the other 39 codes in `model/src/zonos3/registries/languages.json` (`server`, 43 languages; `/v2/capabilities` `text_norm_languages`) |
-70-| `text_normalization` | `true` | Verbalize numbers, dates and currency first |
-71-| `stream` | `true` | Chunked PCM; `stream_decode` (`prefix` / `whole`, null = server default) picks the decode |
-72-| `stream_codebooks`, `stream_codebooks_scope` | `1`, `first` | Prefix decode (every server): decode a frame once its first k codebooks arrived (missing residual codebooks left out), first audio up to 9 rows earlier; scope `first` (default) only for the first chunk, `all` for every chunk; k = n_codebooks waits for complete frames (defaults: `generation.json` `stream_codebooks`) |
-73-| `format` | `pcm` | `pcm`: float32 LE mono 44.1 kHz; `wav`: buffered 16-bit WAV (samples NaN → 0, clipped to [-1, 1], × 32767, rounded half to even; the same encoder in every server), needs `stream: false` |
-74-| `seed` | `null` | 0..4294967295; echoed in `X-Seed` |
-75-| `temperature`, `topk`, `top_p`, `min_p` | `0.75`, `80`, `0.69`, `0` | Sampling (the defaults of `model/src/zonos3/registries/generation.json`) |
-76-| `repetition_window`, `repetition_penalty`, `repetition_codebooks` | `96`, `2.4`, `6` | Per-codebook repetition penalty |
-77-| `max_tokens` | `null` | Frame budget (null = the server's: the checkpoint's context on sgl, `--max` on the GGUF servers); shrunk to the context the prompt leaves |
-78-| `speaker_audio_base64` / `speaker_embedding_base64` / `speaker_embedding_id` / `speaker_reference_codes` | `null` | The voice: a clip, a `.npy`/`.npz` embedding, a speaker id, or pre-encoded reference codes; `speaker_mode` picks embedding or raw-reference cloning on checkpoints with both |
-79-| `speaker_blend_embedding_id_a`, `_b`, `speaker_blend_t` | `null` | Slerp between two voices |
-80-| `speaker_cfg_scale` | `1.0` | Reference CFG (1 = off) |
-81-| `condition_buckets` / `condition_values` | `null` | Condition rows (`loudness`, `fmax`, `speaking_rate`) by bucket or raw value |
---
-130-
-131-Available when the server runs with `--tts-phoneme-lexicon`. Body:
-132:`{"text": "...", "language": "en_us", "guess": true}` (a Text Norm language code,
-133:or a lexicon code such as `rus`). Returns `{"language": "eng", "segments": [...]}`;
-134-the segment texts concatenate back to the input, and each word segment has
-135-`status` `ok` (with `ipa`), `guessed` (espeak-ng, with `ipa`), `ambiguous`,
-136-`unknown`, `skipped` (Japanese/Chinese characters outside any multi-character
-137-word) or, on a phoneme-token checkpoint, `unsupported` (a symbol the model has no
-138-token for). `GET /v2/capabilities` reports `phonemize_enabled`,
-139:`phonemize_languages`, `phonemize_guess_languages` and `phoneme_tokens`
-140-(`null`, or the group markers and the phone symbols), and `start_token` / `pause_tokens` (`null`, or the start marker /
-141-the pause markers with their nominal seconds).
+91-    {"code": "uk", "name": "Ukrainian", "tts": "uk"},
+92-    {"code": "ur", "name": "Urdu", "tts": "ur"},
+93:    {"code": "vi", "name": "Vietnamese", "tts": "vi"}
+94-  ],
+95-  "espeak": {
+96-    "eng": "en-us", "deu": "de", "fra": "fr", "spa": "es-419", "ita": "it", "por": "pt-br",
 + cd servers/ggml
 + pip install -q huggingface_hub
 + hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir .
@@ -81,22 +55,22 @@ To update, run: hf update[0m
   path: /tmp/z3/servers/ggml
 + ls -la gguf
 total 1133680
-drwxr-xr-x  2 runner runner      4096 Nov 30 19:06 .
-drwxr-xr-x 12 runner runner      4096 Nov 30 19:06 ..
--rw-r--r--  1 runner runner 663150624 Nov 30 19:06 backbone-ptq.gguf
--rw-r--r--  1 runner runner  45385728 Nov 30 19:06 spk-encoder.gguf
--rw-r--r--  1 runner runner 452325440 Nov 30 19:06 zac-keep2.gguf
+drwxr-xr-x  2 runner runner      4096 Dec  1 18:35 .
+drwxr-xr-x 12 runner runner      4096 Dec  1 18:34 ..
+-rw-r--r--  1 runner runner 663150624 Dec  1 18:35 backbone-ptq.gguf
+-rw-r--r--  1 runner runner  45385728 Dec  1 18:35 spk-encoder.gguf
+-rw-r--r--  1 runner runner 452325440 Dec  1 18:35 zac-keep2.gguf
 + df -h /
 + tail -1
-/dev/root        72G   65G  7.0G  91% /
+/dev/mapper/cow-root   72G   62G   11G  86% /
 + cmake -B build -DCMAKE_BUILD_TYPE=Release
 + cmake --build build -j4
 + echo 'build rc=0'
 build rc=0
 + tail -25 /tmp/cm.log
 [ 81%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/http.cpp.o
-[ 82%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/schema.cpp.o
-[ 83%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/util.cpp.o
+[ 82%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/util.cpp.o
+[ 83%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/schema.cpp.o
 [ 84%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/workers.cpp.o
 [ 85%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/textnorm.cpp.o
 [ 86%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/scheduler.cpp.o
@@ -110,12 +84,12 @@ build rc=0
 [ 92%] Building CXX object CMakeFiles/zonos3-server-core.dir/src/server/plugins.cpp.o
 [ 93%] Linking CXX static library libzonos3-server-core.a
 [ 93%] Built target zonos3-server-core
-[ 94%] Building CXX object CMakeFiles/zonos3-cli.dir/src/main.cpp.o
-[ 95%] Building CXX object CMakeFiles/prefix-stream.dir/tests/prefix-stream.cpp.o
+[ 94%] Building CXX object CMakeFiles/prefix-stream.dir/tests/prefix-stream.cpp.o
+[ 95%] Building CXX object CMakeFiles/zonos3-cli.dir/src/main.cpp.o
 [ 96%] Building CXX object CMakeFiles/zonos3-server.dir/src/server/main.cpp.o
-[ 97%] Linking CXX executable zonos3-server
-[ 97%] Built target zonos3-server
-[ 98%] Linking CXX executable prefix-stream
+[ 97%] Linking CXX executable prefix-stream
+[ 98%] Linking CXX executable zonos3-server
+[ 98%] Built target zonos3-server
 [ 98%] Built target prefix-stream
 [100%] Linking CXX executable zonos3-cli
 [100%] Built target zonos3-cli
@@ -160,51 +134,64 @@ text-wav
 + sleep 10
 + for i in $(seq 1 150)
 + curl -sf http://127.0.0.1:1919/v2/speakers
-+ sleep 10
-+ for i in $(seq 1 150)
-+ curl -sf http://127.0.0.1:1919/v2/speakers
 + break
 + tail -60 /tmp/zserver.log
-note: zac-encoder.gguf not found — raw-reference cloning needs both zac-encoder.gguf and ssl-teacher.gguf
-note: ssl-teacher.gguf not found — raw-reference cloning needs both zac-encoder.gguf and ssl-teacher.gguf
+zonos3: AMX weights: 17 tensors, 8.3 MiB
 zonos3: CPU_REPACK weights: 30 tensors, 405.0 MiB
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.0.attn_output.weight of type q8_0
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.1.attn_output.weight of type q8_0
 repack: repack tensor blk.1.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.1.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.1.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.2.attn_output.weight of type q8_0
 repack: repack tensor blk.2.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.2.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.2.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.3.attn_q.weight of type q8_0
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.3.attn_k.weight of type q8_0
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.3.attn_v.weight of type q8_0
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.3.attn_output.weight of type q8_0
 repack: repack tensor blk.3.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.3.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.3.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.4.attn_output.weight of type q8_0
 repack: repack tensor blk.4.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.4.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.4.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.5.attn_output.weight of type q8_0
 repack: repack tensor blk.5.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.5.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.5.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.6.attn_output.weight of type q8_0
 repack: repack tensor blk.6.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.6.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.6.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.7.attn_q.weight of type q8_0
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.7.attn_k.weight of type q8_0
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.7.attn_v.weight of type q8_0
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.7.attn_output.weight of type q8_0
 repack: repack tensor blk.7.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.7.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.7.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.8.attn_output.weight of type q8_0
 repack: repack tensor blk.8.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.8.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.8.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.9.attn_output.weight of type q8_0
 repack: repack tensor blk.9.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.9.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
+ggml_backend_amx_buffer_set_tensor: amx repack tensor blk.10.attn_output.weight of type q8_0
 repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
 repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
 repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
-zonos3: backend = CPU | AMD EPYC 7763 64-Core Processor; loaded 190 tensors, 0.58 GiB
+zonos3: backend = CPU | Intel(R) Xeon(R) 6975P-C; loaded 190 tensors, 0.58 GiB
 zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 5.77s (RTF 3.763)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 5.82s (RTF 3.793)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 5.86s (RTF 3.820)
-zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 6.06s (RTF 3.951)
-zonos3-server: backbone warmup (4 ladder widths) in 9978 ms
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.98s (RTF 2.598)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.01s (RTF 2.616)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.15s (RTF 2.706)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.17s (RTF 2.720)
+zonos3-server: backbone warmup (4 ladder widths) in 7312 ms
 zonos3-server: backbone=/tmp/z3/servers/ggml/gguf/backbone-ptq.gguf decoders=[keep2_plain=/tmp/z3/servers/ggml/gguf/zac-keep2.gguf] spk-encoder=/tmp/z3/servers/ggml/gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=(none) backend=CPU batch=8 zac-threads=4 python-src=/tmp/z3/model/src
 zonos3-server: listening on http://127.0.0.1:1919  (studio: /tmp/z3/studio/dist)
 zonos3: ready -> http://127.0.0.1:1919/
@@ -214,12 +201,27 @@ Press Ctrl-C (or close this window) to stop the server.
 {"speakers":[]}+ echo
 
 + ffmpeg -v error -y -ss 3 -t 6 -i /home/runner/work/cinevandor-factory/cinevandor-factory/jobs/ep1-test/video.mp4 -vn -ac 1 -ar 24000 /tmp/ref.wav
-+ for t in "en_us|Now I can see it myself." "vi|Giờ được tận mắt nhìn rồi."
-+ lg=en_us
-+ tx='Now I can see it myself.'
-+ python3 -c 'import base64,json,sys;print(json.dumps({'\''text'\'':sys.argv[2],'\''language'\'':sys.argv[1],'\''stream'\'':False,'\''format'\'':'\''wav'\'','\''speaker_audio_base64'\'':base64.b64encode(open('\''/tmp/ref.wav'\'','\''rb'\'').read()).decode()}))' en_us 'Now I can see it myself.'
-+ /usr/bin/time -f 'en_us %e s' curl -s -o /tmp/smoke_en_us.wav -w '%{http_code}\n' -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
++ for lg in vi vi_vn vie
++ python3 -c 'import base64,json,sys;print(json.dumps({'\''text'\'':'\''Giờ được tận mắt nhìn rồi.'\'','\''language'\'':sys.argv[1],'\''stream'\'':False,'\''format'\'':'\''wav'\'','\''speaker_mode'\'':'\''embedding'\'','\''speaker_audio_base64'\'':base64.b64encode(open('\''/tmp/ref.wav'\'','\''rb'\'').read()).decode()}))' vi
++ /usr/bin/time -f 'vi %e s' curl -s -o /tmp/smoke_vi.wav -w '%{http_code}\n' -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
+200
+vi 13.48 s
++ ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_vi.wav
+2.266667
++ for lg in vi vi_vn vie
++ python3 -c 'import base64,json,sys;print(json.dumps({'\''text'\'':'\''Giờ được tận mắt nhìn rồi.'\'','\''language'\'':sys.argv[1],'\''stream'\'':False,'\''format'\'':'\''wav'\'','\''speaker_mode'\'':'\''embedding'\'','\''speaker_audio_base64'\'':base64.b64encode(open('\''/tmp/ref.wav'\'','\''rb'\'').read()).decode()}))' vi_vn
++ /usr/bin/time -f 'vi_vn %e s' curl -s -o /tmp/smoke_vi_vn.wav -w '%{http_code}\n' -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
 400
-en_us 0.07 s
-+ ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_en_us.wav
-/tmp/smoke_en_us.wav: Invalid data found when processing input
+vi_vn 6.37 s
++ ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_vi_vn.wav
+/tmp/smoke_vi_vn.wav: Invalid data found when processing input
++ head -c 300 /tmp/smoke_vi_vn.wav
+{"detail":"Unsupported language code: 'vi_vn'. Supported: en_us, en_gb, fr_fr, de, es, it, pt_br, ja, cmn, ko, ar, bn, bg, cs, da, nl, fi, ka, el, gu, he, hi, hu, id, kn, ms, ml, mr, no, or, pl, pa, ro, ru, sk, sv, tl, ta, te, th, tr, uk, ur, vi."}+ for lg in vi vi_vn vie
++ python3 -c 'import base64,json,sys;print(json.dumps({'\''text'\'':'\''Giờ được tận mắt nhìn rồi.'\'','\''language'\'':sys.argv[1],'\''stream'\'':False,'\''format'\'':'\''wav'\'','\''speaker_mode'\'':'\''embedding'\'','\''speaker_audio_base64'\'':base64.b64encode(open('\''/tmp/ref.wav'\'','\''rb'\'').read()).decode()}))' vie
++ /usr/bin/time -f 'vie %e s' curl -s -o /tmp/smoke_vie.wav -w '%{http_code}\n' -X POST http://127.0.0.1:1919/v2/generate -H 'Content-Type: application/json' -d @/tmp/b.json
+400
+vie 6.33 s
++ ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/smoke_vie.wav
+/tmp/smoke_vie.wav: Invalid data found when processing input
++ head -c 300 /tmp/smoke_vie.wav
+{"detail":"Unsupported language code: 'vie'. Supported: en_us, en_gb, fr_fr, de, es, it, pt_br, ja, cmn, ko, ar, bn, bg, cs, da, nl, fi, ka, el, gu, he, hi, hu, id, kn, ms, ml, mr, no, or, pl, pa, ro, ru, sk, sv, tl, ta, te, th, tr, uk, ur, vi."}
