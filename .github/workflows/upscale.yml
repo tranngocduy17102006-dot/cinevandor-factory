@@ -1,0 +1,59 @@
+name: upscale-test
+on:
+  push:
+    branches: ["improve/2026-12-02-anime4k"]
+    paths: [".github/workflows/upscale.yml"]
+permissions:
+  contents: write
+jobs:
+  a4k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - name: Build Anime4KCPP (CPU) and upscale 10 s of EP1
+        continue-on-error: true
+        run: |
+          O=$GITHUB_WORKSPACE/out/upscale-test; mkdir -p $O; L=$O/log.txt
+          {
+          set -x
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg cmake build-essential pkg-config libavcodec-dev libavformat-dev libavutil-dev libswscale-dev
+          cp jobs/ep1/video.mp4 /tmp/src.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -of csv=p=0 /tmp/src.mp4
+          ffmpeg -v error -y -ss 30 -t 10 -i /tmp/src.mp4 -c:v libx264 -crf 12 -an /tmp/clip.mp4
+          git clone -q --depth 1 https://github.com/TianZerL/Anime4KCPP /tmp/a4k && cd /tmp/a4k && git log -1 --format='%H %ci'
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DAC_BUILD_VIDEO=ON > /tmp/cm.log 2>&1 && cmake --build build -j4 >> /tmp/cm.log 2>&1; echo "build rc=$?"; tail -30 /tmp/cm.log
+          B=$(find build -type f -name ac_cli | head -1); echo "bin=$B"
+          $B -h; $B -l || true; $B -v || true
+          cd /tmp
+          ffmpeg -v error -y -ss 4 -i /tmp/clip.mp4 -frames:v 1 /tmp/f.png
+          /usr/bin/time -f "image %e s %M KB" /tmp/a4k/$B -i /tmp/f.png -o /tmp/f_a4k.png || true
+          ls -la /tmp/f_a4k.png || true
+          /usr/bin/time -f "video %e s %M KB" /tmp/a4k/$B -i /tmp/clip.mp4 -o /tmp/clip_a4k.mp4 -V || /usr/bin/time -f "video2 %e s %M KB" /tmp/a4k/$B -i /tmp/clip.mp4 -o /tmp/clip_a4k.mp4 --video || true
+          ffprobe -v error -show_entries stream=width,height -of csv=p=0 /tmp/clip_a4k.mp4 || true
+          } > $L 2>&1; tail -c 6000 $L
+      - name: Compare with plain lanczos
+        continue-on-error: true
+        run: |
+          O=out/upscale-test
+          {
+          set -x
+          ffmpeg -v error -y -i /tmp/clip.mp4 -vf "scale=1920:1080:flags=lanczos" -c:v libx264 -crf 18 -preset veryfast /tmp/clip_lanczos.mp4
+          if [ -f /tmp/clip_a4k.mp4 ]; then
+            ffmpeg -v error -y -i /tmp/clip_a4k.mp4 -vf "scale=1920:1080:flags=lanczos" -c:v libx264 -crf 18 -preset veryfast $O/clip_a4k_1080p.mp4
+            ffmpeg -v error -y -i /tmp/clip_lanczos.mp4 -i $O/clip_a4k_1080p.mp4 -filter_complex "[0:v]crop=960:1080:480:0[a];[1:v]crop=960:1080:480:0[b];[a][b]hstack" -c:v libx264 -crf 20 -preset veryfast -t 10 $O/compare_left-lanczos_right-a4k.mp4
+            ffmpeg -v error -y -ss 4 -i $O/compare_left-lanczos_right-a4k.mp4 -frames:v 1 $O/compare_frame.png
+          fi
+          if [ -f /tmp/f_a4k.png ]; then
+            ffmpeg -v error -y -i /tmp/f.png -vf "scale=iw*2:ih*2:flags=lanczos" /tmp/f_l.png
+            ffmpeg -v error -y -i /tmp/f_l.png -i /tmp/f_a4k.png -filter_complex "[0:v]crop=800:700:600:200[a];[1:v]scale=2052:1152,crop=800:700:600:200[b];[a][b]hstack" $O/frame_left-lanczos_right-a4k.png
+          fi
+          ls -la $O
+          } >> $O/log.txt 2>&1; tail -c 2000 $O/log.txt
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "cinevandor-factory"; git config user.email "factory@users.noreply.github.com"
+          git add out/upscale-test; git commit -m "Upscale test results" || exit 0
+          git pull --rebase -q origin "$GITHUB_REF_NAME"; git push -q origin "HEAD:$GITHUB_REF_NAME"

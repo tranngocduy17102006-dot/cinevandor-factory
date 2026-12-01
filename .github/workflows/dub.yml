@@ -1,6 +1,7 @@
 name: dub
 on:
   push:
+    branches-ignore: ["improve/2026-12-02-anime4k"]
     paths: ["jobs/**", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
