@@ -11,7 +11,7 @@ names = [m["name"] for m in r.json().get("models", [])] if r.ok else []
 res["models"] = [n for n in names if "gemini" in n]
 if not r.ok:
     res["models_error"] = r.text[:300]
-pick = next((m for m in ("models/gemini-flash-latest", "models/gemini-3.8-flash", "models/gemini-3.5-flash") if m in names), names[0] if names else None)
+pick = next((m for m in ("models/gemini-3.5-flash-lite", "models/gemini-3.5-flash", "models/gemini-flash-lite-latest") if m in names), names[0] if names else None)
 res["picked"] = pick
 if pick:
     subprocess.run("cat out/ds1p1/ds1p1_vi_final.mp4.part* > /tmp/p1.mp4", shell=True, check=True)
@@ -24,12 +24,12 @@ if pick:
               "giọng có hợp nhân vật (nam/nữ, tuổi) không, độ tự nhiên/hài hước của lời thoại, "
               "và nêu 2 chỗ cụ thể (mốc giây) cần sửa. Cuối cùng tổng hợp 5 việc nên cải thiện nhất. Trả lời tiếng Việt.")
     body = {"contents": [{"parts": [{"inline_data": {"mime_type": "audio/mp3", "data": audio}}, {"text": prompt}]}]}
-    g = requests.post(f"{B}/{pick}:generateContent", headers=H, json=body, timeout=300)
-    res["review_status"] = g.status_code
     try:
-        res["review"] = g.json()["candidates"][0]["content"]["parts"][0]["text"]
-    except Exception:
-        res["review"] = g.text[:800]
+        g = requests.post(f"{B}/{pick}:generateContent", headers=H, json=body, timeout=600)
+        res["review_status"] = g.status_code
+        res["review"] = g.json()["candidates"][0]["content"]["parts"][0]["text"] if g.ok else g.text[:800]
+    except Exception as e:
+        res["review"] = repr(e)
 # emotional Vietnamese / English TTS from Gemini
 for tm in ("models/gemini-3.8-flash-tts", "models/gemini-3.1-flash-tts-preview", "models/gemini-2.5-flash-preview-tts"):
     if tm not in names: continue
