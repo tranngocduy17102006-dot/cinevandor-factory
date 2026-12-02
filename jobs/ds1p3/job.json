@@ -35,43 +35,43 @@
    "start": 2.5,
    "zh_end": 4.5,
    "speaker": "auto",
-   "en": "We did inspect it thoroughly.",
-   "vi": "Chúng tôi đã kiểm tra kỹ."
+   "en": "We swore we checked everything.",
+   "vi": "Bọn tôi đã soát kỹ lắm rồi."
   },
   {
    "start": 4.75,
    "zh_end": 6.25,
    "speaker": "auto",
-   "en": "A thing that big, there for forty years,",
-   "vi": "Một con to vậy ở đó 40 năm,"
+   "en": "Something THAT big, for forty years,",
+   "vi": "Con to cỡ đó, ở suốt 40 năm,"
   },
   {
    "start": 6.25,
    "zh_end": 8.5,
    "speaker": "auto",
-   "en": "do you know how many future swordsmen it ate?",
-   "vi": "có biết nó ăn bao nhiêu kiếm sĩ tương lai không?"
+   "en": "how many future swordsmen did it snack on?",
+   "vi": "nó đã chén bao nhiêu kiếm sĩ tương lai?"
   },
   {
    "start": 8.75,
    "zh_end": 9.75,
    "speaker": "auto",
-   "en": "I'm truly sorry.",
-   "vi": "Vô cùng xin lỗi."
+   "en": "Truly, truly sorry.",
+   "vi": "Muôn phần xin lỗi."
   },
   {
    "start": 14.0,
    "zh_end": 14.75,
    "speaker": "auto",
-   "en": "Long time no see.",
-   "vi": "Lâu rồi không gặp."
+   "en": "Long time.",
+   "vi": "Lâu lắm rồi nhỉ."
   },
   {
    "start": 16.0,
    "zh_end": 17.25,
    "speaker": "auto",
-   "en": "How have you been?",
-   "vi": "Dạo này ổn chứ?",
+   "en": "How've you been?",
+   "vi": "Dạo này sao rồi?",
    "gender": "f"
   },
   {
@@ -92,21 +92,21 @@
    "start": 28.75,
    "zh_end": 30.0,
    "speaker": "auto",
-   "en": "A priest's daughter…",
-   "vi": "Là con gái nhà thần quan…"
+   "en": "The priest's daughter…",
+   "vi": "Con gái nhà thần quan…"
   },
   {
    "start": 33.5,
    "zh_end": 35.25,
    "speaker": "auto",
-   "en": "You two, come along as well.",
-   "vi": "Hai người cũng vào luôn."
+   "en": "You two, tag along.",
+   "vi": "Hai cậu cũng vào nhé."
   },
   {
    "start": 53.25,
    "zh_end": 54.25,
    "speaker": "auto",
-   "en": "I want to eat.",
+   "en": "I want food.",
    "vi": "Tôi muốn ăn."
   },
   {
@@ -120,8 +120,8 @@
    "start": 61.0,
    "zh_end": 62.0,
    "speaker": "auto",
-   "en": "I'll prepare it now.",
-   "vi": "Tôi đi chuẩn bị ngay.",
+   "en": "I'll get it ready.",
+   "vi": "Tôi đi làm ngay.",
    "gender": "f"
   },
   {
@@ -135,172 +135,172 @@
    "start": 64.5,
    "zh_end": 66.25,
    "speaker": "auto",
-   "en": "Is Mr. Urokodaki well?",
-   "vi": "Ngài Urokodaki vẫn khoẻ chứ?"
+   "en": "How's Mr. Urokodaki doing?",
+   "vi": "Ông Urokodaki vẫn khoẻ chứ?"
   },
   {
    "start": 66.75,
    "zh_end": 68.0,
    "speaker": "auto",
-   "en": "Master is in good health.",
-   "vi": "Sư phụ rất khoẻ."
+   "en": "Master's healthy as an ox.",
+   "vi": "Sư phụ khoẻ như trâu."
   },
   {
    "start": 68.0,
    "zh_end": 69.75,
    "speaker": "auto",
-   "en": "He's still taking demon-hunting missions.",
-   "vi": "Gần đây vẫn nhận nhiệm vụ săn quỷ."
+   "en": "Still out hunting demons, too.",
+   "vi": "Vẫn đi săn quỷ đều đều."
   },
   {
    "start": 74.75,
    "zh_end": 76.25,
    "speaker": "auto",
-   "en": "When Master hears your praise,",
-   "vi": "Sư phụ nghe ngài khen,"
+   "en": "If Master hears you praised him,",
+   "vi": "Sư phụ mà nghe ngài khen,"
   },
   {
    "start": 76.25,
    "zh_end": 77.0,
    "speaker": "auto",
    "en": "he'll be thrilled.",
-   "vi": "chắc chắn sẽ vui lắm."
+   "vi": "chắc sướng lắm."
   },
   {
    "start": 78.75,
    "zh_end": 80.0,
    "speaker": "auto",
-   "en": "Later, get your measurements taken,",
+   "en": "First, measurements,",
    "vi": "Lát nữa đo người,"
   },
   {
    "start": 80.0,
    "zh_end": 81.5,
    "speaker": "auto",
-   "en": "pick up your Demon Slayer uniform,",
-   "vi": "nhận đồng phục Sát Quỷ Đoàn,"
+   "en": "grab your Demon Slayer uniform,",
+   "vi": "lấy đồng phục Sát Quỷ Đoàn,"
   },
   {
    "start": 81.75,
    "zh_end": 83.25,
    "speaker": "auto",
-   "en": "then the steel for your sword.",
-   "vi": "rồi nhận thép rèn kiếm."
+   "en": "then pick your sword steel.",
+   "vi": "rồi chọn thép rèn kiếm."
   },
   {
    "start": 85.0,
    "zh_end": 87.25,
    "speaker": "auto",
-   "en": "It'll reach you in ten to fifteen days.",
-   "vi": "Mười đến mười lăm ngày sẽ tới tay."
+   "en": "Your blade arrives in ten to fifteen days.",
+   "vi": "Mười, mười lăm ngày là có kiếm."
   },
   {
    "start": 88.0,
    "zh_end": 89.75,
    "speaker": "auto",
-   "en": "Who's my assigned swordsmith?",
-   "vi": "Thợ rèn được phân cho tôi là ai?"
+   "en": "So who's my swordsmith?",
+   "vi": "Ai rèn kiếm cho tôi thế?"
   },
   {
    "start": 91.75,
    "zh_end": 93.75,
    "speaker": "auto",
-   "en": "Anyone but Mr. Haganezuka.",
-   "vi": "Miễn không phải ông Haganezuka."
+   "en": "Anyone but Haganezuka. Please.",
+   "vi": "Ai cũng được, trừ ông Haganezuka."
   },
   {
    "start": 94.5,
    "zh_end": 95.25,
    "speaker": "auto",
    "en": "Why?",
-   "vi": "Sao vậy?"
+   "vi": "Sao thế?"
   },
   {
    "start": 96.25,
    "zh_end": 98.75,
    "speaker": "auto",
-   "en": "I don't want a cleaver chasing me after a big fight.",
-   "vi": "Tôi không muốn đánh xong còn bị ông ấy cầm dao đuổi."
+   "en": "No cleaver chases after big fights, thanks.",
+   "vi": "Đánh xong còn bị cầm dao rượt à?"
   },
   {
    "start": 109.25,
    "zh_end": 110.75,
    "speaker": "auto",
-   "en": "May I ask how much you two eat?",
-   "vi": "Cho hỏi hai vị ăn bao nhiêu?",
+   "en": "How much do you two eat?",
+   "vi": "Hai vị ăn bao nhiêu ạ?",
    "gender": "f"
   },
   {
    "start": 111.5,
    "zh_end": 112.5,
    "speaker": "auto",
-   "en": "One serving is enough.",
-   "vi": "Một phần là đủ."
+   "en": "One portion's plenty.",
+   "vi": "Một suất là đủ."
   },
   {
    "start": 112.75,
    "zh_end": 113.5,
    "speaker": "auto",
-   "en": "One box is fine.",
-   "vi": "Một hộp là đủ."
+   "en": "One box works.",
+   "vi": "Một hộp thôi."
   },
   {
    "start": 114.0,
    "zh_end": 114.75,
    "speaker": "auto",
-   "en": "Good.",
-   "vi": "Vậy thì tốt.",
+   "en": "Phew.",
+   "vi": "May quá.",
    "gender": "f"
   },
   {
    "start": 115.0,
    "zh_end": 116.5,
    "speaker": "auto",
-   "en": "I worried I hadn't made enough.",
-   "vi": "Sợ làm ít quá.",
+   "en": "I feared I'd undercooked.",
+   "vi": "Sợ nấu thiếu.",
    "gender": "f"
   },
   {
    "start": 124.0,
    "zh_end": 124.75,
    "speaker": "auto",
-   "en": "They left.",
-   "vi": "Họ đi rồi."
+   "en": "They're gone.",
+   "vi": "Đi cả rồi."
   },
   {
    "start": 128.25,
    "zh_end": 130.0,
    "speaker": "auto",
    "en": "Both your swords changed color,",
-   "vi": "Kiếm của hai vị đã đổi màu,"
+   "vi": "Kiếm hai vị đều đổi màu,"
   },
   {
    "start": 130.25,
    "zh_end": 132.0,
    "speaker": "auto",
-   "en": "only Haruto's is a bit special.",
-   "vi": "chỉ có của cậu Haruto hơi đặc biệt."
+   "en": "but Haruto's is… unusual.",
+   "vi": "riêng của Haruto hơi lạ."
   },
   {
    "start": 132.25,
    "zh_end": 133.0,
    "speaker": "auto",
-   "en": "Special?",
-   "vi": "Đặc biệt?"
+   "en": "Unusual?",
+   "vi": "Lạ sao?"
   },
   {
    "start": 134.25,
    "zh_end": 136.0,
    "speaker": "auto",
-   "en": "White streaked with pale blue.",
-   "vi": "Trắng xen xanh nhạt."
+   "en": "White, with streaks of pale blue.",
+   "vi": "Trắng pha xanh nhạt."
   },
   {
    "start": 137.0,
    "zh_end": 138.25,
    "speaker": "auto",
    "en": "Just like him…",
-   "vi": "Quả nhiên giống người đó…"
+   "vi": "Đúng là giống cậu ấy…"
   },
   {
    "start": 141.0,
@@ -313,112 +313,112 @@
    "start": 142.0,
    "zh_end": 143.25,
    "speaker": "auto",
-   "en": "He likes being called by his name.",
-   "vi": "Cậu ấy thích được gọi bằng tên."
+   "en": "He likes being called by name.",
+   "vi": "Cậu ấy thích được gọi tên."
   },
   {
    "start": 147.25,
    "zh_end": 148.25,
    "speaker": "auto",
-   "en": "We haven't known him long,",
-   "vi": "Chúng ta quen chưa lâu,"
+   "en": "We barely know him,",
+   "vi": "Quen chưa bao lâu,"
   },
   {
    "start": 149.5,
    "zh_end": 150.5,
    "speaker": "auto",
-   "en": "but he's different.",
-   "vi": "nhưng cậu ấy khác người."
+   "en": "but he's one of a kind.",
+   "vi": "mà cậu ấy lạ lắm."
   },
   {
    "start": 150.75,
    "zh_end": 151.75,
    "speaker": "auto",
-   "en": "Only a few meetings,",
-   "vi": "Mới gặp vài lần,"
+   "en": "A handful of meetings,",
+   "vi": "Mới gặp mấy lần,"
   },
   {
    "start": 151.75,
    "zh_end": 154.0,
    "speaker": "auto",
-   "en": "yet you feel safe trusting him.",
-   "vi": "mà đã khiến người ta yên tâm tin tưởng."
+   "en": "and somehow you just trust him.",
+   "vi": "mà đã thấy tin được ngay."
   },
   {
    "start": 154.25,
    "zh_end": 155.25,
    "speaker": "auto",
-   "en": "Why is that?",
-   "vi": "Vì sao vậy?"
+   "en": "Why's that?",
+   "vi": "Tại sao nhỉ?"
   },
   {
    "start": 155.5,
    "zh_end": 156.5,
    "speaker": "auto",
-   "en": "He's sincere.",
-   "vi": "Cậu ấy chân thành."
+   "en": "He's genuine.",
+   "vi": "Cậu ấy thật lòng."
   },
   {
    "start": 159.0,
    "zh_end": 160.25,
    "speaker": "auto",
-   "en": "He never calls me 'my lord'.",
-   "vi": "Cậu ấy chưa từng gọi ta là Chúa công."
+   "en": "He never calls me 'my lord.'",
+   "vi": "Chưa bao giờ gọi ta là Chúa công."
   },
   {
    "start": 160.25,
    "zh_end": 161.75,
    "speaker": "auto",
-   "en": "My maturity is an act.",
-   "vi": "Sự chín chắn của ta là giả vờ."
+   "en": "My composure is an act.",
+   "vi": "Vẻ điềm tĩnh của ta là diễn."
   },
   {
    "start": 162.25,
    "zh_end": 164.0,
    "speaker": "auto",
-   "en": "Inside I'm still a timid child.",
-   "vi": "Trong lòng vẫn là đứa trẻ rụt rè."
+   "en": "Deep down I'm still a nervous kid.",
+   "vi": "Trong lòng vẫn rụt rè."
   },
   {
    "start": 164.75,
    "zh_end": 165.75,
    "speaker": "auto",
-   "en": "But Haruto's maturity",
-   "vi": "Nhưng sự chín chắn của Haruto"
+   "en": "But Haruto's calm",
+   "vi": "Còn Haruto thì"
   },
   {
    "start": 166.0,
    "zh_end": 168.0,
    "speaker": "auto",
-   "en": "flows naturally from his words and actions.",
-   "vi": "toát ra tự nhiên từ lời nói và việc làm."
+   "en": "just pours out of him naturally.",
+   "vi": "chững chạc tự nhiên từ lời đến việc."
   },
   {
    "start": 168.0,
    "zh_end": 169.5,
    "speaker": "auto",
    "en": "Haruto's appetite…",
-   "vi": "Sức ăn của cậu Haruto…"
+   "vi": "Sức ăn của Haruto ấy hả…"
   },
   {
    "start": 176.25,
    "zh_end": 177.5,
    "speaker": "auto",
-   "en": "That guy's a bottomless pit.",
-   "vi": "Tên đó đúng là thùng cơm."
+   "en": "That guy's a black hole.",
+   "vi": "Hố không đáy đấy."
   },
   {
    "start": 178.0,
    "zh_end": 179.75,
    "speaker": "auto",
-   "en": "Once ate three hundred sushi in one meal.",
-   "vi": "Một bữa ăn hết ba trăm miếng sushi."
+   "en": "Ate 300 sushi in one go.",
+   "vi": "Một bữa chén ba trăm miếng sushi."
   },
   {
    "start": 181.5,
    "zh_end": 182.5,
    "speaker": "auto",
-   "en": "Who's talking about me?",
+   "en": "Who's trash-talking me?",
    "vi": "Ai nói xấu tôi đấy?"
   },
   {
@@ -439,22 +439,22 @@
    "start": 185.25,
    "zh_end": 186.5,
    "speaker": "auto",
-   "en": "you're really coming to Mount Sagiri with us?",
-   "vi": "cậu thật sự đi núi Sagiri với bọn tôi?"
+   "en": "you're seriously coming to Mount Sagiri?",
+   "vi": "cậu đi núi Sagiri thật à?"
   },
   {
    "start": 187.0,
    "zh_end": 188.5,
    "speaker": "auto",
-   "en": "I need a real trainer",
-   "vi": "Tôi cần một người huấn luyện thật sự"
+   "en": "I need a real coach",
+   "vi": "Tôi cần thầy xịn"
   },
   {
    "start": 188.5,
    "zh_end": 190.25,
    "speaker": "auto",
-   "en": "to find what's wrong with my breathing.",
-   "vi": "để tìm ra hơi thở của tôi sai ở đâu."
+   "en": "to debug my breathing.",
+   "vi": "để bắt bệnh hơi thở."
   },
   {
    "start": 190.5,
@@ -467,14 +467,14 @@
    "start": 191.5,
    "zh_end": 192.25,
    "speaker": "auto",
-   "en": "This much,",
-   "vi": "Chuyện nhỏ,"
+   "en": "For that,",
+   "vi": "Chuyện này"
   },
   {
    "start": 192.25,
    "zh_end": 193.25,
    "speaker": "auto",
-   "en": "I'll accept.",
+   "en": "I'll take it.",
    "vi": "tôi nhận."
   },
   {
@@ -488,15 +488,15 @@
    "start": 196.25,
    "zh_end": 196.75,
    "speaker": "auto",
-   "en": "Go ahead.",
+   "en": "Shoot.",
    "vi": "Nói đi."
   },
   {
    "start": 197.25,
    "zh_end": 198.5,
    "speaker": "auto",
-   "en": "Master loves us.",
-   "vi": "Sư phụ thương chúng tôi."
+   "en": "Master adores us.",
+   "vi": "Sư phụ thương bọn tôi."
   },
   {
    "start": 199.0,
@@ -509,21 +509,21 @@
    "start": 201.0,
    "zh_end": 202.75,
    "speaker": "auto",
-   "en": "You fear he'll find out.",
-   "vi": "Cậu sợ sư phụ biết."
+   "en": "You don't want him finding out…",
+   "vi": "Cậu sợ ông ấy biết…"
   },
   {
    "start": 203.25,
    "zh_end": 206.5,
    "speaker": "auto",
-   "en": "That the Hand Demon recognized those kids by their masks.",
+   "en": "that the Hand Demon used the masks to spot the kids.",
    "vi": "Quỷ Tay nhận ra lũ trẻ nhờ mặt nạ."
   },
   {
    "start": 206.75,
    "zh_end": 207.75,
    "speaker": "auto",
-   "en": "Don't worry.",
+   "en": "Relax.",
    "vi": "Yên tâm."
   },
   {
@@ -531,133 +531,133 @@
    "zh_end": 208.5,
    "speaker": "auto",
    "en": "Then,",
-   "vi": "Lúc ấy,"
+   "vi": "Vậy thì"
   },
   {
    "start": 208.75,
    "zh_end": 210.0,
    "speaker": "auto",
-   "en": "I'll keep quiet.",
-   "vi": "tôi sẽ im."
+   "en": "my lips are sealed.",
+   "vi": "tôi im như thóc."
   },
   {
    "start": 211.0,
    "zh_end": 212.0,
    "speaker": "auto",
    "en": "Thanks.",
-   "vi": "Vậy cảm ơn."
+   "vi": "Cảm ơn nhé."
   },
   {
    "start": 213.25,
    "zh_end": 214.25,
    "speaker": "auto",
    "en": "You're sharp.",
-   "vi": "Cậu thông minh lắm."
+   "vi": "Cậu tinh ý thật."
   },
   {
    "start": 217.0,
    "zh_end": 219.0,
    "speaker": "auto",
-   "en": "Nobody says thanks in that tone.",
-   "vi": "Chẳng ai cảm ơn bằng giọng đó cả."
+   "en": "Nobody says 'thanks' like that.",
+   "vi": "Ai lại cảm ơn bằng giọng đó."
   },
   {
    "start": 219.5,
    "zh_end": 220.5,
    "speaker": "auto",
-   "en": "Talking to people like that,",
-   "vi": "Cậu nói chuyện kiểu đó,"
+   "en": "Talk like that,",
+   "vi": "Ăn nói kiểu đó,"
   },
   {
    "start": 220.5,
    "zh_end": 221.5,
    "speaker": "auto",
-   "en": "you'll get hated.",
-   "vi": "sẽ bị ghét."
+   "en": "people will hate you.",
+   "vi": "dễ bị ghét lắm."
   },
   {
    "start": 225.0,
    "zh_end": 226.25,
    "speaker": "auto",
    "en": "Is he like this at home too?",
-   "vi": "Ở nhà cậu ấy cũng vậy à?"
+   "vi": "Ở nhà cậu ấy cũng thế à?"
   },
   {
    "start": 228.0,
    "zh_end": 230.25,
    "speaker": "auto",
-   "en": "Makomo always says he's the brother who can't talk.",
-   "vi": "Makomo luôn nói cậu ấy là người anh không biết ăn nói."
+   "en": "Makomo calls him the brother who can't talk.",
+   "vi": "Makomo bảo cậu ấy là ông anh vụng miệng."
   },
   {
    "start": 230.75,
    "zh_end": 231.75,
    "speaker": "auto",
-   "en": "I can talk!",
+   "en": "I CAN talk!",
    "vi": "Tôi biết nói mà!"
   },
   {
    "start": 232.0,
    "zh_end": 234.0,
    "speaker": "auto",
-   "en": "Not that you can't speak,",
-   "vi": "Không phải cậu bị câm,"
+   "en": "You're not mute,",
+   "vi": "Không phải cậu câm,"
   },
   {
    "start": 234.0,
    "zh_end": 235.25,
    "speaker": "auto",
-   "en": "you just can't express yourself.",
-   "vi": "mà vụng nói thôi."
+   "en": "you just suck at words.",
+   "vi": "mà vụng miệng thôi."
   },
   {
    "start": 237.25,
    "zh_end": 238.0,
    "speaker": "auto",
    "en": "Takanashi.",
-   "vi": "Cậu Takanashi."
+   "vi": "Takanashi."
   },
   {
    "start": 240.0,
    "zh_end": 240.75,
    "speaker": "auto",
    "en": "Haruto.",
-   "vi": "Cậu Haruto."
+   "vi": "Haruto chứ."
   },
   {
    "start": 244.25,
    "zh_end": 245.5,
    "speaker": "auto",
    "en": "I'm not hated.",
-   "vi": "Tôi đâu có bị ghét."
+   "vi": "Tôi đâu bị ghét."
   },
   {
    "start": 247.0,
    "zh_end": 248.25,
    "speaker": "auto",
-   "en": "I really can talk.",
-   "vi": "Tôi thật sự biết nói mà."
+   "en": "I can totally talk.",
+   "vi": "Tôi nói được hẳn hoi."
   },
   {
    "start": 250.5,
    "zh_end": 252.5,
    "speaker": "auto",
-   "en": "Why do I feel strangely relieved?",
-   "vi": "Sao trong lòng lại thấy nhẹ nhõm lạ thường?"
+   "en": "Why do I feel weirdly relieved?",
+   "vi": "Sao tự dưng thấy nhẹ cả người?"
   },
   {
    "start": 254.0,
    "zh_end": 254.75,
    "speaker": "auto",
-   "en": "Slow down, you two.",
+   "en": "Slow down, guys.",
    "vi": "Đi chậm thôi."
   },
   {
    "start": 262.25,
    "zh_end": 263.75,
    "speaker": "auto",
-   "en": "Sabito and Giyu will surely come back safe.",
-   "vi": "Sabito và Giyu chắc chắn sẽ về bình an.",
+   "en": "Sabito and Giyu will come home safe.",
+   "vi": "Sabito với Giyu sẽ về bình an.",
    "gender": "f"
   },
   {
@@ -665,15 +665,15 @@
    "zh_end": 265.25,
    "speaker": "auto",
    "en": "They passed!",
-   "vi": "Qua rồi!",
+   "vi": "Đỗ rồi!",
    "gender": "f"
   },
   {
    "start": 265.25,
    "zh_end": 267.0,
    "speaker": "auto",
-   "en": "Sabito and Giyu both passed!",
-   "vi": "Sabito và Giyu đều qua tuyển chọn rồi!",
+   "en": "Sabito AND Giyu passed!",
+   "vi": "Sabito và Giyu đỗ cả rồi!",
    "gender": "f"
   },
   {
@@ -681,44 +681,44 @@
    "zh_end": 269.25,
    "speaker": "auto",
    "en": "And they brought a friend!",
-   "vi": "Còn dẫn bạn về nữa!",
+   "vi": "Còn dắt bạn về!",
    "gender": "f"
   },
   {
    "start": 269.75,
    "zh_end": 271.0,
    "speaker": "auto",
-   "en": "That kid called Haruto.",
-   "vi": "Thằng nhóc tên Haruto."
+   "en": "Some kid named Haruto.",
+   "vi": "Một đứa tên Haruto."
   },
   {
    "start": 278.0,
    "zh_end": 278.5,
    "speaker": "auto",
    "en": "Haruto,",
-   "vi": "Cậu Haruto,"
+   "vi": "Haruto,"
   },
   {
    "start": 282.25,
    "zh_end": 283.25,
    "speaker": "auto",
-   "en": "This is a gift for you.",
-   "vi": "Đây là quà ra mắt cậu.",
+   "en": "A little welcome gift.",
+   "vi": "Quà ra mắt cậu đây.",
    "gender": "f"
   },
   {
    "start": 288.5,
    "zh_end": 289.0,
    "speaker": "auto",
-   "en": "Please accept it.",
-   "vi": "Xin nhận cho."
+   "en": "Please take it.",
+   "vi": "Nhận đi nhé."
   },
   {
    "start": 290.25,
    "zh_end": 291.75,
    "speaker": "auto",
-   "en": "When did you buy this?",
-   "vi": "Cậu mua lúc nào vậy?",
+   "en": "When did you even buy this?",
+   "vi": "Cậu mua lúc nào thế?",
    "gender": "f"
   },
   {
@@ -726,42 +726,42 @@
    "zh_end": 293.75,
    "speaker": "auto",
    "en": "Thank you, Haruto.",
-   "vi": "Cảm ơn cậu Haruto."
+   "vi": "Cảm ơn Haruto."
   },
   {
    "start": 294.0,
    "zh_end": 295.0,
    "speaker": "auto",
    "en": "I'm broke,",
-   "vi": "Tôi nghèo rớt mồng tơi mà,"
+   "vi": "Tôi nghèo rớt,"
   },
   {
    "start": 295.0,
    "zh_end": 296.0,
    "speaker": "auto",
    "en": "you know that.",
-   "vi": "cậu biết đấy."
+   "vi": "cậu biết rồi đấy."
   },
   {
    "start": 296.0,
    "zh_end": 297.25,
    "speaker": "auto",
-   "en": "I have money,",
-   "vi": "Tôi có tiền,"
+   "en": "I DO have money,",
+   "vi": "Tôi có tiền đấy,"
   },
   {
    "start": 297.25,
    "zh_end": 298.5,
    "speaker": "auto",
-   "en": "but forgot.",
-   "vi": "mà quên."
+   "en": "I just forgot.",
+   "vi": "mà quên mất."
   },
   {
    "start": 298.75,
    "zh_end": 300.0,
    "speaker": "auto",
-   "en": "Better not say it.",
-   "vi": "Thà đừng nói."
+   "en": "Shoulda kept quiet.",
+   "vi": "Thà đừng nói còn hơn."
   }
  ],
  "auto_gender": false,
@@ -839,5 +839,6 @@
    "fs": 0.05,
    "center": true
   }
- ]
+ ],
+ "rev": 4
 }

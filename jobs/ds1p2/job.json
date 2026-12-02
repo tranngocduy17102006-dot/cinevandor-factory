@@ -28,71 +28,71 @@
    "start": 0.5,
    "zh_end": 2.0,
    "speaker": "auto",
-   "en": "I fall behind for a second",
-   "vi": "Chỉ tụt lại một chút"
+   "en": "Blink once and I lose them,",
+   "vi": "Lơ là một tí"
   },
   {
    "start": 2.0,
    "zh_end": 3.5,
    "speaker": "auto",
-   "en": "and I'm alone again.",
-   "vi": "là lại thành một mình."
+   "en": "and boom, solo again.",
+   "vi": "là lại lẻ bóng."
   },
   {
    "start": 3.75,
    "zh_end": 5.5,
    "speaker": "auto",
-   "en": "And if they ask how I knew,",
-   "vi": "Mà họ hỏi sao tôi biết,"
+   "en": "And if they ask how I knew?",
+   "vi": "Mà hỏi sao tôi biết,"
   },
   {
    "start": 5.5,
    "zh_end": 6.75,
    "speaker": "auto",
-   "en": "I can't explain it.",
-   "vi": "tôi cũng không giải thích được."
+   "en": "I can't say 'spoilers.'",
+   "vi": "khó mà giải thích."
   },
   {
    "start": 8.25,
    "zh_end": 9.0,
    "speaker": "auto",
-   "en": "Wait.",
+   "en": "Hold up.",
    "vi": "Khoan."
   },
   {
    "start": 9.0,
    "zh_end": 9.75,
    "speaker": "auto",
-   "en": "A smell…",
+   "en": "Smell that?",
    "vi": "Có mùi…"
   },
   {
    "start": 9.75,
    "zh_end": 11.0,
    "speaker": "auto",
-   "en": "Demon scent.",
+   "en": "Demon stink.",
    "vi": "Mùi quỷ."
   },
   {
    "start": 16.75,
    "zh_end": 17.75,
    "speaker": "auto",
-   "en": "So hungry…",
+   "en": "Starving…",
    "vi": "Đói quá…"
   },
   {
    "start": 18.0,
    "zh_end": 18.5,
    "speaker": "auto",
-   "en": "Food!",
-   "vi": "Đồ ăn!"
+   "en": "Snack!",
+   "vi": "Mồi ngon!"
   },
   {
    "start": 21.25,
    "zh_end": 22.75,
    "speaker": "auto",
-   "en": "Nothing like the Hand Demon.",
-   "vi": "Còn kém xa Quỷ Tay."
+   "en": "Just small fry.",
+   "vi": "Còn kém Quỷ Tay xa."
   },
   {
    "start": 26.5,
@@ -112,106 +112,106 @@
    "start": 36.0,
    "zh_end": 36.75,
    "speaker": "auto",
-   "en": "Yes!",
-   "vi": "Tuyệt!"
+   "en": "Nailed it!",
+   "vi": "Ngon!"
   },
   {
    "start": 36.75,
    "zh_end": 38.25,
    "speaker": "auto",
-   "en": "My first demon kill!",
-   "vi": "Lần đầu giết quỷ thành công!"
+   "en": "First demon down!",
+   "vi": "Diệt quỷ đầu tay!"
   },
   {
    "start": 39.0,
    "zh_end": 40.25,
    "speaker": "auto",
-   "en": "As long as I avoid the Hand Demon,",
-   "vi": "Chỉ cần tránh Quỷ Tay,"
+   "en": "Just dodge the Hand Demon,",
+   "vi": "Cứ né Quỷ Tay ra,"
   },
   {
    "start": 40.25,
    "zh_end": 41.25,
    "speaker": "auto",
-   "en": "I'll be fine.",
-   "vi": "là ổn."
+   "en": "and I'm golden.",
+   "vi": "là ngon."
   },
   {
    "start": 42.5,
    "zh_end": 44.25,
    "speaker": "auto",
-   "en": "Is there anywhere safe?",
-   "vi": "Có chỗ nào an toàn không?"
+   "en": "Any safe spot around here?",
+   "vi": "Có chỗ nào trốn không ta?"
   },
   {
    "start": 45.5,
    "zh_end": 46.75,
    "speaker": "auto",
-   "en": "What happened?",
-   "vi": "Có chuyện gì vậy?"
+   "en": "What happened here?",
+   "vi": "Có chuyện gì thế?"
   },
   {
    "start": 47.0,
    "zh_end": 48.75,
    "speaker": "auto",
-   "en": "So it's the hot-headed one.",
-   "vi": "Quả nhiên là cậu nóng tính."
+   "en": "Of course. The hothead.",
+   "vi": "Đúng là cậu nóng tính rồi."
   },
   {
    "start": 48.75,
    "zh_end": 49.75,
    "speaker": "auto",
-   "en": "I don't know.",
-   "vi": "Tôi không biết."
+   "en": "No clue.",
+   "vi": "Chịu."
   },
   {
    "start": 50.25,
    "zh_end": 52.5,
    "speaker": "auto",
-   "en": "Another fox-mask boy left him with me.",
-   "vi": "Một cậu mặt nạ cáo khác giao cậu ấy cho tôi."
+   "en": "Another fox mask dumped him on me.",
+   "vi": "Cậu mặt cáo khác gửi lại cho tôi."
   },
   {
    "start": 53.25,
    "zh_end": 54.25,
    "speaker": "auto",
-   "en": "The one who left him—",
-   "vi": "Người nhờ cậu ấy,"
+   "en": "Who dropped him off—",
+   "vi": "Người gửi ấy,"
   },
   {
    "start": 54.5,
    "zh_end": 55.5,
    "speaker": "auto",
-   "en": "peach-colored hair?",
-   "vi": "tóc màu hồng phấn,"
+   "en": "peach hair?",
+   "vi": "tóc hồng phấn?"
   },
   {
    "start": 56.0,
    "zh_end": 56.75,
    "speaker": "auto",
-   "en": "Yes.",
-   "vi": "Đúng."
+   "en": "Yep.",
+   "vi": "Ừ."
   },
   {
    "start": 57.0,
    "zh_end": 58.0,
    "speaker": "auto",
-   "en": "Young voice.",
-   "vi": "Giọng trẻ lắm."
+   "en": "Sounded young.",
+   "vi": "Giọng non choẹt."
   },
   {
    "start": 58.0,
    "zh_end": 59.5,
    "speaker": "auto",
-   "en": "Up the slope.",
+   "en": "Headed uphill.",
    "vi": "Lên dốc rồi."
   },
   {
    "start": 61.0,
    "zh_end": 63.0,
    "speaker": "auto",
-   "en": "Are all good-looking people this kind?",
-   "vi": "Người đẹp ai cũng tốt bụng vậy sao?"
+   "en": "Are all pretty boys this nice?",
+   "vi": "Trai đẹp ai cũng tốt bụng vậy à?"
   },
   {
    "start": 63.75,
@@ -231,22 +231,22 @@
    "start": 66.5,
    "zh_end": 68.75,
    "speaker": "auto",
-   "en": "Sabito introduced him that way.",
-   "vi": "Sabito giới thiệu thế mà."
+   "en": "Sabito's intro, word for word.",
+   "vi": "Sabito giới thiệu y vậy."
   },
   {
    "start": 70.5,
    "zh_end": 72.5,
    "speaker": "auto",
    "en": "Sabito… got it.",
-   "vi": "Thì ra đọc là 'Sabi'."
+   "vi": "À, Sabito… nhớ rồi."
   },
   {
    "start": 73.0,
    "zh_end": 74.25,
    "speaker": "auto",
-   "en": "Take care of Giyu for me.",
-   "vi": "Nhờ cậu trông Giyu."
+   "en": "Babysit Giyu for me.",
+   "vi": "Trông Giyu giùm nhé."
   },
   {
    "start": 74.5,
@@ -259,120 +259,120 @@
    "start": 75.5,
    "zh_end": 77.0,
    "speaker": "auto",
-   "en": "I'm looking after him alone?",
-   "vi": "Để mình tôi trông cậu ấy à?"
+   "en": "Wait, solo babysitting?",
+   "vi": "Một mình tôi trông á?"
   },
   {
    "start": 77.75,
    "zh_end": 80.0,
    "speaker": "auto",
    "en": "A promise is a promise.",
-   "vi": "Đã hứa thì phải làm."
+   "vi": "Hứa rồi thì làm đi."
   },
   {
    "start": 80.5,
    "zh_end": 83.0,
    "speaker": "auto",
-   "en": "Easy for you to say!",
-   "vi": "Cậu nói nghe nhẹ nhàng ghê!"
+   "en": "Wow, so easy for YOU to say!",
+   "vi": "Nói thì dễ lắm!"
   },
   {
    "start": 84.0,
    "zh_end": 85.25,
    "speaker": "auto",
-   "en": "Just a little further in",
-   "vi": "Chỉ đi vào thêm chút"
+   "en": "Just a little deeper",
+   "vi": "Vào sâu chút nữa"
   },
   {
    "start": 85.25,
    "zh_end": 86.25,
    "speaker": "auto",
-   "en": "should be fine.",
+   "en": "can't hurt.",
    "vi": "chắc không sao."
   },
   {
    "start": 86.5,
    "zh_end": 88.0,
    "speaker": "auto",
-   "en": "Seen a boy in a fox mask",
-   "vi": "Có thấy cậu đeo mặt nạ cáo"
+   "en": "Seen a fox-mask boy",
+   "vi": "Có thấy cậu mặt cáo"
   },
   {
    "start": 88.0,
    "zh_end": 89.25,
    "speaker": "auto",
-   "en": "with a gentle voice?",
-   "vi": "giọng hiền lắm không?"
+   "en": "with a soft voice?",
+   "vi": "giọng hiền hiền không?"
   },
   {
    "start": 90.25,
    "zh_end": 91.25,
    "speaker": "auto",
-   "en": "He saved us.",
-   "vi": "Cậu ấy cứu chúng tôi."
+   "en": "He saved our butts.",
+   "vi": "Cậu ấy cứu bọn tôi."
   },
   {
    "start": 91.25,
    "zh_end": 92.5,
    "speaker": "auto",
    "en": "Went downhill.",
-   "vi": "Đi xuống núi rồi."
+   "vi": "Xuống núi rồi."
   },
   {
    "start": 92.5,
    "zh_end": 93.25,
    "speaker": "auto",
    "en": "Just now.",
-   "vi": "Vừa đi."
+   "vi": "Vừa xong."
   },
   {
    "start": 93.25,
    "zh_end": 94.25,
    "speaker": "auto",
-   "en": "He's killed lots of demons.",
-   "vi": "Cậu ấy diệt nhiều quỷ."
+   "en": "He's racked up demon kills.",
+   "vi": "Diệt quỷ đầy ra."
   },
   {
    "start": 94.25,
    "zh_end": 95.5,
    "speaker": "auto",
-   "en": "He'll pass.",
-   "vi": "Chắc chắn qua."
+   "en": "Easy pass.",
+   "vi": "Qua là cái chắc."
   },
   {
    "start": 96.0,
    "zh_end": 98.5,
    "speaker": "auto",
-   "en": "Up ahead is the Hand Demon's turf.",
-   "vi": "Trước mặt là đất Quỷ Tay."
+   "en": "Hand Demon country, dead ahead.",
+   "vi": "Phía trước là địa bàn Quỷ Tay."
   },
   {
    "start": 102.75,
    "zh_end": 105.5,
    "speaker": "auto",
-   "en": "Why is there a monster like this on Mount Fujikasane?",
-   "vi": "Sao núi Fujikasane lại có quái vật này?"
+   "en": "Why's a final boss living on Mount Fujikasane?!",
+   "vi": "Sao núi Fujikasane có trùm cuối?!"
   },
   {
    "start": 106.25,
    "zh_end": 108.0,
    "speaker": "auto",
-   "en": "Fox brat.",
+   "en": "Little fox.",
    "vi": "Nhóc mặt cáo."
   },
   {
    "start": 108.25,
    "zh_end": 111.5,
    "speaker": "auto",
-   "en": "Join your fellow students in my belly!",
-   "vi": "Đoàn tụ với đồng môn trong bụng ta đi!"
+   "en": "Go join your classmates in my belly!",
+   "vi": "Vào bụng ta đoàn tụ với bạn học đi!"
   },
   {
    "start": 112.25,
    "zh_end": 114.75,
    "speaker": "auto",
-   "en": "All of Urokodaki's children!",
-   "vi": "Lũ học trò của Urokodaki!"
+   "en": "Every last one of Urokodaki's kids!",
+   "vi": "Cả lò học trò Urokodaki!"
   },
   {
    "start": 120.75,
@@ -399,22 +399,22 @@
    "start": 129.75,
    "zh_end": 130.5,
    "speaker": "auto",
-   "en": "It broke.",
+   "en": "Snapped.",
    "vi": "Gãy rồi."
   },
   {
    "start": 130.5,
    "zh_end": 131.75,
    "speaker": "auto",
-   "en": "It's over.",
-   "vi": "Hết rồi."
+   "en": "Game over.",
+   "vi": "Hết cứu."
   },
   {
    "start": 131.75,
    "zh_end": 133.5,
    "speaker": "auto",
    "en": "Fox brat.",
-   "vi": "Nhóc mặt cáo."
+   "vi": "Nhãi mặt cáo."
   },
   {
    "start": 142.75,
@@ -427,8 +427,8 @@
    "start": 145.5,
    "zh_end": 146.0,
    "speaker": "auto",
-   "en": "He'll die?",
-   "vi": "Sẽ chết sao?"
+   "en": "He dies?",
+   "vi": "Chết sao?"
   },
   {
    "start": 147.0,
@@ -442,42 +442,42 @@
    "zh_end": 150.5,
    "speaker": "auto",
    "en": "This time, I save you.",
-   "vi": "Giờ tôi cứu cậu."
+   "vi": "Lần này tôi cứu cậu."
   },
   {
    "start": 152.0,
    "zh_end": 153.75,
    "speaker": "auto",
-   "en": "History isn't set in stone.",
-   "vi": "Lịch sử không cố định."
+   "en": "History's not written in stone.",
+   "vi": "Lịch sử đâu có đóng khung."
   },
   {
    "start": 153.75,
    "zh_end": 155.0,
    "speaker": "auto",
-   "en": "It can be changed.",
-   "vi": "Có thể thay đổi."
+   "en": "It can be rewritten.",
+   "vi": "Viết lại được."
   },
   {
    "start": 155.25,
    "zh_end": 156.5,
    "speaker": "auto",
-   "en": "It's over.",
-   "vi": "Hết rồi."
+   "en": "You're finished.",
+   "vi": "Xong đời rồi."
   },
   {
    "start": 156.5,
    "zh_end": 158.25,
    "speaker": "auto",
    "en": "Fox brat!",
-   "vi": "Nhóc mặt cáo!"
+   "vi": "Thằng mặt cáo!"
   },
   {
    "start": 165.0,
    "zh_end": 167.25,
    "speaker": "auto",
-   "en": "Careful, its hands come from underground!",
-   "vi": "Cẩn thận, tay nó đánh lén từ dưới đất!"
+   "en": "Watch out, hands from underground!",
+   "vi": "Coi chừng, tay nó chui từ dưới đất!"
   },
   {
    "start": 167.75,
@@ -490,155 +490,155 @@
    "start": 169.0,
    "zh_end": 170.25,
    "speaker": "auto",
-   "en": "Damn it!",
-   "vi": "Đáng ghét!"
+   "en": "Dang it!",
+   "vi": "Chết tiệt!"
   },
   {
    "start": 170.5,
    "zh_end": 171.75,
    "speaker": "auto",
    "en": "So close!",
-   "vi": "Chỉ thiếu chút nữa!"
+   "vi": "Suýt nữa!"
   },
   {
    "start": 173.75,
    "zh_end": 174.75,
    "speaker": "auto",
-   "en": "Fox brat,",
-   "vi": "Nhóc mặt cáo,"
+   "en": "Little fox,",
+   "vi": "Nhóc cáo,"
   },
   {
    "start": 175.25,
    "zh_end": 177.75,
    "speaker": "auto",
    "en": "what'll you block me with now?",
-   "vi": "giờ lấy gì chặn ta?"
+   "vi": "giờ lấy gì đỡ ta?"
   },
   {
    "start": 177.75,
    "zh_end": 180.25,
    "speaker": "auto",
-   "en": "He doesn't just give his kids warding masks,",
-   "vi": "Không chỉ làm mặt nạ trừ tà cho lũ nhóc,"
+   "en": "Your master's warding masks are junk,",
+   "vi": "Mặt nạ trừ tà của thầy ngươi đã dỏm,"
   },
   {
    "start": 180.25,
    "zh_end": 182.0,
    "speaker": "auto",
-   "en": "his swords break this easily too!",
-   "vi": "kiếm cũng yếu ớt thế này!"
+   "en": "and his swords snap like twigs!",
+   "vi": "kiếm cũng gãy như que củi!"
   },
   {
    "start": 182.0,
    "zh_end": 183.5,
    "speaker": "auto",
-   "en": "Don't insult our master!",
-   "vi": "Không được sỉ nhục sư phụ!"
+   "en": "Don't you dare insult Master!",
+   "vi": "Cấm xúc phạm sư phụ!"
   },
   {
    "start": 183.5,
    "zh_end": 185.0,
    "speaker": "auto",
-   "en": "He mattered to you.",
-   "vi": "Chắc người đó quan trọng lắm."
+   "en": "He matters to you, huh.",
+   "vi": "Quý sư phụ lắm nhỉ."
   },
   {
    "start": 188.75,
    "zh_end": 189.25,
    "speaker": "auto",
-   "en": "Demons understand that?",
-   "vi": "Quỷ cũng hiểu sao?"
+   "en": "Demons get that?",
+   "vi": "Quỷ cũng hiểu à?"
   },
   {
    "start": 190.75,
    "zh_end": 192.0,
    "speaker": "auto",
-   "en": "Disgusting thing.",
-   "vi": "Thứ ghê tởm."
+   "en": "Gross.",
+   "vi": "Kinh tởm."
   },
   {
    "start": 192.25,
    "zh_end": 194.5,
    "speaker": "auto",
-   "en": "Forty years, and you still won't go away?",
-   "vi": "40 năm rồi sao vẫn còn ám?"
+   "en": "Forty years and you're STILL here?",
+   "vi": "40 năm rồi vẫn còn ám ở đây à?"
   },
   {
    "start": 194.75,
    "zh_end": 196.0,
    "speaker": "auto",
-   "en": "Didn't I just say?",
-   "vi": "Ta vừa nói rồi mà?"
+   "en": "Didn't I just tell you?",
+   "vi": "Ta vừa nói rồi còn gì?"
   },
   {
    "start": 202.5,
    "zh_end": 204.0,
    "speaker": "auto",
-   "en": "You didn't hit him this hard.",
-   "vi": "Đánh nó còn không mạnh thế."
+   "en": "You went easy on him!",
+   "vi": "Đánh nó nhẹ thế cơ mà!"
   },
   {
    "start": 204.25,
    "zh_end": 205.5,
    "speaker": "auto",
-   "en": "You're targeting me!",
-   "vi": "Ngươi nhắm vào ta!"
+   "en": "You've got beef with me!",
+   "vi": "Ngươi thù ta à!"
   },
   {
    "start": 210.0,
    "zh_end": 211.75,
    "speaker": "auto",
-   "en": "Flame Breathing still rejects me.",
-   "vi": "Hơi thở của Lửa vẫn bài xích tôi."
+   "en": "Flame Breathing still hates me.",
+   "vi": "Hơi thở của Lửa vẫn chê tôi."
   },
   {
    "start": 212.0,
    "zh_end": 213.5,
    "speaker": "auto",
-   "en": "Cutting off my hand in one strike…",
-   "vi": "Một nhát chém đứt tay ta…"
+   "en": "One slice took my hand…",
+   "vi": "Một nhát đứt tay ta…"
   },
   {
    "start": 213.5,
    "zh_end": 215.0,
    "speaker": "auto",
-   "en": "won't kill me.",
-   "vi": "cũng không giết được ta."
+   "en": "but it won't kill me.",
+   "vi": "nhưng chưa giết được ta."
   },
   {
    "start": 219.5,
    "zh_end": 220.25,
    "speaker": "auto",
-   "en": "It's over.",
+   "en": "Welp. Done.",
    "vi": "Toi rồi."
   },
   {
    "start": 225.5,
    "zh_end": 227.0,
    "speaker": "auto",
-   "en": "Over here, quick!",
-   "vi": "Mau lại đây!"
+   "en": "Over here, now!",
+   "vi": "Lại đây mau!"
   },
   {
    "start": 230.25,
    "zh_end": 231.25,
    "speaker": "auto",
-   "en": "Got you!",
-   "vi": "Bắt được rồi!"
+   "en": "Gotcha!",
+   "vi": "Tóm được rồi!"
   },
   {
    "start": 240.25,
    "zh_end": 241.25,
    "speaker": "auto",
-   "en": "Fine.",
-   "vi": "Chịu luôn."
+   "en": "Whatever.",
+   "vi": "Thây kệ."
   },
   {
    "start": 241.25,
    "zh_end": 242.5,
    "speaker": "auto",
-   "en": "Won't last three seconds.",
-   "vi": "Không sống quá ba giây."
+   "en": "Three seconds, tops.",
+   "vi": "Sống không quá ba giây."
   },
   {
    "start": 243.5,
@@ -665,7 +665,7 @@
    "start": 254.5,
    "zh_end": 255.5,
    "speaker": "auto",
-   "en": "Impossible!",
+   "en": "No way!",
    "vi": "Không thể nào!"
   },
   {
@@ -673,112 +673,112 @@
    "zh_end": 257.25,
    "speaker": "auto",
    "en": "My neck…",
-   "vi": "Cổ của ta…"
+   "vi": "Cổ ta…"
   },
   {
    "start": 259.5,
    "zh_end": 260.5,
    "speaker": "auto",
-   "en": "You okay?",
-   "vi": "Cậu không sao chứ?"
+   "en": "You alive?",
+   "vi": "Cậu ổn chứ?"
   },
   {
    "start": 261.75,
    "zh_end": 262.75,
    "speaker": "auto",
-   "en": "Not dead yet.",
+   "en": "Not dead. Yet.",
    "vi": "Tạm thời chưa chết."
   },
   {
    "start": 263.25,
    "zh_end": 264.75,
    "speaker": "auto",
-   "en": "I just wanna curse the world.",
-   "vi": "Chỉ muốn chửi thề."
+   "en": "Honestly, I wanna scream.",
+   "vi": "Chỉ muốn chửi một tràng."
   },
   {
    "start": 265.25,
    "zh_end": 266.5,
    "speaker": "auto",
-   "en": "It's not fair…",
-   "vi": "Không cam lòng…"
+   "en": "So unfair…",
+   "vi": "Không cam tâm…"
   },
   {
    "start": 267.25,
    "zh_end": 270.25,
    "speaker": "auto",
-   "en": "I gave so much to become strong.",
-   "vi": "Ta đã bỏ ra bao nhiêu để mạnh lên."
+   "en": "I sacrificed so much to get strong.",
+   "vi": "Ta đã đánh đổi bao thứ để mạnh lên."
   },
   {
    "start": 270.75,
    "zh_end": 273.0,
    "speaker": "auto",
-   "en": "And the one who made me a demon…",
+   "en": "And the one who turned me…",
    "vi": "Còn kẻ biến ta thành quỷ…"
   },
   {
    "start": 277.5,
    "zh_end": 279.5,
    "speaker": "auto",
-   "en": "You got one thing wrong earlier.",
-   "vi": "Lúc nãy có một câu ngươi nói sai."
+   "en": "You were wrong about one thing.",
+   "vi": "Có một câu ngươi nói sai."
   },
   {
    "start": 279.75,
    "zh_end": 281.5,
    "speaker": "auto",
-   "en": "Demons do understand human feelings.",
-   "vi": "Quỷ hiểu được cảm xúc con người."
+   "en": "Demons DO get human feelings.",
+   "vi": "Quỷ cũng hiểu lòng người đấy."
   },
   {
    "start": 287.0,
    "zh_end": 288.25,
    "speaker": "auto",
    "en": "Since you woke up,",
-   "vi": "Từ lúc cậu tỉnh,"
+   "vi": "Từ lúc tỉnh dậy,"
   },
   {
    "start": 288.25,
    "zh_end": 289.25,
    "speaker": "auto",
-   "en": "you haven't said a word.",
-   "vi": "cậu chưa nói câu nào."
+   "en": "not one word.",
+   "vi": "im thin thít."
   },
   {
    "start": 290.75,
    "zh_end": 292.0,
    "speaker": "auto",
-   "en": "He may look stern,",
-   "vi": "Đừng thấy cậu ấy mặt lạnh,"
+   "en": "He looks grumpy,",
+   "vi": "Mặt lạnh vậy thôi,"
   },
   {
    "start": 292.0,
    "zh_end": 293.25,
    "speaker": "auto",
-   "en": "but he's actually nice.",
-   "vi": "thật ra tốt bụng lắm."
+   "en": "but he's a softie.",
+   "vi": "chứ tốt bụng lắm."
   },
   {
    "start": 294.0,
    "zh_end": 295.0,
    "speaker": "auto",
-   "en": "Thank you.",
+   "en": "Thanks.",
    "vi": "Cảm ơn."
   },
   {
    "start": 296.75,
    "zh_end": 299.0,
    "speaker": "auto",
-   "en": "A demon over forty years old in the Selection—",
-   "vi": "Quỷ sống hơn 40 năm xuất hiện trong tuyển chọn,"
+   "en": "A forty-year demon at the Selection—",
+   "vi": "Quỷ 40 năm mà thả vào tuyển chọn,"
   },
   {
    "start": 299.0,
    "zh_end": 300.5,
    "speaker": "auto",
-   "en": "isn't that too much?",
-   "vi": "có quá đáng không?"
+   "en": "isn't that a bit much?",
+   "vi": "có hơi quá không?"
   }
  ],
  "auto_gender": false,
@@ -820,5 +820,6 @@
    "fs": 0.07,
    "center": true
   }
- ]
+ ],
+ "rev": 4
 }
