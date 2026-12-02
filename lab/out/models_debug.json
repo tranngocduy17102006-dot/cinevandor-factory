@@ -1,0 +1,32 @@
+{
+ "gh_json": {
+  "https://models.github.ai/catalog/models": {
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 4,
+   "text": "OK\r\n"
+  },
+  "https://models.github.ai/inference/chat/completions": {
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 4,
+   "text": "OK\r\n"
+  },
+  "https://models.inference.ai.azure.com/chat/completions": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'models.inference.ai.azure.com\\', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError(\"HTTPSConnection(host=\\'models.inference.ai.azure.com\\', port=443): Failed to resolve \\'models.inference.ai.azure.com\\' ([Errno -2] Name or service not known)\"))'))"
+ },
+ "plain": {
+  "https://models.github.ai/catalog/models": {
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 4,
+   "text": "OK\r\n"
+  },
+  "https://models.github.ai/inference/chat/completions": {
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 4,
+   "text": "OK\r\n"
+  },
+  "https://models.inference.ai.azure.com/chat/completions": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'models.inference.ai.azure.com\\', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError(\"HTTPSConnection(host=\\'models.inference.ai.azure.com\\', port=443): Failed to resolve \\'models.inference.ai.azure.com\\' ([Errno -2] Name or service not known)\"))'))"
+ }
+}
