@@ -150,3 +150,29 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) đưa VieNeu (nhánh 28/11) lên bản main hiện tại (edge+vcline, lip_timing, matrix) — đây là cải tiến VI đáng nhất; (2) Real-ESRGAN animevideov3 qua ncnn-vulkan trên CPU (lavapipe) hoặc Colab cho 10 s để so với Anime4K; (3) zh_end từ ASR; (4) Shorts (OpenShorts).
 
 **Nguồn**: https://github.com/TianZerL/Anime4KCPP · https://github.com/nothings/stb · https://github.com/k2-fsa/OmniVoice · https://huggingface.co/k2-fsa/OmniVoice · https://pypi.org/project/omnivoice/ · https://huggingface.co/CC-TM/OmniVoice-GGUF · https://huggingface.co/anphunl/Kokoro-Vietnamese · https://github.com/GrepCut/OpenClipper · https://github.com/mutonby/openshorts · https://github.com/Zyphra/ZONOS3-Mini
+
+## 2026-12-03 — Đưa VieNeu lên nhà máy hiện tại (edge+vcline, lip_timing, matrix): 0 câu trễ, nhanh gấp ~1.2–2.4 lần
+
+**Phát hiện**
+1. Chatterbox (Resemble AI) — từ 08/2026 Resemble ngừng hỗ trợ thương mại, giữ mã/trọng số MIT dạng "lưu trữ nghiên cứu", không cập nhật nữa. Multilingual V3 (10/06/2026) có thêm tiếng Việt nhưng chính Resemble ghi CER tiếng Việt 75% — không đạt, khuyên không dùng thương mại. → Giấy phép MIT vẫn cho dùng Chatterbox-VC (nhà máy đang dùng), nhưng nên ghim phiên bản (chatterbox-tts chưa ghim trong dub.yml) vì sẽ không có bản sửa lỗi. Nguồn: https://www.resemble.ai/resources/chatterbox-multilingual-v3-tts-with-embedded-watermarking-for-25-languages · https://www.resemble.ai/learn/models/chatterbox-multilingual
+2. Qwen3-ASR (Alibaba Qwen) — https://github.com/QwenLM/Qwen3-ASR · pip `qwen-asr`, 0.6B/1.7B, 52 ngôn ngữ (có zh + 22 phương ngữ, ja, vi), Qwen3-ForcedAligner-0.6B cho mốc thời gian từng chữ (zh/ja). Hỗ trợ Transformers từ 26/06/2026. README không ghi giấy phép (chưa xác minh — kiểm tra HF model card trước khi dùng). Ví dụ chỉ GPU; 0.6B có thể chạy CPU chậm. Ứng viên thay faster-whisper nếu cần tên riêng/phương ngữ chuẩn hơn. Chưa thử.
+3. FunClip (ModelScope) — https://github.com/modelscope/FunClip · MIT, ~6.4k sao. Cắt clip/Shorts dựa trên nhận dạng tiếng Trung (FunASR) + LLM chọn đoạn, chạy CPU. Hợp với video nguồn tiếng Trung. Chưa thử.
+4. OpenShorts — https://github.com/mutonby/openshorts · MIT (thư mục cloud/ giấy phép riêng), ~9.7k sao, ảnh Docker mặc định CPU, có CLI `pip install openshorts` + MCP stdio. Cần key Gemini (miễn phí có giới hạn) cho chọn đoạn; có thể thay bằng LLM local. Bám khuôn mặt người → chưa chắc ổn với nhân vật hoạt hình. Chưa thử.
+5. SEDiT (arXiv 2605.14894) — xoá phụ đề không cần mặt nạ bằng diffusion 1 bước, nhưng cần GPU cỡ A800, chưa thấy mã/trọng số → bỏ qua.
+- Đã xem, bỏ qua: YouTube MCP mã nguồn mở (đã có vidIQ/Windsor.ai); bảng "awesome-ai-video-for-creators" (0 sao, chỉ dùng để dò).
+
+**Thử nghiệm** (nhánh `improve/2026-12-03-vieneu-main` từ main hiện tại; engine tuỳ chọn mới `"vieneu"` và `"vieneu+vcline"` trong dub.py + `"langs"` để chạy riêng 1 ngôn ngữ; `vieneu==3.8.5`; dub.yml trên nhánh chỉ chạy jobs/ep1-test*, lưu kết quả về chính nhánh; 3 bản sao EP1, cùng `lip_timing:true, auto_gender:false, lead_in:0.15` như ds1p4; chỉ VI)
+- Run 46939277167 (OK, 3 job song song):
+  - A `ep1-test` = edge+vcline (cấu hình nhà máy hiện tại): 542 s, câu trễ >0.3 s: 4 câu / 1.98 s.
+  - B `ep1-test-c` = vieneu+vcline (giọng có sẵn Hải Đăng/Thiện Minh/Trúc Ly/Ngọc Huyền → đổi sang giọng gốc từng câu): 458 s, 0 câu trễ.
+  - C `ep1-test-b` = vieneu clone thẳng giọng gốc (mẫu theo nhân vật, vì EP1 chưa có zh_end nên mẫu từng câu chỉ 2 s): 229 s (nhanh gấp 2.4 lần A), 0 câu trễ.
+  - Mức giọng (phần có tiếng): A −13.4 dB, B −14.1 dB, C −21.8 dB → C nhỏ hơn ~8 dB so với nhạc nền.
+- Run 46943904129 (chỉ C, thêm loudnorm từng câu): Dub OK (275 s, 1 câu trễ 0.41 s), bước lưu báo lỗi nhưng kết quả vẫn được commit. loudnorm KHÔNG nâng được mức (−21.6 dB, có lẽ câu quá ngắn) → lần sau dùng tăng âm cố định (+7 dB) + alimiter. Kết quả run 1 của C giữ ở out/ep1-test-b-run1.
+- Ghi chú: mỗi lần push nhánh, GitHub tự tạo thêm 1 run "push" bị trễ (~1 phút sau dispatch); đã huỷ 2 run thừa (46939365507, 46947129306). Lần sau chỉ dùng push HOẶC dispatch, không cả hai.
+- File nghe so sánh: đoạn 0–20 s, A/B/C nối liền (gửi người dùng).
+
+**Đánh giá**: B (vieneu+vcline) là ứng viên tốt nhất cho Mr.sacred beast: nhịp giọng Việt tự nhiên hơn Edge (giọng gốc Bắc của VieNeu), vẫn đổi sang âm sắc nhân vật gốc, 0 câu trễ, nhanh hơn 15%. C nhanh nhất nhưng nhỏ tiếng và phụ thuộc mẫu giọng. Cần người dùng nghe xác nhận trước khi đưa vào main (thay 1 dòng `"vi": "vieneu+vcline"` + thêm `pip install vieneu==3.8.5` vào dub.yml).
+
+**Lần sau nên thử**: (1) C với tăng âm +7 dB; (2) ghim `chatterbox-tts==0.1.7` (dự án đã ngừng); (3) FunClip/OpenShorts cắt Shorts; (4) zh_end từ ASR (mẫu giọng từng câu dài hơn → clone tốt hơn).
+
+**Nguồn**: https://github.com/pnnbao97/VieNeu-TTS · https://github.com/QwenLM/Qwen3-ASR · https://github.com/modelscope/FunClip · https://github.com/mutonby/openshorts · https://huggingface.co/papers/2605.14894.md · https://www.resemble.ai/learn/models/chatterbox-multilingual
