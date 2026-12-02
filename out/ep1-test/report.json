@@ -1,0 +1,218 @@
+{
+ "vi": {
+  "windows": [
+   [
+    0.17,
+    2.4
+   ],
+   [
+    2.4,
+    4.52
+   ],
+   [
+    6.09,
+    6.84
+   ],
+   [
+    7.59,
+    9.4
+   ],
+   [
+    9.4,
+    12.3
+   ],
+   [
+    12.3,
+    14.3
+   ],
+   [
+    14.3,
+    15.89
+   ],
+   [
+    16.39,
+    18.3
+   ],
+   [
+    18.3,
+    19.65
+   ],
+   [
+    22.45,
+    23.3
+   ],
+   [
+    23.3,
+    25.08
+   ],
+   [
+    26.2,
+    28.57
+   ],
+   [
+    29.0,
+    31.0
+   ],
+   [
+    31.0,
+    32.1
+   ],
+   [
+    35.97,
+    37.4
+   ],
+   [
+    37.4,
+    40.13
+   ],
+   [
+    40.67,
+    41.71
+   ],
+   [
+    43.47,
+    44.29
+   ],
+   [
+    45.03,
+    46.4
+   ],
+   [
+    46.4,
+    49.4
+   ],
+   [
+    49.4,
+    52.18
+   ],
+   [
+    52.55,
+    53.92
+   ],
+   [
+    54.67,
+    55.3
+   ],
+   [
+    55.3,
+    56.8
+   ],
+   [
+    56.8,
+    58.8
+   ],
+   [
+    58.8,
+    60.79
+   ],
+   [
+    64.55,
+    66.3
+   ],
+   [
+    66.3,
+    68.07
+   ],
+   [
+    81.64,
+    83.0
+   ],
+   [
+    87.98,
+    88.8
+   ],
+   [
+    88.8,
+    90.3
+   ],
+   [
+    91.24,
+    92.3
+   ],
+   [
+    92.3,
+    94.4
+   ],
+   [
+    95.2,
+    98.13
+   ],
+   [
+    100.2,
+    100.88
+   ],
+   [
+    101.32,
+    103.45
+   ]
+  ],
+  "engine": "edge+vcline",
+  "voices_used": {
+   "mc": "vi-VN-NamMinhNeural|+5%|+18Hz -> vc(original line voice)",
+   "kidA": "vi-VN-HoaiMyNeural|+6%|+0Hz -> vc(original line voice)",
+   "jesse": "vi-VN-HoaiMyNeural|+4%|+30Hz -> vc(original line voice)",
+   "kidB": "vi-VN-HoaiMyNeural|-6%|-12Hz -> vc(original line voice)",
+   "buggy": "vi-VN-NamMinhNeural|+12%|+38Hz -> vc(original line voice)",
+   "shanks": "vi-VN-NamMinhNeural|+0%|-4Hz -> vc(original line voice)"
+  },
+  "skipped_lines": [],
+  "overruns": [
+   {
+    "line": 2,
+    "over_s": 0.49
+   },
+   {
+    "line": 10,
+    "over_s": 0.47
+   },
+   {
+    "line": 22,
+    "over_s": 0.57
+   },
+   {
+    "line": 34,
+    "over_s": 0.45
+   }
+  ],
+  "genders": {
+   "0": null,
+   "1": null,
+   "2": null,
+   "3": null,
+   "4": null,
+   "5": null,
+   "6": null,
+   "7": null,
+   "8": null,
+   "9": null,
+   "10": null,
+   "11": null,
+   "12": null,
+   "13": null,
+   "14": null,
+   "15": null,
+   "16": null,
+   "17": null,
+   "18": null,
+   "19": null,
+   "20": null,
+   "21": null,
+   "22": null,
+   "23": null,
+   "24": null,
+   "25": null,
+   "26": null,
+   "27": null,
+   "28": null,
+   "29": null,
+   "30": null,
+   "31": null,
+   "32": null,
+   "33": null,
+   "34": null,
+   "35": null
+  },
+  "f0": {},
+  "seconds": 542.4
+ }
+}
