@@ -24,7 +24,7 @@ jobs:
       - name: Run
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python lab/test1.py
+        run: python lab/${LAB_SCRIPT:-test2.py}
       - name: Save
         if: always()
         run: |
