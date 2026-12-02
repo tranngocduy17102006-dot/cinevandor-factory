@@ -216,7 +216,11 @@ def vieneu_tts(text, spec, ref, dest):
     m = _CB["vn"]
     t0 = time.time()
     wav = m.infer(text, ref_audio=str(ref), denoise=True) if spec == "clone" else m.infer(text, voice=spec)
-    sf.write(str(dest), wav, m.sample_rate)
+    tmp = dest.with_name(dest.stem + "_raw.wav")
+    sf.write(str(tmp), wav, m.sample_rate)
+    # clones came out ~9 dB quieter than Edge/VC lines (run 46939277167) -> level each line
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-af", "loudnorm=I=-18:TP=-2:LRA=11",
+         "-ar", str(m.sample_rate), str(dest)])
     print(f"vieneu {spec}: {time.time()-t0:.1f}s for {len(wav)/m.sample_rate:.1f}s audio", flush=True)
 
 
