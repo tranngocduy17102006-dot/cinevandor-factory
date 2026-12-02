@@ -87,7 +87,6 @@ jobs:
           K_HF_HUGGINGFACE_AIP_KEY: ${{ secrets.HUGGINGFACE_AIP_KEY }}
           K_HF_HUGGING_FACE_API_KEY: ${{ secrets.HUGGING_FACE_API_KEY }}
           K_HF_HUGGING_FACE_AIP_KEY: ${{ secrets.HUGGING_FACE_AIP_KEY }}
-          K_HF_API_TOKEN: ${{ secrets.HF_API_TOKEN }}
         run: python lab/test5.py
       - name: Save
         if: always()
