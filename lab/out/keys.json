@@ -1,0 +1,22 @@
+{
+ "GEMINI_API_KEY": {
+  "service": "GEMINI",
+  "works": true,
+  "status": 200
+ },
+ "GROQ_AIP_KEY": {
+  "service": "GROQ",
+  "works": true,
+  "status": 200
+ },
+ "HF_HUGGINGFACE_API_KEY": {
+  "service": "HF",
+  "works": true,
+  "status": 200
+ },
+ "OPENROUTER_AIP_KEY": {
+  "service": "OPENROUTER",
+  "works": true,
+  "status": 200
+ }
+}
