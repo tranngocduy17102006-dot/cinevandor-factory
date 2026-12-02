@@ -1,0 +1,33 @@
+name: lab
+on:
+  push:
+    paths: ["lab/*.py", ".github/workflows/lab.yml"]
+permissions:
+  contents: write
+  models: read
+concurrency: lab
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q demucs==4.0.1 soundfile requests scikit-learn speechbrain chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q vieneu || pip install -q vieneu --extra-index-url https://pnnbao97.github.io/llama-cpp-python-v0.3.16/cpu/
+      - name: Run
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python lab/test1.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "factory-bot"; git config user.email "factory-bot@users.noreply.github.com"
+          git add lab/out && git commit -m "lab results" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
