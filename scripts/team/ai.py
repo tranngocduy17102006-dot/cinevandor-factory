@@ -33,6 +33,11 @@ def _pick(prefs):
     return next((m for m in prefs if m in names), prefs[0])
 
 
+def _chain(prefs):
+    names = _models()
+    return [m for m in prefs if m in names] or prefs[:1]
+
+
 def _post(model, body, timeout=600, tries=4):
     for k in range(tries):
         try:
@@ -54,11 +59,18 @@ def audio_part(path, mime="audio/mp3"):
 
 
 def gemini(parts, *, listen=False, as_json=False, temperature=0.7):
-    model = _pick(LISTEN_MODELS if listen else TEXT_MODELS)
     cfg = {"temperature": temperature}
     if as_json:
         cfg["responseMimeType"] = "application/json"
-    out = _post(model, {"contents": [{"parts": parts}], "generationConfig": cfg})
+    err = None
+    for model in _chain(LISTEN_MODELS if listen else TEXT_MODELS):  # overloaded? hand the job to the next model
+        try:
+            out = _post(model, {"contents": [{"parts": parts}], "generationConfig": cfg}, tries=2)
+            break
+        except RuntimeError as e:
+            err = e
+    else:
+        raise err
     text = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"])
     if as_json:
         text = text.strip().removeprefix("```json").removeprefix("```").removesuffix("```")
@@ -68,11 +80,18 @@ def gemini(parts, *, listen=False, as_json=False, temperature=0.7):
 
 def gemini_tts(text, voice, dest_wav):
     """Emotional speech; the style instruction is written into the text itself."""
-    model = _pick(TTS_MODELS)
     body = {"contents": [{"parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
-    out = _post(model, body, timeout=180, tries=2)
+    err = None
+    for model in _chain(TTS_MODELS):
+        try:
+            out = _post(model, body, timeout=180, tries=2)
+            break
+        except RuntimeError as e:
+            err = e
+    else:
+        raise err
     pcm = base64.b64decode(out["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
     import subprocess, tempfile
     with tempfile.NamedTemporaryFile(suffix=".pcm", delete=False) as f:

@@ -347,6 +347,18 @@ def main(job_dir):
                             if new_lines[i].get(lg):
                                 ln["draft_" + lg] = ln.get(lg, "")
                                 ln[lg] = new_lines[i][lg].strip()
+        for c, sp in speakers.items():
+            votes = [notes[i]["gender"] for i, cc in spk.items() if cc == c and notes.get(i, {}).get("gender") in ("m", "f")]
+            if sp["f0"] >= 235:
+                sp["gender"] = "f"
+            elif 0 < sp["f0"] <= 170:
+                sp["gender"] = "m"
+            elif votes:
+                sp["gender"] = max(("m", "f"), key=votes.count)
+            if len(speakers) > 1 and 170 < sp["f0"] < 235:  # unclear: compare with the other characters
+                others = [o["f0"] for k, o in speakers.items() if k != c and o["lines"] >= 3]
+                if others and sp["lines"] >= 3 and sp["f0"] < max(others) - 40:
+                    sp["gender"] = "m"
         for i, ln in enumerate(job["lines"]):
             g = ln.get("gender") or (speakers.get(spk.get(i), {}) or {}).get("gender")
             if notes.get(i, {}).get("gender") in ("m", "f") and (g is None or (speakers.get(spk.get(i), {}) or {}).get("lines", 0) <= 2):
@@ -474,8 +486,14 @@ def main(job_dir):
             inputs += ["-i", str(f)]
             ms = int(st * 1000)
             filt.append(f"[{k}:a]adelay={ms}|{ms}[v{k}]")
-        mixin = "[bg]" + "".join(f"[v{k}]" for k in range(1, len(clips) + 1))
-        filt.append(f"{mixin}amix=inputs={len(clips)+1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        vmix = "".join(f"[v{k}]" for k in range(1, len(clips) + 1))
+        if job.get("duck", True) and clips:
+            filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
+            filt.append("[vm]asplit=2[vk][vo]")
+            filt.append("[bg][vk]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350:makeup=1[bgd]")
+            filt.append("[bgd][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        else:
+            filt.append(f"[bg]{vmix}amix=inputs={len(clips)+1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         vin, vfc = [], []
         for k, (st, f, _) in enumerate(clips):
             vin += ["-i", str(f)]
