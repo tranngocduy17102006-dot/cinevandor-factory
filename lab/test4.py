@@ -11,7 +11,7 @@ names = [m["name"] for m in r.json().get("models", [])] if r.ok else []
 res["models"] = [n for n in names if "gemini" in n]
 if not r.ok:
     res["models_error"] = r.text[:300]
-pick = next((m for m in ("models/gemini-2.5-flash", "models/gemini-flash-latest", "models/gemini-2.0-flash") if m in names), names[0] if names else None)
+pick = next((m for m in ("models/gemini-flash-latest", "models/gemini-3.8-flash", "models/gemini-3.5-flash") if m in names), names[0] if names else None)
 res["picked"] = pick
 if pick:
     subprocess.run("cat out/ds1p1/ds1p1_vi_final.mp4.part* > /tmp/p1.mp4", shell=True, check=True)
@@ -30,5 +30,22 @@ if pick:
         res["review"] = g.json()["candidates"][0]["content"]["parts"][0]["text"]
     except Exception:
         res["review"] = g.text[:800]
+# emotional Vietnamese / English TTS from Gemini
+for tm in ("models/gemini-3.8-flash-tts", "models/gemini-3.1-flash-tts-preview", "models/gemini-2.5-flash-preview-tts"):
+    if tm not in names: continue
+    for tag, voice, text in (("vi_shout", "Puck", "Nói bằng giọng nam thanh niên Hà Nội, hoảng hốt và gào lên: Kẻ bị báo tử lại là tôi, thằng tóc trắng!"),
+                             ("vi_female", "Kore", "Nói bằng giọng nữ trẻ miền Bắc, trêu chọc vui vẻ: Kakushi bọn tôi nghiện hóng lắm."),
+                             ("en_sad", "Fenrir", "Say it quietly, close to tears: History's not written in stone. It can be rewritten.")):
+        body = {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"],
+                "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+        t = requests.post(f"{B}/{tm}:generateContent", headers=H, json=body, timeout=180)
+        try:
+            pcm = base64.b64decode(t.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+            open("/tmp/t.pcm", "wb").write(pcm)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "/tmp/t.pcm", "-b:a", "96k", str(OUT / f"gemtts_{tag}.mp3")], check=True)
+            res[f"tts_{tag}"] = tm
+        except Exception:
+            res[f"tts_{tag}"] = f"{t.status_code} {t.text[:300]}"
+    break
 json.dump(res, open(OUT / "gemini.json", "w"), ensure_ascii=False, indent=1)
 print(json.dumps({k: v for k, v in res.items() if k != "review"}, ensure_ascii=False)[:1500])
