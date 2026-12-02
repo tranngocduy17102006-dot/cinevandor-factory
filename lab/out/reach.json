@@ -1,0 +1,56 @@
+{
+ "https://models.github.ai/inference/chat/completions": {
+  "ip": "140.82.113.21",
+  "status": 200,
+  "ctype": "text/plain",
+  "text": "OK\r\n"
+ },
+ "https://api.github.com/zen": {
+  "ip": "140.82.113.6",
+  "status": 200,
+  "ctype": "text/plain;charset=utf-8",
+  "text": "Anything added dilutes everything else."
+ },
+ "https://generativelanguage.googleapis.com/v1beta/models": {
+  "ip": "172.217.117.4",
+  "status": 403,
+  "ctype": "application/json; charset=UTF-8",
+  "text": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n      "
+ },
+ "https://api.groq.com/openai/v1/models": {
+  "ip": "172.64.149.20",
+  "status": 401,
+  "ctype": "application/json",
+  "text": "{\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
+ },
+ "https://openrouter.ai/api/v1/models": {
+  "ip": "104.18.3.115",
+  "status": 200,
+  "ctype": "application/json",
+  "text": "{\"data\":[{\"id\":\"z-ai/glm-5.4\",\"canonical_slug\":\"z-ai/glm-5.4-20261202\",\"hugging_face_id\":\"zai-org/GLM-5.4\",\"name\":\"Z.ai: GLM 5.4\",\"created\":1796186836"
+ },
+ "https://api.mistral.ai/v1/models": {
+  "ip": "162.159.142.207",
+  "status": 401,
+  "ctype": "application/json",
+  "text": "{\"detail\":\"Missing or unsupported credentials\"}\n"
+ },
+ "https://huggingface.co/api/models?limit=1": {
+  "ip": "3.167.112.45",
+  "status": 200,
+  "ctype": "application/json; charset=utf-8",
+  "text": "[{\"_id\":\"6b049b1d8a1023b2240e813a\",\"id\":\"Amazon-FMR/Ergo\",\"likes\":1533,\"trendingScore\":1337,\"private\":false,\"downloads\":3035,\"tags\":[\"transformers\",\"s"
+ },
+ "https://api.cerebras.ai/v1/models": {
+  "ip": "104.18.11.146",
+  "status": 403,
+  "ctype": "application/json",
+  "text": "{\"detail\":\"Not authenticated\"}"
+ },
+ "https://example.com": {
+  "ip": "172.66.147.243",
+  "status": 200,
+  "ctype": "text/html; charset=utf-8",
+  "text": "<!doctype html><html lang=en><head><meta charset=utf-8><link rel=icon href=data:,><meta name=viewport content=\"width=device-width,initial-scale=1\"><ti"
+ }
+}
