@@ -339,6 +339,7 @@ def main(job_dir):
             print("WARNING casting skipped:", e, flush=True)
         if ai.has_gemini():
             notes = listener.listen(vocals, job["lines"], work)
+        if ai.has_gemini() or ai.has_openrouter() or ai.has_groq():
             if job["team"].get("rewrite", True):
                 new_lines = writer.write(job["lines"], notes, spk, speakers)
                 for i, ln in enumerate(job["lines"]):

@@ -33,8 +33,15 @@ def write(lines, notes, speakers_of, speakers):
                   "respect max_en/max_vi character limits strictly, match the speaker's gender in Vietnamese pronouns, "
                   "vary repeated ideas. Return JSON list of {\"i\":int,\"en\":str,\"vi\":str}.\n"
                   "Columns: index|speaker(gender)|emotion|max_en|max_vi|source|draft_en|draft_vi\n" + "\n".join(chunk))
+        if any(l.get("zh") for l in lines) and ai.has_openrouter():  # Chinese specialist explains jokes/puns first
+            try:
+                notes_zh = ai.openrouter("Explain briefly in English the meaning, tone, slang, puns or jokes of each Chinese "
+                                         "anime line below (keep the index). Lines:\n" + "\n".join(r.split("|draft_en=")[0] for r in chunk))
+                prompt += "\n\nNotes from a native Chinese expert about the source lines:\n" + notes_zh[:6000]
+            except Exception as e:
+                print("WARNING chinese expert skipped:", e, flush=True)
         try:
-            for x in ai.gemini([{"text": prompt}], as_json=True, temperature=0.8):
+            for x in ai.text_json(prompt, temperature=0.8):
                 out[int(x["i"])] = x
         except Exception as e:
             print("WARNING writer chunk skipped:", e, flush=True)

@@ -107,3 +107,44 @@ def groq(prompt, model="llama-3.3-70b-versatile", temperature=0.9):
                       timeout=120)
     r.raise_for_status()
     return r.json()["choices"][0]["message"]["content"]
+
+
+def has_openrouter():
+    return bool(os.environ.get("OPENROUTER_API_KEY"))
+
+
+def openrouter(prompt, models=("deepseek/deepseek-chat-v3.1:free", "qwen/qwen3-235b-a22b:free", "deepseek/deepseek-r1:free"),
+               temperature=0.8):
+    """Chinese-language specialists (DeepSeek, Qwen) through OpenRouter's free models."""
+    err = None
+    for m in models:
+        try:
+            r = requests.post("https://openrouter.ai/api/v1/chat/completions",
+                              headers={"Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}"},
+                              json={"model": m, "messages": [{"role": "user", "content": prompt}], "temperature": temperature},
+                              timeout=180)
+            if r.ok:
+                return r.json()["choices"][0]["message"]["content"]
+            err = f"{r.status_code} {r.text[:200]}"
+        except requests.RequestException as e:
+            err = repr(e)
+    raise RuntimeError(f"OpenRouter failed: {err}")
+
+
+def text_json(prompt, temperature=0.8):
+    """Ask the best available writer; if one is busy, hand the job to the next AI."""
+    errs = []
+    if has_gemini():
+        try:
+            return gemini([{"text": prompt}], as_json=True, temperature=temperature)
+        except Exception as e:
+            errs.append(f"gemini: {e}")
+    for name, ok, fn in (("openrouter", has_openrouter, openrouter), ("groq", has_groq, groq)):
+        if ok():
+            try:
+                t = fn(prompt + "\nReturn ONLY the JSON, no other text.", temperature=temperature)
+                t = t[t.find("["):t.rfind("]") + 1] if "[" in t else t
+                return json.loads(t)
+            except Exception as e:
+                errs.append(f"{name}: {e}")
+    raise RuntimeError("; ".join(errs) or "no AI key available")
