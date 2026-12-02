@@ -21,10 +21,74 @@ jobs:
           pip install -q requests
       - name: Run
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python lab/test4.py
+          K_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          K_GEMINI_AIP_KEY: ${{ secrets.GEMINI_AIP_KEY }}
+          K_GEMINI_API: ${{ secrets.GEMINI_API }}
+          K_GEMINI_AIP: ${{ secrets.GEMINI_AIP }}
+          K_GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          K_GEMINI_TOKEN: ${{ secrets.GEMINI_TOKEN }}
+          K_GEMINI_APIKEY: ${{ secrets.GEMINI_APIKEY }}
+          K_GEMINI_AIPKEY: ${{ secrets.GEMINI_AIPKEY }}
+          K_GEMINI_API_TOKEN: ${{ secrets.GEMINI_API_TOKEN }}
+          K_GEMINI_AIP_TOKEN: ${{ secrets.GEMINI_AIP_TOKEN }}
+          K_GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          K_GROQ_AIP_KEY: ${{ secrets.GROQ_AIP_KEY }}
+          K_GROQ_API: ${{ secrets.GROQ_API }}
+          K_GROQ_AIP: ${{ secrets.GROQ_AIP }}
+          K_GROQ_KEY: ${{ secrets.GROQ_KEY }}
+          K_GROQ_TOKEN: ${{ secrets.GROQ_TOKEN }}
+          K_GROQ_APIKEY: ${{ secrets.GROQ_APIKEY }}
+          K_GROQ_AIPKEY: ${{ secrets.GROQ_AIPKEY }}
+          K_GROQ_API_TOKEN: ${{ secrets.GROQ_API_TOKEN }}
+          K_GROQ_AIP_TOKEN: ${{ secrets.GROQ_AIP_TOKEN }}
+          K_OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          K_OPENROUTER_AIP_KEY: ${{ secrets.OPENROUTER_AIP_KEY }}
+          K_OPENROUTER_API: ${{ secrets.OPENROUTER_API }}
+          K_OPENROUTER_AIP: ${{ secrets.OPENROUTER_AIP }}
+          K_OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          K_OPENROUTER_TOKEN: ${{ secrets.OPENROUTER_TOKEN }}
+          K_OPENROUTER_APIKEY: ${{ secrets.OPENROUTER_APIKEY }}
+          K_OPENROUTER_AIPKEY: ${{ secrets.OPENROUTER_AIPKEY }}
+          K_OPENROUTER_API_TOKEN: ${{ secrets.OPENROUTER_API_TOKEN }}
+          K_OPENROUTER_AIP_TOKEN: ${{ secrets.OPENROUTER_AIP_TOKEN }}
+          K_HF_API_KEY: ${{ secrets.HF_API_KEY }}
+          K_HF_AIP_KEY: ${{ secrets.HF_AIP_KEY }}
+          K_HF_API: ${{ secrets.HF_API }}
+          K_HF_AIP: ${{ secrets.HF_AIP }}
+          K_HF_KEY: ${{ secrets.HF_KEY }}
+          K_HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          K_HF_APIKEY: ${{ secrets.HF_APIKEY }}
+          K_HF_AIPKEY: ${{ secrets.HF_AIPKEY }}
+          K_HF_API_TOKEN: ${{ secrets.HF_API_TOKEN }}
+          K_HF_AIP_TOKEN: ${{ secrets.HF_AIP_TOKEN }}
+          K_MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          K_MISTRAL_AIP_KEY: ${{ secrets.MISTRAL_AIP_KEY }}
+          K_MISTRAL_API: ${{ secrets.MISTRAL_API }}
+          K_MISTRAL_AIP: ${{ secrets.MISTRAL_AIP }}
+          K_MISTRAL_KEY: ${{ secrets.MISTRAL_KEY }}
+          K_MISTRAL_TOKEN: ${{ secrets.MISTRAL_TOKEN }}
+          K_MISTRAL_APIKEY: ${{ secrets.MISTRAL_APIKEY }}
+          K_MISTRAL_AIPKEY: ${{ secrets.MISTRAL_AIPKEY }}
+          K_MISTRAL_API_TOKEN: ${{ secrets.MISTRAL_API_TOKEN }}
+          K_MISTRAL_AIP_TOKEN: ${{ secrets.MISTRAL_AIP_TOKEN }}
+          K_CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          K_CEREBRAS_AIP_KEY: ${{ secrets.CEREBRAS_AIP_KEY }}
+          K_CEREBRAS_API: ${{ secrets.CEREBRAS_API }}
+          K_CEREBRAS_AIP: ${{ secrets.CEREBRAS_AIP }}
+          K_CEREBRAS_KEY: ${{ secrets.CEREBRAS_KEY }}
+          K_CEREBRAS_TOKEN: ${{ secrets.CEREBRAS_TOKEN }}
+          K_CEREBRAS_APIKEY: ${{ secrets.CEREBRAS_APIKEY }}
+          K_CEREBRAS_AIPKEY: ${{ secrets.CEREBRAS_AIPKEY }}
+          K_CEREBRAS_API_TOKEN: ${{ secrets.CEREBRAS_API_TOKEN }}
+          K_CEREBRAS_AIP_TOKEN: ${{ secrets.CEREBRAS_AIP_TOKEN }}
+          K_HF_HUGGINGFACE_TOKEN: ${{ secrets.HUGGINGFACE_TOKEN }}
+          K_HF_HUGGING_FACE_TOKEN: ${{ secrets.HUGGING_FACE_TOKEN }}
+          K_HF_HUGGINGFACE_API_KEY: ${{ secrets.HUGGINGFACE_API_KEY }}
+          K_HF_HUGGINGFACE_AIP_KEY: ${{ secrets.HUGGINGFACE_AIP_KEY }}
+          K_HF_HUGGING_FACE_API_KEY: ${{ secrets.HUGGING_FACE_API_KEY }}
+          K_HF_HUGGING_FACE_AIP_KEY: ${{ secrets.HUGGING_FACE_AIP_KEY }}
+          K_HF_API_TOKEN: ${{ secrets.HF_API_TOKEN }}
+        run: python lab/test5.py
       - name: Save
         if: always()
         run: |
