@@ -327,8 +327,35 @@ def main(job_dir):
         bg = bg2
     wins = speech_windows(vocals, job) if job.get("lip_timing", False) else None
     line_refs, char_refs = ({}, {})
-    if any(e.startswith("chatterbox") or "+vc" in e for e in engines.values()):
+    if any(e.startswith("chatterbox") or "+vc" in e or e == "team" for e in engines.values()):
         line_refs, char_refs = build_refs(job, vocals, work)
+    team_info, spk, speakers, notes = None, {}, {}, {}
+    if job.get("team"):  # the AI team: casting -> emotion coach -> script writer (voices + audience panel below)
+        from team import ai, casting, listener, writer, reviewer
+        from team import voices as tvoices
+        try:
+            spk, speakers = casting.cast(vocals, job["lines"], work, median_f0)
+        except Exception as e:
+            print("WARNING casting skipped:", e, flush=True)
+        if ai.has_gemini():
+            notes = listener.listen(vocals, job["lines"], work)
+            if job["team"].get("rewrite", True):
+                new_lines = writer.write(job["lines"], notes, spk, speakers)
+                for i, ln in enumerate(job["lines"]):
+                    if i in new_lines:
+                        for lg in ("en", "vi"):
+                            if new_lines[i].get(lg):
+                                ln["draft_" + lg] = ln.get(lg, "")
+                                ln[lg] = new_lines[i][lg].strip()
+        for i, ln in enumerate(job["lines"]):
+            g = ln.get("gender") or (speakers.get(spk.get(i), {}) or {}).get("gender")
+            if notes.get(i, {}).get("gender") in ("m", "f") and (g is None or (speakers.get(spk.get(i), {}) or {}).get("lines", 0) <= 2):
+                g = notes[i]["gender"]
+            ln["gender"] = g or "m"
+        team_info = {"speakers": {str(k): v for k, v in speakers.items()}, "line_speaker": {str(k): v for k, v in spk.items()},
+                     "notes": {str(k): v for k, v in notes.items()},
+                     "script": [{k: l.get(k) for k in ("start", "en", "vi", "draft_en", "draft_vi", "gender")} for l in job["lines"]]}
+        (out_dir / "team.json").write_text(json.dumps(team_info, ensure_ascii=False, indent=1))
 
     lines = job["lines"]
     engine = job.get("engine", "elevenlabs")
@@ -336,11 +363,48 @@ def main(job_dir):
     report, f0s = {}, {}
     for lang in ("en", "vi"):
         eng = engines.get(lang, engine)
-        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng != "chatterbox" else {}
+        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team") else {}
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
+        peaks_left = job.get("team", {}).get("peak_limit", 25) if job.get("team") else 0
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
-            if eng == "chatterbox":
+            if eng == "team":
+                gender = ln.get("gender", "m")
+                genders[i] = gender
+                note = notes.get(i, {})
+                inten = float(note.get("intensity", 0.5) or 0.5)
+                c = spk.get(i)
+                ref = speakers[c]["ref"] if c in speakers else (line_refs.get(i) or (None,))[0]
+                raw = work / f"{lang}_{i:03d}_team.wav"
+                try:
+                    if ref is None:
+                        raise ValueError("no voice sample for this line")
+                    if peaks_left > 0 and note.get("emotion") in tvoices.PEAK and inten >= 0.75 and ai.has_gemini():
+                        pk = work / f"{lang}_{i:03d}_peak.wav"
+                        tvoices.peak(lang, ln[lang], note, gender, pk)
+                        chatterbox_vc(pk, ref, raw)
+                        peaks_left -= 1
+                        used[f"line{i}"] = "gemini-tts peak -> vc(character)"
+                    elif lang == "vi":
+                        tvoices.vieneu(ln[lang], ref, raw)
+                        used.setdefault("vi", "vieneu(clone of character)")
+                    else:
+                        tvoices.chatterbox(ln[lang], ref, raw, inten)
+                        used.setdefault("en", "chatterbox(clone of character, emotion %.2f)" % inten)
+                except Exception as e:
+                    print(f"WARNING team voice fell back to edge for line {i}: {e}", flush=True)
+                    spec = FEMALE[lang] if gender == "f" else job.get("edge_voices", {}).get(lang, {}).get(ln["speaker"]) or \
+                        ("vi-VN-NamMinhNeural|+4%|+0Hz" if lang == "vi" else "en-US-AndrewNeural|+6%|+0Hz")
+                    raw = work / f"{lang}_{i:03d}.mp3"
+                    if edge_tts(ln[lang], spec, raw) is None:
+                        skipped.append(i)
+                        continue
+                    if ref is not None:
+                        try:
+                            conv = raw.with_name(raw.stem + "_vc.wav"); chatterbox_vc(raw, ref, conv); raw = conv
+                        except Exception:
+                            pass
+            elif eng == "chatterbox":
                 lref, ldur = line_refs[i]
                 ref = lref if ldur >= 2.5 else char_refs[ln["speaker"]]
                 raw = raw.with_name(raw.stem + "_tts.wav")
@@ -440,6 +504,9 @@ def main(job_dir):
                out_dir / f"{job['episode']}_{lang}_final.mp4", job.get("hook"))
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
+        if job.get("team") and ai.has_gemini():
+            rv = reviewer.review(out_dir / f"{job['episode']}_{lang}_final.mp4", lang, out_dir / f"review_{lang}.json")
+            used["audience_panel"] = rv.get("averages") or rv.get("error")
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],
                         "genders": genders, "f0": {k: round(v) for k, v in f0s.items()}}

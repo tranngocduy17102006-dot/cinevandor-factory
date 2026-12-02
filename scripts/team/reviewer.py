@@ -1,0 +1,32 @@
+"""Audience panel (Gemini listens to the finished dub): viewers of many ages score it and list fixes."""
+import json, subprocess
+from . import ai
+
+PANEL = [
+    "13-year-old boy, anime fan, watches on phone", "16-year-old girl, loves romance and cute characters",
+    "19-year-old university student, harsh critic of AI dubs", "24-year-old gamer, likes jokes and memes",
+    "28-year-old office worker watching at lunch", "33-year-old mother half-listening while cooking",
+    "40-year-old man who rarely watches anime", "55-year-old grandfather, slow listener",
+    "professional dubbing director", "professional sound engineer", "YouTube retention analyst",
+    "native speaker who checks grammar and pronunciation",
+]
+
+
+def review(final_mp4, lang, dest_json):
+    clip = str(dest_json).replace(".json", ".mp3")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(final_mp4), "-vn", "-ac", "1", "-ar", "22050", "-b:a", "48k", clip], check=True)
+    language = "Vietnamese (Northern accent)" if lang == "vi" else "American English"
+    prompt = (f"This is a fan-dub of an anime episode in {language} for YouTube. Listen to all of it. "
+              "Role-play each viewer below independently, from easy-going to very harsh. For each give scores 0-10 for "
+              "emotion, voice_match (right gender/age/character), lip_timing_feel, script_fun_natural, audio_mix, overall, "
+              "plus up to 3 issues with mm:ss timestamps. Then give top_fixes: the 8 most important concrete changes for the "
+              "NEXT episode, written as short instructions. Return JSON {\"viewers\":[{\"who\":str,\"scores\":{...},"
+              "\"issues\":[str]}],\"averages\":{...},\"top_fixes\":[str]}. Write issues/top_fixes in Vietnamese.\n"
+              "Viewers:\n" + "\n".join(f"- {p}" for p in PANEL))
+    try:
+        res = ai.gemini([ai.audio_part(clip), {"text": prompt}], listen=True, as_json=True, temperature=0.6)
+    except Exception as e:
+        res = {"error": str(e)}
+    with open(dest_json, "w") as f:
+        json.dump(res, f, ensure_ascii=False, indent=1)
+    return res
