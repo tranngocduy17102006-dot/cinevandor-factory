@@ -366,9 +366,14 @@ def main(job_dir):
                     if ldur < 1.5:
                         lref = work / "refs" / f"wide_{i:03d}.wav"
                         cut(vocals, ln["start"] - 0.4, ln.get("zh_end", ln["start"] + 1) + 0.4, lref)
-                    chatterbox_vc(raw, lref, conv)
-                    raw = conv
-                    used[ln["speaker"]] = got + " -> vc(original line voice)"
+                    try:
+                        if duration(lref) < 0.3:
+                            raise ValueError("reference too short")
+                        chatterbox_vc(raw, lref, conv)
+                        raw = conv
+                        used[ln["speaker"]] = got + " -> vc(original line voice)"
+                    except Exception as e:  # e.g. line at the very end of a truncated video
+                        print(f"WARNING voice conversion skipped for line {i}: {e}", flush=True)
                 elif eng.endswith("+vc"):
                     conv = raw.with_name(raw.stem + "_vc.wav")
                     chatterbox_vc(raw, char_refs[ln["speaker"]], conv)
