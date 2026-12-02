@@ -7,6 +7,7 @@ into its time slot -> mix over the background -> mux with the video.
 import json, os, subprocess, sys, time, pathlib, requests
 
 API = "https://api.elevenlabs.io/v1"
+HAS_RUBBERBAND = "rubberband" in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True).stdout
 FEMALE = {"en": "en-US-AriaNeural|+6%|+0Hz", "vi": "vi-VN-HoaiMyNeural|+4%|+0Hz"}
 KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 
@@ -310,9 +311,15 @@ def main(job_dir):
 
     # 1) background without voices
     run(["ffmpeg", "-y", "-v", "error", "-i", video, "-vn", "-ac", "2", "-ar", "44100", work / "orig.wav"])
-    run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", work / "sep", work / "orig.wav"])
-    bg = work / "sep" / "htdemucs" / "orig" / "no_vocals.wav"
-    vocals = work / "sep" / "htdemucs" / "orig" / "vocals.wav"
+    sep_tool = "demucs"
+    if job.get("team") and job["team"].get("separator", "roformer") == "roformer":
+        from team import separator
+        bg, vocals, sep_tool = separator.separate(work / "orig.wav", work)
+    else:
+        run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", work / "sep", work / "orig.wav"])
+        bg = work / "sep" / "htdemucs" / "orig" / "no_vocals.wav"
+        vocals = work / "sep" / "htdemucs" / "orig" / "vocals.wav"
+    print("voice removal:", sep_tool, flush=True)
     if job.get("analyze_only"):
         run(["ffmpeg", "-y", "-v", "error", "-i", str(vocals), "-ac", "1", "-ar", "16000", out_dir / "vocals_16k.flac"])
         (out_dir / "report.json").write_text(json.dumps({"analyze_only": True}))
@@ -350,7 +357,10 @@ def main(job_dir):
                                 ln[lg] = new_lines[i][lg].strip()
         for c, sp in speakers.items():
             votes = [notes[i]["gender"] for i, cc in spk.items() if cc == c and notes.get(i, {}).get("gender") in ("m", "f")]
-            if sp["f0"] >= 235:
+            fem = sp.get("female_share")
+            if fem is not None and (fem >= 0.7 or fem <= 0.3) and not (0 < sp["f0"] <= 160 or sp["f0"] >= 260):
+                sp["gender"] = "f" if fem >= 0.7 else "m"
+            elif sp["f0"] >= 235:
                 sp["gender"] = "f"
             elif 0 < sp["f0"] <= 170:
                 sp["gender"] = "m"
@@ -365,7 +375,20 @@ def main(job_dir):
             if notes.get(i, {}).get("gender") in ("m", "f") and (g is None or (speakers.get(spk.get(i), {}) or {}).get("lines", 0) <= 2):
                 g = notes[i]["gender"]
             ln["gender"] = g or "m"
-        team_info = {"speakers": {str(k): v for k, v in speakers.items()}, "line_speaker": {str(k): v for k, v in spk.items()},
+        if job["team"].get("keep_laughs", True):  # real laughs/cries back in, no Chinese words
+            from team import events
+            try:
+                spans = events.find_laughs(vocals, job["lines"], work)
+                lt = events.laugh_track(vocals, spans, work / "laughs.wav")
+                if lt:
+                    bg2 = work / "bg_plus_laughs.wav"
+                    run(["ffmpeg", "-y", "-v", "error", "-i", str(bg), "-i", str(lt), "-filter_complex",
+                         "[0:a][1:a]amix=inputs=2:normalize=0:duration=first[a]", "-map", "[a]", str(bg2)])
+                    bg = bg2
+                print("laughs kept:", spans, flush=True)
+            except Exception as e:
+                print("WARNING laugh keeping skipped:", e, flush=True)
+        team_info = {"separator": sep_tool, "speakers": {str(k): v for k, v in speakers.items()}, "line_speaker": {str(k): v for k, v in spk.items()},
                      "notes": {str(k): v for k, v in notes.items()},
                      "script": [{k: l.get(k) for k in ("start", "en", "vi", "draft_en", "draft_vi", "gender")} for l in job["lines"]]}
         (out_dir / "team.json").write_text(json.dumps(team_info, ensure_ascii=False, indent=1))
@@ -379,6 +402,7 @@ def main(job_dir):
         voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team") else {}
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
         peaks_left = job.get("team", {}).get("peak_limit", 25) if job.get("team") else 0
+        mos = {}
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
             if eng == "team":
@@ -398,12 +422,24 @@ def main(job_dir):
                         chatterbox_vc(pk, ref, raw)
                         peaks_left -= 1
                         used[f"line{i}"] = "gemini-tts peak -> vc(character)"
-                    elif lang == "vi":
-                        tvoices.vieneu(ln[lang], ref, raw)
-                        used.setdefault("vi", "vieneu(clone of character)")
                     else:
-                        tvoices.chatterbox(ln[lang], ref, raw, inten)
-                        used.setdefault("en", "chatterbox(clone of character, emotion %.2f)" % inten)
+                        def take(dst):
+                            if lang == "vi":
+                                tvoices.vieneu(ln[lang], ref, dst)
+                            else:
+                                tvoices.chatterbox(ln[lang], ref, dst, inten)
+                        take(raw)
+                        used.setdefault(lang, "vieneu(clone of character)" if lang == "vi" else "chatterbox(clone of character)")
+                        if job["team"].get("quality_check", True):
+                            from team import quality
+                            q = quality.score(raw)
+                            if q is not None and q < job["team"].get("min_mos", 2.4):  # sounds broken: one retake, keep the better
+                                alt = raw.with_name(raw.stem + "_retake.wav"); take(alt)
+                                q2 = quality.score(alt)
+                                if q2 is not None and q2 > q:
+                                    raw, q = alt, q2
+                            if q is not None:
+                                mos[i] = round(q, 2)
                 except Exception as e:
                     print(f"WARNING team voice fell back to edge for line {i}: {e}", flush=True)
                     spec = FEMALE[lang] if gender == "f" else job.get("edge_voices", {}).get(lang, {}).get(ln["speaker"]) or \
@@ -476,7 +512,8 @@ def main(job_dir):
                 slot = max(nxt - start - 0.08, 0.8)
                 speed = min(max(d / slot, 1.0), 1.2)
             fit = work / f"{lang}_{i:03d}.wav"
-            filt = f"atempo={speed:.3f}" if speed >= 0.5 else "atempo=0.5"
+            filt = (f"rubberband=tempo={speed:.3f}:pitchq=quality:formant=preserved" if HAS_RUBBERBAND
+                    else (f"atempo={speed:.3f}" if speed >= 0.5 else "atempo=0.5"))
             run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", filt, "-ar", "44100", "-ac", "2", fit])
             prev_end = start + d / speed
             clips.append((start, fit, round(prev_end - (wins[i][1] if wins else nxt), 2)))
@@ -528,7 +565,8 @@ def main(job_dir):
             used["audience_panel"] = rv.get("averages") or rv.get("error")
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],
-                        "genders": genders, "f0": {k: round(v) for k, v in f0s.items()}}
+                        "genders": genders, "f0": {k: round(v) for k, v in f0s.items()},
+                        "naturalness_mos": mos if eng == "team" else None}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
 

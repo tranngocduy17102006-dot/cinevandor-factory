@@ -53,6 +53,13 @@ jobs:
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q demucs==4.0.1 soundfile requests edge-tts chatterbox-tts speechbrain scikit-learn --extra-index-url https://download.pytorch.org/whl/cpu
           pip install -q vieneu || pip install -q vieneu --extra-index-url https://pnnbao97.github.io/llama-cpp-python-v0.3.16/cpu/
+          # extra tools for the AI team (each optional: the pipeline falls back if one fails to install);
+          # the constraints keep them from changing the torch/numpy versions the voice models need
+          pip freeze | grep -iE "^(torch|torchaudio|numpy|transformers|librosa)==" > /tmp/keep.txt
+          pip install -q -c /tmp/keep.txt "audio-separator[cpu]" || echo "audio-separator not installed"
+          pip install -q -c /tmp/keep.txt funasr || echo "funasr not installed"
+          pip install -q -c /tmp/keep.txt inaSpeechSegmenter tensorflow-cpu || echo "inaSpeechSegmenter not installed"
+          pip install -q -c /tmp/keep.txt git+https://github.com/sarulab-speech/UTMOSv2.git || echo "UTMOSv2 not installed"
       - name: Dub
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}

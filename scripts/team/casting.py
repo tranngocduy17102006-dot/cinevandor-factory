@@ -9,6 +9,24 @@ def _cut(src, a, b, dst, sr=16000):
     return dst
 
 
+def ina_gender(wav_paths):
+    """Share of female speech in these clips according to inaSpeechSegmenter (None if unavailable)."""
+    try:
+        from inaSpeechSegmenter import Segmenter
+        seg = Segmenter(vad_engine="smn", detect_gender=True)
+        f = m = 0.0
+        for p in wav_paths:
+            for lab, a, b in seg(str(p)):
+                if lab == "female":
+                    f += b - a
+                elif lab == "male":
+                    m += b - a
+        return f / (f + m) if f + m > 0 else None
+    except Exception as e:
+        print("WARNING inaSpeechSegmenter unavailable:", e, flush=True)
+        return None
+
+
 def cast(vocals, lines, work, median_f0, threshold=0.7):
     import torch, torchaudio
     from speechbrain.inference.speaker import EncoderClassifier
@@ -54,5 +72,7 @@ def cast(vocals, lines, work, median_f0, threshold=0.7):
         lst.write_text("".join(f"file '{p.resolve()}'\n" for p in ref_parts))
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-t", "8",
                         "-ac", "1", "-ar", "24000", str(ref)], check=True)
-        speakers[c] = {"lines": len(mine), "f0": round(f0), "gender": "f" if f0 >= 190 else "m", "ref": str(ref)}
+        fem = ina_gender([work / f"l{i:03d}.wav" for i in mine[:8]])
+        speakers[c] = {"lines": len(mine), "f0": round(f0), "female_share": None if fem is None else round(fem, 2),
+                       "gender": "f" if f0 >= 190 else "m", "ref": str(ref)}
     return spk, speakers
