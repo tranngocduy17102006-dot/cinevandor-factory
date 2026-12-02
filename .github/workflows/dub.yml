@@ -1,6 +1,7 @@
 name: dub
 on:
   push:
+    branches: ["improve/2026-12-03-*"]
     paths: ["jobs/**", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
@@ -9,7 +10,7 @@ on:
         required: false
 permissions:
   contents: write
-concurrency: dub
+concurrency: dub-research
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -24,7 +25,7 @@ jobs:
             list="${{ github.event.inputs.job }}"
           else
             list=""
-            for d in jobs/*/; do d=${d%/}; [ -f "out/$(basename $d)/report.json" ] || list="$list $d"; done
+            for d in jobs/ep1-test*/; do d=${d%/}; [ -f "out/$(basename $d)/report.json" ] || list="$list $d"; done
           fi
           json=$(python3 -c "import sys,json;print(json.dumps(sys.argv[1:]))" $list)
           echo "dirs=$json" >> $GITHUB_OUTPUT
@@ -52,6 +53,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q demucs==4.0.1 soundfile requests edge-tts chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q vieneu==3.8.5
       - name: Dub
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
@@ -65,7 +67,7 @@ jobs:
           git add out || true
           git commit -m "Dub results: ${{ matrix.dir }}" || exit 0
           for i in 1 2 3 4 5 6 7 8; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep $((RANDOM % 20 + 10))
           done
           exit 1

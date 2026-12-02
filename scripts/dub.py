@@ -202,6 +202,41 @@ def chatterbox_vc(src, ref, dest):
     ta.save(str(dest), wav, m.sr)
 
 
+def vieneu_tts(text, spec, ref, dest):
+    """Free VieNeu-TTS v3 Turbo (Apache-2.0, ONNX on CPU, Vietnamese). spec = preset name
+    (e.g. "Hải Đăng", "Trúc Ly", "Thiện Minh", "Ngọc Huyền") or "clone" = clone `ref` (original voice)."""
+    import soundfile as sf
+    if "vn" not in _CB:
+        from vieneu import Vieneu
+        _CB["vn"] = Vieneu()
+        try:
+            print("vieneu presets:", _CB["vn"].list_preset_voices(), flush=True)
+        except Exception as e:
+            print("vieneu list presets failed", e, flush=True)
+    m = _CB["vn"]
+    t0 = time.time()
+    wav = m.infer(text, ref_audio=str(ref), denoise=True) if spec == "clone" else m.infer(text, voice=spec)
+    sf.write(str(dest), wav, m.sample_rate)
+    print(f"vieneu {spec}: {time.time()-t0:.1f}s for {len(wav)/m.sample_rate:.1f}s audio", flush=True)
+
+
+def vc_to_line(raw, i, ln, line_refs, vocals, work):
+    """Convert a TTS line to the voice of the ORIGINAL line (Chatterbox VC). Returns new path or None."""
+    conv = raw.with_name(raw.stem + "_vc.wav")
+    lref, ldur = line_refs[i]
+    if ldur < 1.5:
+        lref = work / "refs" / f"wide_{i:03d}.wav"
+        cut(vocals, ln["start"] - 0.4, ln.get("zh_end", ln["start"] + 1) + 0.4, lref)
+    try:
+        if duration(lref) < 0.3:
+            raise ValueError("reference too short")
+        chatterbox_vc(raw, lref, conv)
+        return conv
+    except Exception as e:  # e.g. line at the very end of a truncated video
+        print(f"WARNING voice conversion skipped for line {i}: {e}", flush=True)
+        return None
+
+
 def keep_non_dialogue(vocals, job, dst):
     """Original laughs/shouts/breaths outside the dialogue windows are kept."""
     wins = "+".join(f"between(t,{max(l['start']-0.15,0):.2f},{l.get('zh_end', l['start']+2)+0.25:.2f})"
@@ -327,20 +362,47 @@ def main(job_dir):
         bg = bg2
     wins = speech_windows(vocals, job) if job.get("lip_timing", False) else None
     line_refs, char_refs = ({}, {})
-    if any(e.startswith("chatterbox") or "+vc" in e for e in engines.values()):
+    if any(e.startswith(("chatterbox", "vieneu")) or "+vc" in e for e in engines.values()):
         line_refs, char_refs = build_refs(job, vocals, work)
 
     lines = job["lines"]
     engine = job.get("engine", "elevenlabs")
     print("engine:", engine, flush=True)
     report, f0s = {}, {}
-    for lang in ("en", "vi"):
+    for lang in job.get("langs", ("en", "vi")):
         eng = engines.get(lang, engine)
-        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng != "chatterbox" else {}
+        t_lang = time.time()
+        if eng.startswith("vieneu"):
+            voices = job.get("vieneu_voices", {}).get(lang, {})
+        else:
+            voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng != "chatterbox" else {}
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
-            if eng == "chatterbox":
+            if eng.startswith("vieneu"):
+                # optional engine: "vieneu" (clone original voice / preset) or "vieneu+vcline" (preset -> VC to original line)
+                spec = voices.get(ln["speaker"], "clone" if eng == "vieneu" else "Hải Đăng")
+                raw = raw.with_name(raw.stem + "_vn.wav")
+                ref = None
+                if spec == "clone":
+                    lref, ldur = line_refs[i]
+                    ref = lref if ldur >= job.get("vieneu_line_ref_min", 3.0) else char_refs[ln["speaker"]]
+                try:
+                    vieneu_tts(ln[lang], spec, ref, raw)
+                    got = f"vieneu({spec}{'/line' if ref is not None and ref == line_refs[i][0] else ''})"
+                except Exception as e:
+                    print(f"WARNING vieneu failed line {i}: {e} -> edge", flush=True)
+                    raw = raw.with_suffix(".mp3")
+                    got = edge_tts(ln[lang], job["edge_voices"][lang][ln["speaker"]], raw)
+                    if got is None:
+                        skipped.append(i)
+                        continue
+                if eng.endswith("+vcline"):
+                    conv = vc_to_line(raw, i, ln, line_refs, vocals, work)
+                    if conv:
+                        raw, got = conv, got + " -> vc(original line voice)"
+                used[ln["speaker"]] = got
+            elif eng == "chatterbox":
                 lref, ldur = line_refs[i]
                 ref = lref if ldur >= 2.5 else char_refs[ln["speaker"]]
                 raw = raw.with_name(raw.stem + "_tts.wav")
@@ -442,7 +504,8 @@ def main(job_dir):
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],
-                        "genders": genders, "f0": {k: round(v) for k, v in f0s.items()}}
+                        "genders": genders, "f0": {k: round(v) for k, v in f0s.items()},
+                        "seconds": round(time.time() - t_lang, 1)}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
 
