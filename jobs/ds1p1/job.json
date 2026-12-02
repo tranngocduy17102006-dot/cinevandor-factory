@@ -29,56 +29,62 @@
    "zh_end": 3.75,
    "speaker": "auto",
    "en": "You don't even look that strong,",
-   "vi": "Trông cậu đâu có vẻ khoẻ mạnh,"
+   "vi": "Trông cậu đâu có vẻ khoẻ mạnh,",
+   "gender": "f"
   },
   {
    "start": 4.0,
    "zh_end": 6.0,
    "speaker": "auto",
    "en": "yet you work harder than us Kakushi.",
-   "vi": "mà còn vất vả hơn cả bọn Ẩn chúng tôi."
+   "vi": "mà còn vất vả hơn cả đội Kakushi chúng tôi.",
+   "gender": "f"
   },
   {
    "start": 9.0,
    "zh_end": 10.0,
    "speaker": "auto",
-   "en": "Mr. Takanashi.",
-   "vi": "Cậu Takanashi."
+   "en": "Takanashi.",
+   "vi": "Cậu Takanashi.",
+   "gender": "f"
   },
   {
    "start": 10.5,
    "zh_end": 12.5,
    "speaker": "auto",
    "en": "From here on, you're on your own.",
-   "vi": "Đoạn đường tiếp theo cậu tự đi nhé."
+   "vi": "Đoạn đường tiếp theo cậu tự đi nhé.",
+   "gender": "f"
   },
   {
    "start": 12.75,
    "zh_end": 13.5,
    "speaker": "auto",
    "en": "Thanks for the ride!",
-   "vi": "Vất vả cho anh rồi!"
+   "vi": "Vất vả cho chị rồi!"
   },
   {
    "start": 13.5,
    "zh_end": 14.25,
    "speaker": "auto",
    "en": "Enjoy!",
-   "vi": "Mời anh ăn nhé!"
+   "vi": "Chị ăn đi này!"
   },
   {
    "start": 14.5,
    "zh_end": 17.0,
    "speaker": "auto",
    "en": "You carry this many rice balls around?",
-   "vi": "Cậu mang theo nhiều cơm nắm vậy sao?"
+   "vi": "Cậu mang theo nhiều cơm nắm vậy sao?",
+   "gender": "f"
   },
   {
    "start": 17.25,
    "zh_end": 19.0,
    "speaker": "auto",
    "en": "Handing them out the whole way?",
-   "vi": "Cậu phát suốt dọc đường à?"
+   "vi": "Cậu phát suốt dọc đường à?",
+   "gender": "f"
   },
   {
    "start": 19.25,
@@ -92,49 +98,54 @@
    "zh_end": 22.0,
    "speaker": "auto",
    "en": "Friends help friends.",
-   "vi": "Ra đường nhờ bạn."
+   "vi": "Bạn bè giúp nhau mà."
   },
   {
    "start": 23.75,
    "zh_end": 26.0,
    "speaker": "auto",
    "en": "Right, but how do you know my name?",
-   "vi": "Đúng, mà sao anh biết tên tôi?"
+   "vi": "Đúng, mà sao chị biết tên tôi?"
   },
   {
    "start": 26.5,
    "zh_end": 28.75,
    "speaker": "auto",
    "en": "We Kakushi gossip when we're free.",
-   "vi": "Bọn Ẩn rảnh là hay tám chuyện."
+   "vi": "Đội Kakushi rảnh là hay buôn chuyện.",
+   "gender": "f"
   },
   {
    "start": 28.75,
    "zh_end": 30.75,
    "speaker": "auto",
    "en": "Everyone's heard of a swordsman from the Swordsmith Village",
-   "vi": "Ai cũng biết có kiếm sĩ từ Làng Rèn Kiếm"
+   "vi": "Ai cũng biết có kiếm sĩ từ Làng Rèn Kiếm",
+   "gender": "f"
   },
   {
    "start": 30.75,
    "zh_end": 32.0,
    "speaker": "auto",
    "en": "entering the Final Selection.",
-   "vi": "sắp dự Tuyển Chọn Cuối Cùng."
+   "vi": "sắp dự Tuyển Chọn Cuối Cùng.",
+   "gender": "f"
   },
   {
    "start": 32.25,
    "zh_end": 33.75,
    "speaker": "auto",
    "en": "But a Swordsmith Village kid…",
-   "vi": "Nhưng trẻ Làng Rèn Kiếm…"
+   "vi": "Nhưng trẻ Làng Rèn Kiếm…",
+   "gender": "f"
   },
   {
    "start": 33.75,
    "zh_end": 35.5,
    "speaker": "auto",
    "en": "why become a swordsman?",
-   "vi": "sao lại làm kiếm sĩ?"
+   "vi": "sao lại làm kiếm sĩ?",
+   "gender": "f"
   },
   {
    "start": 35.75,
@@ -224,15 +235,15 @@
    "start": 70.75,
    "zh_end": 72.75,
    "speaker": "auto",
-   "en": "Something unholy got in here.",
-   "vi": "Có thứ gì không sạch lẫn vào rồi."
+   "en": "What the hell is this?",
+   "vi": "Dính phải thứ gì quái quái rồi."
   },
   {
    "start": 73.0,
    "zh_end": 75.25,
    "speaker": "auto",
-   "en": "Why no comments like this in fourteen years?",
-   "vi": "Sao 14 năm nay chưa từng có bình luận này?"
+   "en": "Fourteen years, never seen these!",
+   "vi": "14 năm nay chưa thấy bao giờ!"
   },
   {
    "start": 76.0,
@@ -280,22 +291,22 @@
    "start": 93.0,
    "zh_end": 94.0,
    "speaker": "auto",
-   "en": "I'll be a joke forever",
-   "vi": "cả đời bị cười chê"
+   "en": "I'd be a joke",
+   "vi": "cả đời bị chê"
   },
   {
    "start": 94.0,
    "zh_end": 95.0,
    "speaker": "auto",
-   "en": "and shame my master.",
-   "vi": "còn liên luỵ sư phụ."
+   "en": "and shame Master.",
+   "vi": "liên luỵ sư phụ."
   },
   {
    "start": 95.0,
    "zh_end": 97.25,
    "speaker": "auto",
-   "en": "No choice. One step at a time.",
-   "vi": "Đành vậy, tới đâu hay tới đó."
+   "en": "No choice.",
+   "vi": "Đành liều vậy."
   },
   {
    "start": 98.0,
@@ -309,7 +320,7 @@
    "zh_end": 100.5,
    "speaker": "auto",
    "en": "it keeps demons out.",
-   "vi": "mà để chặn quỷ."
+   "vi": "để chặn quỷ."
   },
   {
    "start": 102.0,
@@ -400,7 +411,7 @@
    "zh_end": 144.75,
    "speaker": "auto",
    "en": "Flame Breathing!",
-   "vi": "Viêm Hô Hấp!"
+   "vi": "Hơi thở của Lửa!"
   },
   {
    "start": 148.75,
@@ -421,7 +432,7 @@
    "zh_end": 152.5,
    "speaker": "auto",
    "en": "Flame Breathing, Fifth Form!",
-   "vi": "Viêm Hô Hấp, Thức Thứ Năm!"
+   "vi": "Hơi thở của Lửa, Thức thứ Năm!"
   },
   {
    "start": 156.25,
@@ -456,7 +467,7 @@
    "zh_end": 172.0,
    "speaker": "auto",
    "en": "A forty-year demon versus a rookie trainee!",
-   "vi": "Quỷ 40 năm bắt nạt thực tập sinh non tay!"
+   "vi": "Quỷ 40 năm bắt nạt lính mới!"
   },
   {
    "start": 182.25,
@@ -505,7 +516,7 @@
    "zh_end": 195.0,
    "speaker": "auto",
    "en": "The Kakushi will be here soon.",
-   "vi": "Lát nữa người của Ẩn tới."
+   "vi": "Lát nữa người bên Kakushi tới."
   },
   {
    "start": 195.25,
@@ -533,14 +544,14 @@
    "zh_end": 205.25,
    "speaker": "auto",
    "en": "Kakushi!",
-   "vi": "Ẩn tới!"
+   "vi": "Kakushi tới!"
   },
   {
    "start": 205.25,
    "zh_end": 206.0,
    "speaker": "auto",
-   "en": "They really came.",
-   "vi": "Tới thật rồi."
+   "en": "They came.",
+   "vi": "Tới thật."
   },
   {
    "start": 211.0,
@@ -560,22 +571,24 @@
    "start": 216.0,
    "zh_end": 216.5,
    "speaker": "auto",
-   "en": "I've got 200 rice balls.",
-   "vi": "Tôi mang 200 cơm nắm cơ mà."
+   "en": "200 rice balls.",
+   "vi": "Có 200 nắm cơm mà."
   },
   {
    "start": 223.5,
    "zh_end": 225.5,
    "speaker": "auto",
-   "en": "Mr. Takanashi, we're here.",
-   "vi": "Cậu Takanashi, tới nơi rồi."
+   "en": "Takanashi, we're here.",
+   "vi": "Cậu Takanashi, tới nơi rồi.",
+   "gender": "f"
   },
   {
    "start": 228.25,
    "zh_end": 229.75,
    "speaker": "auto",
    "en": "Did I do something rude?",
-   "vi": "Tôi có gì thất lễ sao?"
+   "vi": "Tôi có gì thất lễ sao?",
+   "gender": "f"
   },
   {
    "start": 229.75,
@@ -588,92 +601,94 @@
    "start": 231.0,
    "zh_end": 231.75,
    "speaker": "auto",
-   "en": "I zoned out.",
-   "vi": "Tôi hơi lơ đễnh."
+   "en": "Zoned out.",
+   "vi": "Tôi lơ đễnh."
   },
   {
    "start": 232.25,
    "zh_end": 233.25,
    "speaker": "auto",
-   "en": "From here on,",
-   "vi": "Đoạn đường tiếp theo"
+   "en": "From here,",
+   "vi": "Đoạn sau",
+   "gender": "f"
   },
   {
    "start": 233.25,
    "zh_end": 234.25,
    "speaker": "auto",
-   "en": "you're on your own.",
-   "vi": "cậu tự đi nhé."
+   "en": "you're alone.",
+   "vi": "cậu tự đi nhé.",
+   "gender": "f"
   },
   {
    "start": 234.75,
    "zh_end": 235.5,
    "speaker": "auto",
-   "en": "Thanks for the ride.",
-   "vi": "Vất vả rồi."
+   "en": "Thanks!",
+   "vi": "Cảm ơn chị!"
   },
   {
    "start": 235.5,
    "zh_end": 236.5,
    "speaker": "auto",
    "en": "Enjoy!",
-   "vi": "Mời anh ăn nhé."
+   "vi": "Chị ăn đi!"
   },
   {
    "start": 237.75,
    "zh_end": 238.5,
    "speaker": "auto",
-   "en": "Exactly the same.",
+   "en": "Same.",
    "vi": "Y hệt."
   },
   {
    "start": 239.0,
    "zh_end": 240.0,
    "speaker": "auto",
-   "en": "That was no ordinary dream.",
-   "vi": "Đây không phải mơ thường."
+   "en": "No dream.",
+   "vi": "Không phải mơ."
   },
   {
    "start": 240.0,
    "zh_end": 241.0,
    "speaker": "auto",
-   "en": "If it was real,",
-   "vi": "Nếu là thật,"
+   "en": "It's real,",
+   "vi": "Là thật,"
   },
   {
    "start": 241.75,
    "zh_end": 242.75,
    "speaker": "auto",
-   "en": "I just reloaded a save.",
-   "vi": "giờ tôi đang chơi lại từ bản lưu."
+   "en": "I reloaded.",
+   "vi": "tôi vừa chơi lại."
   },
   {
    "start": 243.25,
    "zh_end": 244.5,
    "speaker": "auto",
-   "en": "At least I know where the demon is.",
-   "vi": "May là biết chỗ con quỷ."
+   "en": "I know where it is.",
+   "vi": "May, biết chỗ quỷ."
   },
   {
    "start": 245.25,
    "zh_end": 246.25,
    "speaker": "auto",
-   "en": "I already know.",
-   "vi": "Tôi biết rồi."
+   "en": "I know.",
+   "vi": "Tôi biết."
   },
   {
    "start": 246.5,
    "zh_end": 247.25,
    "speaker": "auto",
    "en": "Avoid it,",
-   "vi": "Tránh nó,"
+   "vi": "Né nó,"
   },
   {
    "start": 247.5,
    "zh_end": 248.75,
    "speaker": "auto",
-   "en": "or stick with someone strong.",
-   "vi": "hoặc theo người mạnh."
+   "en": "or stick close.",
+   "vi": "hoặc bám người mạnh."
   },
   {
    "start": 250.5,
@@ -687,7 +702,7 @@
    "zh_end": 252.75,
    "speaker": "auto",
    "en": "looks good.",
-   "vi": "có vẻ được."
+   "vi": "ổn đấy."
   },
   {
    "start": 257.75,
@@ -784,8 +799,8 @@
    "start": 294.5,
    "zh_end": 295.5,
    "speaker": "auto",
-   "en": "I lost them.",
-   "vi": "Hình như lạc rồi."
+   "en": "Lost them.",
+   "vi": "Lạc mất rồi."
   },
   {
    "start": 296.0,
@@ -793,6 +808,157 @@
    "speaker": "auto",
    "en": "Those fox masks run way too fast!",
    "vi": "Hai mặt nạ cáo chạy nhanh quá!"
+  }
+ ],
+ "auto_gender": false,
+ "lead_in": 0.15,
+ "cards": [
+  {
+   "start": 42.7,
+   "end": 44.0,
+   "x": 540,
+   "y": 220,
+   "w": 840,
+   "h": 520,
+   "en": "Mount Fujikasane · Final Selection",
+   "vi": "Núi Fujikasane · Tuyển Chọn Cuối Cùng"
+  },
+  {
+   "start": 58.9,
+   "end": 61.2,
+   "x": 0,
+   "y": 240,
+   "w": 1920,
+   "h": 540,
+   "en": "[Live comments flood his vision…]",
+   "vi": "[Bình luận khán giả tràn ngập…]",
+   "fs": 0.05,
+   "center": true
+  },
+  {
+   "start": 67.9,
+   "end": 69.2,
+   "x": 1190,
+   "y": 770,
+   "w": 640,
+   "h": 135,
+   "en": "So this is 13-year-old senpai?",
+   "vi": "Đây là sư huynh 13 tuổi à?",
+   "fs": 0.04,
+   "center": true
+  },
+  {
+   "start": 69.9,
+   "end": 71.1,
+   "x": 380,
+   "y": 845,
+   "w": 1540,
+   "h": 233,
+   "en": "And 13-year-old Sabito too, aww my baby~",
+   "vi": "Còn cả Sabito 13 tuổi, huhu bảo bối của tui~",
+   "fs": 0.04,
+   "cy": 760,
+   "center": true
+  },
+  {
+   "start": 70.9,
+   "end": 72.3,
+   "x": 1250,
+   "y": 535,
+   "w": 550,
+   "h": 130,
+   "en": "Giyu, hehehe, Giyu",
+   "vi": "Giyu, hì hì hì, Giyu",
+   "fs": 0.04,
+   "center": true
+  },
+  {
+   "start": 80.8,
+   "end": 83.2,
+   "x": 880,
+   "y": 540,
+   "w": 965,
+   "h": 280,
+   "en": "This white-haired guy's so hot…\\Nshame he dies next second",
+   "vi": "Anh tóc trắng đẹp trai ghê…\\Ntiếc là giây sau toang",
+   "fs": 0.04,
+   "center": true
+  },
+  {
+   "start": 84.8,
+   "end": 88.2,
+   "x": 10,
+   "y": 770,
+   "w": 1390,
+   "h": 275,
+   "en": "True, he's the unluckiest one this year —\\Nthe Hand Demon grabbed him on sight",
+   "vi": "Công nhận, khoá này cậu ta xui nhất —\\Nvừa gặp đã bị Quỷ Tay tha đi",
+   "fs": 0.04,
+   "cy": 720,
+   "center": true
+  },
+  {
+   "start": 171.9,
+   "end": 174.2,
+   "x": 360,
+   "y": 440,
+   "w": 1200,
+   "h": 230,
+   "en": "HARUTO TAKANASHI — DEAD",
+   "vi": "TAKANASHI HARUTO — ĐÃ CHẾT",
+   "fs": 0.075,
+   "center": true
+  },
+  {
+   "start": 260.2,
+   "end": 263.2,
+   "x": 40,
+   "y": 270,
+   "w": 1860,
+   "h": 500,
+   "en": "Senpai, my destined husband,",
+   "vi": "Sư huynh, chồng định mệnh của em,",
+   "fs": 0.065,
+   "center": true
+  },
+  {
+   "start": 265.9,
+   "end": 268.2,
+   "x": 120,
+   "y": 415,
+   "w": 1800,
+   "h": 245,
+   "en": "Drawn this hot… and he's just a one-scene extra",
+   "vi": "Vẽ đẹp vậy mà chỉ là vai phụ một tập",
+   "fs": 0.045,
+   "center": true
+  },
+  {
+   "start": 270.5,
+   "end": 274.0,
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 870,
+   "en": "[The comments explode…]",
+   "vi": "[Bình luận bùng nổ…]",
+   "fs": 0.06,
+   "center": true
+  },
+  {
+   "start": 276.0,
+   "end": 279.3,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "en": "(Sabito)",
+   "vi": "(Sabito)",
+   "fs": 0.045,
+   "cy": 700,
+   "cx": 960,
+   "center": true,
+   "noblur": true
   }
  ]
 }

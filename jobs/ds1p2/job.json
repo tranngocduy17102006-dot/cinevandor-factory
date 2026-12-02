@@ -99,7 +99,7 @@
    "zh_end": 28.0,
    "speaker": "auto",
    "en": "Flame Breathing, First Form!",
-   "vi": "Viêm Hô Hấp, Thức Thứ Nhất!"
+   "vi": "Hơi thở của Lửa, Thức thứ Nhất!"
   },
   {
    "start": 28.75,
@@ -203,8 +203,8 @@
    "start": 58.0,
    "zh_end": 59.5,
    "speaker": "auto",
-   "en": "Went up that slope.",
-   "vi": "Đi lên dốc kia rồi."
+   "en": "Up the slope.",
+   "vi": "Lên dốc rồi."
   },
   {
    "start": 61.0,
@@ -231,15 +231,15 @@
    "start": 66.5,
    "zh_end": 68.75,
    "speaker": "auto",
-   "en": "That's how the boy named Sabito introduced him.",
-   "vi": "Cậu tên Sabito giới thiệu như vậy."
+   "en": "Sabito introduced him that way.",
+   "vi": "Sabito giới thiệu thế mà."
   },
   {
    "start": 70.5,
    "zh_end": 72.5,
    "speaker": "auto",
-   "en": "So that's how you read 'Sabi'.",
-   "vi": "Thì ra chữ đó đọc là 'Sabi'."
+   "en": "Sabito… got it.",
+   "vi": "Thì ra đọc là 'Sabi'."
   },
   {
    "start": 73.0,
@@ -330,21 +330,21 @@
    "zh_end": 94.25,
    "speaker": "auto",
    "en": "He's killed lots of demons.",
-   "vi": "Cậu ấy giết nhiều quỷ lắm."
+   "vi": "Cậu ấy diệt nhiều quỷ."
   },
   {
    "start": 94.25,
    "zh_end": 95.5,
    "speaker": "auto",
-   "en": "He'll pass for sure.",
-   "vi": "Chắc chắn cậu ấy qua được."
+   "en": "He'll pass.",
+   "vi": "Chắc chắn qua."
   },
   {
    "start": 96.0,
    "zh_end": 98.5,
    "speaker": "auto",
    "en": "Up ahead is the Hand Demon's turf.",
-   "vi": "Đi tiếp là địa bàn Quỷ Tay."
+   "vi": "Trước mặt là đất Quỷ Tay."
   },
   {
    "start": 102.75,
@@ -379,14 +379,14 @@
    "zh_end": 121.25,
    "speaker": "auto",
    "en": "Water Breathing!",
-   "vi": "Thuỷ Hô Hấp!"
+   "vi": "Hơi thở của Nước!"
   },
   {
    "start": 121.5,
    "zh_end": 123.25,
    "speaker": "auto",
    "en": "Water Breathing, Third Form!",
-   "vi": "Thuỷ Hô Hấp, Thức Thứ Ba!"
+   "vi": "Hơi thở của Nước, Thức thứ Ba!"
   },
   {
    "start": 124.25,
@@ -442,7 +442,7 @@
    "zh_end": 150.5,
    "speaker": "auto",
    "en": "This time, I save you.",
-   "vi": "Lần này tới lượt tôi cứu cậu."
+   "vi": "Giờ tôi cứu cậu."
   },
   {
    "start": 152.0,
@@ -539,8 +539,8 @@
    "start": 183.5,
    "zh_end": 185.0,
    "speaker": "auto",
-   "en": "He must be very important to you.",
-   "vi": "Chắc là người rất quan trọng với cậu."
+   "en": "He mattered to you.",
+   "vi": "Chắc người đó quan trọng lắm."
   },
   {
    "start": 188.75,
@@ -589,7 +589,7 @@
    "zh_end": 211.75,
    "speaker": "auto",
    "en": "Flame Breathing still rejects me.",
-   "vi": "Viêm Hô Hấp vẫn bài xích tôi."
+   "vi": "Hơi thở của Lửa vẫn bài xích tôi."
   },
   {
    "start": 212.0,
@@ -645,21 +645,21 @@
    "zh_end": 244.5,
    "speaker": "auto",
    "en": "Water Breathing,",
-   "vi": "Thuỷ Hô Hấp,"
+   "vi": "Hơi thở của Nước,"
   },
   {
    "start": 245.5,
    "zh_end": 246.25,
    "speaker": "auto",
-   "en": "Second Form,",
-   "vi": "Thức Thứ Hai,"
+   "en": "Fourth Form,",
+   "vi": "Thức thứ Tư,"
   },
   {
    "start": 250.0,
    "zh_end": 251.5,
    "speaker": "auto",
    "en": "Striking Tide!",
-   "vi": "Đả Kích Chi Triều!"
+   "vi": "Đả Triều!"
   },
   {
    "start": 254.5,
@@ -693,8 +693,8 @@
    "start": 263.25,
    "zh_end": 264.75,
    "speaker": "auto",
-   "en": "Just want to curse a bit.",
-   "vi": "Chỉ hơi muốn chửi thề."
+   "en": "I just wanna curse the world.",
+   "vi": "Chỉ muốn chửi thề."
   },
   {
    "start": 265.25,
@@ -779,6 +779,46 @@
    "speaker": "auto",
    "en": "isn't that too much?",
    "vi": "có quá đáng không?"
+  }
+ ],
+ "auto_gender": false,
+ "lead_in": 0.15,
+ "cards": [
+  {
+   "start": 2.9,
+   "end": 6.6,
+   "x": 0,
+   "y": 360,
+   "w": 1920,
+   "h": 210,
+   "en": "Should've just told the Ubuyashiki!",
+   "vi": "Biết thế báo luôn cho nhà Ubuyashiki!",
+   "fs": 0.045,
+   "center": true
+  },
+  {
+   "start": 2.9,
+   "end": 6.6,
+   "x": 0,
+   "y": 640,
+   "w": 1920,
+   "h": 160,
+   "en": "Should've just reported the Hand Demon!",
+   "vi": "Biết thế tố luôn Quỷ Tay!",
+   "fs": 0.045,
+   "center": true
+  },
+  {
+   "start": 148.9,
+   "end": 151.2,
+   "x": 500,
+   "y": 440,
+   "w": 920,
+   "h": 210,
+   "en": "THIS TIME, I SAVE YOU",
+   "vi": "LẦN NÀY TÔI CỨU CẬU",
+   "fs": 0.07,
+   "center": true
   }
  ]
 }

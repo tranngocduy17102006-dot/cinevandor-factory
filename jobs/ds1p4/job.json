@@ -106,7 +106,7 @@
    "zh_end": 27.25,
    "speaker": "auto",
    "en": "A cooking trick from my hometown.",
-   "vi": "Đây là cách nấu ở quê tôi."
+   "vi": "Cách nấu quê tôi."
   },
   {
    "start": 28.75,
@@ -168,50 +168,50 @@
    "start": 47.25,
    "zh_end": 48.5,
    "speaker": "auto",
-   "en": "your swordsmanship is good,",
-   "vi": "kiếm thuật của cậu rất tốt,"
+   "en": "good swordwork,",
+   "vi": "kiếm thuật tốt,"
   },
   {
    "start": 48.75,
    "zh_end": 49.5,
    "speaker": "auto",
-   "en": "but your breathing isn't.",
-   "vi": "nhưng hơi thở thì không."
+   "en": "bad breathing.",
+   "vi": "hơi thở thì chưa."
   },
   {
    "start": 50.0,
    "zh_end": 50.5,
    "speaker": "auto",
-   "en": "My sword works,",
-   "vi": "Kiếm thì dùng được,"
+   "en": "My sword's fine,",
+   "vi": "Kiếm thì được,"
   },
   {
    "start": 50.75,
    "zh_end": 52.75,
    "speaker": "auto",
-   "en": "but Flame Breathing keeps rejecting my body.",
-   "vi": "nhưng Viêm Hô Hấp cứ bài xích cơ thể tôi."
+   "en": "but Flame Breathing rejects me.",
+   "vi": "mà Hơi thở của Lửa không hợp tôi."
   },
   {
    "start": 53.0,
    "zh_end": 54.5,
    "speaker": "auto",
    "en": "The Flame Breathing forms—",
-   "vi": "Các thức Viêm Hô Hấp,"
+   "vi": "Các thức Hơi thở Lửa,"
   },
   {
    "start": 54.5,
    "zh_end": 55.75,
    "speaker": "auto",
-   "en": "have you mastered them?",
-   "vi": "cậu nắm hết chưa?"
+   "en": "mastered them?",
+   "vi": "nắm hết chưa?"
   },
   {
    "start": 55.75,
    "zh_end": 57.0,
    "speaker": "auto",
-   "en": "Only five so far.",
-   "vi": "Hiện mới được năm thức."
+   "en": "Only five.",
+   "vi": "Mới năm thức."
   },
   {
    "start": 60.0,
@@ -224,22 +224,22 @@
    "start": 64.25,
    "zh_end": 66.75,
    "speaker": "auto",
-   "en": "Unknowing Fire, Rising Sun, Blazing Universe!",
-   "vi": "Bất Tri Hoả, Thăng Viêm, Viêm Thiên!"
+   "en": "Unknowing Fire! Rising Scorching Sun! Blazing Universe!",
+   "vi": "Bất Tri Hoả! Thăng Viêm Thiên! Khí Viêm Vạn Tượng!"
   },
   {
    "start": 68.75,
    "zh_end": 70.5,
    "speaker": "auto",
    "en": "Fifth Form: Flame Tiger!",
-   "vi": "Thức Thứ Năm: Viêm Hổ!"
+   "vi": "Thức thứ Năm: Viêm Hổ!"
   },
   {
    "start": 80.0,
    "zh_end": 81.75,
    "speaker": "auto",
    "en": "But I think you should give up Flame Breathing.",
-   "vi": "Nhưng ta nghĩ cậu nên bỏ Viêm Hô Hấp."
+   "vi": "Nhưng ta nghĩ cậu nên bỏ Hơi thở của Lửa."
   },
   {
    "start": 84.25,
@@ -260,7 +260,7 @@
    "zh_end": 91.0,
    "speaker": "auto",
    "en": "Flame Breathing needs passion and warmth,",
-   "vi": "Viêm Hô Hấp cần nhiệt huyết, cởi mở,"
+   "vi": "Hơi thở của Lửa cần nhiệt huyết, cởi mở,"
   },
   {
    "start": 91.25,
@@ -302,49 +302,49 @@
    "zh_end": 100.75,
    "speaker": "auto",
    "en": "but it barely meshes with your breathing.",
-   "vi": "nhưng hoà hợp với hơi thở quá kém."
+   "vi": "nhưng hơi thở chưa hợp."
   },
   {
    "start": 100.75,
    "zh_end": 102.5,
    "speaker": "auto",
    "en": "Find a conviction that lights your fire,",
-   "vi": "Hãy tìm niềm tin thắp lửa trong cậu,"
+   "vi": "Hãy tìm điều thắp lửa trong cậu,"
   },
   {
    "start": 102.5,
    "zh_end": 103.25,
    "speaker": "auto",
    "en": "or join the Kakushi.",
-   "vi": "hoặc gia nhập Ẩn."
+   "vi": "hoặc vào Kakushi."
   },
   {
    "start": 103.25,
    "zh_end": 104.5,
    "speaker": "auto",
-   "en": "It's less dangerous there.",
-   "vi": "Ở đó đỡ nguy hiểm hơn."
+   "en": "It's safer.",
+   "vi": "Đỡ nguy hiểm hơn."
   },
   {
    "start": 104.75,
    "zh_end": 106.0,
    "speaker": "auto",
-   "en": "Thank you for your honesty.",
-   "vi": "Đa tạ ngài thẳng thắn chỉ dạy."
+   "en": "Thank you.",
+   "vi": "Cảm ơn ngài."
   },
   {
    "start": 106.25,
    "zh_end": 107.25,
    "speaker": "auto",
-   "en": "Don't lose heart.",
-   "vi": "Đừng nản lòng."
+   "en": "Chin up.",
+   "vi": "Đừng nản."
   },
   {
    "start": 107.5,
    "zh_end": 108.5,
    "speaker": "auto",
-   "en": "I'm sure there's a way.",
-   "vi": "Ta tin sẽ có cách."
+   "en": "There's a way.",
+   "vi": "Sẽ có cách."
   },
   {
    "start": 109.25,
@@ -364,15 +364,16 @@
    "start": 121.25,
    "zh_end": 122.5,
    "speaker": "auto",
-   "en": "Nameless Kakushi lady.",
-   "vi": "Cô Ẩn không biết tên."
+   "en": "Miss nameless Kakushi.",
+   "vi": "Chị Kakushi không tên ơi."
   },
   {
    "start": 122.75,
    "zh_end": 124.75,
    "speaker": "auto",
    "en": "I'll enjoy it, Haruto.",
-   "vi": "Tôi sẽ ăn thật ngon, Haruto."
+   "vi": "Tôi sẽ ăn thật ngon, Haruto.",
+   "gender": "f"
   },
   {
    "start": 125.25,
@@ -386,7 +387,8 @@
    "zh_end": 128.0,
    "speaker": "auto",
    "en": "Is the food at Urokodaki's good?",
-   "vi": "Cơm nhà Urokodaki ngon không?"
+   "vi": "Cơm nhà Urokodaki ngon không?",
+   "gender": "f"
   },
   {
    "start": 128.75,
@@ -421,7 +423,7 @@
    "zh_end": 135.75,
    "speaker": "auto",
    "en": "really cute.",
-   "vi": "đáng yêu lắm."
+   "vi": "dễ thương lắm."
   },
   {
    "start": 140.0,
@@ -435,7 +437,8 @@
    "zh_end": 147.75,
    "speaker": "auto",
    "en": "You only remember eating twenty-four fish?",
-   "vi": "Cậu chỉ nhớ mình ăn hai mươi bốn con cá?"
+   "vi": "Cậu chỉ nhớ mình ăn hai mươi bốn con cá?",
+   "gender": "f"
   },
   {
    "start": 148.0,
@@ -448,8 +451,9 @@
    "start": 151.75,
    "zh_end": 153.75,
    "speaker": "auto",
-   "en": "Go spend your life with your rice bucket.",
-   "vi": "Cậu sống cả đời với thùng cơm đi."
+   "en": "Go marry your rice cooker.",
+   "vi": "Cưới nồi cơm của cậu luôn đi.",
+   "gender": "f"
   },
   {
    "start": 155.0,
@@ -491,7 +495,7 @@
    "zh_end": 165.75,
    "speaker": "auto",
    "en": "Says you wasted his time.",
-   "vi": "Nói cậu phí thời gian của ông."
+   "vi": "Chê cậu phí thời gian."
   },
   {
    "start": 168.25,
@@ -532,14 +536,14 @@
    "start": 187.5,
    "zh_end": 188.5,
    "speaker": "auto",
-   "en": "Always says half,",
+   "en": "He never finishes a sentence,",
    "vi": "Lúc nào cũng nói nửa chừng,"
   },
   {
    "start": 188.5,
    "zh_end": 189.75,
    "speaker": "auto",
-   "en": "so annoying.",
+   "en": "it drives me nuts.",
    "vi": "phiền thật."
   },
   {
@@ -575,21 +579,21 @@
    "zh_end": 199.0,
    "speaker": "auto",
    "en": "Ugh.",
-   "vi": "Đau đầu thật."
+   "vi": "Đau đầu."
   },
   {
    "start": 199.75,
    "zh_end": 201.0,
    "speaker": "auto",
    "en": "Blame that white-haired brat,",
-   "vi": "Tại cái thằng tóc trắng đó,"
+   "vi": "Tại thằng tóc trắng,"
   },
   {
    "start": 201.75,
    "zh_end": 202.75,
    "speaker": "auto",
    "en": "his breathing's so bad.",
-   "vi": "hơi thở lại tệ thế."
+   "vi": "hơi thở tệ thế."
   },
   {
    "start": 207.25,
@@ -616,7 +620,7 @@
    "start": 210.0,
    "zh_end": 211.25,
    "speaker": "auto",
-   "en": "young Takanashi.",
+   "en": "Takanashi.",
    "vi": "cậu Takanashi."
   },
   {
@@ -652,7 +656,7 @@
    "zh_end": 225.25,
    "speaker": "auto",
    "en": "He was thrilled to forge your sword.",
-   "vi": "Nghe được rèn kiếm cho cậu, ông ấy vui lắm."
+   "vi": "Được rèn cho cậu, ông vui lắm."
   },
   {
    "start": 225.25,
@@ -665,50 +669,50 @@
    "start": 226.75,
    "zh_end": 227.75,
    "speaker": "auto",
-   "en": "revised it many times.",
-   "vi": "sửa đi sửa lại nhiều lần."
+   "en": "revised many times.",
+   "vi": "sửa đi sửa lại."
   },
   {
    "start": 228.25,
    "zh_end": 229.75,
    "speaker": "auto",
    "en": "You're the experts on forging.",
-   "vi": "Về rèn kiếm, các ông là chuyên gia."
+   "vi": "Rèn kiếm, các ông rành."
   },
   {
    "start": 230.5,
    "zh_end": 231.5,
    "speaker": "auto",
    "en": "I've no useful input.",
-   "vi": "Tôi chẳng góp ý được gì."
+   "vi": "Tôi chẳng góp ý gì."
   },
   {
    "start": 231.75,
    "zh_end": 232.75,
    "speaker": "auto",
-   "en": "Then what else is there?",
-   "vi": "Vậy cậu còn muốn nói gì?"
+   "en": "Then what?",
+   "vi": "Còn muốn nói gì?"
   },
   {
    "start": 233.25,
    "zh_end": 234.0,
    "speaker": "auto",
-   "en": "Just this part—",
-   "vi": "Chỉ là chỗ này,"
+   "en": "Just this—",
+   "vi": "Chỉ chỗ này,"
   },
   {
    "start": 234.5,
    "zh_end": 235.75,
    "speaker": "auto",
-   "en": "could it look nicer?",
-   "vi": "làm đẹp hơn chút được không?"
+   "en": "make it nicer?",
+   "vi": "đẹp hơn chút nhé?"
   },
   {
    "start": 236.0,
    "zh_end": 237.5,
    "speaker": "auto",
-   "en": "I kind of doubt your taste.",
-   "vi": "Tôi hơi nghi ngờ gu của ông."
+   "en": "Your taste is iffy.",
+   "vi": "Gu ông hơi lạ."
   },
   {
    "start": 242.5,
@@ -749,8 +753,8 @@
    "start": 250.0,
    "zh_end": 251.25,
    "speaker": "auto",
-   "en": "Forged for you.",
-   "vi": "Rèn xong cho cậu."
+   "en": "Made for you.",
+   "vi": "Rèn cho cậu đấy."
   },
   {
    "start": 251.5,
@@ -784,8 +788,8 @@
    "start": 259.5,
    "zh_end": 261.0,
    "speaker": "auto",
-   "en": "or I'll kill you myself.",
-   "vi": "không thì ta tự tay giết ngươi."
+   "en": "or I'll kill you.",
+   "vi": "không ta giết ngươi."
   },
   {
    "start": 269.25,
@@ -828,6 +832,100 @@
    "speaker": "auto",
    "en": "Where's my mission?",
    "vi": "Nhiệm vụ đâu?"
+  }
+ ],
+ "auto_gender": false,
+ "lead_in": 0.15,
+ "cards": [
+  {
+   "start": 9.9,
+   "end": 13.6,
+   "x": 204,
+   "y": 78,
+   "w": 225,
+   "h": 807,
+   "en": "Sakonji Urokodaki",
+   "vi": "Urokodaki Sakonji"
+  },
+  {
+   "start": 30.65,
+   "end": 34.1,
+   "x": 462,
+   "y": 69,
+   "w": 231,
+   "h": 534,
+   "en": "Makomo",
+   "vi": "Makomo"
+  },
+  {
+   "start": 106.15,
+   "end": 108.35,
+   "x": 426,
+   "y": 132,
+   "w": 213,
+   "h": 753,
+   "en": "Haruto Takanashi",
+   "vi": "Takanashi Haruto"
+  },
+  {
+   "start": 107.65,
+   "end": 110.1,
+   "x": 1656,
+   "y": 108,
+   "w": 213,
+   "h": 444,
+   "en": "Gotogawa",
+   "vi": "Gotogawa"
+  },
+  {
+   "start": 109.4,
+   "end": 111.85,
+   "x": 426,
+   "y": 132,
+   "w": 219,
+   "h": 753,
+   "en": "Haruto Takanashi",
+   "vi": "Takanashi Haruto"
+  },
+  {
+   "start": 205.9,
+   "end": 209.6,
+   "x": 36,
+   "y": 114,
+   "w": 246,
+   "h": 771,
+   "en": "Hotaru Haganezuka",
+   "vi": "Haganezuka Hotaru"
+  },
+  {
+   "start": 219.4,
+   "end": 223.35,
+   "x": 135,
+   "y": 261,
+   "w": 171,
+   "h": 624,
+   "en": "Kanamori",
+   "vi": "Kanamori"
+  },
+  {
+   "start": 246.9,
+   "end": 249.35,
+   "x": 123,
+   "y": 183,
+   "w": 228,
+   "h": 702,
+   "en": "Hotaru Haganezuka",
+   "vi": "Haganezuka Hotaru"
+  },
+  {
+   "start": 251.4,
+   "end": 256.6,
+   "x": 747,
+   "y": 99,
+   "w": 201,
+   "h": 588,
+   "en": "Haruto Takanashi",
+   "vi": "Takanashi Haruto"
   }
  ]
 }

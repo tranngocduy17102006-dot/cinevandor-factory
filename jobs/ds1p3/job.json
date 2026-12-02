@@ -71,7 +71,8 @@
    "zh_end": 17.25,
    "speaker": "auto",
    "en": "How have you been?",
-   "vi": "Dạo này ổn chứ?"
+   "vi": "Dạo này ổn chứ?",
+   "gender": "f"
   },
   {
    "start": 24.25,
@@ -120,14 +121,15 @@
    "zh_end": 62.0,
    "speaker": "auto",
    "en": "I'll prepare it now.",
-   "vi": "Tôi đi chuẩn bị ngay."
+   "vi": "Tôi đi chuẩn bị ngay.",
+   "gender": "f"
   },
   {
    "start": 62.75,
    "zh_end": 63.75,
    "speaker": "auto",
    "en": "Thank you, my lord.",
-   "vi": "Đa tạ Chúa công."
+   "vi": "Cảm ơn Chúa công."
   },
   {
    "start": 64.5,
@@ -225,7 +227,8 @@
    "zh_end": 110.75,
    "speaker": "auto",
    "en": "May I ask how much you two eat?",
-   "vi": "Cho hỏi hai vị ăn bao nhiêu?"
+   "vi": "Cho hỏi hai vị ăn bao nhiêu?",
+   "gender": "f"
   },
   {
    "start": 111.5,
@@ -246,14 +249,16 @@
    "zh_end": 114.75,
    "speaker": "auto",
    "en": "Good.",
-   "vi": "Vậy thì tốt."
+   "vi": "Vậy thì tốt.",
+   "gender": "f"
   },
   {
    "start": 115.0,
    "zh_end": 116.5,
    "speaker": "auto",
    "en": "I worried I hadn't made enough.",
-   "vi": "Tôi còn lo chuẩn bị ít."
+   "vi": "Sợ làm ít quá.",
+   "gender": "f"
   },
   {
    "start": 124.0,
@@ -273,7 +278,7 @@
    "start": 130.25,
    "zh_end": 132.0,
    "speaker": "auto",
-   "en": "only Mr. Haruto's is a bit special.",
+   "en": "only Haruto's is a bit special.",
    "vi": "chỉ có của cậu Haruto hơi đặc biệt."
   },
   {
@@ -392,7 +397,7 @@
    "start": 168.0,
    "zh_end": 169.5,
    "speaker": "auto",
-   "en": "Mr. Haruto's appetite…",
+   "en": "Haruto's appetite…",
    "vi": "Sức ăn của cậu Haruto…"
   },
   {
@@ -456,28 +461,28 @@
    "zh_end": 191.5,
    "speaker": "auto",
    "en": "You saved my life.",
-   "vi": "Cậu đã cứu mạng tôi."
+   "vi": "Cậu cứu tôi mà."
   },
   {
    "start": 191.5,
    "zh_end": 192.25,
    "speaker": "auto",
    "en": "This much,",
-   "vi": "Chuyện nhỏ này,"
+   "vi": "Chuyện nhỏ,"
   },
   {
    "start": 192.25,
    "zh_end": 193.25,
    "speaker": "auto",
-   "en": "I won't refuse.",
-   "vi": "tôi không từ chối."
+   "en": "I'll accept.",
+   "vi": "tôi nhận."
   },
   {
    "start": 193.5,
    "zh_end": 196.0,
    "speaker": "auto",
    "en": "But can I ask you a favor?",
-   "vi": "Nhưng tôi nhờ cậu một việc được không?"
+   "vi": "Nhưng nhờ cậu một việc nhé?"
   },
   {
    "start": 196.25,
@@ -490,29 +495,29 @@
    "start": 197.25,
    "zh_end": 198.5,
    "speaker": "auto",
-   "en": "Master loves us dearly.",
-   "vi": "Sư phụ rất thương chúng tôi."
+   "en": "Master loves us.",
+   "vi": "Sư phụ thương chúng tôi."
   },
   {
    "start": 199.0,
    "zh_end": 201.0,
    "speaker": "auto",
-   "en": "Before we leave, he carves each of us a warding mask.",
-   "vi": "Trước khi đi, ông đều khắc cho mỗi người một mặt nạ trừ tà."
+   "en": "He carves us each a warding mask.",
+   "vi": "Ông khắc mặt nạ trừ tà cho từng đứa."
   },
   {
    "start": 201.0,
    "zh_end": 202.75,
    "speaker": "auto",
-   "en": "You're worried Master will learn the truth.",
-   "vi": "Cậu sợ sư phụ biết sự thật."
+   "en": "You fear he'll find out.",
+   "vi": "Cậu sợ sư phụ biết."
   },
   {
    "start": 203.25,
    "zh_end": 206.5,
    "speaker": "auto",
    "en": "That the Hand Demon recognized those kids by their masks.",
-   "vi": "Rằng Quỷ Tay nhận ra lũ trẻ nhờ mặt nạ."
+   "vi": "Quỷ Tay nhận ra lũ trẻ nhờ mặt nạ."
   },
   {
    "start": 206.75,
@@ -525,22 +530,22 @@
    "start": 207.75,
    "zh_end": 208.5,
    "speaker": "auto",
-   "en": "When the time comes,",
-   "vi": "Tới lúc đó,"
+   "en": "Then,",
+   "vi": "Lúc ấy,"
   },
   {
    "start": 208.75,
    "zh_end": 210.0,
    "speaker": "auto",
-   "en": "I won't mention it.",
-   "vi": "tôi sẽ không nhắc chuyện này."
+   "en": "I'll keep quiet.",
+   "vi": "tôi sẽ im."
   },
   {
    "start": 211.0,
    "zh_end": 212.0,
    "speaker": "auto",
-   "en": "Then thank you.",
-   "vi": "Vậy đa tạ."
+   "en": "Thanks.",
+   "vi": "Vậy cảm ơn."
   },
   {
    "start": 213.25,
@@ -568,7 +573,7 @@
    "zh_end": 221.5,
    "speaker": "auto",
    "en": "you'll get hated.",
-   "vi": "sẽ bị ghét đấy."
+   "vi": "sẽ bị ghét."
   },
   {
    "start": 225.0,
@@ -603,20 +608,20 @@
    "zh_end": 235.25,
    "speaker": "auto",
    "en": "you just can't express yourself.",
-   "vi": "mà là không biết diễn đạt."
+   "vi": "mà vụng nói thôi."
   },
   {
    "start": 237.25,
    "zh_end": 238.0,
    "speaker": "auto",
-   "en": "Mr. Takanashi.",
+   "en": "Takanashi.",
    "vi": "Cậu Takanashi."
   },
   {
    "start": 240.0,
    "zh_end": 240.75,
    "speaker": "auto",
-   "en": "Mr. Haruto.",
+   "en": "Haruto.",
    "vi": "Cậu Haruto."
   },
   {
@@ -652,28 +657,32 @@
    "zh_end": 263.75,
    "speaker": "auto",
    "en": "Sabito and Giyu will surely come back safe.",
-   "vi": "Sabito và Giyu chắc chắn sẽ về bình an."
+   "vi": "Sabito và Giyu chắc chắn sẽ về bình an.",
+   "gender": "f"
   },
   {
    "start": 264.5,
    "zh_end": 265.25,
    "speaker": "auto",
    "en": "They passed!",
-   "vi": "Qua rồi!"
+   "vi": "Qua rồi!",
+   "gender": "f"
   },
   {
    "start": 265.25,
    "zh_end": 267.0,
    "speaker": "auto",
    "en": "Sabito and Giyu both passed!",
-   "vi": "Sabito và Giyu đều qua tuyển chọn rồi!"
+   "vi": "Sabito và Giyu đều qua tuyển chọn rồi!",
+   "gender": "f"
   },
   {
    "start": 268.25,
    "zh_end": 269.25,
    "speaker": "auto",
    "en": "And they brought a friend!",
-   "vi": "Còn dẫn bạn về nữa!"
+   "vi": "Còn dẫn bạn về nữa!",
+   "gender": "f"
   },
   {
    "start": 269.75,
@@ -686,7 +695,7 @@
    "start": 278.0,
    "zh_end": 278.5,
    "speaker": "auto",
-   "en": "Mr. Haruto,",
+   "en": "Haruto,",
    "vi": "Cậu Haruto,"
   },
   {
@@ -694,7 +703,8 @@
    "zh_end": 283.25,
    "speaker": "auto",
    "en": "This is a gift for you.",
-   "vi": "Đây là quà ra mắt cậu."
+   "vi": "Đây là quà ra mắt cậu.",
+   "gender": "f"
   },
   {
    "start": 288.5,
@@ -708,13 +718,14 @@
    "zh_end": 291.75,
    "speaker": "auto",
    "en": "When did you buy this?",
-   "vi": "Cậu mua lúc nào vậy?"
+   "vi": "Cậu mua lúc nào vậy?",
+   "gender": "f"
   },
   {
    "start": 292.5,
    "zh_end": 293.75,
    "speaker": "auto",
-   "en": "Thank you, Mr. Haruto.",
+   "en": "Thank you, Haruto.",
    "vi": "Cảm ơn cậu Haruto."
   },
   {
@@ -722,7 +733,7 @@
    "zh_end": 295.0,
    "speaker": "auto",
    "en": "I'm broke,",
-   "vi": "Tôi nghèo rớt mà,"
+   "vi": "Tôi nghèo rớt mồng tơi mà,"
   },
   {
    "start": 295.0,
@@ -736,21 +747,97 @@
    "zh_end": 297.25,
    "speaker": "auto",
    "en": "I have money,",
-   "vi": "Tôi thì có tiền,"
+   "vi": "Tôi có tiền,"
   },
   {
    "start": 297.25,
    "zh_end": 298.5,
    "speaker": "auto",
-   "en": "but I forgot.",
-   "vi": "nhưng quên mất."
+   "en": "but forgot.",
+   "vi": "mà quên."
   },
   {
    "start": 298.75,
    "zh_end": 300.0,
    "speaker": "auto",
-   "en": "You'd be better off not saying that.",
-   "vi": "Nói vậy thà đừng nói."
+   "en": "Better not say it.",
+   "vi": "Thà đừng nói."
+  }
+ ],
+ "auto_gender": false,
+ "lead_in": 0.15,
+ "cards": [
+  {
+   "start": 273.9,
+   "end": 275.85,
+   "x": 168,
+   "y": 75,
+   "w": 261,
+   "h": 810,
+   "en": "Sakonji Urokodaki",
+   "vi": "Urokodaki Sakonji"
+  },
+  {
+   "start": 275.15,
+   "end": 277.85,
+   "x": 1608,
+   "y": 249,
+   "w": 234,
+   "h": 636,
+   "en": "Makomo",
+   "vi": "Makomo"
+  },
+  {
+   "start": 280.15,
+   "end": 284.6,
+   "x": 1665,
+   "y": 129,
+   "w": 177,
+   "h": 756,
+   "en": "Haruto Takanashi",
+   "vi": "Takanashi Haruto"
+  },
+  {
+   "start": 287.65,
+   "end": 291.35,
+   "x": 1656,
+   "y": 120,
+   "w": 222,
+   "h": 765,
+   "en": "Giyu Tomioka",
+   "vi": "Tomioka Giyu"
+  },
+  {
+   "start": 287.65,
+   "end": 291.35,
+   "x": 24,
+   "y": 336,
+   "w": 213,
+   "h": 330,
+   "en": "Sabito",
+   "vi": "Sabito"
+  },
+  {
+   "start": 290.65,
+   "end": 293.1,
+   "x": 408,
+   "y": 48,
+   "w": 255,
+   "h": 507,
+   "en": "Makomo",
+   "vi": "Makomo"
+  },
+  {
+   "start": 219.7,
+   "end": 222.2,
+   "x": 20,
+   "y": 70,
+   "w": 1500,
+   "h": 940,
+   "en": "Senpai: I am NOT hated\\NHow can he even say that…",
+   "vi": "Sư huynh: Tôi đâu có bị ghét\\NSao nói ra được câu đó chứ…",
+   "fs": 0.05,
+   "center": true
   }
  ]
 }

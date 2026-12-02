@@ -7,6 +7,7 @@ into its time slot -> mix over the background -> mux with the video.
 import json, os, subprocess, sys, time, pathlib, requests
 
 API = "https://api.elevenlabs.io/v1"
+FEMALE = {"en": "en-US-AriaNeural|+6%|+0Hz", "vi": "vi-VN-HoaiMyNeural|+4%|+0Hz"}
 KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 
 
@@ -81,7 +82,7 @@ def write_srt(timeline, path):
     pathlib.Path(path).write_text("\n".join(rows), encoding="utf-8")
 
 
-def write_ass(timeline, path, video):
+def write_ass(timeline, path, video, cards=(), lang="en"):
     """Subtitles sit where the partner's burned-in Chinese subtitles were (bottom band)."""
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                           "stream=width,height", "-of", "csv=p=0:s=x", str(video)],
@@ -97,6 +98,7 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,DejaVu Sans,{size},&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{max(2, round(size*0.09))},1,2,{round(w*0.06)},{round(w*0.06)},{mv},1
+Style: Card,DejaVu Sans,{round(h*0.05)},&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{max(2, round(h*0.004))},2,8,10,10,10,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -107,6 +109,20 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         end = min(b + 0.25, nxt - 0.02) if nxt > a else b
         t = text.replace("{", "(").replace("}", ")")
         ev.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(end)},Default,,0,0,0,,{t}")
+    for c in cards:  # translated name/title cards over the blurred Chinese ones
+        txt = c.get(lang, c.get("en", ""))
+        fs = c.get("fs", 0.05)
+        longest = max(len(t) for t in txt.split("\\N"))
+        tw = longest * h * fs * 0.55
+        cx = c.get("cx", c["x"] + c["w"] / 2)
+        cx = min(max(cx, tw / 2 + 20), w - tw / 2 - 20)
+        if "cy" in c:
+            cy = c["cy"]
+        else:
+            nl = txt.count("\\N") + 1
+            cy = c["y"] + c["h"] / 2 - h * fs * nl / 2 if c.get("center") else c["y"] + c["h"] / 2 - h * 0.025
+        ev.append(f"Dialogue: 1,{ts_ass(c['start'])},{ts_ass(c['end'])},Card,,0,0,0,,"
+                  f"{{\\fad(150,150)\\fs{round(h * fs)}\\pos({cx:.0f},{cy:.0f})}}{txt}")
     pathlib.Path(path).write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
@@ -191,6 +207,42 @@ def keep_non_dialogue(vocals, job, dst):
     wins = "+".join(f"between(t,{max(l['start']-0.15,0):.2f},{l.get('zh_end', l['start']+2)+0.25:.2f})"
                     for l in job["lines"])
     run(["ffmpeg", "-y", "-v", "error", "-i", str(vocals), "-af", f"volume=0:enable='{wins}'", str(dst)])
+
+
+def trim_silence(src, dst):
+    """Cut the silence TTS/voice conversion leaves at both ends (it was adding ~1 s of lag per line)."""
+    sr = "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.03"
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-af", f"{sr},areverse,{sr},areverse", str(dst)])
+    try:
+        if duration(dst) < 0.15:
+            raise ValueError
+    except Exception:
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(src), str(dst)])
+    return dst
+
+
+def median_f0(path):
+    """Median pitch (Hz) of the original line voice; 0 if unvoiced. Used to pick a female or male base voice."""
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000",
+                          "-af", "highpass=f=70,lowpass=f=1000", "-f", "f32le", "-"], capture_output=True).stdout
+    x = np.frombuffer(raw, dtype=np.float32)
+    win, hop, lo, hi = 640, 160, 16000 // 420, 16000 // 70
+    if len(x) < win * 2:
+        return 0.0
+    frames = np.stack([x[i:i + win] for i in range(0, len(x) - win, hop)])
+    e = (frames ** 2).mean(1)
+    f0s = []
+    for fr in frames[e > np.percentile(e, 50)]:
+        fr = fr - fr.mean()
+        ac = np.correlate(fr, fr, "full")[win - 1:]
+        if ac[0] <= 0:
+            continue
+        ac = ac / ac[0]
+        k = lo + int(np.argmax(ac[lo:hi]))
+        if ac[k] > 0.45:
+            f0s.append(16000 / k)
+    return float(np.median(f0s)) if len(f0s) >= 5 else 0.0
 
 
 def speech_windows(vocals, job):
@@ -281,11 +333,11 @@ def main(job_dir):
     lines = job["lines"]
     engine = job.get("engine", "elevenlabs")
     print("engine:", engine, flush=True)
-    report = {}
+    report, f0s = {}, {}
     for lang in ("en", "vi"):
         eng = engines.get(lang, engine)
         voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng != "chatterbox" else {}
-        clips, used, prev_end, skipped, timeline = [], {}, 0.0, [], []
+        clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
             if eng == "chatterbox":
@@ -295,7 +347,15 @@ def main(job_dir):
                 chatterbox_tts(ln[lang], ref, raw, job.get("exaggeration", 0.6))
                 used[ln["speaker"]] = "chatterbox(clone of original line)" if ref == lref else "chatterbox(clone of character)"
             elif eng.startswith("edge"):
-                got = edge_tts(ln[lang], voices[ln["speaker"]], raw)
+                spec = voices[ln["speaker"]]
+                gender = ln.get("gender")
+                if gender is None and i in line_refs and job.get("auto_gender", True):
+                    f0s.setdefault(i, median_f0(line_refs[i][0]))
+                    gender = "f" if f0s[i] >= job.get("female_f0", 195) else "m"
+                if gender == "f":
+                    spec = job.get("edge_voices_female", {}).get(lang) or FEMALE[lang]
+                genders[i] = gender
+                got = edge_tts(ln[lang], spec, raw)
                 if got is None:
                     skipped.append(i)
                     continue
@@ -318,11 +378,12 @@ def main(job_dir):
                 used[ln["speaker"]] = tts(ln[lang], voices[ln["speaker"]], job["model_id"], lang,
                                           raw, job["fallback_voice"])
             nxt = lines[i + 1]["start"] if i + 1 < len(lines) else job["duration"]
+            raw = trim_silence(raw, work / f"{lang}_{i:03d}_trim.wav")
             d = duration(raw)
             if wins:
                 on, off = wins[i]
                 nxt_on = wins[i + 1][0] if i + 1 < len(lines) else job["duration"]
-                start = max(on, prev_end + 0.03)
+                start = max(on - job.get("lead_in", 0.15), prev_end + 0.03, 0.0)
                 target = max(off - start, 0.35)
                 # stretch or squeeze to fill the original speaking time; never run into the next line
                 speed = min(max(d / target, 0.82), 1.3)
@@ -366,7 +427,7 @@ def main(job_dir):
         write_srt(timeline, srt)
         if job.get("burn_subtitles", True):
             ass = work / f"{lang}.ass"
-            write_ass(timeline, ass, video)
+            write_ass(timeline, ass, video, job.get("cards", []), lang)
             run(["ffmpeg", "-y", "-v", "error", "-i", final, "-vf", f"ass={ass}",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy",
                  out_dir / f"{job['episode']}_{lang}_sub.mp4"])
@@ -375,7 +436,8 @@ def main(job_dir):
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
-                        "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3]}
+                        "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],
+                        "genders": genders, "f0": {k: round(v) for k, v in f0s.items()}}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
 
