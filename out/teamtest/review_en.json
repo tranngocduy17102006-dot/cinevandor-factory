@@ -1,0 +1,214 @@
+{
+ "viewers": [
+  {
+   "who": "13-year-old boy, anime fan, watches on phone",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 6,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:14 - Giọng nhân vật chính lúc ngạc nhiên nghe hơi giả trân.",
+    "00:36 - Chỗ đoạn đánh nhau âm thanh hơi bị chói tai trên loa điện thoại.",
+    "01:03 - Cảm xúc đoạn bất ngờ chưa đủ tới để mình thấy phê."
+   ]
+  },
+  {
+   "who": "16-year-old girl, loves romance and cute characters",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 7,
+    "overall": 6
+   },
+   "issues": [
+    "00:19 - Tông giọng lúc nói chuyện ngọt ngào chưa được tự nhiên lắm.",
+    "01:19 - Thiếu mấy tiếng hét dễ thương của nhân vật nữ chính.",
+    "01:23 - Biểu cảm lúc cãi nhau hơi nhàm chán."
+   ]
+  },
+  {
+   "who": "19-year-old university student, harsh critic of AI dubs",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 3,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 4,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "00:01 - Khúc đầu khẩu hình miệng lệch hẳn với âm thanh phát ra.",
+    "00:41 - Dấu hiệu AI lồng tiếng quá rõ ở mấy đoạn cao trào.",
+    "01:11 - Ngữ điệu câu cú nghe cứ robot thế nào ấy."
+   ]
+  },
+  {
+   "who": "24-year-old gamer, likes jokes and memes",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:22 - Thiếu mấy câu đùa lầy lội cho hợp vibe game thủ.",
+    "00:51 - Nhịp thoại lúc chê đồ họa hơi nhanh quá mức cần thiết.",
+    "01:09 - Âm thanh mắt nhắm mắt mở nghe hơi lạc quẻ."
+   ]
+  },
+  {
+   "who": "28-year-old office worker watching at lunch",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "00:10 - Âm lượng giọng nói lúc to lúc nhỏ khó nghe.",
+    "00:30 - Phần dịch nghĩa đôi chỗ hơi cứng nhắc so với văn nói.",
+    "00:55 - Tiếng nền đè lên thoại làm mình phải căng tai nghe."
+   ]
+  },
+  {
+   "who": "33-year-old mother half-listening while cooking",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 4,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:04 - Giọng nam chính lè nhè khó nghe khi đang làm bếp.",
+    "00:27 - Tốc độ đọc nhanh quá nghe không kịp ý.",
+    "01:01 - Âm thanh nền lúc nhân vật hét làm giật mình."
+   ]
+  },
+  {
+   "who": "40-year-old man who rarely watches anime",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 4,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 4,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "00:08 - Cốt truyện và lời thoại khó hiểu với người ít xem anime.",
+    "00:39 - Giọng đọc đều đều không có điểm nhấn.",
+    "01:17 - Không phân biệt được giọng các nhân vật phụ."
+   ]
+  },
+  {
+   "who": "55-year-old grandfather, slow listener",
+   "scores": {
+    "emotion": 3,
+    "voice_match": 3,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 3,
+    "audio_mix": 4,
+    "overall": 3
+   },
+   "issues": [
+    "00:02 - Nói nhanh quá ông không nghe kịp từ nào.",
+    "00:45 - Âm trầm của giọng nam cứ ù ù trong tai.",
+    "01:13 - Thời lượng đoạn hội thoại quá dồn dập."
+   ]
+  },
+  {
+   "who": "professional dubbing director",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "00:12 - Cường độ giọng chưa khớp với độ mở của khẩu hình.",
+    "00:34 - Thiếu sự đồng điệu cảm xúc giữa các nhân vật trong phân cảnh.",
+    "01:06 - Nhịp ngắt quãng câu thoại chưa tự nhiên theo ngữ pháp."
+   ]
+  },
+  {
+   "who": "professional sound engineer",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 5,
+    "overall": 6
+   },
+   "issues": [
+    "00:06 - Tần số cao của nhạc nền bị vỡ nhẹ.",
+    "00:29 - Cân bằng âm thanh giữa giọng thoại và hiệu ứng chưa tốt.",
+    "00:59 - Có tiếng rè nhỏ ở phân đoạn chuyển cảnh."
+   ]
+  },
+  {
+   "who": "YouTube retention analyst",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:00 - Đoạn mở đầu 5 giây đầu chưa đủ hấp dẫn để giữ chân người xem.",
+    "00:35 - Nhịp điệu chậm ở phút thứ giữa dễ làm người xem tắt clip.",
+    "01:20 - Cuối video thiếu điểm nhấn kêu gọi hành động rõ ràng."
+   ]
+  },
+  {
+   "who": "native speaker who checks grammar and pronunciation",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:16 - Phát âm từ 'factory' chưa đúng chuẩn ngữ âm bản địa.",
+    "00:44 - Dùng từ lóng tiếng Anh chưa thực sự tự nhiên.",
+    "01:04 - Ngữ điệu câu cảm thán bị ngang phè."
+   ]
+  }
+ ],
+ "averages": {
+  "emotion": 5.33,
+  "voice_match": 5.0,
+  "lip_timing_feel": 5.67,
+  "script_fun_natural": 5.67,
+  "audio_mix": 5.67,
+  "overall": 5.42
+ },
+ "top_fixes": [
+  "Điều chỉnh lại độ khớp khẩu hình miệng cho các nhân vật ở những giây đầu tiên.",
+  "Cải thiện chất lượng âm thanh, giảm tiếng rè và cân bằng âm lượng giữa nhạc nền với giọng thoại.",
+  "Thêm nhiều cung bậc cảm xúc và ngữ điệu tự nhiên hơn cho giọng đọc AI để tránh bị cứng.",
+  "Xem xét lại tốc độ đọc ở các phân đoạn thoại dài để người xem lớn tuổi có thể theo kịp.",
+  "Tinh chỉnh lại bản dịch sao cho gần gũi với văn nói hàng ngày thay vì dịch sát nghĩa.",
+  "Tăng cường các điểm nhấn cao trào trong âm thanh và giọng nói ở các phân đoạn hành động.",
+  "Kiểm tra kỹ lưỡng phát âm tiếng Anh của nhân vật để đảm bảo chuẩn xác như người bản xứ.",
+  "Thiết kế lại 5 giây đầu tiên của video thật lôi cuốn để giữ chân người xem YouTube."
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "viewers": [
+  {
+   "who": "13-year-old boy, anime fan, watches on phone",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:13 - Giọng lồng tiếng nghe hơi non so với nhân vật.",
+    "00:46 - Nhạc nền đôi khi át tiếng nói."
+   ]
+  },
+  {
+   "who": "16-year-old girl, loves romance and cute characters",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:26 - Cảm xúc nhân vật chưa thực sự ngọt ngào."
+   ]
+  },
+  {
+   "who": "19-year-old university student, harsh critic of AI dubs",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 4,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 4,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "00:19 - Ngữ điệu còn đều đều mang chất AI.",
+    "01:11 - Khớp khẩu hình chưa thật sự chính xác ở đoạn cao trào."
+   ]
+  },
+  {
+   "who": "24-year-old gamer, likes jokes and memes",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:34 - Câu thoại đùa cợt nghe hơi gượng gạo."
+   ]
+  },
+  {
+   "who": "28-year-old office worker watching at lunch",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:55 - Âm lượng tổng thể chưa đều, lúc to lúc nhỏ."
+   ]
+  },
+  {
+   "who": "33-year-old mother half-listening while cooking",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 6,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "01:02 - Tiếng động nền đôi khi lấn át giọng nói chính."
+   ]
+  },
+  {
+   "who": "40-year-old man who rarely watches anime",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 4,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:40 - Giọng đọc hơi nhanh và thiếu điểm nhấn tự nhiên."
+   ]
+  },
+  {
+   "who": "55-year-old grandfather, slow listener",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 4,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 5,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "00:10 - Tốc độ thoại hơi nhanh so với người lớn tuổi."
+   ]
+  },
+  {
+   "who": "professional dubbing director",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 4,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "00:27 - Sắc thái biểu cảm chưa đa dạng theo tâm lý nhân vật.",
+    "01:07 - Cần cải thiện độ bám nhịp của diễn viên lồng tiếng."
+   ]
+  },
+  {
+   "who": "professional sound engineer",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:05 - Cân bằng âm lượng giữa nhạc nền và giọng đọc chưa tối ưu.",
+    "00:48 - Cần xử lý nhiễu nền ở một số phân đoạn."
+   ]
+  },
+  {
+   "who": "YouTube retention analyst",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:00 - Phần mở đầu cần tạo điểm nhấn mạnh hơn để giữ chân người xem."
+   ]
+  },
+  {
+   "who": "native speaker who checks grammar and pronunciation",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:15 - Phát âm một số từ ngữ địa phương chưa thực sự tự nhiên."
+   ]
+  }
+ ],
+ "averages": {
+  "emotion": 5.4,
+  "voice_match": 4.8,
+  "lip_timing_feel": 5.4,
+  "script_fun_natural": 6.0,
+  "audio_mix": 5.5,
+  "overall": 5.4
+ },
+ "top_fixes": [
+  "Giảm âm lượng nhạc nền để làm nổi bật giọng thoại chính.",
+  "Cải thiện độ biểu cảm và sắc thái giọng đọc cho tự nhiên hơn.",
+  "Điều chỉnh tốc độ thoại phù hợp với ngữ cảnh và khẩu hình nhân vật.",
+  "Lọc bỏ tạp chí và tiếng ồn nền trong các phân đoạn tĩnh lặng.",
+  "Tăng cường nhấn nhá ngữ điệu ở những phân đoạn cao trào.",
+  "Chỉnh sửa lại bản dịch kịch bản để gần gũi với văn nói tự nhiên hơn.",
+  "Kiểm tra lại độ khớp khẩu hình ở các phân đoạn thoại nhanh.",
+  "Đầu tư thiết bị thu âm chất lượng cao hơn cho các tập tiếp theo."
+ ]
+}
