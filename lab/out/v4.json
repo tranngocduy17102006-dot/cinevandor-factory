@@ -1,3 +1,19 @@
 {
- "error": "'GEMINI_API_KEY'"
+ "has_speech": true,
+ "language": "es",
+ "transcript": [
+  {
+   "start": 4.9,
+   "end": 8.0,
+   "speaker": "male",
+   "text": "va y toma toma va va va y toma toma",
+   "en": "go and take take go go go and take take",
+   "vi": "đi và lấy lấy đi đi đi và lấy lấy"
+  }
+ ],
+ "music": "upbeat electronic music with rhythmic beats",
+ "sound_effects": [
+  "electronic sound effects"
+ ],
+ "mood": "energetic"
 }
