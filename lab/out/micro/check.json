@@ -1,0 +1,8 @@
+{
+ "l0": "[0.0-2.3] Say in Vietnamese with a Hanoi accent,\n[0.3-6.6] smug and cocky young man, stressing \"ba phút\",\n[0.7-10.4] \"Cả tông môn luyện đan 3 năm còn tao à?\n[0.10-11.4] 3 phút.\"\n[0.11-12.0] [Silence]\n",
+ "l1": "[0.7-13.7] Dan dược phải luyện 49 ngày, kẻ nào nóng vội sẽ nổ tan xác.\n",
+ "l0b": "[0.0-1.2] cả trong môn luyện đăng 3 năm,\n[0.2-2.1] còn tao à?\n[0.2-2.1] 3 phút.\n[2.5-4.2] [Silence] Emotion: 8/10",
+ "l1b": "[0.0-2.3] Đang dược phải luyện 49 ngày,\n[0.2-2.3] kẻ nào nóng vội,\n[2.5-5.0] sẽ nổ tan xác.",
+ "l0c": "[0.0-2.3] Cả sự smugly, fast and cocky.\n[0.2-2.3] Cả sự smugly, fast and cocky.\n[0.2-5.9] Gato 3 năm con tao 3 phút.",
+ "l1c": "[0.0-2.3] Đan dược phải luyện 49 ngày,\n[0.3-6.0] kẻ nào nóng vội sẽ nổ tan xác."
+}
