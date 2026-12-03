@@ -40,6 +40,23 @@ def duration(path):
     return float(out.stdout.strip())
 
 
+def level_clip(src, dst, target_db=-20.0):
+    """Bring one dubbed line to a steady speech level and catch harsh peaks (shouts).
+    Returns the gain used; on any error copies nothing and returns None (caller keeps the old clip)."""
+    try:
+        out = subprocess.run(["ffmpeg", "-v", "info", "-i", str(src), "-af", "volumedetect", "-f", "null", "-"],
+                             capture_output=True, text=True, check=True).stderr
+        mean = float(out.split("mean_volume:")[1].split("dB")[0])
+        gain = min(max(target_db - mean, -10.0), 12.0)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-af",
+                        f"volume={gain:.2f}dB,alimiter=limit=0.85:attack=3:release=60:level=false",
+                        "-ar", "44100", "-ac", "2", str(dst)], check=True)
+        return round(gain, 1)
+    except Exception as e:
+        print(f"WARNING voice levelling skipped for {src}: {e}", flush=True)
+        return None
+
+
 def tts(text, voice, model, lang, dest, fallback):
     if not KEY:
         raise SystemExit("Repo secret ELEVENLABS_API_KEY is empty: add it in Settings > Secrets and variables > Actions")
@@ -402,7 +419,7 @@ def main(job_dir):
         voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team") else {}
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
         peaks_left = job.get("team", {}).get("peak_limit", 25) if job.get("team") else 0
-        mos = {}
+        mos, gains = {}, {}
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
             if eng == "team":
@@ -515,11 +532,18 @@ def main(job_dir):
             filt = (f"rubberband=tempo={speed:.3f}:pitchq=quality:formant=preserved" if HAS_RUBBERBAND
                     else (f"atempo={speed:.3f}" if speed >= 0.5 else "atempo=0.5"))
             run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", filt, "-ar", "44100", "-ac", "2", fit])
+            if job.get("level_voices"):  # same loudness for every line (audience panel: "volume up and down")
+                lv = work / f"{lang}_{i:03d}_lvl.wav"
+                g = level_clip(fit, lv, job.get("voice_level_db", -20.0))
+                if g is not None:
+                    fit = lv
+                    gains[i] = g
             prev_end = start + d / speed
             clips.append((start, fit, round(prev_end - (wins[i][1] if wins else nxt), 2)))
             timeline.append((start, prev_end, ln[lang]))
         # 2) mix voices over background
-        inputs, filt = ["-i", str(bg)], ["[0:a]volume=0.85[bg]"]
+        lvl = bool(job.get("level_voices"))
+        inputs, filt = ["-i", str(bg)], [f"[0:a]volume={job.get('bg_volume', 0.7 if lvl else 0.85)}[bg]"]
         for k, (st, f, _) in enumerate(clips, start=1):
             inputs += ["-i", str(f)]
             ms = int(st * 1000)
@@ -528,7 +552,9 @@ def main(job_dir):
         if job.get("duck", True) and clips:
             filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
             filt.append("[vm]asplit=2[vk][vo]")
-            filt.append("[bg][vk]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350:makeup=1[bgd]")
+            duck = ("threshold=0.015:ratio=8:attack=10:release=400:makeup=1" if lvl
+                    else "threshold=0.03:ratio=5:attack=15:release=350:makeup=1")
+            filt.append(f"[bg][vk]sidechaincompress={duck}[bgd]")
             filt.append("[bgd][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         else:
             filt.append(f"[bg]{vmix}amix=inputs={len(clips)+1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
@@ -566,7 +592,8 @@ def main(job_dir):
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],
                         "genders": genders, "f0": {k: round(v) for k, v in f0s.items()},
-                        "naturalness_mos": mos if eng == "team" else None}
+                        "naturalness_mos": mos if eng == "team" else None,
+                        "voice_gain_db": gains or None}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(json.dumps(report, indent=1))
 
