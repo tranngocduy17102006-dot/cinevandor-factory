@@ -63,7 +63,7 @@ jobs:
           pip freeze | grep -iE "^(torch|torchaudio|numpy|transformers|librosa)==" > /tmp/keep.txt
           pip install -q -c /tmp/keep.txt "audio-separator[cpu]" || echo "audio-separator not installed"
           pip install -q -c /tmp/keep.txt funasr || echo "funasr not installed"
-          pip install -q -c /tmp/keep.txt inaSpeechSegmenter tensorflow-cpu || echo "inaSpeechSegmenter not installed"
+          pip install -q -c /tmp/keep.txt inaSpeechSegmenter "tensorflow-cpu==2.17.1" || echo "inaSpeechSegmenter not installed"
           pip install -q -c /tmp/keep.txt git+https://github.com/sarulab-speech/UTMOSv2.git || echo "UTMOSv2 not installed"
           # the extras above can pull a CUDA torchvision that breaks transformers ("Could not import module 'LlamaModel'"),
           # which silently turned Chatterbox off; put back the CPU build that matches torch 2.6
@@ -72,6 +72,7 @@ jobs:
           fi
           pip list 2>/dev/null | grep -iE "^(torch|torchaudio|torchvision|transformers|numpy|timm|tensorflow|chatterbox-tts|vieneu) " || true
           python -c "from transformers import LlamaModel; from chatterbox.tts import ChatterboxTTS; print('voice check: chatterbox OK')" || echo "voice check: chatterbox import FAILED (see above)"
+          python -c "import tensorflow, numpy; print('ina check: tensorflow', tensorflow.__version__, 'numpy', numpy.__version__)" || echo "ina check FAILED (casting will use pitch only)"
       - name: Dub
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
