@@ -60,6 +60,13 @@ jobs:
           pip install -q -c /tmp/keep.txt funasr || echo "funasr not installed"
           pip install -q -c /tmp/keep.txt inaSpeechSegmenter tensorflow-cpu || echo "inaSpeechSegmenter not installed"
           pip install -q -c /tmp/keep.txt git+https://github.com/sarulab-speech/UTMOSv2.git || echo "UTMOSv2 not installed"
+          # the extras above can pull a CUDA torchvision that breaks transformers ("Could not import module 'LlamaModel'"),
+          # which silently turned Chatterbox off; put back the CPU build that matches torch 2.6
+          if pip show -q torchvision 2>/dev/null; then
+            pip install -q --no-deps --force-reinstall torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu || echo "torchvision fix failed"
+          fi
+          pip list 2>/dev/null | grep -iE "^(torch|torchaudio|torchvision|transformers|numpy|timm|tensorflow|chatterbox-tts|vieneu) " || true
+          python -c "from transformers import LlamaModel; from chatterbox.tts import ChatterboxTTS; print('voice check: chatterbox OK')" || echo "voice check: chatterbox import FAILED (see above)"
       - name: Dub
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
