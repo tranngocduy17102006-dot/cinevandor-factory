@@ -5,23 +5,22 @@ sys.path.insert(0, "scripts/team")
 import ai
 
 OUT = Path("lab/out/micro"); OUT.mkdir(parents=True, exist_ok=True)
-STYLE = "Đọc bằng tiếng Việt giọng Hà Nội, {s}: "
 LINES = [
-  ("l0", "Puck",   "nam thanh niên, giọng tự mãn, hơi khinh khỉnh, nhấn mạnh hai chữ 'ba phút'", "Cả tông môn luyện đan ba năm. Còn tao à? Ba phút."),
-  ("l1", "Fenrir", "ông lão trưởng lão, giọng trầm, uy nghiêm rồi quát to giận dữ", "Đan dược phải luyện bốn mươi chín ngày! Kẻ nào nóng vội... sẽ nổ tan xác!"),
-  ("l2", "Puck",   "nam thanh niên thì thầm lén lút, tinh nghịch", "Suỵt... chế độ rã đông."),
-  ("l3", "Puck",   "nam thanh niên ngơ ngác, ngạc nhiên thật sự", "Ủa... chín rồi à?"),
-  ("l4", "Fenrir", "ông lão sửng sốt tột độ, run rẩy rồi hét lên kính phục", "Thần... thần khí thượng cổ!!!"),
-  ("l5", "Aoede",  "con mèo béo lười biếng, giọng nhõng nhẽo, kéo dài chữ đầu", "Meooo... hâm thêm ba mươi giây nữa đi."),
-  ("l6", "Puck",   "nam thanh niên mặt đơ, giọng chán nản sau khi bị nổ, ho nhẹ", "Khụ... quên bỏ cái thìa ra."),
-  ("l7", "Puck",   "giọng hào hứng như người dẫn chuyện, mời gọi", "Tập sau: nồi cơm điện thần thánh. Nhớ đăng ký nha!"),
+  ("l0", "Puck",   "smug and cocky young man, stressing 'ba phút'", "Cả tông môn luyện đan ba năm. Còn tao à? Ba phút."),
+  ("l1", "Fenrir", "stern old sect elder, deep solemn voice, then shouting angrily", "Đan dược phải luyện bốn mươi chín ngày! Kẻ nào nóng vội... sẽ nổ tan xác!"),
+  ("l2", "Puck",   "whispering sneakily and mischievously", "Suỵt... chế độ rã đông."),
+  ("l3", "Puck",   "genuinely surprised and confused", "Ủa... chín rồi à?"),
+  ("l4", "Fenrir", "old man in total shock, trembling, then screaming in awe", "Thần... thần khí thượng cổ!!!"),
+  ("l5", "Aoede",  "lazy spoiled fat cat, whiny, stretching the first word", "Meooo... hâm thêm ba mươi giây nữa đi."),
+  ("l6", "Puck",   "deadpan and defeated right after an explosion, with a small cough", "Khụ... quên bỏ cái thìa ra."),
+  ("l7", "Puck",   "excited friendly narrator", "Tập sau: nồi cơm điện thần thánh. Nhớ đăng ký nha!"),
 ]
 EDGE = {"Puck": "vi-VN-NamMinhNeural", "Fenrir": "vi-VN-NamMinhNeural", "Aoede": "vi-VN-HoaiMyNeural"}
 log = {}
 for key, voice, style, text in LINES:
     dest = OUT / f"{key}.wav"
     try:
-        ai.gemini_tts(STYLE.format(s=style) + text, voice, dest)
+        ai.gemini_tts(None, voice, dest, expect=text, style='in Vietnamese with a Hanoi accent, ' + style)
         log[key] = "gemini:" + voice
     except Exception as e:
         print(key, "gemini failed:", e)

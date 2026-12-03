@@ -78,8 +78,7 @@ def gemini(parts, *, listen=False, as_json=False, temperature=0.7):
     return text
 
 
-def gemini_tts(text, voice, dest_wav):
-    """Emotional speech; the style instruction is written into the text itself."""
+def _tts_once(text, voice, dest_wav):
     body = {"contents": [{"parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
@@ -97,6 +96,46 @@ def gemini_tts(text, voice, dest_wav):
     with tempfile.NamedTemporaryFile(suffix=".pcm", delete=False) as f:
         f.write(pcm)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", f.name, str(dest_wav)], check=True)
+    return dest_wav
+
+
+def _norm(t):
+    import re, unicodedata
+    return re.sub(r"[^\w ]", " ", unicodedata.normalize("NFC", t.lower())).split()
+
+
+def heard_ok(wav, expect):
+    """Ask Gemini to transcribe; reject takes where the style instruction was read aloud or words are missing."""
+    import difflib
+    b64 = base64.b64encode(open(wav, "rb").read()).decode()
+    heard = gemini([{"inlineData": {"mimeType": "audio/wav", "data": b64}},
+                    {"text": "Transcribe exactly what is spoken, word for word, in the original language. Output only the transcript."}],
+                   listen=True, temperature=0)
+    a, b = _norm(heard), _norm(expect)
+    ratio = difflib.SequenceMatcher(None, a, b).ratio()
+    return ratio >= 0.7 and len(a) <= len(b) * 1.4 + 2, heard, ratio
+
+
+def gemini_tts(text, voice, dest_wav, expect=None, style=None):
+    """Emotional speech. Pass the spoken line as `expect` (and the delivery as `style`) so takes that read the
+    instruction aloud are caught by a Gemini listener and redone; the last resort speaks the plain line."""
+    if expect is None:
+        return _tts_once(text, voice, dest_wav)
+    prompts = [text] if style is None else [f"{style}: {expect}", f"Say {style}: {expect}"]
+    prompts.append(expect)
+    last = None
+    for p in prompts:
+        _tts_once(p, voice, dest_wav)
+        try:
+            ok, heard, ratio = heard_ok(dest_wav, expect)
+        except Exception as e:  # listener down: trust the take
+            print("tts check skipped:", e)
+            return dest_wav
+        print(f"tts check {ratio:.2f} heard={heard[:80]!r}")
+        if ok:
+            return dest_wav
+        last = heard
+    print("tts: all takes off-script, kept plain read; last heard:", last)
     return dest_wav
 
 

@@ -31,7 +31,7 @@ def chatterbox(text, ref, dest, intensity):
 def peak(lang, text, note, gender, dest):
     emo = note.get("emotion", "shout")
     if lang == "vi":
-        style = f"Nói bằng giọng {'nữ' if gender == 'f' else 'nam'} trẻ miền Bắc, {STYLE_VI.get(emo, emo)}: "
+        style = f"in Vietnamese with a Hanoi accent, as a young {'woman' if gender == 'f' else 'man'}, {emo}"
     else:
-        style = f"Say it as a young {'woman' if gender == 'f' else 'man'}, {emo}, {note.get('delivery', '')}: "
-    return ai.gemini_tts(style + text, GEMINI_VOICE[(lang, gender)], dest)
+        style = f"as a young {'woman' if gender == 'f' else 'man'}, {emo}, {note.get('delivery', '')}".rstrip(", ")
+    return ai.gemini_tts(None, GEMINI_VOICE[(lang, gender)], dest, expect=text, style=style)
