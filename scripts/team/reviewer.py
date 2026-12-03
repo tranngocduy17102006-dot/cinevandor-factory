@@ -27,6 +27,8 @@ def review(final_mp4, lang, dest_json):
         res = ai.gemini([ai.audio_part(clip), {"text": prompt}], listen=True, as_json=True, temperature=0.6)
     except Exception as e:
         res = {"error": str(e)}
+    if isinstance(res, list):  # Gemini sometimes wraps the answer in a list
+        res = next((r for r in res if isinstance(r, dict)), {"error": "panel answer was not an object"})
     with open(dest_json, "w") as f:
         json.dump(res, f, ensure_ascii=False, indent=1)
     return res
