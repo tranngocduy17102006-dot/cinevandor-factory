@@ -21,6 +21,7 @@ jobs:
           pip install -q requests
       - name: Run
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_AIP_KEY }}
           K_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           K_GEMINI_AIP_KEY: ${{ secrets.GEMINI_AIP_KEY }}
           K_GEMINI_API: ${{ secrets.GEMINI_API }}
