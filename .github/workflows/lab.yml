@@ -1,7 +1,7 @@
 name: lab
 on:
   push:
-    paths: ["lab/*.py", ".github/workflows/lab.yml"]
+    paths: ["lab/*.py", ".github/workflows/lab.yml", "film/**/script.json"]
 permissions:
   contents: write
   models: read
@@ -24,10 +24,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_AIP_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ_AIP_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER_AIP_KEY }}
-        run: python lab/film_fetch.py
+        run: python lab/film_voices.py
       - name: Save
         if: always()
         run: |
           git config user.name "factory-bot"; git config user.email "factory-bot@users.noreply.github.com"
-          git add lab/out lab/in/film && git commit -m "lab results" || exit 0
+          git add lab/out lab/in/film film && git commit -m "lab results" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
