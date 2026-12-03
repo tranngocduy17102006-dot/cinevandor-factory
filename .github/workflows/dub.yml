@@ -60,11 +60,12 @@ jobs:
           pip install -q vieneu || pip install -q vieneu --extra-index-url https://pnnbao97.github.io/llama-cpp-python-v0.3.16/cpu/
           # extra tools for the AI team (each optional: the pipeline falls back if one fails to install);
           # the constraints keep them from changing the torch/numpy versions the voice models need
-          pip freeze | grep -iE "^(torch|torchaudio|numpy|transformers|librosa)==" > /tmp/keep.txt
+          pip freeze | grep -iE "^(torch|torchaudio|numpy|transformers|librosa|protobuf)==" > /tmp/keep.txt
           pip install -q -c /tmp/keep.txt "audio-separator[cpu]" || echo "audio-separator not installed"
           pip install -q -c /tmp/keep.txt funasr || echo "funasr not installed"
-          pip install -q -c /tmp/keep.txt inaSpeechSegmenter "tensorflow-cpu==2.17.1" || echo "inaSpeechSegmenter not installed"
+          pip install -q -c /tmp/keep.txt inaSpeechSegmenter "tensorflow-cpu==2.18.1" || echo "inaSpeechSegmenter not installed"
           pip install -q -c /tmp/keep.txt git+https://github.com/sarulab-speech/UTMOSv2.git || echo "UTMOSv2 not installed"
+          # tensorflow 2.22 segfaults with numpy 1.26 and 2.17 downgrades protobuf (breaks transformers -> Chatterbox/VieNeu off), so 2.18.1 + protobuf kept;
           # the extras above can pull a CUDA torchvision that breaks transformers ("Could not import module 'LlamaModel'"),
           # which silently turned Chatterbox off; put back the CPU build that matches torch 2.6
           if pip show -q torchvision 2>/dev/null; then
