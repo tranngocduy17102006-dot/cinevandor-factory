@@ -21,79 +21,10 @@ jobs:
           pip install -q requests
       - name: Run
         env:
-          K_OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          K_OPENAI_AIP_KEY: ${{ secrets.OPENAI_AIP_KEY }}
-          K_OPENAI_API: ${{ secrets.OPENAI_API }}
-          K_OPENAI_AIP: ${{ secrets.OPENAI_AIP }}
-          K_OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
-          K_OPENAI_TOKEN: ${{ secrets.OPENAI_TOKEN }}
-          K_OPENAI_APIKEY: ${{ secrets.OPENAI_APIKEY }}
-          K_OPENAI_AIPKEY: ${{ secrets.OPENAI_AIPKEY }}
-          K_OPEN_AI_API_KEY: ${{ secrets.OPEN_AI_API_KEY }}
-          K_OPEN_AI_AIP_KEY: ${{ secrets.OPEN_AI_AIP_KEY }}
-          K_OPEN_AI_API: ${{ secrets.OPEN_AI_API }}
-          K_OPEN_AI_AIP: ${{ secrets.OPEN_AI_AIP }}
-          K_OPEN_AI_KEY: ${{ secrets.OPEN_AI_KEY }}
-          K_OPEN_AI_TOKEN: ${{ secrets.OPEN_AI_TOKEN }}
-          K_OPEN_AI_APIKEY: ${{ secrets.OPEN_AI_APIKEY }}
-          K_OPEN_AI_AIPKEY: ${{ secrets.OPEN_AI_AIPKEY }}
-          K_CHATGPT_API_KEY: ${{ secrets.CHATGPT_API_KEY }}
-          K_CHATGPT_AIP_KEY: ${{ secrets.CHATGPT_AIP_KEY }}
-          K_CHATGPT_API: ${{ secrets.CHATGPT_API }}
-          K_CHATGPT_AIP: ${{ secrets.CHATGPT_AIP }}
-          K_CHATGPT_KEY: ${{ secrets.CHATGPT_KEY }}
-          K_CHATGPT_TOKEN: ${{ secrets.CHATGPT_TOKEN }}
-          K_CHATGPT_APIKEY: ${{ secrets.CHATGPT_APIKEY }}
-          K_CHATGPT_AIPKEY: ${{ secrets.CHATGPT_AIPKEY }}
-          K_CHATGBT_API_KEY: ${{ secrets.CHATGBT_API_KEY }}
-          K_CHATGBT_AIP_KEY: ${{ secrets.CHATGBT_AIP_KEY }}
-          K_CHATGBT_API: ${{ secrets.CHATGBT_API }}
-          K_CHATGBT_AIP: ${{ secrets.CHATGBT_AIP }}
-          K_CHATGBT_KEY: ${{ secrets.CHATGBT_KEY }}
-          K_CHATGBT_TOKEN: ${{ secrets.CHATGBT_TOKEN }}
-          K_CHATGBT_APIKEY: ${{ secrets.CHATGBT_APIKEY }}
-          K_CHATGBT_AIPKEY: ${{ secrets.CHATGBT_AIPKEY }}
-          K_CHAT_GPT_API_KEY: ${{ secrets.CHAT_GPT_API_KEY }}
-          K_CHAT_GPT_AIP_KEY: ${{ secrets.CHAT_GPT_AIP_KEY }}
-          K_CHAT_GPT_API: ${{ secrets.CHAT_GPT_API }}
-          K_CHAT_GPT_AIP: ${{ secrets.CHAT_GPT_AIP }}
-          K_CHAT_GPT_KEY: ${{ secrets.CHAT_GPT_KEY }}
-          K_CHAT_GPT_TOKEN: ${{ secrets.CHAT_GPT_TOKEN }}
-          K_CHAT_GPT_APIKEY: ${{ secrets.CHAT_GPT_APIKEY }}
-          K_CHAT_GPT_AIPKEY: ${{ secrets.CHAT_GPT_AIPKEY }}
-          K_CHAT_GBT_API_KEY: ${{ secrets.CHAT_GBT_API_KEY }}
-          K_CHAT_GBT_AIP_KEY: ${{ secrets.CHAT_GBT_AIP_KEY }}
-          K_CHAT_GBT_API: ${{ secrets.CHAT_GBT_API }}
-          K_CHAT_GBT_AIP: ${{ secrets.CHAT_GBT_AIP }}
-          K_CHAT_GBT_KEY: ${{ secrets.CHAT_GBT_KEY }}
-          K_CHAT_GBT_TOKEN: ${{ secrets.CHAT_GBT_TOKEN }}
-          K_CHAT_GBT_APIKEY: ${{ secrets.CHAT_GBT_APIKEY }}
-          K_CHAT_GBT_AIPKEY: ${{ secrets.CHAT_GBT_AIPKEY }}
-          K_GPT_API_KEY: ${{ secrets.GPT_API_KEY }}
-          K_GPT_AIP_KEY: ${{ secrets.GPT_AIP_KEY }}
-          K_GPT_API: ${{ secrets.GPT_API }}
-          K_GPT_AIP: ${{ secrets.GPT_AIP }}
-          K_GPT_KEY: ${{ secrets.GPT_KEY }}
-          K_GPT_TOKEN: ${{ secrets.GPT_TOKEN }}
-          K_GPT_APIKEY: ${{ secrets.GPT_APIKEY }}
-          K_GPT_AIPKEY: ${{ secrets.GPT_AIPKEY }}
-          K_GBT_API_KEY: ${{ secrets.GBT_API_KEY }}
-          K_GBT_AIP_KEY: ${{ secrets.GBT_AIP_KEY }}
-          K_GBT_API: ${{ secrets.GBT_API }}
-          K_GBT_AIP: ${{ secrets.GBT_AIP }}
-          K_GBT_KEY: ${{ secrets.GBT_KEY }}
-          K_GBT_TOKEN: ${{ secrets.GBT_TOKEN }}
-          K_GBT_APIKEY: ${{ secrets.GBT_APIKEY }}
-          K_GBT_AIPKEY: ${{ secrets.GBT_AIPKEY }}
-          K_OPENAI_CHATGPT_API_KEY: ${{ secrets.OPENAI_CHATGPT_API_KEY }}
-          K_OPENAI_CHATGPT_AIP_KEY: ${{ secrets.OPENAI_CHATGPT_AIP_KEY }}
-          K_OPENAI_CHATGPT_API: ${{ secrets.OPENAI_CHATGPT_API }}
-          K_OPENAI_CHATGPT_AIP: ${{ secrets.OPENAI_CHATGPT_AIP }}
-          K_OPENAI_CHATGPT_KEY: ${{ secrets.OPENAI_CHATGPT_KEY }}
-          K_OPENAI_CHATGPT_TOKEN: ${{ secrets.OPENAI_CHATGPT_TOKEN }}
-          K_OPENAI_CHATGPT_APIKEY: ${{ secrets.OPENAI_CHATGPT_APIKEY }}
-          K_OPENAI_CHATGPT_AIPKEY: ${{ secrets.OPENAI_CHATGPT_AIPKEY }}
-        run: python lab/test7.py
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_AIP_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ_AIP_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER_AIP_KEY }}
+        run: python lab/test8.py
       - name: Save
         if: always()
         run: |
