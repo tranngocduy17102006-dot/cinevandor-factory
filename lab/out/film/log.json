@@ -1,0 +1,15 @@
+{
+ "models": [
+  "models/gemini-2.5-flash-image",
+  "models/gemini-3-pro-image-preview",
+  "models/gemini-3-pro-image",
+  "models/gemini-3.1-flash-image-preview",
+  "models/gemini-3.1-flash-image",
+  "models/gemini-3.1-flash-lite-image"
+ ],
+ "results": {
+  "models/gemini-2.5-flash-image|s1": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+  "models/gemini-3-pro-image-preview|s1": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+  "models/gemini-3-pro-image|s1": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+ }
+}
