@@ -176,3 +176,25 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) C với tăng âm +7 dB; (2) ghim `chatterbox-tts==0.1.7` (dự án đã ngừng); (3) FunClip/OpenShorts cắt Shorts; (4) zh_end từ ASR (mẫu giọng từng câu dài hơn → clone tốt hơn).
 
 **Nguồn**: https://github.com/pnnbao97/VieNeu-TTS · https://github.com/QwenLM/Qwen3-ASR · https://github.com/modelscope/FunClip · https://github.com/mutonby/openshorts · https://huggingface.co/papers/2605.14894.md · https://www.resemble.ai/learn/models/chatterbox-multilingual
+
+## 2026-12-03 (lượt 2) — Cân âm lượng giọng + phát hiện 2 lỗi trên main: Chatterbox EN đang tắt ngầm, ổ đĩa runner đầy
+
+**Ưu tiên từ hội đồng khán giả** (out/teamtest/review_en.json trên main, overall TB 5.75): #1 nhạc nền lấn giọng, câu lúc to lúc nhỏ; #4 rè ở câu hét.
+
+**Phát hiện**
+1. Pocket TTS (Kyutai) — https://github.com/kyutai-labs/pocket-tts · https://huggingface.co/kyutai/pocket-tts · trọng số CC-BY-4.0 (repo gated, phải chấp nhận điều kiện), giấy phép mã không ghi trên README/card. CPU ~2.3–6× thời gian thực, clone giọng từ wav. KHÔNG có tiếng Việt (en/fr/de/pt/it/es/nl), KHÔNG có điều khiển cảm xúc → kém Chatterbox cho EN. Bỏ qua.
+2. MOSS-TTS v1.5 (OpenMOSS, 05/2026) — https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5 · tin thứ cấp ghi Apache-2.0, clone giọng, hội thoại nhiều người; chưa rõ tiếng Việt, chưa có số liệu CPU. Đã thử họ MOSS-Nano (30/11, nói lan man). Chưa thử.
+3. ffmpeg-normalize (https://github.com/slhck/ffmpeg-normalize, MIT) — chỉ chuẩn hoá cả file (EBU R128), không giải quyết từng câu ngắn → tự viết bằng volumedetect + alimiter.
+
+**Thử nghiệm** (nhánh `improve/2026-12-03-voice-level`; tuỳ chọn mới `"level_voices": true` trong job.json: mỗi câu đưa về cùng mức −20 dB (giới hạn −10…+12 dB) + alimiter chống rè; nhạc nền 0.7 thay 0.85; ducking threshold 0.015 ratio 8. Lỗi đo → giữ câu cũ. Mặc định TẮT. dub.yml: lưu kết quả về đúng nhánh đã chạy (trước đây mọi nhánh đều push vào main!))
+- Run 47049872395 (OK, ~35 phút): EN overall 5.9 (audio_mix 6.3) so với 5.75 (audio_mix 5.67) trên main; VI overall 5.9 (audio_mix 6.1, chưa có mốc VI cũ). 0 câu bị bỏ; EN 0 câu trễ, VI 1. Mức tăng mỗi câu EN 1.2–5.6 dB, VI 0.6–6.6 dB (trước đây chênh nhau tới ~5 dB).
+- NHƯNG log cho thấy cả 34 câu EN rơi về Edge: "Could not import module 'LlamaModel'" + "torchvision has no attribute 'extension'" → bộ cài thêm của Team v3 (UTMOSv2/timm) kéo torchvision CUDA, làm hỏng transformers → Chatterbox EN và chấm UTMOSv2 tắt ngầm trên MAIN từ Team v3. (Mốc 5.75 là bản v2 còn Chatterbox → so sánh không cùng điều kiện.)
+- Sửa: cài lại torchvision==0.21.0+cpu sau các công cụ phụ + bước in phiên bản + kiểm tra import.
+- Run 47054685270 (THẤT BẠI): kiểm tra import đã OK ("voice check: chatterbox OK"), nhưng runner hết đĩa khi tải trọng số Chatterbox ("No space left on device") → EN vẫn rơi về Edge; rồi job chết vì Gemini trả hội đồng dạng list (`'list' object has no attribute 'get'` trong dub.py dòng ~591). EN overall lần này 5.0 — cùng cấu hình gần như lần 1 (5.9) → điểm hội đồng dao động ~±0.9 giữa 2 lần chạy, không đủ tin để so sánh chênh lệch nhỏ.
+- Đã thêm (CHƯA chạy, commit [skip ci]): bước "Free disk space" (xoá dotnet/android/ghc/CodeQL) và reviewer chấp nhận câu trả lời dạng list.
+
+**Merge**: CHƯA. Lượt 2 thất bại và điểm 5.0 < 5.9. Nhánh để nguyên (có jobs/teamtest + out/teamtest cần dọn trước khi merge: rm jobs/teamtest, `git checkout origin/main -- out/teamtest`).
+
+**Lần sau nên thử (ưu tiên cao)**: chạy lại nhánh này 1 lần (đã có sửa torchvision + đĩa + reviewer) — xác nhận "voice check: chatterbox OK" và voices_used EN = chatterbox; nếu đạt thì merge (3 sửa lỗi này cứu main dù có bật level_voices hay không). Cân nhắc cho hội đồng temperature thấp hơn hoặc chấm 2 lần lấy trung bình để giảm nhiễu.
+
+**Nguồn**: https://github.com/kyutai-labs/pocket-tts · https://huggingface.co/kyutai/pocket-tts · https://aiweekly.co/alerts/openmoss-ships-tts-v15-with-multi-speaker-cloning · https://github.com/slhck/ffmpeg-normalize
