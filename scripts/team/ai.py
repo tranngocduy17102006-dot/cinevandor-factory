@@ -100,23 +100,42 @@ def gemini_tts(text, voice, dest_wav):
     return dest_wav
 
 
-def groq(prompt, model="llama-3.3-70b-versatile", temperature=0.9):
-    r = requests.post("https://api.groq.com/openai/v1/chat/completions",
-                      headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"},
-                      json={"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": temperature},
-                      timeout=120)
-    r.raise_for_status()
-    return r.json()["choices"][0]["message"]["content"]
+def _live_models(url, key, want, free_only=False):
+    """Pick models that exist today (names change often), best first."""
+    try:
+        ids = [m["id"] for m in requests.get(url, headers={"Authorization": f"Bearer {key}"}, timeout=30).json().get("data", [])]
+    except Exception:
+        return []
+    if free_only:
+        ids = [i for i in ids if i.endswith(":free")]
+    return sorted([i for i in ids if any(w in i.lower() for w in want)],
+                  key=lambda i: min((n for n, w in enumerate(want) if w in i.lower()), default=99))
+
+
+def groq(prompt, model=None, temperature=0.9):
+    key = os.environ["GROQ_API_KEY"]
+    models = [model] if model else _live_models("https://api.groq.com/openai/v1/models", key,
+                                                ["kimi", "qwen", "llama-4", "llama-3.3", "gpt-oss", "llama"])[:4]
+    err = None
+    for m in models:
+        r = requests.post("https://api.groq.com/openai/v1/chat/completions", headers={"Authorization": f"Bearer {key}"},
+                          json={"model": m, "messages": [{"role": "user", "content": prompt}], "temperature": temperature},
+                          timeout=120)
+        if r.ok:
+            return r.json()["choices"][0]["message"]["content"]
+        err = f"{m}: {r.status_code} {r.text[:150]}"
+    raise RuntimeError(f"Groq failed: {err}")
 
 
 def has_openrouter():
     return bool(os.environ.get("OPENROUTER_API_KEY"))
 
 
-def openrouter(prompt, models=("deepseek/deepseek-chat-v3.1:free", "qwen/qwen3-235b-a22b:free", "deepseek/deepseek-r1:free"),
-               temperature=0.8):
-    """Chinese-language specialists (DeepSeek, Qwen) through OpenRouter's free models."""
-    err = None
+def openrouter(prompt, models=None, temperature=0.8):
+    """Chinese-language specialists (DeepSeek, Qwen, Kimi, GLM) through OpenRouter's free models available today."""
+    models = models or _live_models("https://openrouter.ai/api/v1/models", os.environ["OPENROUTER_API_KEY"],
+                                    ["deepseek", "qwen", "kimi", "glm"], free_only=True)[:4]
+    err = "no free Chinese model listed"
     for m in models:
         try:
             r = requests.post("https://openrouter.ai/api/v1/chat/completions",
