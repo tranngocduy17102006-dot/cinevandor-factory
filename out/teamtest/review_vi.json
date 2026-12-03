@@ -1,0 +1,194 @@
+{
+ "viewers": [
+  {
+   "who": "13-year-old boy, anime fan, watches on phone",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 6,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:13 Giọng đoạn đầu nghe hơi trẻ con quá",
+    "00:41 Chỗ cởi áo nghe hơi ngượng ngùng sao á"
+   ]
+  },
+  {
+   "who": "16-year-old girl, loves romance and cute characters",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 8,
+    "lip_timing_feel": 8,
+    "script_fun_natural": 8,
+    "audio_mix": 8,
+    "overall": 8
+   },
+   "issues": [
+    "00:26 Nhân vật chính nói nghe chưa đủ độ bấn loạn"
+   ]
+  },
+  {
+   "who": "19-year-old university student, harsh critic of AI dubs",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 4,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "00:54 Cảm giác giọng đọc bị đều đều, thiếu cảm xúc tự nhiên",
+    "01:13 Nhịp câu thoại đôi chỗ chưa khớp với khẩu hình"
+   ]
+  },
+  {
+   "who": "24-year-old gamer, likes jokes and memes",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:55 Câu chêm 'đi chém quỷ' nghe chưa thật miệng lắm"
+   ]
+  },
+  {
+   "who": "28-year-old office worker watching at lunch",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:36 Giọng đọc đôi lúc bị lướt nhanh quá khó nghe"
+   ]
+  },
+  {
+   "who": "33-year-old mother half-listening while cooking",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 6,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:19 Âm lượng nền hơi lấn át giọng nói lúc đầu"
+   ]
+  },
+  {
+   "who": "40-year-old man who rarely watches anime",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "01:10 Cảm giác diễn đạt hơi kịch và thiếu tự nhiên"
+   ]
+  },
+  {
+   "who": "55-year-old grandfather, slow listener",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 4,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 4,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "00:35 Tốc độ đọc hơi nhanh so với người lớn tuổi"
+   ]
+  },
+  {
+   "who": "professional dubbing director",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "00:20 Sắc thái biểu cảm ở các phân đoạn cao trào chưa tới",
+    "01:05 Độ đồng bộ giữa hình và tiếng còn chênh lệch"
+   ]
+  },
+  {
+   "who": "professional sound engineer",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 7,
+    "overall": 6
+   },
+   "issues": [
+    "00:00 Cân bằng âm lượng giữa nhạc nền và thoại chưa tối ưu",
+    "00:50 Có tiếng ồn nền nhẹ ở một số phân đoạn"
+   ]
+  },
+  {
+   "who": "YouTube retention analyst",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:08 Nhịp mở đầu chưa thực sự cuốn hút để giữ chân người xem"
+   ]
+  },
+  {
+   "who": "native speaker who checks grammar and pronunciation",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 7,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:15 Cách ngắt nghỉ câu ở một số chỗ chưa tự nhiên theo ngữ pháp tiếng Việt"
+   ]
+  }
+ ],
+ "averages": {
+  "emotion": 5.8,
+  "voice_match": 5.9,
+  "lip_timing_feel": 5.8,
+  "script_fun_natural": 6.1,
+  "audio_mix": 6.1,
+  "overall": 5.9
+ },
+ "top_fixes": [
+  "Điều chỉnh âm lượng nhạc nền nhỏ hơn so với giọng thoại để nghe rõ hơn",
+  "Tăng cường sắc thái biểu cảm và độ cao trào cho các đoạn thoại quan trọng",
+  "Khớp lại thời gian phát thoại để đồng bộ tốt hơn với khẩu hình nhân vật",
+  "Giảm bớt tốc độ đọc ở các đoạn hội thoại dài để người xem dễ theo dõi",
+  "Kiểm tra và lọc bỏ tạp âm nền trong các phân đoạn chuyển cảnh",
+  "Viết lại câu chữ tự nhiên hơn theo đúng văn phong khẩu ngữ tiếng Việt",
+  "Tạo điểm nhấn thu hút hơn ở những giây đầu tiên của video",
+  "Đảm bảo phát âm chuẩn xác và ngắt nghỉ đúng nhịp ngữ pháp"
+ ]
+}

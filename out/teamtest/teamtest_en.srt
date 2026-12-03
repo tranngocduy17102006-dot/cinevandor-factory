@@ -1,9 +1,9 @@
 1
-00:00:00,800 --> 00:00:03,031
+00:00:00,800 --> 00:00:02,675
 Kid, you look like a twig,
 
 2
-00:00:03,960 --> 00:00:06,110
+00:00:03,960 --> 00:00:06,097
 yet you outwork us Kakushi.
 
 3
@@ -11,19 +11,19 @@ yet you outwork us Kakushi.
 Takanashi.
 
 4
-00:00:10,400 --> 00:00:12,730
-End of the line. Walk from here.
+00:00:10,400 --> 00:00:12,880
+End of the line. You walk from here.
 
 5
-00:00:12,750 --> 00:00:13,780
+00:00:12,900 --> 00:00:13,780
 Thanks, driver!
 
 6
-00:00:13,800 --> 00:00:14,406
+00:00:13,800 --> 00:00:14,604
 Snack on me!
 
 7
-00:00:14,500 --> 00:00:17,024
+00:00:14,624 --> 00:00:16,946
 You hauling a whole rice-ball factory?
 
 8
@@ -31,19 +31,19 @@ You hauling a whole rice-ball factory?
 Handing them out like flyers?
 
 9
-00:00:19,190 --> 00:00:20,205
+00:00:19,190 --> 00:00:20,139
 Don't sweat it.
 
 10
-00:00:20,750 --> 00:00:21,857
+00:00:20,750 --> 00:00:21,641
 We share!
 
 11
-00:00:22,800 --> 00:00:25,298
+00:00:22,800 --> 00:00:24,945
 Sure, but how'd you know my name?
 
 12
-00:00:26,410 --> 00:00:28,446
+00:00:26,410 --> 00:00:28,442
 We Kakushi run on gossip.
 
 13
@@ -51,19 +51,19 @@ We Kakushi run on gossip.
 Word is, a Swordsmith Village kid
 
 14
-00:00:31,050 --> 00:00:32,180
-joined Final Selection.
+00:00:31,050 --> 00:00:32,190
+signed up for Selection.
 
 15
-00:00:32,200 --> 00:00:33,880
+00:00:32,210 --> 00:00:33,880
 But a blacksmith's kid…
 
 16
-00:00:33,900 --> 00:00:35,688
-swords over hammers?
+00:00:33,900 --> 00:00:35,880
+swinging swords, not hammers?
 
 17
-00:00:35,750 --> 00:00:37,903
+00:00:35,900 --> 00:00:37,759
 Guess I was hopeless at forging,
 
 18
@@ -71,65 +71,65 @@ Guess I was hopeless at forging,
 and I eat like a horse.
 
 19
-00:00:39,810 --> 00:00:41,336
+00:00:39,810 --> 00:00:41,202
 I may look skinny,
 
 20
-00:00:41,400 --> 00:00:43,020
+00:00:41,400 --> 00:00:43,009
 but I'm secretly shredded.
 
 21
-00:00:47,470 --> 00:00:49,340
-How did the main guy look again?
+00:00:47,470 --> 00:00:49,460
+He tried to recall what the main character looked like.
 
 22
 00:00:50,890 --> 00:00:53,190
 Black-and-green checkered haori… nowhere.
 
 23
-00:00:53,850 --> 00:00:54,986
+00:00:53,850 --> 00:00:54,683
 Odd duck.
 
 24
-00:00:55,630 --> 00:00:57,050
-Fighting in a mask...
+00:00:55,620 --> 00:00:57,020
+Wearing a mask to fight demons…
 
 25
 00:00:57,070 --> 00:00:58,210
 can you even see?
 
 26
-00:01:01,090 --> 00:01:02,028
+00:01:01,240 --> 00:01:01,925
 What the—?
 
 27
-00:01:03,030 --> 00:01:04,543
+00:01:03,030 --> 00:01:04,350
 Is the world lagging?
 
 28
-00:01:05,140 --> 00:01:10,790
-Comments in my eyes?!
+00:01:05,140 --> 00:01:06,588
+I've got comments in my eyeballs!
 
 29
 00:01:10,810 --> 00:01:12,660
 Okay, this is cursed.
 
 30
-00:01:12,920 --> 00:01:15,300
+00:01:12,920 --> 00:01:15,290
 Fourteen years, never seen these!
 
 31
-00:01:16,010 --> 00:01:17,584
-Guess meeting the main guy
+00:01:16,010 --> 00:01:17,610
+Guess meeting a main character
 
 32
-00:01:17,650 --> 00:01:19,518
+00:01:17,650 --> 00:01:19,146
 plugged me into the anime.
 
 33
-00:01:19,538 --> 00:01:21,291
+00:01:19,500 --> 00:01:21,208
 Thinking burns calories.
 
 34
-00:01:23,320 --> 00:01:25,390
+00:01:23,330 --> 00:01:25,390
 'White-haired guy'… wait, me?
