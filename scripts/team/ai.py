@@ -113,7 +113,12 @@ def heard_ok(wav, expect):
                    listen=True, temperature=0)
     a, b = _norm(heard), _norm(expect)
     ratio = difflib.SequenceMatcher(None, a, b).ratio()
-    return ratio >= 0.7 and len(a) <= len(b) * 1.4 + 2, heard, ratio
+    import subprocess
+    secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav)],
+                                capture_output=True, text=True).stdout or 0)
+    # listeners sometimes skip a leaked English instruction, so also reject takes far longer than the line needs
+    too_long = secs > len(b) / 2.2 + 2.0
+    return ratio >= 0.7 and len(a) <= len(b) * 1.4 + 2 and not too_long, heard, ratio
 
 
 def gemini_tts(text, voice, dest_wav, expect=None, style=None):
