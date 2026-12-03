@@ -8,13 +8,14 @@ for i, (scene, who, text, emo) in enumerate(S["lines"]):
     if os.path.exists(dest): continue
     main, backup, persona = S["voices"][who]
     style = f"in Vietnamese with a Hanoi accent, as {persona}, {emo}"
+    err = ""
     for v in (main, backup):
         try:
             ai.gemini_tts(None, v, dest, expect=text, style=style); log[i] = v; break
         except Exception as e:
-            print(i, v, "failed:", str(e)[:200]); log[i] = "fail"
-            if "429" in str(e) or "quota" in str(e).lower(): break
-    if log.get(i) == "fail" and ("429" in str(e) or "quota" in str(e).lower()):
+            err = str(e); print(i, v, "failed:", err[:200]); log[i] = "fail"
+            if "429" in err or "quota" in err.lower(): break
+    if log.get(i) == "fail" and ("429" in err or "quota" in err.lower()):
         print("quota reached, stopping; rerun later resumes"); break
     print(i, log.get(i))
 json.dump(log, open(f"{OUT}/log_{len(os.listdir(OUT))}.json", "w"))
