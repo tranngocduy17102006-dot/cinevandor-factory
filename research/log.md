@@ -198,3 +198,23 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử (ưu tiên cao)**: chạy lại nhánh này 1 lần (đã có sửa torchvision + đĩa + reviewer) — xác nhận "voice check: chatterbox OK" và voices_used EN = chatterbox; nếu đạt thì merge (3 sửa lỗi này cứu main dù có bật level_voices hay không). Cân nhắc cho hội đồng temperature thấp hơn hoặc chấm 2 lần lấy trung bình để giảm nhiễu.
 
 **Nguồn**: https://github.com/kyutai-labs/pocket-tts · https://huggingface.co/kyutai/pocket-tts · https://aiweekly.co/alerts/openmoss-ships-tts-v15-with-multi-speaker-cloning · https://github.com/slhck/ffmpeg-normalize
+
+## 2026-12-04 — Sửa lỗi môi trường nhà máy (Chatterbox/VieNeu tắt ngầm, casting làm sập job): CHƯA merge
+
+**Phát hiện**
+1. YouTube (01/10/2026, TeamYouTube + Rene Ritchie) giảm phân phối cho kênh "chủ yếu tổng hợp/đăng lại video người khác không thay đổi đáng kể" (gắn với mục "scraped content" của chính sách spam). Bình luận, kể chuyện, biên tập riêng được tính là gốc; lồng tiếng/dịch KHÔNG được nhắc rõ; một nguồn (AndroidHeadlines) nói "automated voiceovers" bị phạt, nguồn khác (PPC Land) nói thuyết minh đơn thuần không đủ. → Cả 2 kênh nên thêm yếu tố riêng (lời dẫn/hook gốc, chỉnh sửa, Shorts gốc như "Short #1") và giữ bằng chứng giấy phép của đối tác. Nguồn: https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/ · https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html
+2. ZeroTTS (zeroweight-ai) — https://huggingface.co/Pragmaticl/ZeroTTS · mã + trọng số MIT, tiếng Việt (+ chêm tiếng Anh), ONNX CPU RTF ~0.5, 202M. KHÔNG clone giọng (encoder chưa công bố), không điều khiển cảm xúc. Bộ benchmark CC-BY-NC (không áp dụng cho trọng số). Giá trị thấp lúc này (VieNeu đã clone được). Chưa thử.
+3. VieNeu-TTS v3 Turbo — https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo · Apache-2.0, 48 kHz, clone 3–8 s, thẻ cảm xúc [cười] (thử nghiệm), ONNX CPU int8. Nhà máy đã cài vieneu 3.8.6 → có thể đang dùng; nên thử thẻ cảm xúc cho câu cao trào.
+4. Khẩu hình: LatentSync 1.6 vẫn cần ~18 GB VRAM → không chạy CPU miễn phí. Bỏ qua.
+
+**Thử nghiệm** (nhánh `improve/2026-12-04-voice-fix` từ main 833506a; chép các sửa của nhánh 03/12 voice-level + `level_voices:true` trong jobs/teamtest)
+- Run 47173974169 (THẤT BẠI, ~32 phút): "voice check: chatterbox OK" (sửa torchvision + dọn đĩa đã hiệu quả: đĩa trống 30 GB). Nhưng dub.py chết Segmentation fault ở bước casting: tensorflow-cpu 2.22 (mới) biên dịch cho NumPy 2, nhà máy dùng NumPy 1.26 → inaSpeechSegmenter làm sập cả tiến trình. ⇒ MAIN HIỆN TẠI cũng sẽ sập ở mọi job "team" mới (cài tensorflow-cpu không ghim).
+- Sửa: inaSpeechSegmenter chạy trong tiến trình con (sập → bỏ qua, dùng cao độ + phiếu của coach); ghim tensorflow-cpu==2.17.1.
+- Run 47181426679 (xong, ~48 phút): không còn sập, ina chạy được (TF 2.17.1). NHƯNG TF 2.17 hạ protobuf → transformers lỗi "cannot import name 'runtime_version' from google.protobuf" → toàn bộ 68 câu EN+VI rơi về Edge. VI overall 5.0 (lần trước 5.9); EN hội đồng lỗi JSON (Gemini trả JSON hỏng) → không có điểm. 0 câu bỏ, EN 0 trễ, VI 1 trễ; tăng âm mỗi câu EN 1.2–5.3 dB.
+- Đã chuẩn bị (CHƯA chạy, commit [skip ci] c2bf5f4): giữ protobuf trong ràng buộc + tensorflow-cpu==2.18.1. Lần sau: xoá out/teamtest/report.json trên nhánh để job chạy lại.
+
+**Merge**: CHƯA — lượt 2 giọng rơi về Edge, điểm VI 5.0 < 5.9. Đã dùng 2/2 lượt hôm nay. Phút Actions tháng 12 tới sáng 04/12: ~650+ phút (run_duration), dùng nhanh.
+
+**Lần sau nên thử (ưu tiên rất cao)**: chạy lại nhánh voice-fix (TF 2.18.1 + protobuf giữ nguyên + ina tiến trình con). Đạt khi log có "voice check: chatterbox OK", không có "fell back to edge", có "ina check". Nếu TF 2.18.1 vẫn lỗi → bỏ hẳn inaSpeechSegmenter (casting đã có cao độ + coach). Merge ngay khi đạt vì main đang hỏng. Cho reviewer thử lại 1 lần khi JSON hỏng.
+
+**Nguồn**: https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/ · https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html · https://huggingface.co/Pragmaticl/ZeroTTS · https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo · https://news.creeta.com/en/open-source-lip-sync-models-2026/ · https://air.io/en/channel-protection/dubbed-and-translated-channels-when-youtube-calls-them-reused-content
