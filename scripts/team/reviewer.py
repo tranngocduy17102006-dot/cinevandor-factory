@@ -23,10 +23,14 @@ def review(final_mp4, lang, dest_json):
               "NEXT episode, written as short instructions. Return JSON {\"viewers\":[{\"who\":str,\"scores\":{...},"
               "\"issues\":[str]}],\"averages\":{...},\"top_fixes\":[str]}. Write issues/top_fixes in Vietnamese.\n"
               "Viewers:\n" + "\n".join(f"- {p}" for p in PANEL))
-    try:
-        res = ai.gemini([ai.audio_part(clip), {"text": prompt}], listen=True, as_json=True, temperature=0.6)
-    except Exception as e:
-        res = {"error": str(e)}
+    res = {"error": "panel not run"}
+    for temp in (0.6, 0.3):  # broken JSON happens now and then: ask once more, a little calmer
+        try:
+            res = ai.gemini([ai.audio_part(clip), {"text": prompt}], listen=True, as_json=True, temperature=temp)
+            break
+        except Exception as e:
+            res = {"error": str(e)}
+            print("panel attempt failed:", str(e)[:200])
     if isinstance(res, list):  # Gemini sometimes wraps the answer in a list
         res = next((r for r in res if isinstance(r, dict)), {"error": "panel answer was not an object"})
     with open(dest_json, "w") as f:
