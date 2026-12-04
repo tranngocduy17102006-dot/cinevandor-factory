@@ -1,0 +1,2067 @@
+{
+ "episode": "sd1",
+ "video": "video.mp4",
+ "duration": 443.27,
+ "engines": {
+  "en": "team",
+  "vi": "team"
+ },
+ "edge_voices": {
+  "en": {
+   "auto": "en-US-AndrewNeural|+6%|+0Hz"
+  },
+  "vi": {
+   "auto": "vi-VN-NamMinhNeural|+4%|+0Hz"
+  }
+ },
+ "lip_timing": true,
+ "lead_in": 0.15,
+ "keep_laughs": false,
+ "team": {
+  "rewrite": false,
+  "peak_limit": 12
+ },
+ "sub_band": [
+  474,
+  50
+ ],
+ "hook": {
+  "start": 272.9,
+  "end": 278.2
+ },
+ "lines": [
+  {
+   "start": 1.9,
+   "zh_end": 4.3,
+   "speaker": "auto",
+   "en": "Isekai'd: no system, zero talent,",
+   "vi": "Xuyên không: chẳng hệ thống, chẳng tài,",
+   "gender": "m"
+  },
+  {
+   "start": 4.3,
+   "zh_end": 5.5,
+   "speaker": "auto",
+   "en": "he just hides in a tiny village,",
+   "vi": "đành rúc trong làng nhỏ,",
+   "gender": "m"
+  },
+  {
+   "start": 5.5,
+   "zh_end": 6.8,
+   "speaker": "auto",
+   "en": "never even steps out the gate,",
+   "vi": "cửa cũng chẳng dám bước ra,",
+   "gender": "m"
+  },
+  {
+   "start": 6.9,
+   "zh_end": 8.0,
+   "speaker": "auto",
+   "en": "scared a beast'll slap him flat.",
+   "vi": "sợ yêu thú vả phát bẹp dí.",
+   "gender": "m"
+  },
+  {
+   "start": 9.2,
+   "zh_end": 10.7,
+   "speaker": "auto",
+   "en": "He planned to coast through life,",
+   "vi": "Định nằm thẳng cả đời,",
+   "gender": "m"
+  },
+  {
+   "start": 10.8,
+   "zh_end": 13.5,
+   "speaker": "auto",
+   "en": "till a genius took him for a hidden master.",
+   "vi": "ai ngờ bị thằng ngáo tưởng là cao nhân.",
+   "gender": "m"
+  },
+  {
+   "start": 13.6,
+   "zh_end": 14.5,
+   "speaker": "auto",
+   "en": "Out of options,",
+   "vi": "Hết cách,",
+   "gender": "m"
+  },
+  {
+   "start": 14.5,
+   "zh_end": 15.8,
+   "speaker": "auto",
+   "en": "he made up a fake technique…",
+   "vi": "đành bịa đại một bộ công pháp…",
+   "gender": "m"
+  },
+  {
+   "start": 15.8,
+   "zh_end": 17.9,
+   "speaker": "auto",
+   "en": "and the kid actually mastered it!",
+   "vi": "ai dè đồ đệ luyện thành thật!",
+   "gender": "m"
+  },
+  {
+   "start": 23.4,
+   "zh_end": 24.2,
+   "speaker": "auto",
+   "en": "Ten years isekai'd,",
+   "vi": "Xuyên không mười năm,",
+   "gender": "m"
+  },
+  {
+   "start": 24.2,
+   "zh_end": 26.2,
+   "speaker": "auto",
+   "en": "and I can't even leave this village.",
+   "vi": "mà cái làng này còn chưa ra nổi.",
+   "gender": "m"
+  },
+  {
+   "start": 26.2,
+   "zh_end": 27.6,
+   "speaker": "auto",
+   "en": "The road out is deadly,",
+   "vi": "Đường ra làng nguy hiểm,",
+   "gender": "m"
+  },
+  {
+   "start": 27.6,
+   "zh_end": 29.2,
+   "speaker": "auto",
+   "en": "tigers and monsters everywhere.",
+   "vi": "hổ dữ yêu thú đầy rẫy.",
+   "gender": "m"
+  },
+  {
+   "start": 29.2,
+   "zh_end": 31.5,
+   "speaker": "auto",
+   "en": "Now I'm the last guy left here.",
+   "vi": "Giờ cả làng chỉ còn mỗi mình tôi.",
+   "gender": "m"
+  },
+  {
+   "start": 31.6,
+   "zh_end": 34.1,
+   "speaker": "auto",
+   "en": "I thought I'd be like web-novel heroes:",
+   "vi": "Cứ tưởng mình sẽ như main truyện mạng:",
+   "gender": "m"
+  },
+  {
+   "start": 34.1,
+   "zh_end": 35.5,
+   "speaker": "auto",
+   "en": "\"One sword chills nineteen lands,",
+   "vi": "\"Một kiếm lạnh mười chín châu,",
+   "gender": "m"
+  },
+  {
+   "start": 35.6,
+   "zh_end": 37.1,
+   "speaker": "auto",
+   "en": "sword aura across ten thousand miles!\"",
+   "vi": "kiếm khí tung hoành vạn dặm!\"",
+   "gender": "m"
+  },
+  {
+   "start": 37.9,
+   "zh_end": 39.4,
+   "speaker": "auto",
+   "en": "One sword chills nineteen lands…",
+   "vi": "Một kiếm lạnh mười chín châu…",
+   "gender": "m"
+  },
+  {
+   "start": 39.5,
+   "zh_end": 40.9,
+   "speaker": "auto",
+   "en": "sword aura… ten thousand miles…",
+   "vi": "kiếm khí… tung hoành vạn dặm…",
+   "gender": "m"
+  },
+  {
+   "start": 41.3,
+   "zh_end": 42.9,
+   "speaker": "auto",
+   "en": "Hmph hmph hmph!",
+   "vi": "Hừ hừ hừ!",
+   "gender": "m"
+  },
+  {
+   "start": 43.2,
+   "zh_end": 44.5,
+   "speaker": "auto",
+   "en": "Heaven rewards the stubborn!",
+   "vi": "Trời không phụ người có lòng!",
+   "gender": "m"
+  },
+  {
+   "start": 44.5,
+   "zh_end": 45.9,
+   "speaker": "auto",
+   "en": "I finally found a master!",
+   "vi": "Cuối cùng cũng tìm được cao nhân!",
+   "gender": "m"
+  },
+  {
+   "start": 48.8,
+   "zh_end": 50.6,
+   "speaker": "auto",
+   "en": "Senior, I finally found you!",
+   "vi": "Tiền bối, cuối cùng con cũng tìm ra người!",
+   "gender": "m"
+  },
+  {
+   "start": 50.6,
+   "zh_end": 51.9,
+   "speaker": "auto",
+   "en": "Please take me as your disciple,",
+   "vi": "Xin người nhận con làm đồ đệ,",
+   "gender": "m"
+  },
+  {
+   "start": 51.9,
+   "zh_end": 52.9,
+   "speaker": "auto",
+   "en": "teach me your legendary art!",
+   "vi": "truyền cho con thần công tuyệt thế!",
+   "gender": "m"
+  },
+  {
+   "start": 54.3,
+   "zh_end": 54.75,
+   "speaker": "auto",
+   "en": "Huh?",
+   "vi": "Hả?",
+   "gender": "m"
+  },
+  {
+   "start": 55.2,
+   "zh_end": 57.4,
+   "speaker": "auto",
+   "en": "Where'd this genius come from?",
+   "vi": "Thằng ngáo này ở đâu chui ra vậy?",
+   "gender": "m"
+  },
+  {
+   "start": 59.0,
+   "zh_end": 61.2,
+   "speaker": "auto",
+   "en": "Since childhood I've sought the true martial path!",
+   "vi": "Từ nhỏ con đã quyết tìm võ đạo chân chính!",
+   "gender": "m"
+  },
+  {
+   "start": 61.2,
+   "zh_end": 62.8,
+   "speaker": "auto",
+   "en": "I'm Xu Yan of Donghe County.",
+   "vi": "Vãn bối là Hứa Viêm, quận Đông Hà.",
+   "gender": "m"
+  },
+  {
+   "start": 62.9,
+   "zh_end": 64.3,
+   "speaker": "auto",
+   "en": "Please accept me as your disciple!",
+   "vi": "Mong tiền bối nhận con làm đồ đệ!",
+   "gender": "m"
+  },
+  {
+   "start": 64.4,
+   "zh_end": 66.5,
+   "speaker": "auto",
+   "en": "Teach YOU martial arts?",
+   "vi": "Dạy cậu võ công á?",
+   "gender": "m"
+  },
+  {
+   "start": 66.5,
+   "zh_end": 69.2,
+   "speaker": "auto",
+   "en": "I'm looking for someone to teach ME!",
+   "vi": "Tôi còn đang đi tìm người dạy tôi đây!",
+   "gender": "m"
+  },
+  {
+   "start": 69.3,
+   "zh_end": 70.5,
+   "speaker": "auto",
+   "en": "I'm no hidden master,",
+   "vi": "Tôi không phải cao nhân ẩn thế,",
+   "gender": "m"
+  },
+  {
+   "start": 70.5,
+   "zh_end": 72.3,
+   "speaker": "auto",
+   "en": "and I know zero cultivation.",
+   "vi": "tu luyện cũng mù tịt.",
+   "gender": "m"
+  },
+  {
+   "start": 72.3,
+   "zh_end": 73.4,
+   "speaker": "auto",
+   "en": "You've got the wrong guy.",
+   "vi": "Cậu nhầm người rồi.",
+   "gender": "m"
+  },
+  {
+   "start": 73.6,
+   "zh_end": 74.7,
+   "speaker": "auto",
+   "en": "Look at this place:",
+   "vi": "Nhìn nơi này xem:",
+   "gender": "m"
+  },
+  {
+   "start": 74.8,
+   "zh_end": 75.7,
+   "speaker": "auto",
+   "en": "such lovely scenery!",
+   "vi": "phong cảnh hữu tình!",
+   "gender": "m"
+  },
+  {
+   "start": 75.7,
+   "zh_end": 77.5,
+   "speaker": "auto",
+   "en": "Clearly a hermit's secret retreat!",
+   "vi": "Rõ là chốn ẩn cư của cao nhân!",
+   "gender": "m"
+  },
+  {
+   "start": 77.5,
+   "zh_end": 78.7,
+   "speaker": "auto",
+   "en": "Don't fool me, Senior,",
+   "vi": "Tiền bối đừng lừa con,",
+   "gender": "m"
+  },
+  {
+   "start": 78.7,
+   "zh_end": 80.1,
+   "speaker": "auto",
+   "en": "you must be a hidden master!",
+   "vi": "người chắc chắn là cao nhân ẩn thế!",
+   "gender": "m"
+  },
+  {
+   "start": 80.1,
+   "zh_end": 81.3,
+   "speaker": "auto",
+   "en": "Please take me in!",
+   "vi": "Xin hãy nhận con!",
+   "gender": "m"
+  },
+  {
+   "start": 81.3,
+   "zh_end": 82.9,
+   "speaker": "auto",
+   "en": "I'll never let you down!",
+   "vi": "Con tuyệt đối không phụ lòng người!",
+   "gender": "m"
+  },
+  {
+   "start": 83.0,
+   "zh_end": 85.9,
+   "speaker": "auto",
+   "en": "Did hunting for masters fry his brain?",
+   "vi": "Đi tìm cao nhân tới hỏng luôn não à?",
+   "gender": "m"
+  },
+  {
+   "start": 85.9,
+   "zh_end": 87.1,
+   "speaker": "auto",
+   "en": "I'm not a hidden master!",
+   "vi": "Tôi không phải cao nhân!",
+   "gender": "m"
+  },
+  {
+   "start": 87.1,
+   "zh_end": 88.5,
+   "speaker": "auto",
+   "en": "I can't cultivate either,",
+   "vi": "Tôi cũng chẳng biết tu luyện,",
+   "gender": "m"
+  },
+  {
+   "start": 88.5,
+   "zh_end": 90.9,
+   "speaker": "auto",
+   "en": "and I don't take disciples. Go home.",
+   "vi": "càng không nhận đồ đệ. Về đi.",
+   "gender": "m"
+  },
+  {
+   "start": 91.8,
+   "zh_end": 94.1,
+   "speaker": "auto",
+   "en": "Say no more, Senior, I get it!",
+   "vi": "Tiền bối khỏi nói, con hiểu rồi!",
+   "gender": "m"
+  },
+  {
+   "start": 94.1,
+   "zh_end": 95.4,
+   "speaker": "auto",
+   "en": "Becoming a disciple is a big deal,",
+   "vi": "Bái sư là chuyện hệ trọng,",
+   "gender": "m"
+  },
+  {
+   "start": 95.4,
+   "zh_end": 96.3,
+   "speaker": "auto",
+   "en": "can't do it sloppily!",
+   "vi": "sao có thể qua loa!",
+   "gender": "m"
+  },
+  {
+   "start": 96.4,
+   "zh_end": 98.2,
+   "speaker": "auto",
+   "en": "I'll go fetch proper gifts!",
+   "vi": "Con về chuẩn bị lễ bái sư ngay!",
+   "gender": "m"
+  },
+  {
+   "start": 99.6,
+   "zh_end": 100.6,
+   "speaker": "auto",
+   "en": "What the heck…",
+   "vi": "Cái quái gì vậy…",
+   "gender": "m"
+  },
+  {
+   "start": 100.6,
+   "zh_end": 102.2,
+   "speaker": "auto",
+   "en": "This kid's brain runs on a different OS.",
+   "vi": "Não thằng này chạy bằng hệ điều hành khác à.",
+   "gender": "m"
+  },
+  {
+   "start": 106.1,
+   "zh_end": 107.1,
+   "speaker": "auto",
+   "en": "Half a month later.",
+   "vi": "Nửa tháng sau.",
+   "gender": "m"
+  },
+  {
+   "start": 107.1,
+   "zh_end": 109.0,
+   "speaker": "auto",
+   "en": "Guess that kid's not coming back.",
+   "vi": "Chắc thằng nhóc đó không quay lại đâu.",
+   "gender": "m"
+  },
+  {
+   "start": 109.0,
+   "zh_end": 110.2,
+   "speaker": "auto",
+   "en": "Should've asked him how",
+   "vi": "Biết thế hỏi nó xem",
+   "gender": "m"
+  },
+  {
+   "start": 110.2,
+   "zh_end": 111.9,
+   "speaker": "auto",
+   "en": "to get out of this village.",
+   "vi": "làm sao ra khỏi cái làng này.",
+   "gender": "m"
+  },
+  {
+   "start": 112.9,
+   "zh_end": 113.35000000000001,
+   "speaker": "auto",
+   "en": "Senior!",
+   "vi": "Tiền bối!",
+   "gender": "m"
+  },
+  {
+   "start": 113.3,
+   "zh_end": 115.4,
+   "speaker": "auto",
+   "en": "Here's 300 taels of gold!",
+   "vi": "Đây là ba trăm lượng vàng!",
+   "gender": "m"
+  },
+  {
+   "start": 115.4,
+   "zh_end": 117.0,
+   "speaker": "auto",
+   "en": "I know such shiny trinkets",
+   "vi": "Con biết mấy thứ vàng bạc tầm thường",
+   "gender": "m"
+  },
+  {
+   "start": 117.0,
+   "zh_end": 118.3,
+   "speaker": "auto",
+   "en": "are beneath your notice,",
+   "vi": "chẳng lọt nổi mắt người,",
+   "gender": "m"
+  },
+  {
+   "start": 118.3,
+   "zh_end": 119.7,
+   "speaker": "auto",
+   "en": "but a disciple must bring gifts.",
+   "vi": "nhưng lễ bái sư thì không thể thiếu.",
+   "gender": "m"
+  },
+  {
+   "start": 119.7,
+   "zh_end": 121.3,
+   "speaker": "auto",
+   "en": "A small token of respect.",
+   "vi": "Chút lòng thành của vãn bối.",
+   "gender": "m"
+  },
+  {
+   "start": 121.5,
+   "zh_end": 122.1,
+   "speaker": "auto",
+   "en": "Gold is nice…",
+   "vi": "Vàng thì thơm thật…",
+   "gender": "m"
+  },
+  {
+   "start": 122.1,
+   "zh_end": 123.8,
+   "speaker": "auto",
+   "en": "but you need skills to keep it.",
+   "vi": "nhưng phải có bản lĩnh mới giữ được.",
+   "gender": "m"
+  },
+  {
+   "start": 123.9,
+   "zh_end": 125.2,
+   "speaker": "auto",
+   "en": "Look, I don't take disciples,",
+   "vi": "Nghe này, tôi không nhận đồ đệ,",
+   "gender": "m"
+  },
+  {
+   "start": 125.2,
+   "zh_end": 126.6,
+   "speaker": "auto",
+   "en": "and I'm no hidden master.",
+   "vi": "cũng chẳng phải cao nhân.",
+   "gender": "m"
+  },
+  {
+   "start": 126.6,
+   "zh_end": 127.3,
+   "speaker": "auto",
+   "en": "Take it back.",
+   "vi": "Cầm về đi.",
+   "gender": "m"
+  },
+  {
+   "start": 127.3,
+   "zh_end": 128.8,
+   "speaker": "auto",
+   "en": "I'm barely older than you!",
+   "vi": "Tôi có hơn cậu mấy tuổi đâu!",
+   "gender": "m"
+  },
+  {
+   "start": 129.8,
+   "zh_end": 131.3,
+   "speaker": "auto",
+   "en": "You may look young, Senior,",
+   "vi": "Tiền bối trông thì trẻ,",
+   "gender": "m"
+  },
+  {
+   "start": 131.3,
+   "zh_end": 132.9,
+   "speaker": "auto",
+   "en": "but your power must be immense—",
+   "vi": "nhưng tu vi ắt đã thành,",
+   "gender": "m"
+  },
+  {
+   "start": 133.0,
+   "zh_end": 134.2,
+   "speaker": "auto",
+   "en": "that's why you stay youthful!",
+   "vi": "nên mới trẻ mãi không già!",
+   "gender": "m"
+  },
+  {
+   "start": 134.3,
+   "zh_end": 135.7,
+   "speaker": "auto",
+   "en": "Yes, that must be it!",
+   "vi": "Đúng, chắc chắn là vậy!",
+   "gender": "m"
+  },
+  {
+   "start": 135.7,
+   "zh_end": 137.8,
+   "speaker": "auto",
+   "en": "This is my family's millennial ginseng,",
+   "vi": "Đây là sâm nghìn năm gia truyền nhà con,",
+   "gender": "m"
+  },
+  {
+   "start": 137.8,
+   "zh_end": 139.5,
+   "speaker": "auto",
+   "en": "my second disciple gift.",
+   "vi": "lễ bái sư thứ hai.",
+   "gender": "m"
+  },
+  {
+   "start": 139.5,
+   "zh_end": 140.7,
+   "speaker": "auto",
+   "en": "And this nine-leaf spirit mushroom,",
+   "vi": "Còn đây là Cửu Diệp Nguyên Chi,",
+   "gender": "m"
+  },
+  {
+   "start": 140.8,
+   "zh_end": 142.3,
+   "speaker": "auto",
+   "en": "my third gift.",
+   "vi": "lễ thứ ba.",
+   "gender": "m"
+  },
+  {
+   "start": 142.3,
+   "zh_end": 143.6,
+   "speaker": "auto",
+   "en": "Please accept them, Senior!",
+   "vi": "Mong tiền bối nhận cho!",
+   "gender": "m"
+  },
+  {
+   "start": 143.6,
+   "zh_end": 144.3,
+   "speaker": "auto",
+   "en": "Ooh.",
+   "vi": "Ồ.",
+   "gender": "m"
+  },
+  {
+   "start": 144.3,
+   "zh_end": 145.8,
+   "speaker": "auto",
+   "en": "The village elders used to say",
+   "vi": "Nghe mấy cụ trong làng kể",
+   "gender": "m"
+  },
+  {
+   "start": 145.8,
+   "zh_end": 147.5,
+   "speaker": "auto",
+   "en": "this ginseng gives the dying",
+   "vi": "củ sâm này giúp người sắp chết",
+   "gender": "m"
+  },
+  {
+   "start": 147.5,
+   "zh_end": 149.3,
+   "speaker": "auto",
+   "en": "three more days of life,",
+   "vi": "sống thêm ba ngày,",
+   "gender": "m"
+  },
+  {
+   "start": 149.3,
+   "zh_end": 150.7,
+   "speaker": "auto",
+   "en": "and adds years to anyone else.",
+   "vi": "người thường ăn thì kéo dài tuổi thọ.",
+   "gender": "m"
+  },
+  {
+   "start": 150.7,
+   "zh_end": 152.8,
+   "speaker": "auto",
+   "en": "And the mushroom is even crazier:",
+   "vi": "Còn cây nấm này còn bá đạo hơn:",
+   "gender": "m"
+  },
+  {
+   "start": 152.8,
+   "zh_end": 153.9,
+   "speaker": "auto",
+   "en": "no illness ever,",
+   "vi": "ăn vào bách bệnh không xâm,",
+   "gender": "m"
+  },
+  {
+   "start": 153.9,
+   "zh_end": 154.8,
+   "speaker": "auto",
+   "en": "sharp mind forever,",
+   "vi": "tinh thần minh mẫn,",
+   "gender": "m"
+  },
+  {
+   "start": 154.8,
+   "zh_end": 156.0,
+   "speaker": "auto",
+   "en": "twenty extra years of life!",
+   "vi": "sống thêm hai mươi năm!",
+   "gender": "m"
+  },
+  {
+   "start": 156.0,
+   "zh_end": 157.6,
+   "speaker": "auto",
+   "en": "Priceless treasures!",
+   "vi": "Bảo dược hiếm có trên đời!",
+   "gender": "m"
+  },
+  {
+   "start": 157.6,
+   "zh_end": 160.4,
+   "speaker": "auto",
+   "en": "This kid's a rich-kid genius!",
+   "vi": "Hóa ra thằng này là cậu ấm nhà giàu!",
+   "gender": "m"
+  },
+  {
+   "start": 161.2,
+   "zh_end": 163.4,
+   "speaker": "auto",
+   "en": "Fine. Fate brought you here.",
+   "vi": "Thôi được. Cậu tới đây cũng là có duyên.",
+   "gender": "m"
+  },
+  {
+   "start": 163.4,
+   "zh_end": 164.9,
+   "speaker": "auto",
+   "en": "I'll accept you as my disciple.",
+   "vi": "Vi sư nhận cậu làm đồ đệ.",
+   "gender": "m"
+  },
+  {
+   "start": 165.0,
+   "zh_end": 166.3,
+   "speaker": "auto",
+   "en": "Disciple Xu Yan…",
+   "vi": "Đệ tử Hứa Viêm…",
+   "gender": "m"
+  },
+  {
+   "start": 166.4,
+   "zh_end": 167.2,
+   "speaker": "auto",
+   "en": "greets his Master!",
+   "vi": "bái kiến sư phụ!",
+   "gender": "m"
+  },
+  {
+   "start": 167.3,
+   "zh_end": 168.3,
+   "speaker": "auto",
+   "en": "No need for formalities.",
+   "vi": "Miễn lễ.",
+   "gender": "m"
+  },
+  {
+   "start": 168.5,
+   "zh_end": 171.1,
+   "speaker": "auto",
+   "en": "Master, when do I learn techniques?",
+   "vi": "Sư phụ, bao giờ người truyền công pháp ạ?",
+   "gender": "m"
+  },
+  {
+   "start": 171.3,
+   "zh_end": 171.9,
+   "speaker": "auto",
+   "en": "Disciple: acquired.",
+   "vi": "Đồ đệ: đã nhận.",
+   "gender": "m"
+  },
+  {
+   "start": 171.9,
+   "zh_end": 173.0,
+   "speaker": "auto",
+   "en": "As for techniques…",
+   "vi": "Còn công pháp á…",
+   "gender": "m"
+  },
+  {
+   "start": 173.0,
+   "zh_end": 174.0,
+   "speaker": "auto",
+   "en": "I'll just make one up.",
+   "vi": "cứ bịa đại là được.",
+   "gender": "m"
+  },
+  {
+   "start": 174.0,
+   "zh_end": 176.7,
+   "speaker": "auto",
+   "en": "This kid doesn't seem too bright,",
+   "vi": "Thằng này trông não không nhanh lắm,",
+   "gender": "m"
+  },
+  {
+   "start": 176.7,
+   "zh_end": 178.8,
+   "speaker": "auto",
+   "en": "he can't tell real from fake.",
+   "vi": "chắc chẳng phân biệt được thật giả.",
+   "gender": "m"
+  },
+  {
+   "start": 178.8,
+   "zh_end": 180.5,
+   "speaker": "auto",
+   "en": "Whether he gets anywhere?",
+   "vi": "Còn luyện được hay không?",
+   "gender": "m"
+  },
+  {
+   "start": 180.5,
+   "zh_end": 182.3,
+   "speaker": "auto",
+   "en": "That's a talent problem. His.",
+   "vi": "Là do tư chất của nó thôi.",
+   "gender": "m"
+  },
+  {
+   "start": 183.3,
+   "zh_end": 184.5,
+   "speaker": "auto",
+   "en": "I'll take you on for now,",
+   "vi": "Tạm thời ta nhận ngươi,",
+   "gender": "m"
+  },
+  {
+   "start": 184.5,
+   "zh_end": 186.9,
+   "speaker": "auto",
+   "en": "but if you can't break through in a year,",
+   "vi": "nhưng nếu một năm mà chưa nhập môn,",
+   "gender": "m"
+  },
+  {
+   "start": 186.9,
+   "zh_end": 188.9,
+   "speaker": "auto",
+   "en": "then we're simply not meant to be,",
+   "vi": "thì thầy trò ta vô duyên,",
+   "gender": "m"
+  },
+  {
+   "start": 188.9,
+   "zh_end": 190.5,
+   "speaker": "auto",
+   "en": "and you stop bothering me.",
+   "vi": "sau này đừng làm phiền ta nữa.",
+   "gender": "m"
+  },
+  {
+   "start": 190.5,
+   "zh_end": 191.4,
+   "speaker": "auto",
+   "en": "Understood?",
+   "vi": "Hiểu chưa?",
+   "gender": "m"
+  },
+  {
+   "start": 191.7,
+   "zh_end": 193.5,
+   "speaker": "auto",
+   "en": "If I can't break through in a year,",
+   "vi": "Nếu một năm mà con không nhập môn,",
+   "gender": "m"
+  },
+  {
+   "start": 193.6,
+   "zh_end": 195.0,
+   "speaker": "auto",
+   "en": "that's on my bad talent,",
+   "vi": "là do tư chất con kém,",
+   "gender": "m"
+  },
+  {
+   "start": 195.1,
+   "zh_end": 195.9,
+   "speaker": "auto",
+   "en": "not on you, Master.",
+   "vi": "không trách sư phụ được.",
+   "gender": "m"
+  },
+  {
+   "start": 196.0,
+   "zh_end": 197.7,
+   "speaker": "auto",
+   "en": "I'll give up for good",
+   "vi": "Con sẽ dứt bỏ ý định,",
+   "gender": "m"
+  },
+  {
+   "start": 197.7,
+   "zh_end": 199.3,
+   "speaker": "auto",
+   "en": "and never bother you again!",
+   "vi": "không làm phiền người nữa!",
+   "gender": "m"
+  },
+  {
+   "start": 200.2,
+   "zh_end": 201.2,
+   "speaker": "auto",
+   "en": "Such self-awareness…",
+   "vi": "Ngươi có giác ngộ như vậy,",
+   "gender": "m"
+  },
+  {
+   "start": 201.3,
+   "zh_end": 202.1,
+   "speaker": "auto",
+   "en": "how rare.",
+   "vi": "thật hiếm có.",
+   "gender": "m"
+  },
+  {
+   "start": 202.3,
+   "zh_end": 203.5,
+   "speaker": "auto",
+   "en": "Forget a year,",
+   "vi": "Một năm gì chứ,",
+   "gender": "m"
+  },
+  {
+   "start": 203.5,
+   "zh_end": 205.3,
+   "speaker": "auto",
+   "en": "you'll never break through.",
+   "vi": "cả đời cậu cũng không nhập môn nổi.",
+   "gender": "m"
+  },
+  {
+   "start": 205.3,
+   "zh_end": 206.0,
+   "speaker": "auto",
+   "en": "I'm making it all up.",
+   "vi": "Toàn tôi bịa đấy.",
+   "gender": "m"
+  },
+  {
+   "start": 206.0,
+   "zh_end": 206.7,
+   "speaker": "auto",
+   "en": "If you break through,",
+   "vi": "Cậu mà nhập môn được,",
+   "gender": "m"
+  },
+  {
+   "start": 206.7,
+   "zh_end": 207.6,
+   "speaker": "auto",
+   "en": "that'd be a miracle.",
+   "vi": "thì đúng là có ma.",
+   "gender": "m"
+  },
+  {
+   "start": 207.9,
+   "zh_end": 210.2,
+   "speaker": "auto",
+   "en": "Disciple, here is your cultivation method.",
+   "vi": "Đồ nhi, giờ vi sư truyền cho con công pháp.",
+   "gender": "m"
+  },
+  {
+   "start": 210.2,
+   "zh_end": 211.3,
+   "speaker": "auto",
+   "en": "Listen well.",
+   "vi": "Nghe cho kỹ.",
+   "gender": "m"
+  },
+  {
+   "start": 211.8,
+   "zh_end": 212.5,
+   "speaker": "auto",
+   "en": "The martial path",
+   "vi": "Võ đạo",
+   "gender": "m"
+  },
+  {
+   "start": 212.5,
+   "zh_end": 214.7,
+   "speaker": "auto",
+   "en": "is training skin, bones, and organs.",
+   "vi": "chẳng qua là luyện da, luyện xương, luyện tạng.",
+   "gender": "m"
+  },
+  {
+   "start": 214.8,
+   "zh_end": 216.3,
+   "speaker": "auto",
+   "en": "It begins with sensing your qi and blood.",
+   "vi": "Bắt đầu từ cảm ứng khí huyết.",
+   "gender": "m"
+  },
+  {
+   "start": 216.3,
+   "zh_end": 217.4,
+   "speaker": "auto",
+   "en": "Only after sensing it",
+   "vi": "Cảm ứng được khí huyết rồi",
+   "gender": "m"
+  },
+  {
+   "start": 217.4,
+   "zh_end": 219.1,
+   "speaker": "auto",
+   "en": "can you start Skin Training.",
+   "vi": "mới bước vào luyện da.",
+   "gender": "m"
+  },
+  {
+   "start": 219.3,
+   "zh_end": 220.5,
+   "speaker": "auto",
+   "en": "Skin Training, as the name says,",
+   "vi": "Luyện da, đúng như tên gọi,",
+   "gender": "m"
+  },
+  {
+   "start": 220.5,
+   "zh_end": 221.3,
+   "speaker": "auto",
+   "en": "tempers the skin.",
+   "vi": "là tôi luyện lớp da.",
+   "gender": "m"
+  },
+  {
+   "start": 221.3,
+   "zh_end": 222.6,
+   "speaker": "auto",
+   "en": "Once Skin Training is complete,",
+   "vi": "Một khi luyện da đại thành,",
+   "gender": "m"
+  },
+  {
+   "start": 222.7,
+   "zh_end": 223.4,
+   "speaker": "auto",
+   "en": "it's tough as iron.",
+   "vi": "da cứng như sắt.",
+   "gender": "m"
+  },
+  {
+   "start": 223.4,
+   "zh_end": 225.6,
+   "speaker": "auto",
+   "en": "Normal blades can't scratch you.",
+   "vi": "Đao kiếm thường không làm xước nổi.",
+   "gender": "m"
+  },
+  {
+   "start": 226.6,
+   "zh_end": 227.3,
+   "speaker": "auto",
+   "en": "Whoa!",
+   "vi": "Ồ!",
+   "gender": "m"
+  },
+  {
+   "start": 227.3,
+   "zh_end": 227.9,
+   "speaker": "auto",
+   "en": "That amazing?",
+   "vi": "Lợi hại vậy sao?",
+   "gender": "m"
+  },
+  {
+   "start": 227.9,
+   "zh_end": 229.5,
+   "speaker": "auto",
+   "en": "This is the real martial path!",
+   "vi": "Đây đúng là võ đạo chân chính!",
+   "gender": "m"
+  },
+  {
+   "start": 229.5,
+   "zh_end": 232.2,
+   "speaker": "auto",
+   "en": "Master, does Skin Training mean I've broken through?",
+   "vi": "Sư phụ, luyện da xong là nhập môn rồi ạ?",
+   "gender": "m"
+  },
+  {
+   "start": 232.2,
+   "zh_end": 233.0,
+   "speaker": "auto",
+   "en": "Heh.",
+   "vi": "Hề.",
+   "gender": "m"
+  },
+  {
+   "start": 233.3,
+   "zh_end": 234.7,
+   "speaker": "auto",
+   "en": "I'm bluffing anyway,",
+   "vi": "Đằng nào cũng chém gió,",
+   "gender": "m"
+  },
+  {
+   "start": 234.7,
+   "zh_end": 236.6,
+   "speaker": "auto",
+   "en": "might as well bluff bigger.",
+   "vi": "thì chém to luôn cho máu.",
+   "gender": "m"
+  },
+  {
+   "start": 236.8,
+   "zh_end": 237.9,
+   "speaker": "auto",
+   "en": "Of course not.",
+   "vi": "Đương nhiên là chưa.",
+   "gender": "m"
+  },
+  {
+   "start": 237.9,
+   "zh_end": 239.3,
+   "speaker": "auto",
+   "en": "Skin, bones, organs…",
+   "vi": "Luyện da, xương, tạng…",
+   "gender": "m"
+  },
+  {
+   "start": 239.3,
+   "zh_end": 241.4,
+   "speaker": "auto",
+   "en": "that's just the foundation.",
+   "vi": "chỉ là nền móng của võ đạo thôi.",
+   "gender": "m"
+  },
+  {
+   "start": 241.5,
+   "zh_end": 242.9,
+   "speaker": "auto",
+   "en": "None of that counts, Master?",
+   "vi": "Mấy cái đó còn chưa tính ạ, sư phụ?",
+   "gender": "m"
+  },
+  {
+   "start": 243.0,
+   "zh_end": 244.5,
+   "speaker": "auto",
+   "en": "Then what counts as breaking through?",
+   "vi": "Vậy thế nào mới là nhập môn?",
+   "gender": "m"
+  },
+  {
+   "start": 244.7,
+   "zh_end": 245.3,
+   "speaker": "auto",
+   "en": "Breaking through?",
+   "vi": "Nhập môn ư?",
+   "gender": "m"
+  },
+  {
+   "start": 245.3,
+   "zh_end": 246.5,
+   "speaker": "auto",
+   "en": "When your organs are perfected,",
+   "vi": "Khi luyện tạng viên mãn,",
+   "gender": "m"
+  },
+  {
+   "start": 246.5,
+   "zh_end": 247.9,
+   "speaker": "auto",
+   "en": "your qi circles the whole body,",
+   "vi": "khí huyết vận hành một chu thiên,",
+   "gender": "m"
+  },
+  {
+   "start": 247.9,
+   "zh_end": 249.5,
+   "speaker": "auto",
+   "en": "and your body undergoes a small rebirth,",
+   "vi": "nhục thân hoàn thành một lần lột xác nhỏ,",
+   "gender": "m"
+  },
+  {
+   "start": 249.5,
+   "zh_end": 250.7,
+   "speaker": "auto",
+   "en": "then you've broken through.",
+   "vi": "mới gọi là nhập môn.",
+   "gender": "m"
+  },
+  {
+   "start": 250.7,
+   "zh_end": 252.1,
+   "speaker": "auto",
+   "en": "And after that?",
+   "vi": "Thế sau khi nhập môn thì sao ạ?",
+   "gender": "m"
+  },
+  {
+   "start": 252.1,
+   "zh_end": 253.0,
+   "speaker": "auto",
+   "en": "What's the next stage?",
+   "vi": "Tiểu thành thế nào?",
+   "gender": "m"
+  },
+  {
+   "start": 253.0,
+   "zh_end": 254.0,
+   "speaker": "auto",
+   "en": "And the one after?",
+   "vi": "Đại thành thế nào?",
+   "gender": "m"
+  },
+  {
+   "start": 255.6,
+   "zh_end": 256.9,
+   "speaker": "auto",
+   "en": "So many questions!",
+   "vi": "Hỏi gì mà lắm thế!",
+   "gender": "m"
+  },
+  {
+   "start": 256.9,
+   "zh_end": 258.8,
+   "speaker": "auto",
+   "en": "I haven't made that part up yet!",
+   "vi": "Phần sau tôi còn chưa kịp bịa!",
+   "gender": "m"
+  },
+  {
+   "start": 258.8,
+   "zh_end": 259.6,
+   "speaker": "auto",
+   "en": "How would I know?",
+   "vi": "Tôi biết đâu được?",
+   "gender": "m"
+  },
+  {
+   "start": 259.6,
+   "zh_end": 261.3,
+   "speaker": "auto",
+   "en": "Enough. You haven't even started,",
+   "vi": "Thôi. Nhập môn còn chưa xong,",
+   "gender": "m"
+  },
+  {
+   "start": 261.3,
+   "zh_end": 262.2,
+   "speaker": "auto",
+   "en": "don't ask so much.",
+   "vi": "đừng hỏi nhiều.",
+   "gender": "m"
+  },
+  {
+   "start": 262.2,
+   "zh_end": 263.9,
+   "speaker": "auto",
+   "en": "Don't run before you can walk.",
+   "vi": "Chớ có ham cao vọng xa.",
+   "gender": "m"
+  },
+  {
+   "start": 264.0,
+   "zh_end": 265.3,
+   "speaker": "auto",
+   "en": "Cultivation needs patience.",
+   "vi": "Tu luyện phải biết nhẫn nại.",
+   "gender": "m"
+  },
+  {
+   "start": 265.3,
+   "zh_end": 267.1,
+   "speaker": "auto",
+   "en": "A restless heart ruins practice.",
+   "vi": "Tâm nóng nảy là hỏng việc tu hành.",
+   "gender": "m"
+  },
+  {
+   "start": 267.2,
+   "zh_end": 268.4,
+   "speaker": "auto",
+   "en": "Now go and train.",
+   "vi": "Xuống tu luyện đi.",
+   "gender": "m"
+  },
+  {
+   "start": 268.5,
+   "zh_end": 269.5,
+   "speaker": "auto",
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "gender": "m"
+  },
+  {
+   "start": 272.9,
+   "zh_end": 275.2,
+   "speaker": "auto",
+   "en": "Don't blame me for scamming you, kid,",
+   "vi": "Đồ nhi đừng trách vi sư lừa con,",
+   "gender": "m"
+  },
+  {
+   "start": 275.2,
+   "zh_end": 276.8,
+   "speaker": "auto",
+   "en": "you just paid way too much.",
+   "vi": "tại con đưa nhiều quá thôi.",
+   "gender": "m"
+  },
+  {
+   "start": 276.9,
+   "zh_end": 277.9,
+   "speaker": "auto",
+   "en": "Hehehe!",
+   "vi": "Hề hề hề!",
+   "gender": "m"
+  },
+  {
+   "start": 278.7,
+   "zh_end": 280.6,
+   "speaker": "auto",
+   "en": "How do I sense my qi and blood?",
+   "vi": "Làm sao mới cảm ứng được khí huyết đây?",
+   "gender": "m"
+  },
+  {
+   "start": 288.7,
+   "zh_end": 289.6,
+   "speaker": "auto",
+   "en": "A few hours later.",
+   "vi": "Vài canh giờ sau.",
+   "gender": "m"
+  },
+  {
+   "start": 289.6,
+   "zh_end": 292.2,
+   "speaker": "auto",
+   "en": "Wonder how my precious disciple is doing.",
+   "vi": "Không biết đồ đệ cưng luyện tới đâu rồi.",
+   "gender": "m"
+  },
+  {
+   "start": 292.2,
+   "zh_end": 293.8,
+   "speaker": "auto",
+   "en": "Sure, the method's made up,",
+   "vi": "Công pháp tuy là bịa,",
+   "gender": "m"
+  },
+  {
+   "start": 293.8,
+   "zh_end": 295.8,
+   "speaker": "auto",
+   "en": "but as a responsible master,",
+   "vi": "nhưng là một sư phụ có trách nhiệm,",
+   "gender": "m"
+  },
+  {
+   "start": 295.8,
+   "zh_end": 297.9,
+   "speaker": "auto",
+   "en": "I should still give some pointers.",
+   "vi": "vẫn nên chỉ điểm một chút.",
+   "gender": "m"
+  },
+  {
+   "start": 302.6,
+   "zh_end": 303.4,
+   "speaker": "auto",
+   "en": "Ahem.",
+   "vi": "E hèm.",
+   "gender": "m"
+  },
+  {
+   "start": 303.6,
+   "zh_end": 305.1,
+   "speaker": "auto",
+   "en": "Disciple, steady your horse stance.",
+   "vi": "Đồ nhi, đứng tấn cho vững.",
+   "gender": "m"
+  },
+  {
+   "start": 305.1,
+   "zh_end": 305.9,
+   "speaker": "auto",
+   "en": "Adjust your breathing,",
+   "vi": "Điều chỉnh hơi thở,",
+   "gender": "m"
+  },
+  {
+   "start": 305.9,
+   "zh_end": 306.7,
+   "speaker": "auto",
+   "en": "calm your mind,",
+   "vi": "tĩnh tâm định khí,",
+   "gender": "m"
+  },
+  {
+   "start": 306.7,
+   "zh_end": 307.5,
+   "speaker": "auto",
+   "en": "focus on your core,",
+   "vi": "ý thủ đan điền,",
+   "gender": "m"
+  },
+  {
+   "start": 307.5,
+   "zh_end": 308.7,
+   "speaker": "auto",
+   "en": "sense your qi and blood.",
+   "vi": "cảm ứng khí huyết bản thân.",
+   "gender": "m"
+  },
+  {
+   "start": 308.8,
+   "zh_end": 310.7,
+   "speaker": "auto",
+   "en": "The method is about stillness.",
+   "vi": "Pháp tu luyện cốt ở chữ tĩnh.",
+   "gender": "m"
+  },
+  {
+   "start": 310.7,
+   "zh_end": 311.9,
+   "speaker": "auto",
+   "en": "Keep your heart calm,",
+   "vi": "Con phải tâm bình khí hòa,",
+   "gender": "m"
+  },
+  {
+   "start": 311.9,
+   "zh_end": 312.7,
+   "speaker": "auto",
+   "en": "feel it carefully.",
+   "vi": "cảm ngộ thật kỹ.",
+   "gender": "m"
+  },
+  {
+   "start": 312.9,
+   "zh_end": 313.7,
+   "speaker": "auto",
+   "en": "Once you sense it,",
+   "vi": "Cảm ứng được rồi,",
+   "gender": "m"
+  },
+  {
+   "start": 313.7,
+   "zh_end": 315.3,
+   "speaker": "auto",
+   "en": "try moving the qi and blood",
+   "vi": "thử điều động khí huyết",
+   "gender": "m"
+  },
+  {
+   "start": 315.3,
+   "zh_end": 316.5,
+   "speaker": "auto",
+   "en": "to temper your whole skin,",
+   "vi": "tôi luyện da toàn thân,",
+   "gender": "m"
+  },
+  {
+   "start": 316.5,
+   "zh_end": 317.7,
+   "speaker": "auto",
+   "en": "and enter Skin Training.",
+   "vi": "bước vào giai đoạn luyện da.",
+   "gender": "m"
+  },
+  {
+   "start": 318.0,
+   "zh_end": 319.1,
+   "speaker": "auto",
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "gender": "m"
+  },
+  {
+   "start": 319.1,
+   "zh_end": 320.3,
+   "speaker": "auto",
+   "en": "Practice is up to you.",
+   "vi": "Tu hành là ở bản thân.",
+   "gender": "m"
+  },
+  {
+   "start": 320.3,
+   "zh_end": 321.2,
+   "speaker": "auto",
+   "en": "Feel it out yourself.",
+   "vi": "Con tự cảm ngộ đi.",
+   "gender": "m"
+  },
+  {
+   "start": 321.2,
+   "zh_end": 322.1,
+   "speaker": "auto",
+   "en": "Rest when you're tired.",
+   "vi": "Mệt thì nghỉ.",
+   "gender": "m"
+  },
+  {
+   "start": 322.1,
+   "zh_end": 323.1,
+   "speaker": "auto",
+   "en": "Balance work and rest,",
+   "vi": "Phải biết làm đi đôi với nghỉ,",
+   "gender": "m"
+  },
+  {
+   "start": 323.1,
+   "zh_end": 324.2,
+   "speaker": "auto",
+   "en": "don't rush it.",
+   "vi": "không được nóng vội.",
+   "gender": "m"
+  },
+  {
+   "start": 324.2,
+   "zh_end": 325.1,
+   "speaker": "auto",
+   "en": "Understood?",
+   "vi": "Con hiểu chưa?",
+   "gender": "m"
+  },
+  {
+   "start": 325.3,
+   "zh_end": 326.3,
+   "speaker": "auto",
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "gender": "m"
+  },
+  {
+   "start": 326.3,
+   "zh_end": 327.2,
+   "speaker": "auto",
+   "en": "I understand!",
+   "vi": "Đệ tử đã hiểu!",
+   "gender": "m"
+  },
+  {
+   "start": 327.3,
+   "zh_end": 328.4,
+   "speaker": "auto",
+   "en": "Good. Train hard.",
+   "vi": "Ừ, chăm chỉ luyện đi.",
+   "gender": "m"
+  },
+  {
+   "start": 334.9,
+   "zh_end": 336.9,
+   "speaker": "auto",
+   "en": "This mushroom: no illness ever,",
+   "vi": "Cây nấm này ăn vào bách bệnh không xâm,",
+   "gender": "m"
+  },
+  {
+   "start": 336.9,
+   "zh_end": 338.1,
+   "speaker": "auto",
+   "en": "twenty extra years…",
+   "vi": "sống thêm hai mươi năm…",
+   "gender": "m"
+  },
+  {
+   "start": 338.1,
+   "zh_end": 339.9,
+   "speaker": "auto",
+   "en": "wonder if they oversold it.",
+   "vi": "chả biết có nói quá không.",
+   "gender": "m"
+  },
+  {
+   "start": 339.9,
+   "zh_end": 340.7,
+   "speaker": "auto",
+   "en": "There's a bit left—",
+   "vi": "Còn thừa một ít,",
+   "gender": "m"
+  },
+  {
+   "start": 340.7,
+   "zh_end": 342.6,
+   "speaker": "auto",
+   "en": "I'll save it for my precious disciple.",
+   "vi": "để dành cho đồ đệ cưng vậy.",
+   "gender": "m"
+  },
+  {
+   "start": 342.9,
+   "zh_end": 344.7,
+   "speaker": "auto",
+   "en": "Master, I still can't sense my qi.",
+   "vi": "Sư phụ, con vẫn chưa cảm ứng được khí huyết.",
+   "gender": "m"
+  },
+  {
+   "start": 344.9,
+   "zh_end": 346.3,
+   "speaker": "auto",
+   "en": "That's fine. On the martial path,",
+   "vi": "Không sao, võ đạo một đường,",
+   "gender": "m"
+  },
+  {
+   "start": 346.3,
+   "zh_end": 347.1,
+   "speaker": "auto",
+   "en": "persistence is key.",
+   "vi": "quý ở kiên trì.",
+   "gender": "m"
+  },
+  {
+   "start": 347.1,
+   "zh_end": 349.7,
+   "speaker": "auto",
+   "en": "You've got a whole year. Eat first.",
+   "vi": "Con còn cả năm cơ mà. Ăn cơm trước đã.",
+   "gender": "m"
+  },
+  {
+   "start": 349.7,
+   "zh_end": 350.6,
+   "speaker": "auto",
+   "en": "Thank you, Master!",
+   "vi": "Đa tạ sư phụ!",
+   "gender": "m"
+  },
+  {
+   "start": 351.0,
+   "zh_end": 352.4,
+   "speaker": "auto",
+   "en": "Master, sensing qi",
+   "vi": "Sư phụ, cảm ứng khí huyết",
+   "gender": "m"
+  },
+  {
+   "start": 352.5,
+   "zh_end": 353.5,
+   "speaker": "auto",
+   "en": "and breaking through…",
+   "vi": "rồi tu luyện nhập môn…",
+   "gender": "m"
+  },
+  {
+   "start": 353.6,
+   "zh_end": 354.8,
+   "speaker": "auto",
+   "en": "how long does it usually take?",
+   "vi": "thường mất bao lâu ạ?",
+   "gender": "m"
+  },
+  {
+   "start": 355.0,
+   "zh_end": 355.8,
+   "speaker": "auto",
+   "en": "The ancient prodigies…",
+   "vi": "Thiên kiêu thời xưa…",
+   "gender": "m"
+  },
+  {
+   "start": 355.8,
+   "zh_end": 357.4,
+   "speaker": "auto",
+   "en": "finished skin in five days,",
+   "vi": "năm ngày luyện xong da,",
+   "gender": "m"
+  },
+  {
+   "start": 357.4,
+   "zh_end": 358.9,
+   "speaker": "auto",
+   "en": "organs in fifteen,",
+   "vi": "mười lăm ngày luyện xong tạng,",
+   "gender": "m"
+  },
+  {
+   "start": 358.9,
+   "zh_end": 360.2,
+   "speaker": "auto",
+   "en": "about a month in total.",
+   "vi": "tầm một tháng là xong.",
+   "gender": "m"
+  },
+  {
+   "start": 362.2,
+   "zh_end": 364.5,
+   "speaker": "auto",
+   "en": "I can't even sense qi today,",
+   "vi": "Tới giờ con còn chưa cảm ứng nổi khí huyết,",
+   "gender": "m"
+  },
+  {
+   "start": 364.5,
+   "zh_end": 365.7,
+   "speaker": "auto",
+   "en": "let alone finish skin.",
+   "vi": "nói gì tới luyện da.",
+   "gender": "m"
+  },
+  {
+   "start": 365.7,
+   "zh_end": 367.1,
+   "speaker": "auto",
+   "en": "I don't think I can do it.",
+   "vi": "Chắc con không làm được rồi.",
+   "gender": "m"
+  },
+  {
+   "start": 367.1,
+   "zh_end": 368.4,
+   "speaker": "auto",
+   "en": "Is my talent that bad?",
+   "vi": "Chẳng lẽ tư chất con kém lắm sao?",
+   "gender": "m"
+  },
+  {
+   "start": 368.4,
+   "zh_end": 369.6,
+   "speaker": "auto",
+   "en": "Don't stress about it.",
+   "vi": "Con cũng không cần sốt ruột.",
+   "gender": "m"
+  },
+  {
+   "start": 369.6,
+   "zh_end": 370.4,
+   "speaker": "auto",
+   "en": "Ancient prodigies",
+   "vi": "Thiên kiêu thời xưa",
+   "gender": "m"
+  },
+  {
+   "start": 370.4,
+   "zh_end": 371.3,
+   "speaker": "auto",
+   "en": "were one in ten thousand.",
+   "vi": "vạn người mới có một.",
+   "gender": "m"
+  },
+  {
+   "start": 371.3,
+   "zh_end": 372.6,
+   "speaker": "auto",
+   "en": "If you break through within a year,",
+   "vi": "Chỉ cần một năm nhập môn được,",
+   "gender": "m"
+  },
+  {
+   "start": 372.6,
+   "zh_end": 374.7,
+   "speaker": "auto",
+   "en": "that's a pass in my book.",
+   "vi": "trong mắt vi sư cũng là đạt rồi.",
+   "gender": "m"
+  },
+  {
+   "start": 375.0,
+   "zh_end": 375.9,
+   "speaker": "auto",
+   "en": "Don't worry, Master,",
+   "vi": "Sư phụ yên tâm,",
+   "gender": "m"
+  },
+  {
+   "start": 375.9,
+   "zh_end": 377.7,
+   "speaker": "auto",
+   "en": "I'll break through within a year,",
+   "vi": "đệ tử nhất định nhập môn trong một năm,",
+   "gender": "m"
+  },
+  {
+   "start": 377.7,
+   "zh_end": 379.1,
+   "speaker": "auto",
+   "en": "I won't waste your effort!",
+   "vi": "tuyệt không phụ khổ tâm của người!",
+   "gender": "m"
+  },
+  {
+   "start": 379.2,
+   "zh_end": 380.1,
+   "speaker": "auto",
+   "en": "With that attitude,",
+   "vi": "Con có giác ngộ ấy,",
+   "gender": "m"
+  },
+  {
+   "start": 380.3,
+   "zh_end": 381.5,
+   "speaker": "auto",
+   "en": "I'm truly pleased.",
+   "vi": "vi sư rất là an ủi.",
+   "gender": "m"
+  },
+  {
+   "start": 381.6,
+   "zh_end": 383.7,
+   "speaker": "auto",
+   "en": "Worth bending my rules to take you in.",
+   "vi": "Không uổng vi sư phá lệ nhận con làm đồ đệ.",
+   "gender": "m"
+  },
+  {
+   "start": 383.9,
+   "zh_end": 385.7,
+   "speaker": "auto",
+   "en": "Then I'll go train, Master.",
+   "vi": "Vậy con đi tu luyện đây, sư phụ.",
+   "gender": "m"
+  },
+  {
+   "start": 385.7,
+   "zh_end": 387.1,
+   "speaker": "auto",
+   "en": "Train right here,",
+   "vi": "Con cứ luyện ngay tại đây,",
+   "gender": "m"
+  },
+  {
+   "start": 387.1,
+   "zh_end": 388.7,
+   "speaker": "auto",
+   "en": "so I can guide you.",
+   "vi": "vi sư tiện chỉ điểm.",
+   "gender": "m"
+  },
+  {
+   "start": 388.9,
+   "zh_end": 389.8,
+   "speaker": "auto",
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "gender": "m"
+  },
+  {
+   "start": 393.3,
+   "zh_end": 394.6,
+   "speaker": "auto",
+   "en": "I must train hard,",
+   "vi": "Nhất định phải chăm chỉ tu luyện,",
+   "gender": "m"
+  },
+  {
+   "start": 394.6,
+   "zh_end": 396.9,
+   "speaker": "auto",
+   "en": "and not waste Master's effort!",
+   "vi": "không được phụ lòng sư phụ!",
+   "gender": "m"
+  },
+  {
+   "start": 401.5,
+   "zh_end": 402.5,
+   "speaker": "auto",
+   "en": "Time flies in cultivation.",
+   "vi": "Tu luyện không biết ngày tháng.",
+   "gender": "m"
+  },
+  {
+   "start": 402.5,
+   "zh_end": 403.9,
+   "speaker": "auto",
+   "en": "Before he knew it, night fell.",
+   "vi": "Chớp mắt trời đã tối.",
+   "gender": "m"
+  },
+  {
+   "start": 403.9,
+   "zh_end": 405.6,
+   "speaker": "auto",
+   "en": "Xu Yan was still holding his stance.",
+   "vi": "Hứa Viêm vẫn đứng tấn tu luyện.",
+   "gender": "m"
+  },
+  {
+   "start": 405.7,
+   "zh_end": 406.6,
+   "speaker": "auto",
+   "en": "Shrimp watched him,",
+   "vi": "Tôm Nõn nhìn Hứa Viêm,",
+   "gender": "m"
+  },
+  {
+   "start": 406.6,
+   "zh_end": 407.4,
+   "speaker": "auto",
+   "en": "feeling guilty.",
+   "vi": "trong lòng không nỡ.",
+   "gender": "m"
+  },
+  {
+   "start": 407.4,
+   "zh_end": 408.2,
+   "speaker": "auto",
+   "en": "He didn't want to lie,",
+   "vi": "Hắn không muốn lừa người,",
+   "gender": "m"
+  },
+  {
+   "start": 408.2,
+   "zh_end": 409.8,
+   "speaker": "auto",
+   "en": "but there was no turning back now.",
+   "vi": "nhưng giờ đã không còn đường lui.",
+   "gender": "m"
+  },
+  {
+   "start": 410.8,
+   "zh_end": 412.9,
+   "speaker": "auto",
+   "en": "This dummy really works hard.",
+   "vi": "Thằng ngốc này chăm thật.",
+   "gender": "m"
+  },
+  {
+   "start": 412.9,
+   "zh_end": 414.6,
+   "speaker": "auto",
+   "en": "Cultivation needs balance.",
+   "vi": "Tu luyện chú trọng làm đi đôi với nghỉ.",
+   "gender": "m"
+  },
+  {
+   "start": 414.6,
+   "zh_end": 416.6,
+   "speaker": "auto",
+   "en": "Overwork damages your foundation.",
+   "vi": "Quá sức lại tổn hại căn cơ.",
+   "gender": "m"
+  },
+  {
+   "start": 416.6,
+   "zh_end": 418.4,
+   "speaker": "auto",
+   "en": "Rest when it's time to rest.",
+   "vi": "Lúc cần nghỉ thì phải nghỉ.",
+   "gender": "m"
+  },
+  {
+   "start": 418.7,
+   "zh_end": 420.3,
+   "speaker": "auto",
+   "en": "Yes, Master, I understand.",
+   "vi": "Vâng, sư phụ, con biết rồi.",
+   "gender": "m"
+  },
+  {
+   "start": 425.6,
+   "zh_end": 428.3,
+   "speaker": "auto",
+   "en": "Master said: spirit over form.",
+   "vi": "Sư phụ nói trọng ý không trọng hình.",
+   "gender": "m"
+  },
+  {
+   "start": 428.3,
+   "zh_end": 429.2,
+   "speaker": "auto",
+   "en": "Sense the qi and blood,",
+   "vi": "Cảm ứng khí huyết,",
+   "gender": "m"
+  },
+  {
+   "start": 429.3,
+   "zh_end": 430.2,
+   "speaker": "auto",
+   "en": "move the qi and blood,",
+   "vi": "điều động khí huyết,",
+   "gender": "m"
+  },
+  {
+   "start": 430.3,
+   "zh_end": 431.2,
+   "speaker": "auto",
+   "en": "temper the skin…",
+   "vi": "tôi luyện da thịt…",
+   "gender": "m"
+  },
+  {
+   "start": 431.4,
+   "zh_end": 432.5,
+   "speaker": "auto",
+   "en": "Xu Yan focused his mind,",
+   "vi": "Hứa Viêm thu liễm tâm thần,",
+   "gender": "m"
+  },
+  {
+   "start": 432.6,
+   "zh_end": 433.9,
+   "speaker": "auto",
+   "en": "feeling deep within himself.",
+   "vi": "cẩn thận cảm ứng bản thân.",
+   "gender": "m"
+  },
+  {
+   "start": 433.9,
+   "zh_end": 434.7,
+   "speaker": "auto",
+   "en": "Sense the qi and blood…",
+   "vi": "Cảm ứng khí huyết…",
+   "gender": "m"
+  },
+  {
+   "start": 434.9,
+   "zh_end": 437.3,
+   "speaker": "auto",
+   "en": "Suddenly, warmth rose in his chest,",
+   "vi": "Bỗng một luồng ấm nóng dâng lên trong ngực,",
+   "gender": "m"
+  },
+  {
+   "start": 437.3,
+   "zh_end": 438.2,
+   "speaker": "auto",
+   "en": "soft and warm,",
+   "vi": "ấm áp lan tỏa,",
+   "gender": "m"
+  },
+  {
+   "start": 438.2,
+   "zh_end": 439.7,
+   "speaker": "auto",
+   "en": "flowing with every breath.",
+   "vi": "như đang chảy theo từng hơi thở.",
+   "gender": "m"
+  },
+  {
+   "start": 440.3,
+   "zh_end": 441.6,
+   "speaker": "auto",
+   "en": "Th-this is qi and blood?!",
+   "vi": "Đây… đây là khí huyết?!",
+   "gender": "m"
+  },
+  {
+   "start": 441.6,
+   "zh_end": 443.1,
+   "speaker": "auto",
+   "en": "I… I sensed it!",
+   "vi": "Con… con cảm ứng được rồi!",
+   "gender": "m"
+  }
+ ],
+ "rev": 1
+}

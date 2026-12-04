@@ -83,13 +83,16 @@ def write_srt(timeline, path):
     pathlib.Path(path).write_text("\n".join(rows), encoding="utf-8")
 
 
-def write_ass(timeline, path, video, cards=(), lang="en"):
+def write_ass(timeline, path, video, cards=(), lang="en", band=None):
     """Subtitles sit where the partner's burned-in Chinese subtitles were (bottom band)."""
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                           "stream=width,height", "-of", "csv=p=0:s=x", str(video)],
                          capture_output=True, text=True, check=True).stdout.strip()
     w, h = map(int, out.split("x"))
     size, mv = round(h * 0.06), round(h * 0.075)
+    if band:  # sit exactly on the blurred strip that hides the partner's Chinese subtitles
+        by, bh = band
+        size = max(size, round(bh * 0.72)); mv = max(2, round(h - (by + bh) + (bh - size) / 2 - 2))
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {w}
@@ -552,8 +555,13 @@ def main(job_dir):
         write_srt(timeline, srt)
         if job.get("burn_subtitles", True):
             ass = work / f"{lang}.ass"
-            write_ass(timeline, ass, video, job.get("cards", []), lang)
-            run(["ffmpeg", "-y", "-v", "error", "-i", final, "-vf", f"ass={ass}",
+            band = job.get("sub_band")  # [y, h] of the burned-in Chinese subtitle strip, in source pixels
+            write_ass(timeline, ass, video, job.get("cards", []), lang, band)
+            vf = f"ass={ass}"
+            if band:
+                vf = (f"split[a][b];[b]crop=iw:{band[1]}:0:{band[0]},boxblur=lr=12:lp=3:cr=6:cp=3,eq=brightness=-0.08[bl];"
+                      f"[a][bl]overlay=0:{band[0]},ass={ass}")
+            run(["ffmpeg", "-y", "-v", "error", "-i", final, "-vf", vf,
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy",
                  out_dir / f"{job['episode']}_{lang}_sub.mp4"])
         polish(out_dir / f"{job['episode']}_{lang}_sub.mp4" if job.get("burn_subtitles", True) else final,
