@@ -3,7 +3,6 @@
  "video": "video.mp4",
  "duration": 443.27,
  "engines": {
-  "en": "team",
   "vi": "team"
  },
  "edge_voices": {
@@ -2063,5 +2062,5 @@
    "gender": "m"
   }
  ],
- "rev": 1
+ "rev": 2
 }

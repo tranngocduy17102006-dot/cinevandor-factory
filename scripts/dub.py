@@ -400,7 +400,7 @@ def main(job_dir):
     engine = job.get("engine", "elevenlabs")
     print("engine:", engine, flush=True)
     report, f0s = {}, {}
-    for lang in ("en", "vi"):
+    for lang in [l for l in ("en", "vi") if l in job.get("engines", {"en": 1, "vi": 1})]:
         eng = engines.get(lang, engine)
         voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team") else {}
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
