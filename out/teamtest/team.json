@@ -69,19 +69,19 @@
  "notes": {
   "0": {
    "i": 0,
-   "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "f",
    "age": "adult",
-   "delivery": "casual greeting"
+   "delivery": "Expressing slight surprise at the character's physical state."
   },
   "1": {
    "i": 1,
    "emotion": "calm",
-   "intensity": 0.5,
-   "gender": "m",
+   "intensity": 0.3,
+   "gender": "f",
    "age": "adult",
-   "delivery": "slightly impressed observation"
+   "delivery": "Stating a fact in a neutral tone."
   },
   "2": {
    "i": 2,
@@ -89,15 +89,15 @@
    "intensity": 0.3,
    "gender": "f",
    "age": "adult",
-   "delivery": "flat naming"
+   "delivery": "Calling out a name calmly."
   },
   "3": {
    "i": 3,
    "emotion": "calm",
    "intensity": 0.4,
-   "gender": "m",
+   "gender": "f",
    "age": "adult",
-   "delivery": "stating directions"
+   "delivery": "Giving directions in a steady voice."
   },
   "4": {
    "i": 4,
@@ -105,47 +105,47 @@
    "intensity": 0.6,
    "gender": "m",
    "age": "teen",
-   "delivery": "cheerfully thankful"
+   "delivery": "Expressing gratitude cheerfully."
   },
   "5": {
    "i": 5,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.5,
    "gender": "m",
    "age": "teen",
-   "delivery": "offering food casually"
+   "delivery": "Making a polite, cheerful offer."
   },
   "6": {
    "i": 6,
    "emotion": "surprised",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "teasing remark"
+   "delivery": "Expressing amazement at the amount of luggage."
   },
   "7": {
    "i": 7,
-   "emotion": "calm",
+   "emotion": "playful",
    "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "amused questioning"
+   "delivery": "Teasing lightly about handing items out."
   },
   "8": {
    "i": 8,
    "emotion": "calm",
    "intensity": 0.4,
    "gender": "m",
-   "age": "adult",
-   "delivery": "reassuring tone"
+   "age": "teen",
+   "delivery": "Reassuring casually."
   },
   "9": {
    "i": 9,
    "emotion": "happy",
    "intensity": 0.6,
    "gender": "m",
-   "age": "adult",
-   "delivery": "friendly confirmation"
+   "age": "teen",
+   "delivery": "Sharing eagerly and cheerfully."
   },
   "10": {
    "i": 10,
@@ -153,7 +153,7 @@
    "intensity": 0.5,
    "gender": "m",
    "age": "teen",
-   "delivery": "curious inquiry"
+   "delivery": "Asking a question with mild curiosity."
   },
   "11": {
    "i": 11,
@@ -161,15 +161,15 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining the source of gossip"
+   "delivery": "Explaining how information spreads easily."
   },
   "12": {
    "i": 12,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "passing along rumors"
+   "delivery": "Spreading a rumor with a serious tone."
   },
   "13": {
    "i": 13,
@@ -177,23 +177,23 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "stating the rumor fact"
+   "delivery": "Stating a fact matter-of-factly."
   },
   "14": {
    "i": 14,
-   "emotion": "calm",
+   "emotion": "serious",
    "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "pondering the absurdity"
+   "delivery": "Pondering a strange situation."
   },
   "15": {
    "i": 15,
    "emotion": "calm",
-   "intensity": 0.5,
+   "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "questioning career change"
+   "delivery": "Questioning someone's choice of career."
   },
   "16": {
    "i": 16,
@@ -201,15 +201,15 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "teen",
-   "delivery": "self-deprecating excuse"
+   "delivery": "Admitting a weakness casually."
   },
   "17": {
    "i": 17,
-   "emotion": "happy",
+   "emotion": "playful",
    "intensity": 0.5,
    "gender": "m",
    "age": "teen",
-   "delivery": "joking about appetite"
+   "delivery": "Joking about having a big appetite."
   },
   "18": {
    "i": 18,
@@ -217,149 +217,149 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "teen",
-   "delivery": "modest defense"
+   "delivery": "Pointing out one's physical appearance."
   },
   "19": {
    "i": 19,
-   "emotion": "happy",
+   "emotion": "smug",
    "intensity": 0.6,
    "gender": "m",
    "age": "teen",
-   "delivery": "proud boast"
+   "delivery": "Boasting playfully about hidden strength."
   },
   "20": {
    "i": 20,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.3,
    "gender": "m",
-   "age": "adult",
-   "delivery": "narrating inner thoughts"
+   "age": "teen",
+   "delivery": "Narrating thoughts internally in a calm tone."
   },
   "21": {
    "i": 21,
    "emotion": "calm",
    "intensity": 0.3,
    "gender": "m",
-   "age": "adult",
-   "delivery": "describing memory"
+   "age": "teen",
+   "delivery": "Describing something visually in thought."
   },
   "22": {
    "i": 22,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.5,
    "gender": "m",
-   "age": "adult",
-   "delivery": "observing oddity"
+   "age": "teen",
+   "delivery": "Judging someone as strange internally."
   },
   "23": {
    "i": 23,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "adult",
-   "delivery": "noting the mask"
+   "age": "teen",
+   "delivery": "Questioning a weird choice in thought."
   },
   "24": {
    "i": 24,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "adult",
-   "delivery": "wondering about vision"
+   "age": "teen",
+   "delivery": "Expressing doubt about someone's vision."
   },
   "25": {
    "i": 25,
    "emotion": "surprised",
    "intensity": 0.8,
    "gender": "m",
-   "age": "adult",
-   "delivery": "shocked realization"
+   "age": "teen",
+   "delivery": "Reacting with shock to an unexpected sight."
   },
   "26": {
    "i": 26,
    "emotion": "surprised",
    "intensity": 0.7,
    "gender": "m",
-   "age": "adult",
-   "delivery": "confused comment"
+   "age": "teen",
+   "delivery": "Questioning reality in disbelief."
   },
   "27": {
    "i": 27,
    "emotion": "surprised",
    "intensity": 0.8,
    "gender": "m",
-   "age": "adult",
-   "delivery": "astounded realization"
+   "age": "teen",
+   "delivery": "Panicking over strange visual anomalies."
   },
   "28": {
    "i": 28,
    "emotion": "afraid",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "adult",
-   "delivery": "spoked tone"
+   "age": "teen",
+   "delivery": "Expressing fear over a creepy situation."
   },
   "29": {
    "i": 29,
    "emotion": "surprised",
    "intensity": 0.7,
    "gender": "m",
-   "age": "adult",
-   "delivery": "disbelieving past experience"
+   "age": "teen",
+   "delivery": "Realizing the abnormality of the situation."
   },
   "30": {
    "i": 30,
    "emotion": "calm",
-   "intensity": 0.5,
+   "intensity": 0.4,
    "gender": "m",
-   "age": "adult",
-   "delivery": "piecing things together"
+   "age": "teen",
+   "delivery": "Connecting dots logically."
   },
   "31": {
    "i": 31,
    "emotion": "calm",
-   "intensity": 0.5,
+   "intensity": 0.4,
    "gender": "m",
-   "age": "adult",
-   "delivery": "drawing absurd conclusion"
+   "age": "teen",
+   "delivery": "Arriving at a bizarre conclusion."
   },
   "32": {
    "i": 32,
    "emotion": "calm",
    "intensity": 0.4,
    "gender": "m",
-   "age": "adult",
-   "delivery": "relieved realization"
+   "age": "teen",
+   "delivery": "Making a dry observation."
   },
   "33": {
    "i": 33,
    "emotion": "surprised",
-   "intensity": 0.7,
+   "intensity": 0.6,
    "gender": "m",
-   "age": "adult",
-   "delivery": "sudden self-realization"
+   "age": "teen",
+   "delivery": "Realizing something unexpected about oneself."
   }
  },
  "script": [
   {
    "start": 1.75,
-   "en": "Kid, you look like a twig,",
-   "vi": "Cậu gầy như cái que ấy,",
+   "en": "Look at you, thin as a twig,",
+   "vi": "Trông em gầy như cái que,",
    "draft_en": "Kid, you look like a twig,",
    "draft_vi": "Nhìn cậu mỏng như tờ giấy,",
    "gender": "f"
   },
   {
    "start": 4.0,
-   "en": "yet you outwork us Kakushi.",
-   "vi": "mà cày hơn cả đội Kakushi.",
+   "en": "yet you outwork us Kakushi!",
+   "vi": "mà cày trâu hơn Kakushi.",
    "draft_en": "yet you outwork us Kakushi.",
    "draft_vi": "mà cày còn hơn cả đội Kakushi.",
    "gender": "f"
   },
   {
    "start": 9.0,
-   "en": "Takanashi.",
+   "en": "Hey, Takanashi.",
    "vi": "Này, Takanashi.",
    "draft_en": "Takanashi.",
    "draft_vi": "Này, Takanashi.",
@@ -368,7 +368,7 @@
   {
    "start": 10.5,
    "en": "End of line. Walk from here.",
-   "vi": "Hết đường rồi, tự đi nhé.",
+   "vi": "Hết tuyến rồi, tự đi nhé.",
    "draft_en": "End of the line. You walk from here.",
    "draft_vi": "Hết tuyến, tự đi tiếp nhé.",
    "gender": "f"
@@ -383,32 +383,32 @@
   },
   {
    "start": 13.5,
-   "en": "Snack on me!",
-   "vi": "Chị ăn đi!",
+   "en": "Have a snack!",
+   "vi": "Ăn đi chị!",
    "draft_en": "Snack on me!",
    "draft_vi": "Ăn đi chị!",
    "gender": "m"
   },
   {
    "start": 14.5,
-   "en": "Hauling a whole rice ball factory?",
-   "vi": "Cậu vác cả lò cơm nắm theo à?",
+   "en": "You pack a whole rice ball factory?",
+   "vi": "Em vác cả lò cơm nắm đi đấy à?",
    "draft_en": "You hauling a whole rice-ball factory?",
    "draft_vi": "Cậu vác cả lò cơm nắm theo à?",
    "gender": "f"
   },
   {
    "start": 17.25,
-   "en": "Pass them out like flyers?",
-   "vi": "Đi đâu cũng phát à?",
+   "en": "Handing them out like flyers?",
+   "vi": "Định đi phát dạo đấy à?",
    "draft_en": "Handing them out like flyers?",
    "draft_vi": "Đi đâu cũng phát à?",
    "gender": "f"
   },
   {
    "start": 19.25,
-   "en": "Don't sweat it.",
-   "vi": "Chuyện nhỏ mà.",
+   "en": "Don't sweat it!",
+   "vi": "Không sao đâu chị!",
    "draft_en": "Don't sweat it.",
    "draft_vi": "Chuyện nhỏ.",
    "gender": "m"
@@ -416,30 +416,30 @@
   {
    "start": 21.5,
    "en": "We share!",
-   "vi": "Cho chị nè!",
+   "vi": "Cứ ăn đi!",
    "draft_en": "We share!",
    "draft_vi": "Bạn bè mà.",
    "gender": "m"
   },
   {
    "start": 23.75,
-   "en": "Sure, but how'd you know my name?",
-   "vi": "Cơ mà sao chị biết tên tôi?",
+   "en": "Wait, how do you know my name?",
+   "vi": "Ơ nhưng sao chị biết tên em?",
    "draft_en": "Sure, but how'd you know my name?",
    "draft_vi": "Ờ, mà sao chị biết tên tôi?",
    "gender": "m"
   },
   {
    "start": 26.5,
-   "en": "Kakushi run on gossip!",
-   "vi": "Dân Kakushi nghiện hóng lắm.",
+   "en": "We Kakushi live for the gossip.",
+   "vi": "Hội Kakushi bọn chị trùm hóng.",
    "draft_en": "We Kakushi run on gossip.",
    "draft_vi": "Kakushi bọn tôi nghiện hóng lắm.",
    "gender": "f"
   },
   {
    "start": 28.75,
-   "en": "Word is, a Swordsmith Village kid",
+   "en": "Heard a Swordsmith Village kid",
    "vi": "Nghe đồn đứa ở Làng Rèn Kiếm",
    "draft_en": "Word is, a Swordsmith Village kid",
    "draft_vi": "Nghe đồn có đứa Làng Rèn Kiếm",
@@ -447,15 +447,15 @@
   },
   {
    "start": 30.75,
-   "en": "entered Selection.",
-   "vi": "đi thi Tuyển Chọn.",
+   "en": "is in the Selection.",
+   "vi": "dự Cuộc Tuyển Chọn.",
    "draft_en": "signed up for Selection.",
    "draft_vi": "sắp dự Tuyển Chọn Cuối Cùng.",
    "gender": "f"
   },
   {
    "start": 32.25,
-   "en": "But a blacksmith's kid…",
+   "en": "A blacksmith kid, though?",
    "vi": "Con nhà thợ rèn mà…",
    "draft_en": "But a blacksmith's kid…",
    "draft_vi": "Con nhà thợ rèn…",
@@ -463,64 +463,64 @@
   },
   {
    "start": 33.75,
-   "en": "swords instead of hammers?",
-   "vi": "cầm kiếm thay vì cầm búa?",
+   "en": "Swinging swords over hammers?",
+   "vi": "Lại bỏ búa đi cầm kiếm?",
    "draft_en": "swinging swords, not hammers?",
    "draft_vi": "bỏ búa cầm kiếm làm gì?",
    "gender": "f"
   },
   {
    "start": 35.75,
-   "en": "Guess I was hopeless at forging,",
-   "vi": "Chắc tôi rèn kiếm dở tệ quá,",
+   "en": "Guess I was garbage at forging,",
+   "vi": "Chắc em rèn kiếm dở tệ,",
    "draft_en": "Guess I was hopeless at forging,",
    "draft_vi": "Chắc tại tôi rèn kiếm dở tệ,",
    "gender": "m"
   },
   {
    "start": 38.25,
-   "en": "plus I eat a ton.",
-   "vi": "với lại ăn như hạm.",
+   "en": "plus I eat like crazy.",
+   "vi": "với ăn tốn cơm quá.",
    "draft_en": "and I eat like a horse.",
    "draft_vi": "lại còn ăn như hạm.",
    "gender": "m"
   },
   {
    "start": 39.75,
-   "en": "I may look skinny,",
-   "vi": "Trông gầy thế thôi,",
+   "en": "I look skinny, sure,",
+   "vi": "Đừng tưởng em gầy,",
    "draft_en": "I may look skinny,",
    "draft_vi": "Đừng thấy tôi gầy,",
    "gender": "m"
   },
   {
    "start": 41.25,
-   "en": "but I'm secretly shredded.",
-   "vi": "nhưng cởi ra toàn múi đấy.",
+   "en": "but I'm low-key shredded.",
+   "vi": "cởi áo ra toàn sáu múi.",
    "draft_en": "but I'm secretly shredded.",
    "draft_vi": "chứ cởi áo ra toàn múi đấy.",
    "gender": "m"
   },
   {
    "start": 47.5,
-   "en": "Trying to recall the main guy.",
-   "vi": "Cố nhớ mặt nhân vật chính...",
+   "en": "What did the hero look like?",
+   "vi": "Main chính trông như nào nhỉ?",
    "draft_en": "He tried to recall what the main character looked like.",
    "draft_vi": "Cậu cố nhớ nhân vật chính trông ra sao.",
    "gender": "m"
   },
   {
    "start": 50.75,
-   "en": "Green checkered haori… nowhere in sight.",
-   "vi": "Haori ca rô xanh đen… chẳng thấy đâu.",
+   "en": "Green-and-black checkered haori... nada.",
+   "vi": "Áo haori ca rô xanh đen... chẳng thấy.",
    "draft_en": "Black-and-green checkered haori… nowhere.",
    "draft_vi": "Haori ca rô xanh đen… không thấy.",
    "gender": "m"
   },
   {
    "start": 54.0,
-   "en": "Odd duck.",
-   "vi": "Kỳ cục thật.",
+   "en": "Total weirdo.",
+   "vi": "Đúng là dị nhân.",
    "draft_en": "Odd duck.",
    "draft_vi": "Kỳ cục.",
    "gender": "m"
@@ -528,7 +528,7 @@
   {
    "start": 55.75,
    "en": "Masked to fight demons?",
-   "vi": "Đeo mặt nạ diệt quỷ...",
+   "vi": "Đeo mặt nạ đánh quỷ...",
    "draft_en": "Wearing a mask to fight demons…",
    "draft_vi": "Đeo mặt nạ đi chém quỷ…",
    "gender": "m"
@@ -536,14 +536,14 @@
   {
    "start": 57.0,
    "en": "Can you even see?",
-   "vi": "nhìn đường kiểu gì?",
+   "vi": "Liệu có thấy đường?",
    "draft_en": "can you even see?",
    "draft_vi": "có thấy đường không vậy?",
    "gender": "m"
   },
   {
    "start": 61.5,
-   "en": "What the—?",
+   "en": "What the heck?",
    "vi": "Cái quái gì?",
    "draft_en": "What the—?",
    "draft_vi": "Cái quái gì?",
@@ -551,7 +551,7 @@
   },
   {
    "start": 63.25,
-   "en": "Is the world lagging?",
+   "en": "Is reality lagging?",
    "vi": "Thế giới bị lag à?",
    "draft_en": "Is the world lagging?",
    "draft_vi": "Thế giới bị lag à?",
@@ -559,40 +559,40 @@
   },
   {
    "start": 65.25,
-   "en": "Comments in my eyes?!",
-   "vi": "Mắt tôi đầy comment!",
+   "en": "Comments on my eyes?!",
+   "vi": "Mắt dính bình luận?!",
    "draft_en": "I've got comments in my eyeballs!",
    "draft_vi": "Mắt tôi toàn bình luận!",
    "gender": "m"
   },
   {
    "start": 70.75,
-   "en": "Okay, this is super cursed.",
-   "vi": "Vụ này hơi bị tâm linh rồi.",
+   "en": "Okay, this is straight cursed.",
+   "vi": "Dính phải thứ gì quái rồi.",
    "draft_en": "Okay, this is cursed.",
    "draft_vi": "Dính phải thứ gì quái quái rồi.",
    "gender": "m"
   },
   {
    "start": 73.0,
-   "en": "Fourteen years, never seen these!",
-   "vi": "14 năm chưa từng thấy bao giờ!",
+   "en": "Fourteen years, never saw these!",
+   "vi": "Mười bốn năm chưa thấy bao giờ!",
    "draft_en": "Fourteen years, never seen these!",
    "draft_vi": "14 năm nay chưa thấy bao giờ!",
    "gender": "m"
   },
   {
    "start": 76.0,
-   "en": "Met the main character,",
-   "vi": "Chắc gặp nhân vật chính,",
+   "en": "Meeting a main character",
+   "vi": "Chắc do gặp main chính,",
    "draft_en": "Guess meeting a main character",
    "draft_vi": "Chắc do gặp nhân vật chính,",
    "gender": "m"
   },
   {
    "start": 77.75,
-   "en": "got me into the anime.",
-   "vi": "nên lọt vào anime rồi.",
+   "en": "unlocked the anime HUD.",
+   "vi": "nên em lọt vào anime.",
    "draft_en": "plugged me into the anime.",
    "draft_vi": "nên tôi lọt vào anime.",
    "gender": "m"
@@ -600,15 +600,15 @@
   {
    "start": 79.5,
    "en": "Thinking burns calories.",
-   "vi": "Nghĩ nhiều đói bụng quá.",
+   "vi": "Động não đói meo rồi.",
    "draft_en": "Thinking burns calories.",
    "draft_vi": "Nghĩ nhiều đói meo rồi.",
    "gender": "m"
   },
   {
    "start": 83.25,
-   "en": "'White-haired guy'… wait, me?",
-   "vi": "'Thằng tóc trắng'… ủa, tôi?",
+   "en": "'White-haired guy'... wait, me?",
+   "vi": "'Thằng tóc trắng'... ủa, em?",
    "draft_en": "'White-haired guy'… wait, me?",
    "draft_vi": "'Thằng tóc trắng'… ủa, tôi à?",
    "gender": "m"

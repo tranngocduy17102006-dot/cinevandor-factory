@@ -1,94 +1,94 @@
 1
-00:00:00,800 --> 00:00:02,797
-Kid, you look like a twig,
+00:00:00,800 --> 00:00:03,133
+Look at you, thin as a twig,
 
 2
 00:00:03,960 --> 00:00:06,110
-yet you outwork us Kakushi.
+yet you outwork us Kakushi!
 
 3
 00:00:09,060 --> 00:00:10,170
-Takanashi.
+Hey, Takanashi.
 
 4
-00:00:10,400 --> 00:00:12,730
+00:00:10,400 --> 00:00:12,787
 End of line. Walk from here.
 
 5
-00:00:12,750 --> 00:00:13,752
+00:00:12,807 --> 00:00:13,780
 Thanks, driver!
 
 6
-00:00:13,772 --> 00:00:14,507
-Snack on me!
+00:00:13,800 --> 00:00:14,630
+Have a snack!
 
 7
-00:00:14,527 --> 00:00:16,952
-Hauling a whole rice ball factory?
+00:00:14,650 --> 00:00:16,876
+You pack a whole rice ball factory?
 
 8
 00:00:17,160 --> 00:00:18,980
-Pass them out like flyers?
+Handing them out like flyers?
 
 9
-00:00:19,190 --> 00:00:20,571
-Don't sweat it.
+00:00:19,190 --> 00:00:20,380
+Don't sweat it!
 
 10
-00:00:20,750 --> 00:00:21,936
+00:00:20,750 --> 00:00:21,879
 We share!
 
 11
-00:00:22,800 --> 00:00:25,225
-Sure, but how'd you know my name?
+00:00:22,800 --> 00:00:25,268
+Wait, how do you know my name?
 
 12
-00:00:26,410 --> 00:00:28,215
-Kakushi run on gossip!
+00:00:26,410 --> 00:00:28,820
+We Kakushi live for the gossip.
 
 13
-00:00:28,900 --> 00:00:31,030
-Word is, a Swordsmith Village kid
+00:00:28,900 --> 00:00:31,018
+Heard a Swordsmith Village kid
 
 14
-00:00:31,050 --> 00:00:32,190
-entered Selection.
+00:00:31,038 --> 00:00:32,231
+is in the Selection.
 
 15
-00:00:32,210 --> 00:00:33,847
-But a blacksmith's kid…
+00:00:32,251 --> 00:00:33,880
+A blacksmith kid, though?
 
 16
 00:00:33,900 --> 00:00:35,880
-swords instead of hammers?
+Swinging swords over hammers?
 
 17
-00:00:35,900 --> 00:00:37,973
-Guess I was hopeless at forging,
+00:00:35,900 --> 00:00:37,971
+Guess I was garbage at forging,
 
 18
-00:00:38,410 --> 00:00:39,627
-plus I eat a ton.
+00:00:38,410 --> 00:00:39,790
+plus I eat like crazy.
 
 19
-00:00:39,810 --> 00:00:41,304
-I may look skinny,
+00:00:39,810 --> 00:00:41,380
+I look skinny, sure,
 
 20
-00:00:41,400 --> 00:00:43,020
-but I'm secretly shredded.
+00:00:41,400 --> 00:00:43,119
+but I'm low-key shredded.
 
 21
-00:00:47,470 --> 00:00:49,340
-Trying to recall the main guy.
+00:00:47,470 --> 00:00:49,199
+What did the hero look like?
 
 22
 00:00:50,890 --> 00:00:53,190
-Green checkered haori… nowhere in sight.
+Green-and-black checkered haori... nada.
 
 23
-00:00:53,850 --> 00:00:54,901
-Odd duck.
+00:00:53,850 --> 00:00:55,250
+Total weirdo.
 
 24
 00:00:55,620 --> 00:00:57,050
@@ -99,37 +99,37 @@ Masked to fight demons?
 Can you even see?
 
 26
-00:01:01,240 --> 00:01:02,330
-What the—?
+00:01:01,240 --> 00:01:02,490
+What the heck?
 
 27
 00:01:03,030 --> 00:01:04,570
-Is the world lagging?
+Is reality lagging?
 
 28
-00:01:05,140 --> 00:01:06,774
-Comments in my eyes?!
+00:01:05,140 --> 00:01:06,957
+Comments on my eyes?!
 
 29
-00:01:10,810 --> 00:01:12,660
-Okay, this is super cursed.
+00:01:10,810 --> 00:01:12,757
+Okay, this is straight cursed.
 
 30
 00:01:12,920 --> 00:01:15,290
-Fourteen years, never seen these!
+Fourteen years, never saw these!
 
 31
-00:01:16,010 --> 00:01:17,403
-Met the main character,
+00:01:16,010 --> 00:01:17,610
+Meeting a main character
 
 32
-00:01:17,650 --> 00:01:19,205
-got me into the anime.
+00:01:17,650 --> 00:01:19,515
+unlocked the anime HUD.
 
 33
-00:01:19,500 --> 00:01:21,204
+00:01:19,535 --> 00:01:21,248
 Thinking burns calories.
 
 34
-00:01:23,330 --> 00:01:25,390
-'White-haired guy'… wait, me?
+00:01:23,330 --> 00:01:25,126
+'White-haired guy'... wait, me?
