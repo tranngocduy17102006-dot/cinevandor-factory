@@ -218,3 +218,24 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử (ưu tiên rất cao)**: chạy lại nhánh voice-fix (TF 2.18.1 + protobuf giữ nguyên + ina tiến trình con). Đạt khi log có "voice check: chatterbox OK", không có "fell back to edge", có "ina check". Nếu TF 2.18.1 vẫn lỗi → bỏ hẳn inaSpeechSegmenter (casting đã có cao độ + coach). Merge ngay khi đạt vì main đang hỏng. Cho reviewer thử lại 1 lần khi JSON hỏng.
 
 **Nguồn**: https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/ · https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html · https://huggingface.co/Pragmaticl/ZeroTTS · https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo · https://news.creeta.com/en/open-source-lip-sync-models-2026/ · https://air.io/en/channel-protection/dubbed-and-translated-channels-when-youtube-calls-them-reused-content
+
+## 2026-12-05 — ĐÃ MERGE sửa lỗi môi trường: Chatterbox (EN) + VieNeu (VI) chạy lại, hết sập casting, UTMOSv2 chạy CPU
+
+**Ưu tiên từ hội đồng** (out/teamtest/review_vi.json lần trước, overall 5.0): nhạc nền át giọng, giọng như máy, thiếu ngắt nghỉ, Việt hoá chưa tự nhiên. Gốc rễ: main đang để giọng rơi về Edge + casting sập → sửa môi trường trước.
+
+**Phát hiện**
+1. YouTube Partner Program từ 01/02/2027 (Tubefilter 10/08/2026, eMarketer): người MỚI xin bật kiếm tiền cần 1.000 sub + 8.000 giờ xem/365 ngày HOẶC 20 triệu lượt xem Shorts/90 ngày (trước: 4.000 giờ / 10 triệu). Thành viên cũ được giữ. Muốn nhận tiền quảng cáo Shorts phải duy trì ≥10 triệu lượt xem Shorts/90 ngày. Chính sách "inauthentic content" nhắm nội dung rập khuôn không có sáng tạo của người; dùng AI có định hướng của người vẫn được. ⇒ Nếu 2 kênh chưa bật kiếm tiền, nên cố đạt mốc cũ TRƯỚC 01/02/2027; video dài (giờ xem) dễ hơn 20 triệu view Shorts. (Bài gốc blog.youtube chưa đọc được — số liệu từ 2 nguồn thứ cấp khớp nhau.) Nguồn: https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/ · https://www.emarketer.com/content/youtube-s-creator-partner-rules-favor-scale-shorts-payouts-stricter · https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+2. pyautoflip (PyPI, bọc MediaPipe AutoFlip của Google, Apache-2.0) — tự cắt khung ngang→dọc theo vùng nổi bật, chạy CPU. Ứng viên cho Shorts dọc; chưa xác minh độ tin cậy/bám nhân vật hoạt hình. https://pypi.org/project/pyautoflip/
+3. Không có TTS mới đáng thử hơn VieNeu/Chatterbox (đã xem lại Pocket TTS, ZONOS3, Viterbox, ViZipvoice — đều đã ghi hoặc kém hơn).
+
+**Thử nghiệm** (nhánh `improve/2026-12-04-voice-fix`, gộp main mới; thêm: hội đồng thử lại 1 lần khi JSON hỏng; UTMOSv2 ép chạy CPU; concurrency dub theo từng nhánh)
+- Run 47397485640: bị HUỶ sau 43 phút (lúc 19:13, không phải do mình — trùng lúc có run dub trên main; trước đây cả kho dùng chung 1 hàng đợi "dub"). Log cho thấy: "voice check: chatterbox OK", EN đã lồng xong bằng Chatterbox; tensorflow-cpu 2.18.1 không cài được (xung đột) → ina bỏ qua êm, không sập; UTMOSv2 lỗi "Torch not compiled with CUDA" → sửa ép CPU. Đã huỷ 1 run lab thừa trên nhánh (do merge main kéo theo file lab).
+- Run 47406239551: THÀNH CÔNG (~67 phút, Dub 62 phút). EN: 100% Chatterbox clone + 2 câu cao trào Gemini TTS→VC; 0 câu bỏ, 3 câu trễ 0.43–0.5 s. VI: 100% VieNeu clone + 2 câu Gemini; 0 câu bỏ, 0 trễ. UTMOSv2 chấm được (MOS ~2.2–3.2/câu).
+- Hội đồng: EN overall **6.17** (emotion 6.17, audio_mix 6.33) so với mốc main 5.75 và lần thử trước (không có điểm vì JSON hỏng); VI overall **5.8** so với lần thử trước 5.0 (và 5.9 ngày 03/12, trong mức nhiễu ±0.9).
+- Trước khi merge: bỏ hẳn dòng cài tensorflow/inaSpeechSegmenter (mọi bản TF đều xung đột numpy/protobuf; casting dùng cao độ + phiếu coach), xoá jobs/teamtest, trả out/teamtest về bản main.
+
+**Merge**: ĐÃ merge vào main (3a86537, [skip ci] để không tự chạy lại job thật sd1 đang chờ). Gồm: dọn đĩa runner, ghim torchvision CPU, giữ protobuf, bỏ TF, ina chạy tiến trình con, UTMOSv2 CPU, hội đồng chịu list/JSON hỏng, kết quả lưu đúng nhánh, concurrency theo nhánh, tuỳ chọn `"level_voices": true` (mặc định TẮT).
+- Lưu ý: job.json sd1 trên main đang chờ (run main 47405658287 bị huỷ) — lần push main tới sẽ chạy nó với bản đã sửa.
+- Phút Actions tháng 12: ~890 phút (tới sáng 05/12) + ~110 phút hôm nay ≈ 1.000/2.000. Từ giờ nên ≤1 lượt thử/ngày.
+
+**Lần sau nên thử**: (1) bật `level_voices:true` mặc định cho job team (hội đồng vẫn kêu nhạc nền át giọng) — thử 1 lượt; (2) 3 câu EN trễ ~0.5 s: cho writer rút gọn khi rubberband < 0.85; (3) Shorts dọc: pyautoflip/OpenShorts/FunClip; (4) tốc độ: Dub 62 phút cho 90 s — EN Chatterbox chậm (~35 phút), cân nhắc chỉ dùng Chatterbox-VC trên giọng Edge cho câu thường.
