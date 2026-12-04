@@ -9,7 +9,7 @@ on:
         required: false
 permissions:
   contents: write
-concurrency: dub
+concurrency: dub-${{ github.ref_name }}  # a test branch no longer waits for (or gets cancelled with) real episodes on main
 jobs:
   plan:
     runs-on: ubuntu-latest
