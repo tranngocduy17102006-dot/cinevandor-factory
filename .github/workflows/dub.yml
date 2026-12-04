@@ -9,7 +9,7 @@ on:
         required: false
 permissions:
   contents: write
-concurrency: dub
+concurrency: dub-${{ github.ref_name }}  # a test branch no longer waits for (or gets cancelled with) real episodes on main
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -47,6 +47,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Free disk space
+        run: |
+          # the voice models + team tools no longer fit the runner's free disk (Chatterbox download failed with "No space left on device")
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          df -h / | tail -1
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core espeak-ng
@@ -55,11 +60,21 @@ jobs:
           pip install -q vieneu || pip install -q vieneu --extra-index-url https://pnnbao97.github.io/llama-cpp-python-v0.3.16/cpu/
           # extra tools for the AI team (each optional: the pipeline falls back if one fails to install);
           # the constraints keep them from changing the torch/numpy versions the voice models need
-          pip freeze | grep -iE "^(torch|torchaudio|numpy|transformers|librosa)==" > /tmp/keep.txt
+          pip freeze | grep -iE "^(torch|torchaudio|numpy|transformers|librosa|protobuf)==" > /tmp/keep.txt
           pip install -q -c /tmp/keep.txt "audio-separator[cpu]" || echo "audio-separator not installed"
           pip install -q -c /tmp/keep.txt funasr || echo "funasr not installed"
-          pip install -q -c /tmp/keep.txt inaSpeechSegmenter tensorflow-cpu || echo "inaSpeechSegmenter not installed"
+          # inaSpeechSegmenter is off: every tensorflow-cpu release clashes with the numpy/protobuf the voice models need
+          # (2.22 segfaults, 2.17 breaks transformers, 2.18.1 cannot resolve); casting uses pitch + coach votes instead
           pip install -q -c /tmp/keep.txt git+https://github.com/sarulab-speech/UTMOSv2.git || echo "UTMOSv2 not installed"
+          # tensorflow 2.22 segfaults with numpy 1.26 and 2.17 downgrades protobuf (breaks transformers -> Chatterbox/VieNeu off), so 2.18.1 + protobuf kept;
+          # the extras above can pull a CUDA torchvision that breaks transformers ("Could not import module 'LlamaModel'"),
+          # which silently turned Chatterbox off; put back the CPU build that matches torch 2.6
+          if pip show -q torchvision 2>/dev/null; then
+            pip install -q --no-deps --force-reinstall torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu || echo "torchvision fix failed"
+          fi
+          pip list 2>/dev/null | grep -iE "^(torch|torchaudio|torchvision|transformers|numpy|timm|tensorflow|chatterbox-tts|vieneu) " || true
+          python -c "from transformers import LlamaModel; from chatterbox.tts import ChatterboxTTS; print('voice check: chatterbox OK')" || echo "voice check: chatterbox import FAILED (see above)"
+          python -c "import tensorflow, numpy; print('ina check: tensorflow', tensorflow.__version__, 'numpy', numpy.__version__)" || echo "ina check FAILED (casting will use pitch only)"
       - name: Dub
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
@@ -77,7 +92,7 @@ jobs:
           git add out || true
           git commit -m "Dub results: ${{ matrix.dir }}" || exit 0
           for i in 1 2 3 4 5 6 7 8; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            git pull --rebase -q origin "${{ github.ref_name }}" && git push -q origin "HEAD:${{ github.ref_name }}" && exit 0
             sleep $((RANDOM % 20 + 10))
           done
           exit 1

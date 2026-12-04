@@ -9,18 +9,32 @@ def _cut(src, a, b, dst, sr=16000):
     return dst
 
 
+_INA = r"""
+import sys, json
+from inaSpeechSegmenter import Segmenter
+seg = Segmenter(vad_engine="smn", detect_gender=True)
+f = m = 0.0
+for p in sys.argv[1:]:
+    for lab, a, b in seg(p):
+        if lab == "female":
+            f += b - a
+        elif lab == "male":
+            m += b - a
+print("INA_RESULT", json.dumps([f, m]))
+"""
+
+
 def ina_gender(wav_paths):
-    """Share of female speech in these clips according to inaSpeechSegmenter (None if unavailable)."""
+    """Share of female speech in these clips according to inaSpeechSegmenter (None if unavailable).
+    Runs in a separate process: a TensorFlow/NumPy mismatch can crash the interpreter (segfault), which
+    must not kill the whole dub - casting then falls back to pitch + coach votes."""
     try:
-        from inaSpeechSegmenter import Segmenter
-        seg = Segmenter(vad_engine="smn", detect_gender=True)
-        f = m = 0.0
-        for p in wav_paths:
-            for lab, a, b in seg(str(p)):
-                if lab == "female":
-                    f += b - a
-                elif lab == "male":
-                    m += b - a
+        r = subprocess.run(["python", "-c", _INA] + [str(p) for p in wav_paths],
+                           capture_output=True, text=True, timeout=600)
+        res = [l for l in r.stdout.splitlines() if l.startswith("INA_RESULT ")]
+        if r.returncode != 0 or not res:
+            raise RuntimeError(f"exit {r.returncode}: {(r.stderr or '').strip()[-300:]}")
+        f, m = json.loads(res[-1].split(" ", 1)[1])
         return f / (f + m) if f + m > 0 else None
     except Exception as e:
         print("WARNING inaSpeechSegmenter unavailable:", e, flush=True)
