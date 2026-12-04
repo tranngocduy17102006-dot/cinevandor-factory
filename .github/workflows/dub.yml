@@ -63,7 +63,8 @@ jobs:
           pip freeze | grep -iE "^(torch|torchaudio|numpy|transformers|librosa|protobuf)==" > /tmp/keep.txt
           pip install -q -c /tmp/keep.txt "audio-separator[cpu]" || echo "audio-separator not installed"
           pip install -q -c /tmp/keep.txt funasr || echo "funasr not installed"
-          pip install -q -c /tmp/keep.txt inaSpeechSegmenter "tensorflow-cpu==2.18.1" || echo "inaSpeechSegmenter not installed"
+          # inaSpeechSegmenter is off: every tensorflow-cpu release clashes with the numpy/protobuf the voice models need
+          # (2.22 segfaults, 2.17 breaks transformers, 2.18.1 cannot resolve); casting uses pitch + coach votes instead
           pip install -q -c /tmp/keep.txt git+https://github.com/sarulab-speech/UTMOSv2.git || echo "UTMOSv2 not installed"
           # tensorflow 2.22 segfaults with numpy 1.26 and 2.17 downgrades protobuf (breaks transformers -> Chatterbox/VieNeu off), so 2.18.1 + protobuf kept;
           # the extras above can pull a CUDA torchvision that breaks transformers ("Could not import module 'LlamaModel'"),
