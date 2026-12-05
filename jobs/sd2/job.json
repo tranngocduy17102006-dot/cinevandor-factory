@@ -15,7 +15,8 @@
  "keep_laughs": false,
  "team": {
   "rewrite": false,
-  "peak_limit": 14
+  "peak_limit": 14,
+  "voice": "gemini"
  },
  "sub_band": [
   530,
@@ -1413,5 +1414,5 @@
    "vi": "xem rốt cuộc là chuyện gì."
   }
  ],
- "rev": 1
+ "rev": 2
 }

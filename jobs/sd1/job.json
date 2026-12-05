@@ -18,7 +18,8 @@
  "keep_laughs": false,
  "team": {
   "rewrite": false,
-  "peak_limit": 12
+  "peak_limit": 12,
+  "voice": "gemini"
  },
  "sub_band": [
   474,
@@ -2062,5 +2063,5 @@
    "gender": "m"
   }
  ],
- "rev": 2
+ "rev": 3
 }
