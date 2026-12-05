@@ -239,3 +239,21 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 - Phút Actions tháng 12: ~890 phút (tới sáng 05/12) + ~110 phút hôm nay ≈ 1.000/2.000. Từ giờ nên ≤1 lượt thử/ngày.
 
 **Lần sau nên thử**: (1) bật `level_voices:true` mặc định cho job team (hội đồng vẫn kêu nhạc nền át giọng) — thử 1 lượt; (2) 3 câu EN trễ ~0.5 s: cho writer rút gọn khi rubberband < 0.85; (3) Shorts dọc: pyautoflip/OpenShorts/FunClip; (4) tốc độ: Dub 62 phút cho 90 s — EN Chatterbox chậm (~35 phút), cân nhắc chỉ dùng Chatterbox-VC trên giọng Edge cho câu thường.
+
+## 2026-12-06 — GitHub Actions HẾT PHÚT (mọi run bị chặn từ 05/12 13:23 UTC) → chỉ nghiên cứu; chuẩn bị đường chạy dự phòng trên Kaggle
+
+**Tình trạng**: 3 run gần nhất trên main (47524764178, 47524764134, 47525597201) thất bại 0 phút với chú thích "The job was not started because recent account payments have failed or your spending limit needs to be increased". Thời lượng run (wall-clock) 01–05/12 ≈ 2.380 phút (chưa tính job song song) → hết hạn mức ~$12 (~2.000 phút) của GitHub Free cho kho riêng tư. Hạn mức "reset at the start of each billing cycle" (ngày reset tuỳ tài khoản, không đọc được qua API từ đây). Hôm nay 0 lượt thử.
+
+**Phát hiện**
+1. GitHub Actions: runner chuẩn cho kho CÔNG KHAI miễn phí không giới hạn; kho riêng tư GitHub Free có $12/tháng (~2.000 phút Linux 2 nhân); không có phương thức thanh toán → bị chặn khi dùng hết. Đổi kho sang công khai sẽ hết giới hạn nhưng lộ video/kết quả của đối tác → không khuyên. Nguồn: https://docs.github.com/en/billing/concepts/product-billing/github-actions
+2. Kaggle Notebooks: phiên CPU/GPU tối đa 12 giờ, GPU T4/P100 ~30 giờ/tuần (con số lấy từ trang cài đặt tài khoản, Kaggle không công bố chính thức), cần xác minh SĐT để bật GPU/Internet; Secrets add-on giữ key. Chạy được từ Safari (Save & Run All chạy nền). → Đường dự phòng tốt nhất khi Actions hết phút; GPU còn mở đường cho khẩu hình/nâng nét sau này. Nguồn: https://gpuperhour.com/blog/free-cloud-gpus-and-credits · https://aicreditmart.com/ai-credits-providers/kaggle-free-gpu-tpu-30-hours-week-access-guide-2026/
+3. Khác: Colab free (≤12 giờ, không công bố hạn mức, phải giữ tab); HF ZeroGPU chỉ 5 phút GPU/ngày cho tài khoản free (chỉ hợp demo); Lightning AI free 1 Studio, restart 4 giờ. Kém tiện hơn Kaggle.
+
+**Việc đã làm** (nhánh `improve/2026-12-06-kaggle-runner`, commit 97e8f74 [skip ci], CHƯA chạy thử vì shell không có internet ngoài GitHub và Actions bị chặn)
+- `kaggle/run_factory.py`: đọc key từ Kaggle Secrets (không in), clone thưa + một phần (kho ~8 GB) chỉ scripts/docs + tập cần làm, dựng venv Python 3.11 + torch 2.6 CPU giống dub.yml (tách khỏi numpy 2/tensorflow sẵn có của Kaggle), lồng mọi tập chưa có report.json (bỏ "hold"), pack_out rồi push kết quả về nhánh với [skip ci].
+- `kaggle/README.md`: hướng dẫn tiếng Việt cho iPhone (token fine-grained chỉ kho này, Contents RW; ô code 5 dòng tải script từ kho).
+- Rủi ro chưa kiểm: phiên bản Python/apt của ảnh Kaggle, `uv` tải Python 3.11, cài vieneu/chatterbox trong venv.
+
+**Merge**: CHƯA (chưa có lượt thử nào; điểm hội đồng không đổi vì không chạy). Có thể merge an toàn sau khi người dùng chạy thử 1 lần (file mới, không đụng pipeline).
+
+**Lần sau nên thử**: (1) khi Actions reset: bật `level_voices:true` cho job team (1 lượt); (2) nếu người dùng đã cài Kaggle: đọc log notebook đầu tiên, sửa lỗi cài; thử bật GPU T4 cho Chatterbox (đổi device="cpu" → tự chọn cuda) để rút ngắn ~35 phút EN; (3) Shorts dọc (pyautoflip/FunClip).
