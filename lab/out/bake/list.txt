@@ -1,0 +1,4 @@
+file '/home/runner/work/cinevandor-factory/cinevandor-factory/lab/out/bake/b3_0.wav'
+file '/home/runner/work/cinevandor-factory/cinevandor-factory/lab/out/bake/b3_1.wav'
+file '/home/runner/work/cinevandor-factory/cinevandor-factory/lab/out/bake/b3_2.wav'
+file '/home/runner/work/cinevandor-factory/cinevandor-factory/lab/out/bake/b3_3.wav'
