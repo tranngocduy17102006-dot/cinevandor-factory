@@ -318,10 +318,10 @@
   "0": {
    "i": 0,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "narrating calmly"
+   "delivery": "neutral narration"
   },
   "1": {
    "i": 1,
@@ -329,7 +329,7 @@
    "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing casually"
+   "delivery": "neutral narration"
   },
   "2": {
    "i": 2,
@@ -337,7 +337,7 @@
    "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing calmly"
+   "delivery": "neutral narration"
   },
   "3": {
    "i": 3,
@@ -345,150 +345,150 @@
    "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing with a hint of humor"
+   "delivery": "neutral narration"
   },
   "4": {
    "i": 4,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "narrating smoothly"
+   "delivery": "neutral narration"
   },
   "5": {
    "i": 5,
-   "emotion": "surprised",
-   "intensity": 0.5,
+   "emotion": "calm",
+   "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "slightly surprised tone"
+   "delivery": "neutral narration"
   },
   "6": {
    "i": 6,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "narrating matter-of-factly"
+   "delivery": "neutral narration"
   },
   "7": {
    "i": 7,
-   "emotion": "playful",
-   "intensity": 0.4,
+   "emotion": "calm",
+   "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "amused tone"
+   "delivery": "neutral narration"
   },
   "8": {
    "i": 8,
    "emotion": "surprised",
-   "intensity": 0.6,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "astonished narration"
+   "delivery": "expressing slight shock"
   },
   "9": {
    "i": 9,
-   "emotion": "sad",
-   "intensity": 0.4,
+   "emotion": "calm",
+   "intensity": 0.3,
    "gender": "m",
-   "age": "young",
-   "delivery": "complaining quietly"
+   "age": "adult",
+   "delivery": "reflective monologue"
   },
   "10": {
    "i": 10,
    "emotion": "sad",
-   "intensity": 0.5,
+   "intensity": 0.4,
    "gender": "m",
-   "age": "young",
-   "delivery": "sighing and frustrated"
+   "age": "adult",
+   "delivery": "frustrated tone"
   },
   "11": {
    "i": 11,
-   "emotion": "fear",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.4,
    "gender": "m",
-   "age": "young",
-   "delivery": "apprehensive tone"
+   "age": "adult",
+   "delivery": "grimm tone"
   },
   "12": {
    "i": 12,
-   "emotion": "fear",
-   "intensity": 0.6,
+   "emotion": "serious",
+   "intensity": 0.4,
    "gender": "m",
-   "age": "young",
-   "delivery": "nervous and scared"
+   "age": "adult",
+   "delivery": "serious warning"
   },
   "13": {
    "i": 13,
    "emotion": "sad",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "young",
-   "delivery": "desolate tone"
+   "age": "adult",
+   "delivery": "self-pitying"
   },
   "14": {
    "i": 14,
-   "emotion": "serious",
-   "intensity": 0.5,
+   "emotion": "smug",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "dreamy heroic tone"
+   "age": "adult",
+   "delivery": "dreamy and arrogant"
   },
   "15": {
    "i": 15,
-   "emotion": "serious",
-   "intensity": 0.6,
+   "emotion": "smug",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "quoting heroic lines"
+   "age": "adult",
+   "delivery": "heroic imitation"
   },
   "16": {
    "i": 16,
-   "emotion": "serious",
+   "emotion": "smug",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "grand and dramatic"
+   "age": "adult",
+   "delivery": "heroic imitation"
   },
   "17": {
    "i": 17,
-   "emotion": "playful",
-   "intensity": 0.4,
+   "emotion": "calm",
+   "intensity": 0.3,
    "gender": "m",
-   "age": "young",
-   "delivery": "repeating to himself"
+   "age": "adult",
+   "delivery": "whispering to himself"
   },
   "18": {
    "i": 18,
-   "emotion": "playful",
-   "intensity": 0.4,
+   "emotion": "calm",
+   "intensity": 0.3,
    "gender": "m",
-   "age": "young",
-   "delivery": "repeating dreamily"
+   "age": "adult",
+   "delivery": "whispering to himself"
   },
   "19": {
    "i": 19,
    "emotion": "playful",
    "intensity": 0.5,
    "gender": "m",
-   "age": "young",
-   "delivery": "chuckling to himself"
+   "age": "adult",
+   "delivery": "laughing proudly"
   },
   "20": {
    "i": 20,
    "emotion": "happy",
    "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "determined and cheerful"
+   "age": "adult",
+   "delivery": "triumphant tone"
   },
   "21": {
    "i": 21,
    "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "adult",
    "delivery": "excited realization"
   },
   "22": {
@@ -496,24 +496,24 @@
    "emotion": "happy",
    "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "excited and respectful greeting"
+   "age": "teen",
+   "delivery": "excited greeting"
   },
   "23": {
    "i": 23,
    "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "pleading eagerly"
+   "age": "teen",
+   "delivery": "pleading earnestly"
   },
   "24": {
    "i": 24,
    "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "enthusiastic request"
+   "age": "teen",
+   "delivery": "eager request"
   },
   "25": {
    "i": 25,
@@ -529,31 +529,31 @@
    "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "confused and bewildered"
+   "delivery": "confused tone"
   },
   "27": {
    "i": 27,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "earnest proclamation"
   },
   "28": {
    "i": 28,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.5,
    "gender": "m",
-   "age": "young",
-   "delivery": "formal self-introduction"
+   "age": "teen",
+   "delivery": "formal introduction"
   },
   "29": {
    "i": 29,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "requesting eagerly"
+   "age": "teen",
+   "delivery": "respectful plea"
   },
   "30": {
    "i": 30,
@@ -561,159 +561,159 @@
    "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "dumbfounded response"
+   "delivery": "disbelieving question"
   },
   "31": {
    "i": 31,
-   "emotion": "angry",
-   "intensity": 0.6,
+   "emotion": "surprised",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
    "delivery": "panicked denial"
   },
   "32": {
    "i": 32,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "denying calmly"
+   "delivery": "honest confession"
   },
   "33": {
    "i": 33,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining flatly"
+   "delivery": "denying abilities"
   },
   "34": {
    "i": 34,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "serious",
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
    "delivery": "dismissive tone"
   },
   "35": {
    "i": 35,
-   "emotion": "playful",
-   "intensity": 0.5,
+   "emotion": "happy",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "observing admiringly"
+   "age": "teen",
+   "delivery": "amazed observation"
   },
   "36": {
    "i": 36,
    "emotion": "happy",
    "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "admiring the scenery"
+   "age": "teen",
+   "delivery": "admiration"
   },
   "37": {
    "i": 37,
    "emotion": "smug",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "confident interpretation"
+   "age": "teen",
+   "delivery": "confident deduction"
   },
   "38": {
    "i": 38,
    "emotion": "playful",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "playfully skeptical"
+   "age": "teen",
+   "delivery": "playful skepticism"
   },
   "39": {
    "i": 39,
    "emotion": "smug",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "flattering confidently"
+   "age": "teen",
+   "delivery": "firm belief"
   },
   "40": {
    "i": 40,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "pleading excitedly"
+   "age": "teen",
+   "delivery": "enthusiastic plea"
   },
   "41": {
    "i": 41,
-   "emotion": "serious",
-   "intensity": 0.6,
+   "emotion": "happy",
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "determined promise"
+   "age": "teen",
+   "delivery": "loyal promise"
   },
   "42": {
    "i": 42,
-   "emotion": "angry",
+   "emotion": "surprised",
    "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "exasperated internal monologue"
+   "delivery": "puzzled reaction"
   },
   "43": {
    "i": 43,
-   "emotion": "angry",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "denying firmly"
+   "delivery": "firm denial"
   },
   "44": {
    "i": 44,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "stating facts"
+   "delivery": "explaining limitations"
   },
   "45": {
    "i": 45,
-   "emotion": "angry",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "shooing him away"
+   "delivery": "rejection"
   },
   "46": {
    "i": 46,
    "emotion": "smug",
    "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "knowing smile"
+   "age": "teen",
+   "delivery": "knowing response"
   },
   "47": {
    "i": 47,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "thoughtful tone"
   },
   "48": {
    "i": 48,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "resolute tone"
+   "age": "teen",
+   "delivery": "determined tone"
   },
   "49": {
    "i": 49,
    "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "excited announcement"
+   "age": "teen",
+   "delivery": "eager promise"
   },
   "50": {
    "i": 50,
@@ -721,15 +721,15 @@
    "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "speechless"
+   "delivery": "speechless reaction"
   },
   "51": {
    "i": 51,
-   "emotion": "amused",
-   "intensity": 0.5,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "chuckling internally"
+   "delivery": "bemused remark"
   },
   "52": {
    "i": 52,
@@ -737,7 +737,7 @@
    "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "narrating time passing"
+   "delivery": "neutral narration"
   },
   "53": {
    "i": 53,
@@ -745,7 +745,7 @@
    "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "thinking to himself"
+   "delivery": "casual thought"
   },
   "54": {
    "i": 54,
@@ -753,7 +753,7 @@
    "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "slight regret"
+   "delivery": "regretful thought"
   },
   "55": {
    "i": 55,
@@ -761,255 +761,255 @@
    "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "muttering to himself"
+   "delivery": "pondering"
   },
   "56": {
    "i": 56,
    "emotion": "happy",
    "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "shouting joyfully"
+   "age": "teen",
+   "delivery": "respectful shout"
   },
   "57": {
    "i": 57,
    "emotion": "happy",
    "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "proudly presenting gifts"
+   "age": "teen",
+   "delivery": "generous offer"
   },
   "58": {
    "i": 58,
    "emotion": "smug",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "flattering tone"
   },
   "59": {
    "i": 59,
    "emotion": "smug",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "respectful flattery"
+   "age": "teen",
+   "delivery": "respectful phrasing"
   },
   "60": {
    "i": 60,
-   "emotion": "serious",
-   "intensity": 0.5,
+   "emotion": "happy",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "earnest explanation"
+   "age": "teen",
+   "delivery": "dutiful offer"
   },
   "61": {
    "i": 61,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "polite offer"
+   "age": "teen",
+   "delivery": "polite presentation"
   },
   "62": {
    "i": 62,
    "emotion": "happy",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "pleased greedy tone"
+   "delivery": "greedy acceptance"
   },
   "63": {
    "i": 63,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "rationalizing"
+   "delivery": "pretending wisdom"
   },
   "64": {
    "i": 64,
-   "emotion": "angry",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "rejecting weakly"
+   "delivery": "rejecting outwardly"
   },
   "65": {
    "i": 65,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "denying flatly"
+   "delivery": "maintaining façade"
   },
   "66": {
    "i": 66,
-   "emotion": "angry",
+   "emotion": "serious",
    "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "telling him to take it back"
+   "delivery": "feigning modesty"
   },
   "67": {
    "i": 67,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "exasperated"
+   "delivery": "exaggerating age difference"
   },
   "68": {
    "i": 68,
    "emotion": "smug",
    "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "flattering reasoning"
+   "age": "teen",
+   "delivery": "flattering observation"
   },
   "69": {
    "i": 69,
    "emotion": "smug",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "impressed"
+   "age": "teen",
+   "delivery": "awe-struck praise"
   },
   "70": {
    "i": 70,
-   "emotion": "serious",
-   "intensity": 0.5,
+   "emotion": "smug",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "confident conclusion"
   },
   "71": {
    "i": 71,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "convinced realization"
+   "age": "teen",
+   "delivery": "enthusiastic agreement"
   },
   "72": {
    "i": 72,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "proudly showing gift"
+   "age": "teen",
+   "delivery": "proud presentation"
   },
   "73": {
    "i": 73,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "presenting second gift"
+   "age": "teen",
+   "delivery": "proud presentation"
   },
   "74": {
    "i": 74,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "presenting third gift"
+   "age": "teen",
+   "delivery": "proud presentation"
   },
   "75": {
    "i": 75,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "presenting excitedly"
+   "age": "teen",
+   "delivery": "proud presentation"
   },
   "76": {
    "i": 76,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "polite request"
+   "age": "teen",
+   "delivery": "respectful offering"
   },
   "77": {
    "i": 77,
    "emotion": "surprised",
-   "intensity": 0.4,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "intrigued"
+   "delivery": "intrigued gasp"
   },
   "78": {
    "i": 78,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "recalling rumors"
+   "delivery": "reminiscing"
   },
   "79": {
    "i": 79,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing effects"
+   "delivery": "describing legends"
   },
   "80": {
    "i": 80,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "impressed tone"
+   "delivery": "describing legends"
   },
   "81": {
    "i": 81,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "evaluating value"
+   "delivery": "describing legends"
   },
   "82": {
    "i": 82,
    "emotion": "surprised",
-   "intensity": 0.6,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "amazed tone"
-  },
-  "83": {
-   "i": 83,
-   "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "listing benefits"
-  },
-  "84": {
-   "i": 84,
-   "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "listing benefits"
-  },
-  "85": {
-   "i": 85,
-   "emotion": "happy",
-   "intensity": 0.6,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "amazed realization"
-  },
-  "86": {
-   "i": 86,
-   "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "excited realization"
+   "delivery": "astonished realization"
+  },
+  "83": {
+   "i": 83,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "recounting effects"
+  },
+  "84": {
+   "i": 84,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "recounting effects"
+  },
+  "85": {
+   "i": 85,
+   "emotion": "serious",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "recounting effects"
+  },
+  "86": {
+   "i": 86,
+   "emotion": "surprised",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shocked realization"
   },
   "87": {
    "i": 87,
@@ -1017,639 +1017,639 @@
    "intensity": 0.8,
    "gender": "m",
    "age": "adult",
-   "delivery": "joyful exclamation"
+   "delivery": "excited inner joy"
   },
   "88": {
    "i": 88,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "reluctant acceptance"
+   "delivery": "feigning reluctance"
   },
   "89": {
    "i": 89,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "accepting disciple"
+   "delivery": "grand acceptance"
   },
   "90": {
    "i": 90,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "respectful greeting"
+   "age": "teen",
+   "delivery": "formal greeting"
   },
   "91": {
    "i": 91,
    "emotion": "happy",
    "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "joyful greeting"
+   "age": "teen",
+   "delivery": "respectful bow"
   },
   "92": {
    "i": 92,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "calm dismissal of formalities"
+   "delivery": "cool master tone"
   },
   "93": {
    "i": 93,
    "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "eager question"
+   "age": "teen",
+   "delivery": "eager inquiry"
   },
   "94": {
    "i": 94,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "internal thought"
+   "delivery": "inner thought"
   },
   "95": {
    "i": 95,
    "emotion": "calm",
-   "intensity": 0.3,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "making it up"
-  },
-  "96": {
-   "i": 96,
-   "emotion": "playful",
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "making things up casually"
+   "delivery": "inner plotting"
+  },
+  "96": {
+   "i": 96,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "inner invention"
   },
   "97": {
    "i": 97,
-   "emotion": "amused",
+   "emotion": "calm",
    "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "laughing internally"
+   "delivery": "inner judgment"
   },
   "98": {
    "i": 98,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "evaluating disciple"
+   "delivery": "inner judgment"
   },
   "99": {
    "i": 99,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "thinking"
+   "delivery": "indifferent thought"
   },
   "100": {
    "i": 100,
-   "emotion": "amused",
-   "intensity": 0.4,
+   "emotion": "calm",
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "shrugging it off"
+   "delivery": "indifferent conclusion"
   },
   "101": {
    "i": 101,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "setting terms"
+   "delivery": "imposing condition"
   },
   "102": {
    "i": 102,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "warning sternly"
+   "delivery": "setting a deadline"
   },
   "103": {
    "i": 103,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining terms"
+   "delivery": "giving an out"
   },
   "104": {
    "i": 104,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "final condition"
+   "delivery": "dismissive warning"
   },
   "105": {
    "i": 105,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "asking for confirmation"
+   "delivery": "questioning"
   },
   "106": {
    "i": 106,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "repeating condition"
+   "age": "teen",
+   "delivery": "accepting terms"
   },
   "107": {
    "i": 107,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "accepting blame"
+   "age": "teen",
+   "delivery": "self-blame"
   },
   "108": {
    "i": 108,
-   "emotion": "respectful",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "respectful tone"
+   "age": "teen",
+   "delivery": "absolute respect"
   },
   "109": {
    "i": 109,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "promising seriously"
+   "age": "teen",
+   "delivery": "firm promise"
   },
   "110": {
    "i": 110,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "firm promise"
+   "age": "teen",
+   "delivery": "final vow"
   },
   "111": {
    "i": 111,
-   "emotion": "amused",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "impressed"
+   "delivery": "impressed tone"
   },
   "112": {
    "i": 112,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "acknowledging"
+   "delivery": "approving tone"
   },
   "113": {
    "i": 113,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "smug",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "dismissing time frame"
+   "delivery": "inner mocking"
   },
   "114": {
    "i": 114,
    "emotion": "smug",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "knowing he made it up"
+   "delivery": "inner mocking"
   },
   "115": {
    "i": 115,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "smug",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "admitting internally"
+   "delivery": "inner admission"
   },
   "116": {
    "i": 116,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "smug",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "thinking"
+   "delivery": "inner thought"
   },
   "117": {
    "i": 117,
-   "emotion": "surprised",
-   "intensity": 0.5,
+   "emotion": "smug",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "mocking possibility"
+   "delivery": "inner amusement"
   },
   "118": {
    "i": 118,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "teaching posture"
+   "delivery": "master teaching lecture"
   },
   "119": {
    "i": 119,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "instructional tone"
+   "delivery": "master instructing"
   },
   "120": {
    "i": 120,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "teaching martial path"
+   "delivery": "lecturing foundation"
   },
   "121": {
    "i": 121,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining steps"
+   "delivery": "lecturing foundation"
   },
   "122": {
    "i": 122,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining foundation"
+   "delivery": "lecturing steps"
   },
   "123": {
    "i": 123,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining next phase"
+   "delivery": "lecturing steps"
   },
   "124": {
    "i": 124,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining skin training"
+   "delivery": "lecturing steps"
   },
   "125": {
    "i": 125,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing training"
+   "delivery": "describing technique"
   },
   "126": {
    "i": 126,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing toughness"
+   "delivery": "describing technique"
   },
   "127": {
    "i": 127,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing completion"
+   "delivery": "describing effects"
   },
   "128": {
    "i": 128,
    "emotion": "serious",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
    "age": "adult",
-   "delivery": "powerful description"
+   "delivery": "exaggerating power"
   },
   "129": {
    "i": 129,
-   "emotion": "surprised",
-   "intensity": 0.7,
+   "emotion": "serious",
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "amazed reaction"
+   "age": "adult",
+   "delivery": "grand conclusion"
   },
   "130": {
    "i": 130,
-   "emotion": "happy",
-   "intensity": 0.8,
+   "emotion": "surprised",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "excited realization"
+   "age": "teen",
+   "delivery": "amazed gasp"
   },
   "131": {
    "i": 131,
-   "emotion": "happy",
-   "intensity": 0.8,
+   "emotion": "surprised",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "excited exclamation"
+   "age": "teen",
+   "delivery": "awed question"
   },
   "132": {
    "i": 132,
    "emotion": "happy",
    "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "inspired tone"
+   "age": "teen",
+   "delivery": "excited realization"
   },
   "133": {
    "i": 133,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "eager questioning"
+   "age": "teen",
+   "delivery": "eager question"
   },
   "134": {
    "i": 134,
-   "emotion": "amused",
-   "intensity": 0.4,
+   "emotion": "smug",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "chuckling"
+   "delivery": "laughing it off"
   },
   "135": {
    "i": 135,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "admitting internally"
+   "delivery": "inner realization"
   },
   "136": {
    "i": 136,
    "emotion": "smug",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "making stuff up bigger"
+   "delivery": "making things up"
   },
   "137": {
    "i": 137,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining casually"
+   "delivery": "denying casually"
   },
   "138": {
    "i": 138,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "listing parts"
+   "delivery": "making up terms"
   },
   "139": {
    "i": 139,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "summarizing foundation"
+   "delivery": "making up terms"
   },
   "140": {
    "i": 140,
    "emotion": "surprised",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "confused question"
   },
   "141": {
    "i": 141,
-   "emotion": "eager",
+   "emotion": "surprised",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "asking for more"
+   "age": "teen",
+   "delivery": "curious question"
   },
   "142": {
    "i": 142,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining next level"
+   "delivery": "making things up"
   },
   "143": {
    "i": 143,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing phase"
+   "delivery": "making things up"
   },
   "144": {
    "i": 144,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing circulation"
+   "delivery": "making things up"
   },
   "145": {
    "i": 145,
-   "emotion": "calm",
-   "intensity": 0.6,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing rebirth"
+   "delivery": "making things up"
   },
   "146": {
    "i": 146,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "defining breakthrough"
+   "delivery": "finishing fake explanation"
   },
   "147": {
    "i": 147,
-   "emotion": "eager",
-   "intensity": 0.6,
+   "emotion": "happy",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "asking eagerly"
+   "age": "teen",
+   "delivery": "eager question"
   },
   "148": {
    "i": 148,
-   "emotion": "eager",
-   "intensity": 0.6,
+   "emotion": "happy",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "asking eagerly"
+   "age": "teen",
+   "delivery": "curious question"
   },
   "149": {
    "i": 149,
-   "emotion": "eager",
-   "intensity": 0.6,
+   "emotion": "happy",
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "asking eagerly"
+   "age": "teen",
+   "delivery": "eager question"
   },
   "150": {
    "i": 150,
    "emotion": "surprised",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "overwhelmed by questions"
+   "delivery": "panicked inner thought"
   },
   "151": {
    "i": 151,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "admitting he made stuff up"
+   "delivery": "panicked realization"
   },
   "152": {
    "i": 152,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "wondering to himself"
+   "delivery": "panicked thought"
   },
   "153": {
    "i": 153,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "scolding slightly"
+   "delivery": "changing subject"
   },
   "154": {
    "i": 154,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "warning"
+   "delivery": "scolding disciple"
   },
   "155": {
    "i": 155,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "advising"
+   "delivery": "giving advice"
   },
   "156": {
    "i": 156,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining patience"
+   "delivery": "giving advice"
   },
   "157": {
    "i": 157,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "warning about mindset"
+   "delivery": "wise master tone"
   },
   "158": {
    "i": 158,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "telling him to practice"
+   "delivery": "issuing command"
   },
   "159": {
    "i": 159,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "energetic response"
+   "age": "teen",
+   "delivery": "enthusiastic obedience"
   },
   "160": {
    "i": 160,
-   "emotion": "smug",
-   "intensity": 0.6,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "pleased with scam"
-  },
-  "161": {
-   "i": 161,
-   "emotion": "smug",
-   "intensity": 0.6,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "justifying scam"
-  },
-  "162": {
-   "i": 162,
    "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "laughing happily"
+   "delivery": "smug inner thought"
+  },
+  "161": {
+   "i": 161,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "smug inner thought"
+  },
+  "162": {
+   "i": 162,
+   "emotion": "playful",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "laughing aloud"
   },
   "163": {
    "i": 163,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "young",
-   "delivery": "pondering cultivation"
+   "age": "teen",
+   "delivery": "puzzled thought"
   },
   "164": {
    "i": 164,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "narrating time passage"
+   "delivery": "neutral narration"
   },
   "165": {
    "i": 165,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "wondering about disciple"
+   "delivery": "curious thought"
   },
   "166": {
    "i": 166,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "acknowledging fake method"
+   "delivery": "reflecting"
   },
   "167": {
    "i": 167,
@@ -1657,20 +1657,20 @@
    "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "feeling responsible"
+   "delivery": "responsible thought"
   },
   "168": {
    "i": 168,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "deciding to guide"
+   "delivery": "deciding to check"
   },
   "169": {
    "i": 169,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.4,
    "gender": "m",
    "age": "adult",
    "delivery": "clearing throat"
@@ -1678,151 +1678,151 @@
   "170": {
    "i": 170,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "giving instructions"
+   "delivery": "master instructing"
   },
   "171": {
    "i": 171,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "guiding breathing"
+   "delivery": "master instructing"
   },
   "172": {
    "i": 172,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "guiding mind"
+   "delivery": "master instructing"
   },
   "173": {
    "i": 173,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "guiding focus"
+   "delivery": "master instructing"
   },
   "174": {
    "i": 174,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "serious",
+   "intensity": 0.8,
    "gender": "m",
    "age": "adult",
-   "delivery": "guiding sensing"
+   "delivery": "master instructing"
   },
   "175": {
    "i": 175,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining stillness"
+   "delivery": "master instructing"
   },
   "176": {
    "i": 176,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "advising calm heart"
+   "delivery": "master instructing"
   },
   "177": {
    "i": 177,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "advising focus"
+   "delivery": "master instructing"
   },
   "178": {
    "i": 178,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "next step"
+   "delivery": "master instructing"
   },
   "179": {
    "i": 179,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "guiding qi movement"
+   "delivery": "master instructing"
   },
   "180": {
    "i": 180,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "guiding skin tempering"
+   "delivery": "master instructing"
   },
   "181": {
    "i": 181,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.8,
    "gender": "m",
    "age": "adult",
-   "delivery": "reaching skin training"
+   "delivery": "master instructing"
   },
   "182": {
    "i": 182,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "energetic confirmation"
+   "age": "teen",
+   "delivery": "obedient response"
   },
   "183": {
    "i": 183,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "telling him to practice"
+   "delivery": "wise advice"
   },
   "184": {
    "i": 184,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "telling him to feel"
+   "delivery": "wise advice"
   },
   "185": {
    "i": 185,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "advising rest"
+   "delivery": "wise advice"
   },
   "186": {
    "i": 186,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "balancing work and rest"
+   "delivery": "wise advice"
   },
   "187": {
    "i": 187,
    "emotion": "serious",
-   "intensity": 0.4,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "warning not to rush"
+   "delivery": "wise advice"
   },
   "188": {
    "i": 188,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
    "delivery": "checking understanding"
@@ -1830,138 +1830,138 @@
   "189": {
    "i": 189,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "energetic confirmation"
+   "age": "teen",
+   "delivery": "obedient response"
   },
   "190": {
    "i": 190,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "enthusiastic confirmation"
+   "age": "teen",
+   "delivery": "obedient response"
   },
   "191": {
    "i": 191,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "happy",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "encouraging"
+   "delivery": "encouraging tone"
   },
   "192": {
    "i": 192,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "thinking about mushroom"
+   "delivery": "pondering item"
   },
   "193": {
    "i": 193,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
    "age": "adult",
-   "delivery": "wondering about benefits"
+   "delivery": "pondering item"
   },
   "194": {
    "i": 194,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "doubting claims"
+   "delivery": "doubtful thought"
   },
   "195": {
    "i": 195,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "noticing leftovers"
+   "delivery": "deciding"
   },
   "196": {
    "i": 196,
    "emotion": "happy",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "saving for disciple"
+   "delivery": "generous thought"
   },
   "197": {
    "i": 197,
    "emotion": "sad",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "reporting lack of progress"
+   "age": "teen",
+   "delivery": "frustrated report"
   },
   "198": {
    "i": 198,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "reassuring"
+   "delivery": "comforting disciple"
   },
   "199": {
    "i": 199,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "encouraging persistence"
+   "delivery": "encouraging"
   },
   "200": {
    "i": 200,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "offering food"
+   "delivery": "giving time"
   },
   "201": {
    "i": 201,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "grateful response"
   },
   "202": {
    "i": 202,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "sad",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "asking curious question"
+   "age": "teen",
+   "delivery": "worried question"
   },
   "203": {
    "i": 203,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "sad",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "asking about timeframes"
+   "age": "teen",
+   "delivery": "worried question"
   },
   "204": {
    "i": 204,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "sad",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "young",
-   "delivery": "curious tone"
+   "age": "teen",
+   "delivery": "anxious inquiry"
   },
   "205": {
    "i": 205,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "recalling ancient legends"
+   "delivery": "recounting legends"
   },
   "206": {
    "i": 206,
@@ -1969,7 +1969,7 @@
    "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "stating incredible stats"
+   "delivery": "recounting legends"
   },
   "207": {
    "i": 207,
@@ -1977,7 +1977,7 @@
    "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "continuing stats"
+   "delivery": "recounting legends"
   },
   "208": {
    "i": 208,
@@ -1985,191 +1985,191 @@
    "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "finishing stats"
+   "delivery": "recounting legends"
   },
   "209": {
    "i": 209,
    "emotion": "sad",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "discouraged"
+   "age": "teen",
+   "delivery": "despair"
   },
   "210": {
    "i": 210,
    "emotion": "sad",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "feeling inadequate"
+   "age": "teen",
+   "delivery": "despair"
   },
   "211": {
    "i": 211,
    "emotion": "sad",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "doubtful of self"
+   "age": "teen",
+   "delivery": "self-doubt"
   },
   "212": {
    "i": 212,
    "emotion": "sad",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "questioning talent"
+   "age": "teen",
+   "delivery": "self-doubt"
   },
   "213": {
    "i": 213,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "dismissing stress"
+   "delivery": "comforting"
   },
   "214": {
    "i": 214,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining prodigies"
+   "delivery": "explaining"
   },
   "215": {
    "i": 215,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing rarity"
+   "delivery": "explaining"
   },
   "216": {
    "i": 216,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "lowering expectations"
+   "delivery": "reassuring"
   },
   "217": {
    "i": 217,
-   "emotion": "calm",
-   "intensity": 0.5,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "reassuring standard"
-  },
-  "218": {
-   "i": 218,
-   "emotion": "serious",
-   "intensity": 0.6,
-   "gender": "m",
-   "age": "young",
-   "delivery": "reassured and determined"
-  },
-  "219": {
-   "i": 219,
    "emotion": "serious",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "adult",
+   "delivery": "reassuring"
+  },
+  "218": {
+   "i": 218,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "teen",
+   "delivery": "determined response"
+  },
+  "219": {
+   "i": 219,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "teen",
    "delivery": "firm promise"
   },
   "220": {
    "i": 220,
-   "emotion": "serious",
-   "intensity": 0.7,
+   "emotion": "happy",
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "determined to succeed"
+   "age": "teen",
+   "delivery": "grateful vow"
   },
   "221": {
    "i": 221,
-   "emotion": "amused",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "appreciating attitude"
+   "delivery": "pleasantly surprised"
   },
   "222": {
    "i": 222,
    "emotion": "happy",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "pleased tone"
+   "delivery": "approving"
   },
   "223": {
    "i": 223,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "happy",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "validating decision"
+   "delivery": "approving"
   },
   "224": {
    "i": 224,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "eager to return to training"
+   "age": "teen",
+   "delivery": "enthusiastic response"
   },
   "225": {
    "i": 225,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "telling him to stay"
+   "delivery": "master command"
   },
   "226": {
    "i": 226,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.7,
    "gender": "m",
    "age": "adult",
-   "delivery": "explaining reason"
+   "delivery": "master command"
   },
   "227": {
    "i": 227,
    "emotion": "happy",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "energetic confirmation"
+   "age": "teen",
+   "delivery": "obedient response"
   },
   "228": {
    "i": 228,
-   "emotion": "serious",
-   "intensity": 0.6,
+   "emotion": "happy",
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "resolute tone"
+   "age": "teen",
+   "delivery": "determined thought"
   },
   "229": {
    "i": 229,
-   "emotion": "serious",
-   "intensity": 0.7,
+   "emotion": "happy",
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "determined to work hard"
+   "age": "teen",
+   "delivery": "determined thought"
   },
   "230": {
    "i": 230,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "narrating time passing"
+   "delivery": "neutral narration"
   },
   "231": {
    "i": 231,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.2,
    "gender": "m",
    "age": "adult",
-   "delivery": "narrating nightfall"
+   "delivery": "neutral narration"
   },
   "232": {
    "i": 232,
@@ -2177,7 +2177,7 @@
    "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "describing posture"
+   "delivery": "neutral narration"
   },
   "233": {
    "i": 233,
@@ -2185,150 +2185,150 @@
    "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "observing"
+   "delivery": "neutral narration"
   },
   "234": {
    "i": 234,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "feeling guilty"
+   "delivery": "neutral narration"
   },
   "235": {
    "i": 235,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "internal conflict"
+   "delivery": "neutral narration"
   },
   "236": {
    "i": 236,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.3,
    "gender": "m",
    "age": "adult",
-   "delivery": "point of no return"
+   "delivery": "neutral narration"
   },
   "237": {
    "i": 237,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "impressed by hard work"
+   "delivery": "impressed observation"
   },
   "238": {
    "i": 238,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "recalling balance"
+   "delivery": "giving advice"
   },
   "239": {
    "i": 239,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "warning about overwork"
+   "delivery": "giving advice"
   },
   "240": {
    "i": 240,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "serious",
+   "intensity": 0.6,
    "gender": "m",
    "age": "adult",
-   "delivery": "advising rest"
+   "delivery": "giving advice"
   },
   "241": {
    "i": 241,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "acknowledging master"
+   "age": "teen",
+   "delivery": "obedient response"
   },
   "242": {
    "i": 242,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "recalling teachings"
   },
   "243": {
    "i": 243,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "recalling steps"
+   "age": "teen",
+   "delivery": "recalling teachings"
   },
   "244": {
    "i": 244,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "recalling steps"
+   "age": "teen",
+   "delivery": "recalling teachings"
   },
   "245": {
    "i": 245,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "recalling final step"
+   "age": "teen",
+   "delivery": "recalling teachings"
   },
   "246": {
    "i": 246,
    "emotion": "serious",
-   "intensity": 0.5,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "focusing deeply"
+   "age": "teen",
+   "delivery": "concentrating"
   },
   "247": {
    "i": 247,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "looking inward"
+   "age": "teen",
+   "delivery": "concentrating"
   },
   "248": {
    "i": 248,
    "emotion": "serious",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "concentrating"
   },
   "249": {
    "i": 249,
    "emotion": "surprised",
-   "intensity": 0.7,
+   "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "surprised at sudden warmth"
+   "age": "teen",
+   "delivery": "sudden sensation"
   },
   "250": {
    "i": 250,
    "emotion": "happy",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "m",
-   "age": "young",
-   "delivery": "feeling the warmth"
+   "age": "teen",
+   "delivery": "feeling warmth"
   },
   "251": {
    "i": 251,
    "emotion": "happy",
    "intensity": 0.7,
    "gender": "m",
-   "age": "young",
+   "age": "teen",
    "delivery": "feeling flow"
   },
   "252": {
@@ -2336,16 +2336,16 @@
    "emotion": "surprised",
    "intensity": 0.8,
    "gender": "m",
-   "age": "young",
-   "delivery": "shocked realization"
+   "age": "teen",
+   "delivery": "astonished realization"
   },
   "253": {
    "i": 253,
    "emotion": "happy",
    "intensity": 0.9,
    "gender": "m",
-   "age": "young",
-   "delivery": "triumphant realization"
+   "age": "teen",
+   "delivery": "triumphant breakthrough"
   }
  },
  "script": [
