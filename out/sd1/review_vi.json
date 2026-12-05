@@ -1,0 +1,196 @@
+{
+ "viewers": [
+  {
+   "who": "13-year-old boy, anime fan, watches on phone",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "01:10 Đánh nhau oánh đấm nhiều hơn tí nữa mới đỉnh.",
+    "02:40 Mấy đoạn giải thích hơi dài dòng, muốn tua nhanh."
+   ]
+  },
+  {
+   "who": "16-year-old girl, loves romance and cute characters",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 5,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 7,
+    "overall": 6
+   },
+   "issues": [
+    "01:38 Giọng nam chính khúc tỏ tình nghe cứ lờ đờ sao ấy.",
+    "04:22 Chưa thấy cảnh tình cảm nào ngọt ngào hết."
+   ]
+  },
+  {
+   "who": "19-year-old university student, harsh critic of AI dubs",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 4,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 4,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "01:05 Phát âm mấy từ kiếm hiệp nghe ngượng miệng kinh khủng.",
+    "03:15 Nhịp thoại và ngắt nghỉ câu đôi chỗ bị ngang phè.",
+    "05:01 Cảm xúc nhân vật hoàn toàn không khớp với hình ảnh."
+   ]
+  },
+  {
+   "who": "24-year-old gamer, likes jokes and memes",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "03:31 Mấy câu chêm văn hóa mạng nghe hơi sượng và gượng ép."
+   ]
+  },
+  {
+   "who": "28-year-old office worker watching at lunch",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "02:15 Giọng đọc nhân vật sư phụ nghe non quá, chưa ra dáng cao nhân."
+   ]
+  },
+  {
+   "who": "33-year-old mother half-listening while cooking",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 6,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "04:30 Tiếng nhạc nền cứ át hết cả giọng thoại, khó nghe quá."
+   ]
+  },
+  {
+   "who": "40-year-old man who rarely watches anime",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 6,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "01:52 Cốt truyện lằng nhằng, thuyết minh giải thích hơi khó hiểu."
+   ]
+  },
+  {
+   "who": "55-year-old grandfather, slow listener",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 5,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 4,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "02:30 Đọc nhanh quá, tôi nghe không kịp ý nghĩa câu thoại."
+   ]
+  },
+  {
+   "who": "professional dubbing director",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "01:15 Phân phối sắc thái giọng cho các tuyến nhân vật chưa rõ ràng.",
+    "03:45 Cường độ đẩy hơi lúc cao trào chưa tới độ chín."
+   ]
+  },
+  {
+   "who": "professional sound engineer",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 4,
+    "overall": 5
+   },
+   "issues": [
+    "00:05 Cân bằng âm lượng giữa nhạc nền và giọng đọc chưa tốt, có đoạn bị lấn át.",
+    "02:20 Cần xử lý tiếng ồn nền (noise floor) ở các khoảng lặng."
+   ]
+  },
+  {
+   "who": "YouTube retention analyst",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "02:00 Đoạn giữa video bị chùng nhịp, tỷ lệ người xem rời đi ở phút này cao."
+   ]
+  },
+  {
+   "who": "native speaker who checks grammar and pronunciation",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "01:25 Cách dùng từ ngữ cổ trang đôi chỗ bị lẫn lộn văn phong hiện đại."
+   ]
+  }
+ ],
+ "averages": {
+  "emotion": 5.8,
+  "voice_match": 5.8,
+  "lip_timing_feel": 5.7,
+  "script_fun_natural": 5.9,
+  "audio_mix": 5.8,
+  "overall": 5.8
+ },
+ "top_fixes": [
+  "Cân bằng lại âm lượng BGM (nhạc nền) nhỏ xuống 3-5dB so với giọng thoại.",
+  "Luyện tập phát âm chuẩn xác các thuật ngữ kiếm hiệp, tránh bị ngọng hoặc ngượng.",
+  "Tiết chế các câu đùa chêm mạng, giữ văn phong thuần khiết hơn cho mạch truyện.",
+  "Thêm các khoảng lặng tự nhiên thay vì đọc liên tục không thở.",
+  "Đầu tư phân vai rõ ràng hơn cho giọng sư phụ và đệ tử để tạo sự tương phản.",
+  "Kiểm soát ngữ điệu đoạn cao trào, tránh bị hét lớn mà thiếu nội lực.",
+  "Cắt bỏ hoặc rút gọn các đoạn thuyết minh dài dòng gây tụt cảm xúc.",
+  "Đồng bộ khẩu hình và nhịp chuyển động của nhân vật tốt hơn ở các phân cảnh hành động."
+ ]
+}

@@ -1,0 +1,4385 @@
+{
+ "separator": "bs-roformer",
+ "speakers": {
+  "0": {
+   "lines": 78,
+   "f0": 206,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd1/cast/spk0.wav"
+  },
+  "1": {
+   "lines": 2,
+   "f0": 172,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd1/cast/spk1.wav"
+  },
+  "2": {
+   "lines": 144,
+   "f0": 264,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd1/cast/spk2.wav"
+  },
+  "3": {
+   "lines": 1,
+   "f0": 182,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd1/cast/spk3.wav"
+  },
+  "4": {
+   "lines": 21,
+   "f0": 193,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd1/cast/spk4.wav"
+  },
+  "5": {
+   "lines": 1,
+   "f0": 286,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd1/cast/spk5.wav"
+  },
+  "6": {
+   "lines": 1,
+   "f0": 291,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd1/cast/spk6.wav"
+  },
+  "7": {
+   "lines": 1,
+   "f0": 133,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd1/cast/spk7.wav"
+  }
+ },
+ "line_speaker": {
+  "0": 4,
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 4,
+  "6": 4,
+  "7": 4,
+  "8": 4,
+  "9": 2,
+  "10": 2,
+  "11": 2,
+  "12": 2,
+  "13": 2,
+  "14": 2,
+  "15": 2,
+  "16": 2,
+  "17": 0,
+  "18": 0,
+  "19": 1,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0,
+  "26": 2,
+  "27": 0,
+  "28": 0,
+  "29": 0,
+  "30": 2,
+  "31": 2,
+  "32": 2,
+  "33": 2,
+  "34": 2,
+  "35": 0,
+  "36": 0,
+  "37": 0,
+  "38": 0,
+  "39": 0,
+  "40": 0,
+  "41": 0,
+  "42": 2,
+  "43": 2,
+  "44": 2,
+  "45": 2,
+  "46": 0,
+  "47": 0,
+  "48": 0,
+  "49": 0,
+  "50": 2,
+  "51": 2,
+  "52": 2,
+  "53": 2,
+  "54": 2,
+  "55": 2,
+  "57": 0,
+  "58": 0,
+  "59": 0,
+  "60": 0,
+  "61": 0,
+  "63": 2,
+  "64": 2,
+  "65": 2,
+  "66": 2,
+  "67": 2,
+  "68": 0,
+  "69": 0,
+  "70": 0,
+  "71": 0,
+  "72": 0,
+  "73": 0,
+  "74": 0,
+  "75": 0,
+  "76": 0,
+  "77": 5,
+  "78": 2,
+  "79": 2,
+  "80": 2,
+  "81": 2,
+  "82": 2,
+  "83": 2,
+  "84": 2,
+  "85": 2,
+  "86": 2,
+  "87": 2,
+  "88": 2,
+  "89": 2,
+  "90": 0,
+  "91": 0,
+  "92": 2,
+  "93": 0,
+  "95": 2,
+  "96": 2,
+  "97": 2,
+  "98": 2,
+  "99": 2,
+  "100": 2,
+  "101": 2,
+  "102": 2,
+  "103": 2,
+  "104": 2,
+  "105": 2,
+  "106": 0,
+  "107": 0,
+  "108": 0,
+  "109": 0,
+  "110": 0,
+  "111": 2,
+  "112": 2,
+  "113": 2,
+  "114": 2,
+  "115": 2,
+  "116": 2,
+  "117": 2,
+  "118": 2,
+  "119": 2,
+  "120": 2,
+  "121": 2,
+  "122": 2,
+  "123": 2,
+  "124": 2,
+  "125": 2,
+  "126": 2,
+  "127": 2,
+  "128": 2,
+  "129": 2,
+  "130": 6,
+  "132": 0,
+  "133": 0,
+  "134": 7,
+  "135": 2,
+  "136": 2,
+  "137": 2,
+  "138": 2,
+  "139": 2,
+  "140": 0,
+  "141": 0,
+  "142": 2,
+  "143": 2,
+  "144": 2,
+  "145": 2,
+  "146": 2,
+  "147": 0,
+  "148": 0,
+  "149": 0,
+  "150": 2,
+  "151": 2,
+  "152": 2,
+  "153": 2,
+  "154": 2,
+  "155": 2,
+  "156": 2,
+  "157": 2,
+  "158": 2,
+  "159": 0,
+  "160": 2,
+  "161": 2,
+  "162": 3,
+  "163": 0,
+  "164": 2,
+  "165": 2,
+  "166": 2,
+  "167": 2,
+  "168": 2,
+  "169": 1,
+  "170": 2,
+  "171": 2,
+  "172": 2,
+  "173": 2,
+  "174": 2,
+  "175": 2,
+  "176": 2,
+  "177": 2,
+  "178": 2,
+  "179": 2,
+  "180": 2,
+  "181": 2,
+  "182": 2,
+  "183": 2,
+  "184": 2,
+  "185": 2,
+  "186": 2,
+  "187": 2,
+  "188": 2,
+  "189": 0,
+  "190": 0,
+  "191": 2,
+  "192": 2,
+  "193": 2,
+  "194": 2,
+  "195": 2,
+  "196": 2,
+  "197": 0,
+  "198": 2,
+  "199": 2,
+  "200": 2,
+  "201": 0,
+  "202": 0,
+  "203": 0,
+  "204": 0,
+  "205": 2,
+  "206": 2,
+  "207": 2,
+  "208": 2,
+  "209": 0,
+  "210": 0,
+  "211": 0,
+  "212": 0,
+  "213": 2,
+  "214": 2,
+  "215": 2,
+  "216": 2,
+  "217": 2,
+  "218": 0,
+  "219": 0,
+  "220": 0,
+  "221": 2,
+  "222": 2,
+  "223": 2,
+  "224": 0,
+  "225": 2,
+  "226": 2,
+  "227": 0,
+  "228": 0,
+  "229": 0,
+  "230": 0,
+  "231": 4,
+  "232": 4,
+  "233": 4,
+  "234": 4,
+  "235": 4,
+  "236": 4,
+  "237": 2,
+  "238": 2,
+  "239": 2,
+  "240": 2,
+  "241": 0,
+  "242": 0,
+  "243": 0,
+  "244": 0,
+  "245": 0,
+  "246": 4,
+  "247": 4,
+  "248": 4,
+  "249": 4,
+  "250": 4,
+  "251": 4,
+  "252": 0,
+  "253": 0,
+  "25": 2,
+  "56": 0,
+  "62": 2,
+  "94": 2,
+  "131": 0
+ },
+ "notes": {
+  "0": {
+   "i": 0,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "narrating calmly"
+  },
+  "1": {
+   "i": 1,
+   "emotion": "calm",
+   "intensity": 0.2,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing casually"
+  },
+  "2": {
+   "i": 2,
+   "emotion": "calm",
+   "intensity": 0.2,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing calmly"
+  },
+  "3": {
+   "i": 3,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing with a hint of humor"
+  },
+  "4": {
+   "i": 4,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "narrating smoothly"
+  },
+  "5": {
+   "i": 5,
+   "emotion": "surprised",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "slightly surprised tone"
+  },
+  "6": {
+   "i": 6,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "narrating matter-of-factly"
+  },
+  "7": {
+   "i": 7,
+   "emotion": "playful",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "amused tone"
+  },
+  "8": {
+   "i": 8,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "astonished narration"
+  },
+  "9": {
+   "i": 9,
+   "emotion": "sad",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "complaining quietly"
+  },
+  "10": {
+   "i": 10,
+   "emotion": "sad",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "sighing and frustrated"
+  },
+  "11": {
+   "i": 11,
+   "emotion": "fear",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "apprehensive tone"
+  },
+  "12": {
+   "i": 12,
+   "emotion": "fear",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "nervous and scared"
+  },
+  "13": {
+   "i": 13,
+   "emotion": "sad",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "desolate tone"
+  },
+  "14": {
+   "i": 14,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "dreamy heroic tone"
+  },
+  "15": {
+   "i": 15,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "quoting heroic lines"
+  },
+  "16": {
+   "i": 16,
+   "emotion": "serious",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "grand and dramatic"
+  },
+  "17": {
+   "i": 17,
+   "emotion": "playful",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "repeating to himself"
+  },
+  "18": {
+   "i": 18,
+   "emotion": "playful",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "repeating dreamily"
+  },
+  "19": {
+   "i": 19,
+   "emotion": "playful",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "chuckling to himself"
+  },
+  "20": {
+   "i": 20,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "determined and cheerful"
+  },
+  "21": {
+   "i": 21,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "excited realization"
+  },
+  "22": {
+   "i": 22,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "excited and respectful greeting"
+  },
+  "23": {
+   "i": 23,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "pleading eagerly"
+  },
+  "24": {
+   "i": 24,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "enthusiastic request"
+  },
+  "25": {
+   "i": 25,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "startled gasp"
+  },
+  "26": {
+   "i": 26,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "confused and bewildered"
+  },
+  "27": {
+   "i": 27,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "earnest proclamation"
+  },
+  "28": {
+   "i": 28,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "formal self-introduction"
+  },
+  "29": {
+   "i": 29,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "requesting eagerly"
+  },
+  "30": {
+   "i": 30,
+   "emotion": "surprised",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "dumbfounded response"
+  },
+  "31": {
+   "i": 31,
+   "emotion": "angry",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "panicked denial"
+  },
+  "32": {
+   "i": 32,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "denying calmly"
+  },
+  "33": {
+   "i": 33,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining flatly"
+  },
+  "34": {
+   "i": 34,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "dismissive tone"
+  },
+  "35": {
+   "i": 35,
+   "emotion": "playful",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "observing admiringly"
+  },
+  "36": {
+   "i": 36,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "admiring the scenery"
+  },
+  "37": {
+   "i": 37,
+   "emotion": "smug",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "confident interpretation"
+  },
+  "38": {
+   "i": 38,
+   "emotion": "playful",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "playfully skeptical"
+  },
+  "39": {
+   "i": 39,
+   "emotion": "smug",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "flattering confidently"
+  },
+  "40": {
+   "i": 40,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "pleading excitedly"
+  },
+  "41": {
+   "i": 41,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "determined promise"
+  },
+  "42": {
+   "i": 42,
+   "emotion": "angry",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "exasperated internal monologue"
+  },
+  "43": {
+   "i": 43,
+   "emotion": "angry",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "denying firmly"
+  },
+  "44": {
+   "i": 44,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "stating facts"
+  },
+  "45": {
+   "i": 45,
+   "emotion": "angry",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shooing him away"
+  },
+  "46": {
+   "i": 46,
+   "emotion": "smug",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "knowing smile"
+  },
+  "47": {
+   "i": 47,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "thoughtful tone"
+  },
+  "48": {
+   "i": 48,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "resolute tone"
+  },
+  "49": {
+   "i": 49,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "excited announcement"
+  },
+  "50": {
+   "i": 50,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "speechless"
+  },
+  "51": {
+   "i": 51,
+   "emotion": "amused",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "chuckling internally"
+  },
+  "52": {
+   "i": 52,
+   "emotion": "calm",
+   "intensity": 0.2,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "narrating time passing"
+  },
+  "53": {
+   "i": 53,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "thinking to himself"
+  },
+  "54": {
+   "i": 54,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "slight regret"
+  },
+  "55": {
+   "i": 55,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "muttering to himself"
+  },
+  "56": {
+   "i": 56,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "shouting joyfully"
+  },
+  "57": {
+   "i": 57,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "proudly presenting gifts"
+  },
+  "58": {
+   "i": 58,
+   "emotion": "smug",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "flattering tone"
+  },
+  "59": {
+   "i": 59,
+   "emotion": "smug",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "respectful flattery"
+  },
+  "60": {
+   "i": 60,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "earnest explanation"
+  },
+  "61": {
+   "i": 61,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "polite offer"
+  },
+  "62": {
+   "i": 62,
+   "emotion": "happy",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "pleased greedy tone"
+  },
+  "63": {
+   "i": 63,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "rationalizing"
+  },
+  "64": {
+   "i": 64,
+   "emotion": "angry",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "rejecting weakly"
+  },
+  "65": {
+   "i": 65,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "denying flatly"
+  },
+  "66": {
+   "i": 66,
+   "emotion": "angry",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "telling him to take it back"
+  },
+  "67": {
+   "i": 67,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "exasperated"
+  },
+  "68": {
+   "i": 68,
+   "emotion": "smug",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "flattering reasoning"
+  },
+  "69": {
+   "i": 69,
+   "emotion": "smug",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "impressed"
+  },
+  "70": {
+   "i": 70,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "confident conclusion"
+  },
+  "71": {
+   "i": 71,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "convinced realization"
+  },
+  "72": {
+   "i": 72,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "proudly showing gift"
+  },
+  "73": {
+   "i": 73,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "presenting second gift"
+  },
+  "74": {
+   "i": 74,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "presenting third gift"
+  },
+  "75": {
+   "i": 75,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "presenting excitedly"
+  },
+  "76": {
+   "i": 76,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "polite request"
+  },
+  "77": {
+   "i": 77,
+   "emotion": "surprised",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "intrigued"
+  },
+  "78": {
+   "i": 78,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "recalling rumors"
+  },
+  "79": {
+   "i": 79,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing effects"
+  },
+  "80": {
+   "i": 80,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "impressed tone"
+  },
+  "81": {
+   "i": 81,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "evaluating value"
+  },
+  "82": {
+   "i": 82,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "amazed tone"
+  },
+  "83": {
+   "i": 83,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "listing benefits"
+  },
+  "84": {
+   "i": 84,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "listing benefits"
+  },
+  "85": {
+   "i": 85,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "amazed realization"
+  },
+  "86": {
+   "i": 86,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "excited realization"
+  },
+  "87": {
+   "i": 87,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "joyful exclamation"
+  },
+  "88": {
+   "i": 88,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "reluctant acceptance"
+  },
+  "89": {
+   "i": 89,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "accepting disciple"
+  },
+  "90": {
+   "i": 90,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "respectful greeting"
+  },
+  "91": {
+   "i": 91,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "joyful greeting"
+  },
+  "92": {
+   "i": 92,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "calm dismissal of formalities"
+  },
+  "93": {
+   "i": 93,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "eager question"
+  },
+  "94": {
+   "i": 94,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "internal thought"
+  },
+  "95": {
+   "i": 95,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "making it up"
+  },
+  "96": {
+   "i": 96,
+   "emotion": "playful",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "making things up casually"
+  },
+  "97": {
+   "i": 97,
+   "emotion": "amused",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "laughing internally"
+  },
+  "98": {
+   "i": 98,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "evaluating disciple"
+  },
+  "99": {
+   "i": 99,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "thinking"
+  },
+  "100": {
+   "i": 100,
+   "emotion": "amused",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shrugging it off"
+  },
+  "101": {
+   "i": 101,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "setting terms"
+  },
+  "102": {
+   "i": 102,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "warning sternly"
+  },
+  "103": {
+   "i": 103,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining terms"
+  },
+  "104": {
+   "i": 104,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "final condition"
+  },
+  "105": {
+   "i": 105,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "asking for confirmation"
+  },
+  "106": {
+   "i": 106,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "repeating condition"
+  },
+  "107": {
+   "i": 107,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "accepting blame"
+  },
+  "108": {
+   "i": 108,
+   "emotion": "respectful",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "respectful tone"
+  },
+  "109": {
+   "i": 109,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "promising seriously"
+  },
+  "110": {
+   "i": 110,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "firm promise"
+  },
+  "111": {
+   "i": 111,
+   "emotion": "amused",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "impressed"
+  },
+  "112": {
+   "i": 112,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "acknowledging"
+  },
+  "113": {
+   "i": 113,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "dismissing time frame"
+  },
+  "114": {
+   "i": 114,
+   "emotion": "smug",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "knowing he made it up"
+  },
+  "115": {
+   "i": 115,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "admitting internally"
+  },
+  "116": {
+   "i": 116,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "thinking"
+  },
+  "117": {
+   "i": 117,
+   "emotion": "surprised",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "mocking possibility"
+  },
+  "118": {
+   "i": 118,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "teaching posture"
+  },
+  "119": {
+   "i": 119,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "instructional tone"
+  },
+  "120": {
+   "i": 120,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "teaching martial path"
+  },
+  "121": {
+   "i": 121,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining steps"
+  },
+  "122": {
+   "i": 122,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining foundation"
+  },
+  "123": {
+   "i": 123,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining next phase"
+  },
+  "124": {
+   "i": 124,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining skin training"
+  },
+  "125": {
+   "i": 125,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing training"
+  },
+  "126": {
+   "i": 126,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing toughness"
+  },
+  "127": {
+   "i": 127,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing completion"
+  },
+  "128": {
+   "i": 128,
+   "emotion": "serious",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "powerful description"
+  },
+  "129": {
+   "i": 129,
+   "emotion": "surprised",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "amazed reaction"
+  },
+  "130": {
+   "i": 130,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "excited realization"
+  },
+  "131": {
+   "i": 131,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "excited exclamation"
+  },
+  "132": {
+   "i": 132,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "inspired tone"
+  },
+  "133": {
+   "i": 133,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "eager questioning"
+  },
+  "134": {
+   "i": 134,
+   "emotion": "amused",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "chuckling"
+  },
+  "135": {
+   "i": 135,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "admitting internally"
+  },
+  "136": {
+   "i": 136,
+   "emotion": "smug",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "making stuff up bigger"
+  },
+  "137": {
+   "i": 137,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining casually"
+  },
+  "138": {
+   "i": 138,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "listing parts"
+  },
+  "139": {
+   "i": 139,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "summarizing foundation"
+  },
+  "140": {
+   "i": 140,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "confused question"
+  },
+  "141": {
+   "i": 141,
+   "emotion": "eager",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "asking for more"
+  },
+  "142": {
+   "i": 142,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining next level"
+  },
+  "143": {
+   "i": 143,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing phase"
+  },
+  "144": {
+   "i": 144,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing circulation"
+  },
+  "145": {
+   "i": 145,
+   "emotion": "calm",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing rebirth"
+  },
+  "146": {
+   "i": 146,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "defining breakthrough"
+  },
+  "147": {
+   "i": 147,
+   "emotion": "eager",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "asking eagerly"
+  },
+  "148": {
+   "i": 148,
+   "emotion": "eager",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "asking eagerly"
+  },
+  "149": {
+   "i": 149,
+   "emotion": "eager",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "asking eagerly"
+  },
+  "150": {
+   "i": 150,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "overwhelmed by questions"
+  },
+  "151": {
+   "i": 151,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "admitting he made stuff up"
+  },
+  "152": {
+   "i": 152,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "wondering to himself"
+  },
+  "153": {
+   "i": 153,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "scolding slightly"
+  },
+  "154": {
+   "i": 154,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "warning"
+  },
+  "155": {
+   "i": 155,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "advising"
+  },
+  "156": {
+   "i": 156,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining patience"
+  },
+  "157": {
+   "i": 157,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "warning about mindset"
+  },
+  "158": {
+   "i": 158,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "telling him to practice"
+  },
+  "159": {
+   "i": 159,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "energetic response"
+  },
+  "160": {
+   "i": 160,
+   "emotion": "smug",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "pleased with scam"
+  },
+  "161": {
+   "i": 161,
+   "emotion": "smug",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "justifying scam"
+  },
+  "162": {
+   "i": 162,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "laughing happily"
+  },
+  "163": {
+   "i": 163,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "pondering cultivation"
+  },
+  "164": {
+   "i": 164,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "narrating time passage"
+  },
+  "165": {
+   "i": 165,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "wondering about disciple"
+  },
+  "166": {
+   "i": 166,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "acknowledging fake method"
+  },
+  "167": {
+   "i": 167,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "feeling responsible"
+  },
+  "168": {
+   "i": 168,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "deciding to guide"
+  },
+  "169": {
+   "i": 169,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "clearing throat"
+  },
+  "170": {
+   "i": 170,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "giving instructions"
+  },
+  "171": {
+   "i": 171,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "guiding breathing"
+  },
+  "172": {
+   "i": 172,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "guiding mind"
+  },
+  "173": {
+   "i": 173,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "guiding focus"
+  },
+  "174": {
+   "i": 174,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "guiding sensing"
+  },
+  "175": {
+   "i": 175,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining stillness"
+  },
+  "176": {
+   "i": 176,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "advising calm heart"
+  },
+  "177": {
+   "i": 177,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "advising focus"
+  },
+  "178": {
+   "i": 178,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "next step"
+  },
+  "179": {
+   "i": 179,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "guiding qi movement"
+  },
+  "180": {
+   "i": 180,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "guiding skin tempering"
+  },
+  "181": {
+   "i": 181,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "reaching skin training"
+  },
+  "182": {
+   "i": 182,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "energetic confirmation"
+  },
+  "183": {
+   "i": 183,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "telling him to practice"
+  },
+  "184": {
+   "i": 184,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "telling him to feel"
+  },
+  "185": {
+   "i": 185,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "advising rest"
+  },
+  "186": {
+   "i": 186,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "balancing work and rest"
+  },
+  "187": {
+   "i": 187,
+   "emotion": "serious",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "warning not to rush"
+  },
+  "188": {
+   "i": 188,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "checking understanding"
+  },
+  "189": {
+   "i": 189,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "energetic confirmation"
+  },
+  "190": {
+   "i": 190,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "enthusiastic confirmation"
+  },
+  "191": {
+   "i": 191,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "encouraging"
+  },
+  "192": {
+   "i": 192,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "thinking about mushroom"
+  },
+  "193": {
+   "i": 193,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "wondering about benefits"
+  },
+  "194": {
+   "i": 194,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "doubting claims"
+  },
+  "195": {
+   "i": 195,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "noticing leftovers"
+  },
+  "196": {
+   "i": 196,
+   "emotion": "happy",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "saving for disciple"
+  },
+  "197": {
+   "i": 197,
+   "emotion": "sad",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "reporting lack of progress"
+  },
+  "198": {
+   "i": 198,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "reassuring"
+  },
+  "199": {
+   "i": 199,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "encouraging persistence"
+  },
+  "200": {
+   "i": 200,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "offering food"
+  },
+  "201": {
+   "i": 201,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "grateful response"
+  },
+  "202": {
+   "i": 202,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "asking curious question"
+  },
+  "203": {
+   "i": 203,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "asking about timeframes"
+  },
+  "204": {
+   "i": 204,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "young",
+   "delivery": "curious tone"
+  },
+  "205": {
+   "i": 205,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "recalling ancient legends"
+  },
+  "206": {
+   "i": 206,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "stating incredible stats"
+  },
+  "207": {
+   "i": 207,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "continuing stats"
+  },
+  "208": {
+   "i": 208,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "finishing stats"
+  },
+  "209": {
+   "i": 209,
+   "emotion": "sad",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "discouraged"
+  },
+  "210": {
+   "i": 210,
+   "emotion": "sad",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "feeling inadequate"
+  },
+  "211": {
+   "i": 211,
+   "emotion": "sad",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "doubtful of self"
+  },
+  "212": {
+   "i": 212,
+   "emotion": "sad",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "questioning talent"
+  },
+  "213": {
+   "i": 213,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "dismissing stress"
+  },
+  "214": {
+   "i": 214,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining prodigies"
+  },
+  "215": {
+   "i": 215,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing rarity"
+  },
+  "216": {
+   "i": 216,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "lowering expectations"
+  },
+  "217": {
+   "i": 217,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "reassuring standard"
+  },
+  "218": {
+   "i": 218,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "reassured and determined"
+  },
+  "219": {
+   "i": 219,
+   "emotion": "serious",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "firm promise"
+  },
+  "220": {
+   "i": 220,
+   "emotion": "serious",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "determined to succeed"
+  },
+  "221": {
+   "i": 221,
+   "emotion": "amused",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "appreciating attitude"
+  },
+  "222": {
+   "i": 222,
+   "emotion": "happy",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "pleased tone"
+  },
+  "223": {
+   "i": 223,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "validating decision"
+  },
+  "224": {
+   "i": 224,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "eager to return to training"
+  },
+  "225": {
+   "i": 225,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "telling him to stay"
+  },
+  "226": {
+   "i": 226,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "explaining reason"
+  },
+  "227": {
+   "i": 227,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "energetic confirmation"
+  },
+  "228": {
+   "i": 228,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "resolute tone"
+  },
+  "229": {
+   "i": 229,
+   "emotion": "serious",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "determined to work hard"
+  },
+  "230": {
+   "i": 230,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "narrating time passing"
+  },
+  "231": {
+   "i": 231,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "narrating nightfall"
+  },
+  "232": {
+   "i": 232,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "describing posture"
+  },
+  "233": {
+   "i": 233,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "observing"
+  },
+  "234": {
+   "i": 234,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "feeling guilty"
+  },
+  "235": {
+   "i": 235,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "internal conflict"
+  },
+  "236": {
+   "i": 236,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "point of no return"
+  },
+  "237": {
+   "i": 237,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "impressed by hard work"
+  },
+  "238": {
+   "i": 238,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "recalling balance"
+  },
+  "239": {
+   "i": 239,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "warning about overwork"
+  },
+  "240": {
+   "i": 240,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "advising rest"
+  },
+  "241": {
+   "i": 241,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "acknowledging master"
+  },
+  "242": {
+   "i": 242,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "recalling teachings"
+  },
+  "243": {
+   "i": 243,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "recalling steps"
+  },
+  "244": {
+   "i": 244,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "recalling steps"
+  },
+  "245": {
+   "i": 245,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "recalling final step"
+  },
+  "246": {
+   "i": 246,
+   "emotion": "serious",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "young",
+   "delivery": "focusing deeply"
+  },
+  "247": {
+   "i": 247,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "looking inward"
+  },
+  "248": {
+   "i": 248,
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "concentrating"
+  },
+  "249": {
+   "i": 249,
+   "emotion": "surprised",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "surprised at sudden warmth"
+  },
+  "250": {
+   "i": 250,
+   "emotion": "happy",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "young",
+   "delivery": "feeling the warmth"
+  },
+  "251": {
+   "i": 251,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "young",
+   "delivery": "feeling flow"
+  },
+  "252": {
+   "i": 252,
+   "emotion": "surprised",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "young",
+   "delivery": "shocked realization"
+  },
+  "253": {
+   "i": 253,
+   "emotion": "happy",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "young",
+   "delivery": "triumphant realization"
+  }
+ },
+ "script": [
+  {
+   "start": 1.9,
+   "en": "Isekai'd: no system, zero talent,",
+   "vi": "Xuyên không: chẳng hệ thống, chẳng tài,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 4.3,
+   "en": "he just hides in a tiny village,",
+   "vi": "đành rúc trong làng nhỏ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 5.5,
+   "en": "never even steps out the gate,",
+   "vi": "cửa cũng chẳng dám bước ra,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 6.9,
+   "en": "scared a beast'll slap him flat.",
+   "vi": "sợ yêu thú vả phát bẹp dí.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 9.2,
+   "en": "He planned to coast through life,",
+   "vi": "Định nằm thẳng cả đời,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 10.8,
+   "en": "till a genius took him for a hidden master.",
+   "vi": "ai ngờ bị thằng ngáo tưởng là cao nhân.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 13.6,
+   "en": "Out of options,",
+   "vi": "Hết cách,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 14.5,
+   "en": "he made up a fake technique…",
+   "vi": "đành bịa đại một bộ công pháp…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 15.8,
+   "en": "and the kid actually mastered it!",
+   "vi": "ai dè đồ đệ luyện thành thật!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 23.4,
+   "en": "Ten years isekai'd,",
+   "vi": "Xuyên không mười năm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 24.2,
+   "en": "and I can't even leave this village.",
+   "vi": "mà cái làng này còn chưa ra nổi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 26.2,
+   "en": "The road out is deadly,",
+   "vi": "Đường ra làng nguy hiểm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 27.6,
+   "en": "tigers and monsters everywhere.",
+   "vi": "hổ dữ yêu thú đầy rẫy.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 29.2,
+   "en": "Now I'm the last guy left here.",
+   "vi": "Giờ cả làng chỉ còn mỗi mình tôi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 31.6,
+   "en": "I thought I'd be like web-novel heroes:",
+   "vi": "Cứ tưởng mình sẽ như main truyện mạng:",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 34.1,
+   "en": "\"One sword chills nineteen lands,",
+   "vi": "\"Một kiếm lạnh mười chín châu,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 35.6,
+   "en": "sword aura across ten thousand miles!\"",
+   "vi": "kiếm khí tung hoành vạn dặm!\"",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 37.9,
+   "en": "One sword chills nineteen lands…",
+   "vi": "Một kiếm lạnh mười chín châu…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 39.5,
+   "en": "sword aura… ten thousand miles…",
+   "vi": "kiếm khí… tung hoành vạn dặm…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 41.3,
+   "en": "Hmph hmph hmph!",
+   "vi": "Hừ hừ hừ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 43.2,
+   "en": "Heaven rewards the stubborn!",
+   "vi": "Trời không phụ người có lòng!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 44.5,
+   "en": "I finally found a master!",
+   "vi": "Cuối cùng cũng tìm được cao nhân!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 48.8,
+   "en": "Senior, I finally found you!",
+   "vi": "Tiền bối, cuối cùng con cũng tìm ra người!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 50.6,
+   "en": "Please take me as your disciple,",
+   "vi": "Xin người nhận con làm đồ đệ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 51.9,
+   "en": "teach me your legendary art!",
+   "vi": "truyền cho con thần công tuyệt thế!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 54.3,
+   "en": "Huh?",
+   "vi": "Hả?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 55.2,
+   "en": "Where'd this genius come from?",
+   "vi": "Thằng ngáo này ở đâu chui ra vậy?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 59.0,
+   "en": "Since childhood I've sought the true martial path!",
+   "vi": "Từ nhỏ con đã quyết tìm võ đạo chân chính!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 61.2,
+   "en": "I'm Xu Yan of Donghe County.",
+   "vi": "Vãn bối là Hứa Viêm, quận Đông Hà.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 62.9,
+   "en": "Please accept me as your disciple!",
+   "vi": "Mong tiền bối nhận con làm đồ đệ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 64.4,
+   "en": "Teach YOU martial arts?",
+   "vi": "Dạy cậu võ công á?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 66.5,
+   "en": "I'm looking for someone to teach ME!",
+   "vi": "Tôi còn đang đi tìm người dạy tôi đây!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 69.3,
+   "en": "I'm no hidden master,",
+   "vi": "Tôi không phải cao nhân ẩn thế,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 70.5,
+   "en": "and I know zero cultivation.",
+   "vi": "tu luyện cũng mù tịt.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 72.3,
+   "en": "You've got the wrong guy.",
+   "vi": "Cậu nhầm người rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 73.6,
+   "en": "Look at this place:",
+   "vi": "Nhìn nơi này xem:",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 74.8,
+   "en": "such lovely scenery!",
+   "vi": "phong cảnh hữu tình!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 75.7,
+   "en": "Clearly a hermit's secret retreat!",
+   "vi": "Rõ là chốn ẩn cư của cao nhân!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 77.5,
+   "en": "Don't fool me, Senior,",
+   "vi": "Tiền bối đừng lừa con,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 78.7,
+   "en": "you must be a hidden master!",
+   "vi": "người chắc chắn là cao nhân ẩn thế!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 80.1,
+   "en": "Please take me in!",
+   "vi": "Xin hãy nhận con!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 81.3,
+   "en": "I'll never let you down!",
+   "vi": "Con tuyệt đối không phụ lòng người!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 83.0,
+   "en": "Did hunting for masters fry his brain?",
+   "vi": "Đi tìm cao nhân tới hỏng luôn não à?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 85.9,
+   "en": "I'm not a hidden master!",
+   "vi": "Tôi không phải cao nhân!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 87.1,
+   "en": "I can't cultivate either,",
+   "vi": "Tôi cũng chẳng biết tu luyện,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 88.5,
+   "en": "and I don't take disciples. Go home.",
+   "vi": "càng không nhận đồ đệ. Về đi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 91.8,
+   "en": "Say no more, Senior, I get it!",
+   "vi": "Tiền bối khỏi nói, con hiểu rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 94.1,
+   "en": "Becoming a disciple is a big deal,",
+   "vi": "Bái sư là chuyện hệ trọng,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 95.4,
+   "en": "can't do it sloppily!",
+   "vi": "sao có thể qua loa!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 96.4,
+   "en": "I'll go fetch proper gifts!",
+   "vi": "Con về chuẩn bị lễ bái sư ngay!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 99.6,
+   "en": "What the heck…",
+   "vi": "Cái quái gì vậy…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 100.6,
+   "en": "This kid's brain runs on a different OS.",
+   "vi": "Não thằng này chạy bằng hệ điều hành khác à.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 106.1,
+   "en": "Half a month later.",
+   "vi": "Nửa tháng sau.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 107.1,
+   "en": "Guess that kid's not coming back.",
+   "vi": "Chắc thằng nhóc đó không quay lại đâu.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 109.0,
+   "en": "Should've asked him how",
+   "vi": "Biết thế hỏi nó xem",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 110.2,
+   "en": "to get out of this village.",
+   "vi": "làm sao ra khỏi cái làng này.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 112.9,
+   "en": "Senior!",
+   "vi": "Tiền bối!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 113.3,
+   "en": "Here's 300 taels of gold!",
+   "vi": "Đây là ba trăm lượng vàng!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 115.4,
+   "en": "I know such shiny trinkets",
+   "vi": "Con biết mấy thứ vàng bạc tầm thường",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 117.0,
+   "en": "are beneath your notice,",
+   "vi": "chẳng lọt nổi mắt người,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 118.3,
+   "en": "but a disciple must bring gifts.",
+   "vi": "nhưng lễ bái sư thì không thể thiếu.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 119.7,
+   "en": "A small token of respect.",
+   "vi": "Chút lòng thành của vãn bối.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 121.5,
+   "en": "Gold is nice…",
+   "vi": "Vàng thì thơm thật…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 122.1,
+   "en": "but you need skills to keep it.",
+   "vi": "nhưng phải có bản lĩnh mới giữ được.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 123.9,
+   "en": "Look, I don't take disciples,",
+   "vi": "Nghe này, tôi không nhận đồ đệ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 125.2,
+   "en": "and I'm no hidden master.",
+   "vi": "cũng chẳng phải cao nhân.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 126.6,
+   "en": "Take it back.",
+   "vi": "Cầm về đi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 127.3,
+   "en": "I'm barely older than you!",
+   "vi": "Tôi có hơn cậu mấy tuổi đâu!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 129.8,
+   "en": "You may look young, Senior,",
+   "vi": "Tiền bối trông thì trẻ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 131.3,
+   "en": "but your power must be immense—",
+   "vi": "nhưng tu vi ắt đã thành,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 133.0,
+   "en": "that's why you stay youthful!",
+   "vi": "nên mới trẻ mãi không già!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 134.3,
+   "en": "Yes, that must be it!",
+   "vi": "Đúng, chắc chắn là vậy!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 135.7,
+   "en": "This is my family's millennial ginseng,",
+   "vi": "Đây là sâm nghìn năm gia truyền nhà con,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 137.8,
+   "en": "my second disciple gift.",
+   "vi": "lễ bái sư thứ hai.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 139.5,
+   "en": "And this nine-leaf spirit mushroom,",
+   "vi": "Còn đây là Cửu Diệp Nguyên Chi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 140.8,
+   "en": "my third gift.",
+   "vi": "lễ thứ ba.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 142.3,
+   "en": "Please accept them, Senior!",
+   "vi": "Mong tiền bối nhận cho!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 143.6,
+   "en": "Ooh.",
+   "vi": "Ồ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 144.3,
+   "en": "The village elders used to say",
+   "vi": "Nghe mấy cụ trong làng kể",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 145.8,
+   "en": "this ginseng gives the dying",
+   "vi": "củ sâm này giúp người sắp chết",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 147.5,
+   "en": "three more days of life,",
+   "vi": "sống thêm ba ngày,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 149.3,
+   "en": "and adds years to anyone else.",
+   "vi": "người thường ăn thì kéo dài tuổi thọ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 150.7,
+   "en": "And the mushroom is even crazier:",
+   "vi": "Còn cây nấm này còn bá đạo hơn:",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 152.8,
+   "en": "no illness ever,",
+   "vi": "ăn vào bách bệnh không xâm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 153.9,
+   "en": "sharp mind forever,",
+   "vi": "tinh thần minh mẫn,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 154.8,
+   "en": "twenty extra years of life!",
+   "vi": "sống thêm hai mươi năm!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 156.0,
+   "en": "Priceless treasures!",
+   "vi": "Bảo dược hiếm có trên đời!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 157.6,
+   "en": "This kid's a rich-kid genius!",
+   "vi": "Hóa ra thằng này là cậu ấm nhà giàu!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 161.2,
+   "en": "Fine. Fate brought you here.",
+   "vi": "Thôi được. Cậu tới đây cũng là có duyên.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 163.4,
+   "en": "I'll accept you as my disciple.",
+   "vi": "Vi sư nhận cậu làm đồ đệ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 165.0,
+   "en": "Disciple Xu Yan…",
+   "vi": "Đệ tử Hứa Viêm…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 166.4,
+   "en": "greets his Master!",
+   "vi": "bái kiến sư phụ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 167.3,
+   "en": "No need for formalities.",
+   "vi": "Miễn lễ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 168.5,
+   "en": "Master, when do I learn techniques?",
+   "vi": "Sư phụ, bao giờ người truyền công pháp ạ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 171.3,
+   "en": "Disciple: acquired.",
+   "vi": "Đồ đệ: đã nhận.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 171.9,
+   "en": "As for techniques…",
+   "vi": "Còn công pháp á…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 173.0,
+   "en": "I'll just make one up.",
+   "vi": "cứ bịa đại là được.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 174.0,
+   "en": "This kid doesn't seem too bright,",
+   "vi": "Thằng này trông não không nhanh lắm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 176.7,
+   "en": "he can't tell real from fake.",
+   "vi": "chắc chẳng phân biệt được thật giả.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 178.8,
+   "en": "Whether he gets anywhere?",
+   "vi": "Còn luyện được hay không?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 180.5,
+   "en": "That's a talent problem. His.",
+   "vi": "Là do tư chất của nó thôi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 183.3,
+   "en": "I'll take you on for now,",
+   "vi": "Tạm thời ta nhận ngươi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 184.5,
+   "en": "but if you can't break through in a year,",
+   "vi": "nhưng nếu một năm mà chưa nhập môn,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 186.9,
+   "en": "then we're simply not meant to be,",
+   "vi": "thì thầy trò ta vô duyên,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 188.9,
+   "en": "and you stop bothering me.",
+   "vi": "sau này đừng làm phiền ta nữa.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 190.5,
+   "en": "Understood?",
+   "vi": "Hiểu chưa?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 191.7,
+   "en": "If I can't break through in a year,",
+   "vi": "Nếu một năm mà con không nhập môn,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 193.6,
+   "en": "that's on my bad talent,",
+   "vi": "là do tư chất con kém,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 195.1,
+   "en": "not on you, Master.",
+   "vi": "không trách sư phụ được.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 196.0,
+   "en": "I'll give up for good",
+   "vi": "Con sẽ dứt bỏ ý định,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 197.7,
+   "en": "and never bother you again!",
+   "vi": "không làm phiền người nữa!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 200.2,
+   "en": "Such self-awareness…",
+   "vi": "Ngươi có giác ngộ như vậy,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 201.3,
+   "en": "how rare.",
+   "vi": "thật hiếm có.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 202.3,
+   "en": "Forget a year,",
+   "vi": "Một năm gì chứ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 203.5,
+   "en": "you'll never break through.",
+   "vi": "cả đời cậu cũng không nhập môn nổi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 205.3,
+   "en": "I'm making it all up.",
+   "vi": "Toàn tôi bịa đấy.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 206.0,
+   "en": "If you break through,",
+   "vi": "Cậu mà nhập môn được,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 206.7,
+   "en": "that'd be a miracle.",
+   "vi": "thì đúng là có ma.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 207.9,
+   "en": "Disciple, here is your cultivation method.",
+   "vi": "Đồ nhi, giờ vi sư truyền cho con công pháp.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 210.2,
+   "en": "Listen well.",
+   "vi": "Nghe cho kỹ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 211.8,
+   "en": "The martial path",
+   "vi": "Võ đạo",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 212.5,
+   "en": "is training skin, bones, and organs.",
+   "vi": "chẳng qua là luyện da, luyện xương, luyện tạng.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 214.8,
+   "en": "It begins with sensing your qi and blood.",
+   "vi": "Bắt đầu từ cảm ứng khí huyết.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 216.3,
+   "en": "Only after sensing it",
+   "vi": "Cảm ứng được khí huyết rồi",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 217.4,
+   "en": "can you start Skin Training.",
+   "vi": "mới bước vào luyện da.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 219.3,
+   "en": "Skin Training, as the name says,",
+   "vi": "Luyện da, đúng như tên gọi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 220.5,
+   "en": "tempers the skin.",
+   "vi": "là tôi luyện lớp da.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 221.3,
+   "en": "Once Skin Training is complete,",
+   "vi": "Một khi luyện da đại thành,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 222.7,
+   "en": "it's tough as iron.",
+   "vi": "da cứng như sắt.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 223.4,
+   "en": "Normal blades can't scratch you.",
+   "vi": "Đao kiếm thường không làm xước nổi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 226.6,
+   "en": "Whoa!",
+   "vi": "Ồ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 227.3,
+   "en": "That amazing?",
+   "vi": "Lợi hại vậy sao?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 227.9,
+   "en": "This is the real martial path!",
+   "vi": "Đây đúng là võ đạo chân chính!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 229.5,
+   "en": "Master, does Skin Training mean I've broken through?",
+   "vi": "Sư phụ, luyện da xong là nhập môn rồi ạ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 232.2,
+   "en": "Heh.",
+   "vi": "Hề.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 233.3,
+   "en": "I'm bluffing anyway,",
+   "vi": "Đằng nào cũng chém gió,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 234.7,
+   "en": "might as well bluff bigger.",
+   "vi": "thì chém to luôn cho máu.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 236.8,
+   "en": "Of course not.",
+   "vi": "Đương nhiên là chưa.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 237.9,
+   "en": "Skin, bones, organs…",
+   "vi": "Luyện da, xương, tạng…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 239.3,
+   "en": "that's just the foundation.",
+   "vi": "chỉ là nền móng của võ đạo thôi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 241.5,
+   "en": "None of that counts, Master?",
+   "vi": "Mấy cái đó còn chưa tính ạ, sư phụ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 243.0,
+   "en": "Then what counts as breaking through?",
+   "vi": "Vậy thế nào mới là nhập môn?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 244.7,
+   "en": "Breaking through?",
+   "vi": "Nhập môn ư?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 245.3,
+   "en": "When your organs are perfected,",
+   "vi": "Khi luyện tạng viên mãn,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 246.5,
+   "en": "your qi circles the whole body,",
+   "vi": "khí huyết vận hành một chu thiên,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 247.9,
+   "en": "and your body undergoes a small rebirth,",
+   "vi": "nhục thân hoàn thành một lần lột xác nhỏ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 249.5,
+   "en": "then you've broken through.",
+   "vi": "mới gọi là nhập môn.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 250.7,
+   "en": "And after that?",
+   "vi": "Thế sau khi nhập môn thì sao ạ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 252.1,
+   "en": "What's the next stage?",
+   "vi": "Tiểu thành thế nào?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 253.0,
+   "en": "And the one after?",
+   "vi": "Đại thành thế nào?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 255.6,
+   "en": "So many questions!",
+   "vi": "Hỏi gì mà lắm thế!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 256.9,
+   "en": "I haven't made that part up yet!",
+   "vi": "Phần sau tôi còn chưa kịp bịa!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 258.8,
+   "en": "How would I know?",
+   "vi": "Tôi biết đâu được?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 259.6,
+   "en": "Enough. You haven't even started,",
+   "vi": "Thôi. Nhập môn còn chưa xong,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 261.3,
+   "en": "don't ask so much.",
+   "vi": "đừng hỏi nhiều.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 262.2,
+   "en": "Don't run before you can walk.",
+   "vi": "Chớ có ham cao vọng xa.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 264.0,
+   "en": "Cultivation needs patience.",
+   "vi": "Tu luyện phải biết nhẫn nại.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 265.3,
+   "en": "A restless heart ruins practice.",
+   "vi": "Tâm nóng nảy là hỏng việc tu hành.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 267.2,
+   "en": "Now go and train.",
+   "vi": "Xuống tu luyện đi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 268.5,
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 272.9,
+   "en": "Don't blame me for scamming you, kid,",
+   "vi": "Đồ nhi đừng trách vi sư lừa con,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 275.2,
+   "en": "you just paid way too much.",
+   "vi": "tại con đưa nhiều quá thôi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 276.9,
+   "en": "Hehehe!",
+   "vi": "Hề hề hề!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 278.7,
+   "en": "How do I sense my qi and blood?",
+   "vi": "Làm sao mới cảm ứng được khí huyết đây?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 288.7,
+   "en": "A few hours later.",
+   "vi": "Vài canh giờ sau.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 289.6,
+   "en": "Wonder how my precious disciple is doing.",
+   "vi": "Không biết đồ đệ cưng luyện tới đâu rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 292.2,
+   "en": "Sure, the method's made up,",
+   "vi": "Công pháp tuy là bịa,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 293.8,
+   "en": "but as a responsible master,",
+   "vi": "nhưng là một sư phụ có trách nhiệm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 295.8,
+   "en": "I should still give some pointers.",
+   "vi": "vẫn nên chỉ điểm một chút.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 302.6,
+   "en": "Ahem.",
+   "vi": "E hèm.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 303.6,
+   "en": "Disciple, steady your horse stance.",
+   "vi": "Đồ nhi, đứng tấn cho vững.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 305.1,
+   "en": "Adjust your breathing,",
+   "vi": "Điều chỉnh hơi thở,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 305.9,
+   "en": "calm your mind,",
+   "vi": "tĩnh tâm định khí,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 306.7,
+   "en": "focus on your core,",
+   "vi": "ý thủ đan điền,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 307.5,
+   "en": "sense your qi and blood.",
+   "vi": "cảm ứng khí huyết bản thân.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 308.8,
+   "en": "The method is about stillness.",
+   "vi": "Pháp tu luyện cốt ở chữ tĩnh.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 310.7,
+   "en": "Keep your heart calm,",
+   "vi": "Con phải tâm bình khí hòa,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 311.9,
+   "en": "feel it carefully.",
+   "vi": "cảm ngộ thật kỹ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 312.9,
+   "en": "Once you sense it,",
+   "vi": "Cảm ứng được rồi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 313.7,
+   "en": "try moving the qi and blood",
+   "vi": "thử điều động khí huyết",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 315.3,
+   "en": "to temper your whole skin,",
+   "vi": "tôi luyện da toàn thân,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 316.5,
+   "en": "and enter Skin Training.",
+   "vi": "bước vào giai đoạn luyện da.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 318.0,
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 319.1,
+   "en": "Practice is up to you.",
+   "vi": "Tu hành là ở bản thân.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 320.3,
+   "en": "Feel it out yourself.",
+   "vi": "Con tự cảm ngộ đi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 321.2,
+   "en": "Rest when you're tired.",
+   "vi": "Mệt thì nghỉ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 322.1,
+   "en": "Balance work and rest,",
+   "vi": "Phải biết làm đi đôi với nghỉ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 323.1,
+   "en": "don't rush it.",
+   "vi": "không được nóng vội.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 324.2,
+   "en": "Understood?",
+   "vi": "Con hiểu chưa?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 325.3,
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 326.3,
+   "en": "I understand!",
+   "vi": "Đệ tử đã hiểu!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 327.3,
+   "en": "Good. Train hard.",
+   "vi": "Ừ, chăm chỉ luyện đi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 334.9,
+   "en": "This mushroom: no illness ever,",
+   "vi": "Cây nấm này ăn vào bách bệnh không xâm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 336.9,
+   "en": "twenty extra years…",
+   "vi": "sống thêm hai mươi năm…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 338.1,
+   "en": "wonder if they oversold it.",
+   "vi": "chả biết có nói quá không.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 339.9,
+   "en": "There's a bit left—",
+   "vi": "Còn thừa một ít,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 340.7,
+   "en": "I'll save it for my precious disciple.",
+   "vi": "để dành cho đồ đệ cưng vậy.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 342.9,
+   "en": "Master, I still can't sense my qi.",
+   "vi": "Sư phụ, con vẫn chưa cảm ứng được khí huyết.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 344.9,
+   "en": "That's fine. On the martial path,",
+   "vi": "Không sao, võ đạo một đường,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 346.3,
+   "en": "persistence is key.",
+   "vi": "quý ở kiên trì.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 347.1,
+   "en": "You've got a whole year. Eat first.",
+   "vi": "Con còn cả năm cơ mà. Ăn cơm trước đã.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 349.7,
+   "en": "Thank you, Master!",
+   "vi": "Đa tạ sư phụ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 351.0,
+   "en": "Master, sensing qi",
+   "vi": "Sư phụ, cảm ứng khí huyết",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 352.5,
+   "en": "and breaking through…",
+   "vi": "rồi tu luyện nhập môn…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 353.6,
+   "en": "how long does it usually take?",
+   "vi": "thường mất bao lâu ạ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 355.0,
+   "en": "The ancient prodigies…",
+   "vi": "Thiên kiêu thời xưa…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 355.8,
+   "en": "finished skin in five days,",
+   "vi": "năm ngày luyện xong da,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 357.4,
+   "en": "organs in fifteen,",
+   "vi": "mười lăm ngày luyện xong tạng,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 358.9,
+   "en": "about a month in total.",
+   "vi": "tầm một tháng là xong.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 362.2,
+   "en": "I can't even sense qi today,",
+   "vi": "Tới giờ con còn chưa cảm ứng nổi khí huyết,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 364.5,
+   "en": "let alone finish skin.",
+   "vi": "nói gì tới luyện da.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 365.7,
+   "en": "I don't think I can do it.",
+   "vi": "Chắc con không làm được rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 367.1,
+   "en": "Is my talent that bad?",
+   "vi": "Chẳng lẽ tư chất con kém lắm sao?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 368.4,
+   "en": "Don't stress about it.",
+   "vi": "Con cũng không cần sốt ruột.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 369.6,
+   "en": "Ancient prodigies",
+   "vi": "Thiên kiêu thời xưa",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 370.4,
+   "en": "were one in ten thousand.",
+   "vi": "vạn người mới có một.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 371.3,
+   "en": "If you break through within a year,",
+   "vi": "Chỉ cần một năm nhập môn được,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 372.6,
+   "en": "that's a pass in my book.",
+   "vi": "trong mắt vi sư cũng là đạt rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 375.0,
+   "en": "Don't worry, Master,",
+   "vi": "Sư phụ yên tâm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 375.9,
+   "en": "I'll break through within a year,",
+   "vi": "đệ tử nhất định nhập môn trong một năm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 377.7,
+   "en": "I won't waste your effort!",
+   "vi": "tuyệt không phụ khổ tâm của người!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 379.2,
+   "en": "With that attitude,",
+   "vi": "Con có giác ngộ ấy,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 380.3,
+   "en": "I'm truly pleased.",
+   "vi": "vi sư rất là an ủi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 381.6,
+   "en": "Worth bending my rules to take you in.",
+   "vi": "Không uổng vi sư phá lệ nhận con làm đồ đệ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 383.9,
+   "en": "Then I'll go train, Master.",
+   "vi": "Vậy con đi tu luyện đây, sư phụ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 385.7,
+   "en": "Train right here,",
+   "vi": "Con cứ luyện ngay tại đây,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 387.1,
+   "en": "so I can guide you.",
+   "vi": "vi sư tiện chỉ điểm.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 388.9,
+   "en": "Yes, Master!",
+   "vi": "Vâng, sư phụ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 393.3,
+   "en": "I must train hard,",
+   "vi": "Nhất định phải chăm chỉ tu luyện,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 394.6,
+   "en": "and not waste Master's effort!",
+   "vi": "không được phụ lòng sư phụ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 401.5,
+   "en": "Time flies in cultivation.",
+   "vi": "Tu luyện không biết ngày tháng.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 402.5,
+   "en": "Before he knew it, night fell.",
+   "vi": "Chớp mắt trời đã tối.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 403.9,
+   "en": "Xu Yan was still holding his stance.",
+   "vi": "Hứa Viêm vẫn đứng tấn tu luyện.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 405.7,
+   "en": "Shrimp watched him,",
+   "vi": "Tôm Nõn nhìn Hứa Viêm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 406.6,
+   "en": "feeling guilty.",
+   "vi": "trong lòng không nỡ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 407.4,
+   "en": "He didn't want to lie,",
+   "vi": "Hắn không muốn lừa người,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 408.2,
+   "en": "but there was no turning back now.",
+   "vi": "nhưng giờ đã không còn đường lui.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 410.8,
+   "en": "This dummy really works hard.",
+   "vi": "Thằng ngốc này chăm thật.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 412.9,
+   "en": "Cultivation needs balance.",
+   "vi": "Tu luyện chú trọng làm đi đôi với nghỉ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 414.6,
+   "en": "Overwork damages your foundation.",
+   "vi": "Quá sức lại tổn hại căn cơ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 416.6,
+   "en": "Rest when it's time to rest.",
+   "vi": "Lúc cần nghỉ thì phải nghỉ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 418.7,
+   "en": "Yes, Master, I understand.",
+   "vi": "Vâng, sư phụ, con biết rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 425.6,
+   "en": "Master said: spirit over form.",
+   "vi": "Sư phụ nói trọng ý không trọng hình.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 428.3,
+   "en": "Sense the qi and blood,",
+   "vi": "Cảm ứng khí huyết,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 429.3,
+   "en": "move the qi and blood,",
+   "vi": "điều động khí huyết,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 430.3,
+   "en": "temper the skin…",
+   "vi": "tôi luyện da thịt…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 431.4,
+   "en": "Xu Yan focused his mind,",
+   "vi": "Hứa Viêm thu liễm tâm thần,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 432.6,
+   "en": "feeling deep within himself.",
+   "vi": "cẩn thận cảm ứng bản thân.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 433.9,
+   "en": "Sense the qi and blood…",
+   "vi": "Cảm ứng khí huyết…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 434.9,
+   "en": "Suddenly, warmth rose in his chest,",
+   "vi": "Bỗng một luồng ấm nóng dâng lên trong ngực,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 437.3,
+   "en": "soft and warm,",
+   "vi": "ấm áp lan tỏa,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 438.2,
+   "en": "flowing with every breath.",
+   "vi": "như đang chảy theo từng hơi thở.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 440.3,
+   "en": "Th-this is qi and blood?!",
+   "vi": "Đây… đây là khí huyết?!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 441.6,
+   "en": "I… I sensed it!",
+   "vi": "Con… con cảm ứng được rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  }
+ ]
+}
