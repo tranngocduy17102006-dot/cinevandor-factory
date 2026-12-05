@@ -53,17 +53,5 @@ try:
 except Exception:
     log["vieneu_fail"] = traceback.format_exc()[-1500:]
 
-# C) F5-TTS Vietnamese (community fine-tune), using its own sample voice if the repo ships one
-try:
-    sh(sys.executable, "-m", "pip", "install", "-q", "f5-tts", "huggingface_hub")
-    from huggingface_hub import list_repo_files, hf_hub_download
-    repo = "hynt/F5-TTS-Vietnamese-ViVoice"
-    files = list_repo_files(repo); log["f5_files"] = files[:40]
-    ck = next((f for f in files if f.endswith((".pt", ".safetensors"))), None)
-    vocab = next((f for f in files if f.endswith(".txt") and "vocab" in f), None)
-    log["f5_pick"] = [ck, vocab]
-except Exception:
-    log["f5_fail"] = traceback.format_exc()[-800:]
-
 json.dump(log, open(f"{O}/log.json", "w"), ensure_ascii=False, indent=1)
 print(json.dumps(log, ensure_ascii=False, indent=1)[:4000])
