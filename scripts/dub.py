@@ -419,7 +419,11 @@ def main(job_dir):
     report, f0s = {}, {}
     for lang in [l for l in ("en", "vi") if l in job.get("engines", {"en": 1, "vi": 1})]:
         eng = engines.get(lang, engine)
-        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team") else {}
+        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team", "human") else {}
+        hum = {}
+        if eng == "human":  # the user's own recordings, matched to lines and styled per character
+            from team import human
+            hum = human.prepare(job_dir, lines, work, HAS_RUBBERBAND)
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
         peaks_left = job.get("team", {}).get("peak_limit", 25) if job.get("team") else 0
         mos, gains = {}, {}
@@ -514,6 +518,17 @@ def main(job_dir):
                             conv = raw.with_name(raw.stem + "_vc.wav"); chatterbox_vc(raw, ref, conv); raw = conv
                         except Exception:
                             pass
+            elif eng == "human":
+                genders[i] = ln.get("gender", "m")
+                if i in hum:
+                    raw = hum[i]
+                    used.setdefault(lang, "human recording (styled per character)")
+                else:
+                    raw = work / f"{lang}_{i:03d}.mp3"
+                    if edge_tts(ln[lang], "vi-VN-NamMinhNeural|+4%|+0Hz", raw) is None:
+                        skipped.append(i)
+                        continue
+                    used[f"line{i}"] = "edge (no recording matched)"
             elif eng == "chatterbox":
                 lref, ldur = line_refs[i]
                 ref = lref if ldur >= 2.5 else char_refs[ln["speaker"]]

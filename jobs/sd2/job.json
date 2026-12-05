@@ -3,7 +3,7 @@
  "video": "video.mp4",
  "duration": 489.17,
  "engines": {
-  "vi": "team"
+  "vi": "human"
  },
  "edge_voices": {
   "vi": {
@@ -31,1387 +31,1811 @@
    "zh_end": 7.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Cả nhà ơi, nhìn tôi hóa trang cương thi có giống không?"
+   "vi": "Cả nhà ơi, nhìn tôi hóa trang cương thi có giống không?",
+   "idx": 0,
+   "role": "XUNG"
   },
   {
    "start": 7.2,
    "zh_end": 9.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Tối nay tôi sẽ tới Thanh Phong Quán,"
+   "vi": "Tối nay tôi sẽ tới Thanh Phong Quán,",
+   "idx": 1,
+   "role": "XUNG"
   },
   {
    "start": 9.1,
    "zh_end": 11.1,
    "speaker": "auto",
    "en": "",
-   "vi": "bóc phốt lão đạo sĩ giả thần giả quỷ!"
+   "vi": "bóc phốt lão đạo sĩ giả thần giả quỷ!",
+   "idx": 2,
+   "role": "XUNG"
   },
   {
    "start": 12.2,
    "zh_end": 14.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Hóa trang cương thi đi dọa đạo sĩ?!"
+   "vi": "Hóa trang cương thi đi dọa đạo sĩ?!",
+   "idx": 4,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 14.4,
    "zh_end": 16.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Ai nghĩ ra kiểu bóc phốt này vậy?"
+   "vi": "Ai nghĩ ra kiểu bóc phốt này vậy?",
+   "idx": 5,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 16.6,
    "zh_end": 18.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Kích thích quá đấy!"
+   "vi": "Kích thích quá đấy!",
+   "idx": 6,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 18.8,
    "zh_end": 20.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Streamer bớt bớt lại đi!"
+   "vi": "Streamer bớt bớt lại đi!",
+   "idx": 7,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 20.6,
    "zh_end": 22.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Lỡ đụng phải đạo trưởng thật"
+   "vi": "Lỡ đụng phải đạo trưởng thật",
+   "idx": 8,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 22.2,
    "zh_end": 23.5,
    "speaker": "auto",
    "en": "",
-   "vi": "là bị thu luôn đấy nhé!"
+   "vi": "là bị thu luôn đấy nhé!",
+   "idx": 9,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 23.5,
    "zh_end": 24.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Yên tâm đi cả nhà,"
+   "vi": "Yên tâm đi cả nhà,",
+   "idx": 10,
+   "role": "XUNG"
   },
   {
    "start": 24.8,
    "zh_end": 27.3,
    "speaker": "auto",
    "en": "",
-   "vi": "thời buổi này làm gì còn đạo sĩ thật!"
+   "vi": "thời buổi này làm gì còn đạo sĩ thật!",
+   "idx": 11,
+   "role": "XUNG"
   },
   {
    "start": 27.3,
    "zh_end": 30.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Chuyến này anh đi là để bóc phốt cho anh em!"
+   "vi": "Chuyến này anh đi là để bóc phốt cho anh em!",
+   "idx": 12,
+   "role": "XUNG"
   },
   {
    "start": 30.6,
    "zh_end": 32.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Hôm nay không dọa lão ta tè ra quần,"
+   "vi": "Hôm nay không dọa lão ta tè ra quần,",
+   "idx": 13,
+   "role": "XUNG"
   },
   {
    "start": 32.1,
    "zh_end": 33.2,
    "speaker": "auto",
    "en": "",
-   "vi": "thì phải dọa tới mức tiêu chảy!"
+   "vi": "thì phải dọa tới mức tiêu chảy!",
+   "idx": 14,
+   "role": "XUNG"
   },
   {
    "start": 33.3,
    "zh_end": 35.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Cả nhà theo bước chân tôi nhé,"
+   "vi": "Cả nhà theo bước chân tôi nhé,",
+   "idx": 15,
+   "role": "XUNG"
   },
   {
    "start": 35.6,
    "zh_end": 36.9,
    "speaker": "auto",
    "en": "",
-   "vi": "mục tiêu: Thanh Phong Quán!"
+   "vi": "mục tiêu: Thanh Phong Quán!",
+   "idx": 16,
+   "role": "XUNG"
   },
   {
    "start": 44.7,
    "zh_end": 47.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Mới có sáu ngày,"
+   "vi": "Mới có sáu ngày,",
+   "idx": 18,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 47.1,
    "zh_end": 49.5,
    "speaker": "auto",
    "en": "",
-   "vi": "mà tôi già thêm sáu mươi tuổi."
+   "vi": "mà tôi già thêm sáu mươi tuổi.",
+   "idx": 19,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 49.9,
    "zh_end": 55.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Tiền mua mạng bảy ngày ở thế giới này tà môn quá!"
+   "vi": "Tiền mua mạng bảy ngày ở thế giới này tà môn quá!",
+   "idx": 20,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 55.1,
    "zh_end": 57.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Không có gì bất ngờ,"
+   "vi": "Không có gì bất ngờ,",
+   "idx": 21,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 57.2,
    "zh_end": 62.1,
    "speaker": "auto",
    "en": "",
-   "vi": "thì đêm nay giờ Tý thứ đó sẽ tới đòi mạng tôi."
+   "vi": "thì đêm nay giờ Tý thứ đó sẽ tới đòi mạng tôi.",
+   "idx": 22,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 64.5,
    "zh_end": 68.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Sư phụ, con bị người hại chết rồi!"
+   "vi": "Sư phụ, con bị người hại chết rồi!",
+   "idx": 23,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 71.5,
    "zh_end": 75.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Đồ nhi, vi sư sắp tọa hóa rồi."
+   "vi": "Đồ nhi, vi sư sắp tọa hóa rồi.",
+   "idx": 25,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 75.2,
    "zh_end": 79.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Trọng trách chấn hưng Thanh Phong Quán giao cho con đấy."
+   "vi": "Trọng trách chấn hưng Thanh Phong Quán giao cho con đấy.",
+   "idx": 26,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 79.3,
    "zh_end": 80.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Hả?"
+   "vi": "Hả?",
+   "idx": 27,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 80.4,
    "zh_end": 82.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Ban ngày thầy chẳng vừa thay khách hành hương"
+   "vi": "Ban ngày thầy chẳng vừa thay khách hành hương",
+   "idx": 28,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 82.3,
    "zh_end": 84.1,
    "speaker": "auto",
    "en": "",
-   "vi": "nhận cái tiền mua mạng bảy ngày đó,"
+   "vi": "nhận cái tiền mua mạng bảy ngày đó,",
+   "idx": 29,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 84.1,
    "zh_end": 86.3,
    "speaker": "auto",
    "en": "",
-   "vi": "còn tuyên bố cứng với quỷ mua mạng tới cùng mà?"
+   "vi": "còn tuyên bố cứng với quỷ mua mạng tới cùng mà?",
+   "idx": 30,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 86.3,
    "zh_end": 87.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Kết quả mới tới tối,"
+   "vi": "Kết quả mới tới tối,",
+   "idx": 31,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 87.6,
    "zh_end": 88.8,
    "speaker": "auto",
    "en": "",
-   "vi": "thầy đã sắp ngủm rồi?"
+   "vi": "thầy đã sắp ngủm rồi?",
+   "idx": 32,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 89.9,
    "zh_end": 92.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Là lão đạo học nghệ không tinh,"
+   "vi": "Là lão đạo học nghệ không tinh,",
+   "idx": 33,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 92.2,
    "zh_end": 94.8,
    "speaker": "auto",
    "en": "",
-   "vi": "bị quỷ mua mạng mượn mất thọ nguyên."
+   "vi": "bị quỷ mua mạng mượn mất thọ nguyên.",
+   "idx": 34,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 95.0,
    "zh_end": 97.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Đồ nhi, báo thù cho thầy!"
+   "vi": "Đồ nhi, báo thù cho thầy!",
+   "idx": 35,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 98.3,
    "zh_end": 101.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Sư phụ, đến thầy còn không đánh lại nó,"
+   "vi": "Sư phụ, đến thầy còn không đánh lại nó,",
+   "idx": 36,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 101.4,
    "zh_end": 102.6,
    "speaker": "auto",
    "en": "",
-   "vi": "thầy bảo con đi báo thù,"
+   "vi": "thầy bảo con đi báo thù,",
+   "idx": 37,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 102.6,
    "zh_end": 103.9,
    "speaker": "auto",
    "en": "",
-   "vi": "khác gì đi nộp mạng?"
+   "vi": "khác gì đi nộp mạng?",
+   "idx": 38,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 103.9,
    "zh_end": 107.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Giờ con cắt đứt quan hệ thầy trò còn kịp không?"
+   "vi": "Giờ con cắt đứt quan hệ thầy trò còn kịp không?",
+   "idx": 39,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 107.0,
    "zh_end": 109.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Đồ nhi, con không trốn được đâu."
+   "vi": "Đồ nhi, con không trốn được đâu.",
+   "idx": 40,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 109.9,
    "zh_end": 112.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Thanh Phong Quán chỉ còn thầy với con."
+   "vi": "Thanh Phong Quán chỉ còn thầy với con.",
+   "idx": 41,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 112.8,
    "zh_end": 114.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Thầy chết rồi,"
+   "vi": "Thầy chết rồi,",
+   "idx": 42,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 114.1,
    "zh_end": 116.7,
    "speaker": "auto",
    "en": "",
-   "vi": "quỷ mua mạng chắc chắn sẽ bám lấy con."
+   "vi": "quỷ mua mạng chắc chắn sẽ bám lấy con.",
+   "idx": 43,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 116.7,
    "zh_end": 118.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Nếu không diệt được nó,"
+   "vi": "Nếu không diệt được nó,",
+   "idx": 44,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 118.6,
    "zh_end": 122.9,
    "speaker": "auto",
    "en": "",
-   "vi": "thì giờ Tý bảy ngày sau là ngày giỗ của con."
+   "vi": "thì giờ Tý bảy ngày sau là ngày giỗ của con.",
+   "idx": 45,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 122.9,
    "zh_end": 123.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Cái gì?"
+   "vi": "Cái gì?",
+   "idx": 46,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 124.1,
    "zh_end": 126.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Thầy học nghệ không tinh thì thôi đi,"
+   "vi": "Thầy học nghệ không tinh thì thôi đi,",
+   "idx": 47,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 126.7,
    "zh_end": 128.4,
    "speaker": "auto",
    "en": "",
-   "vi": "còn đi chọc vào thứ đó làm gì?"
+   "vi": "còn đi chọc vào thứ đó làm gì?",
+   "idx": 48,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 128.4,
    "zh_end": 130.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Hại con phải chôn theo thầy!"
+   "vi": "Hại con phải chôn theo thầy!",
+   "idx": 49,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 130.3,
    "zh_end": 132.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Đồ nhi bảo trọng,"
+   "vi": "Đồ nhi bảo trọng,",
+   "idx": 50,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 132.9,
    "zh_end": 135.3,
    "speaker": "auto",
    "en": "",
-   "vi": "vi sư đi đây."
+   "vi": "vi sư đi đây.",
+   "idx": 51,
+   "role": "SƯ PHỤ"
   },
   {
    "start": 139.2,
    "zh_end": 143.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Xuyên không tới thế giới yêu ma hoành hành này nửa năm rồi,"
+   "vi": "Xuyên không tới thế giới yêu ma hoành hành này nửa năm rồi,",
+   "idx": 52,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 143.1,
    "zh_end": 145.1,
    "speaker": "auto",
    "en": "",
-   "vi": "ngón tay vàng không cho,"
+   "vi": "ngón tay vàng không cho,",
+   "idx": 53,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 145.2,
    "zh_end": 147.1,
    "speaker": "auto",
    "en": "",
-   "vi": "hệ thống cũng không cho."
+   "vi": "hệ thống cũng không cho.",
+   "idx": 54,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 147.3,
    "zh_end": 149.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Thà để thứ quỷ đó giết,"
+   "vi": "Thà để thứ quỷ đó giết,",
+   "idx": 55,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 149.7,
    "zh_end": 151.7,
    "speaker": "auto",
    "en": "",
-   "vi": "chẳng thà tôi tự kết liễu cho xong."
+   "vi": "chẳng thà tôi tự kết liễu cho xong.",
+   "idx": 56,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 151.7,
    "zh_end": 152.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Ting!"
+   "vi": "Ting!",
+   "idx": 57,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 152.5,
    "zh_end": 154.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Phát hiện ký chủ sắp ngủm,"
+   "vi": "Phát hiện ký chủ sắp ngủm,",
+   "idx": 58,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 154.5,
    "zh_end": 156.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Hệ thống Chấn Hưng Đạo Giáo"
+   "vi": "Hệ thống Chấn Hưng Đạo Giáo",
+   "idx": 59,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 156.0,
    "zh_end": 157.4,
    "speaker": "auto",
    "en": "",
-   "vi": "bắt đầu liên kết."
+   "vi": "bắt đầu liên kết.",
+   "idx": 60,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 157.5,
    "zh_end": 158.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Hệ thống?"
+   "vi": "Hệ thống?",
+   "idx": 61,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 158.7,
    "zh_end": 160.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Đúng là hệ thống thật!"
+   "vi": "Đúng là hệ thống thật!",
+   "idx": 62,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 160.1,
    "zh_end": 163.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Thống tử ơi, cuối cùng mày cũng tới!"
+   "vi": "Thống tử ơi, cuối cùng mày cũng tới!",
+   "idx": 63,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 163.3,
    "zh_end": 165.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Mày mà tới muộn chút nữa là tao toi rồi."
+   "vi": "Mày mà tới muộn chút nữa là tao toi rồi.",
+   "idx": 64,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 165.2,
    "zh_end": 167.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Mau nói xem mày có chức năng gì?"
+   "vi": "Mau nói xem mày có chức năng gì?",
+   "idx": 65,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 167.8,
    "zh_end": 169.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Phát hiện đạo môn thế giới này suy tàn,"
+   "vi": "Phát hiện đạo môn thế giới này suy tàn,",
+   "idx": 66,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 169.7,
    "zh_end": 171.0,
    "speaker": "auto",
    "en": "",
-   "vi": "tà ma hoành hành."
+   "vi": "tà ma hoành hành.",
+   "idx": 67,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 171.4,
    "zh_end": 173.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Ký chủ cần dưới sự trợ giúp của hệ thống,"
+   "vi": "Ký chủ cần dưới sự trợ giúp của hệ thống,",
+   "idx": 68,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 173.6,
    "zh_end": 175.1,
    "speaker": "auto",
    "en": "",
-   "vi": "phát dương văn hóa Đạo giáo,"
+   "vi": "phát dương văn hóa Đạo giáo,",
+   "idx": 69,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 175.1,
    "zh_end": 176.6,
    "speaker": "auto",
    "en": "",
-   "vi": "chấn hưng huy hoàng Đạo giáo."
+   "vi": "chấn hưng huy hoàng Đạo giáo.",
+   "idx": 70,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 176.7,
    "zh_end": 178.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Ký chủ mỗi thu được một tín đồ,"
+   "vi": "Ký chủ mỗi thu được một tín đồ,",
+   "idx": 71,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 178.6,
    "zh_end": 180.8,
    "speaker": "auto",
    "en": "",
-   "vi": "sẽ nhận được điểm danh vọng tương ứng."
+   "vi": "sẽ nhận được điểm danh vọng tương ứng.",
+   "idx": 72,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 181.0,
    "zh_end": 182.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Điểm danh vọng dùng để quay thưởng."
+   "vi": "Điểm danh vọng dùng để quay thưởng.",
+   "idx": 73,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 182.9,
    "zh_end": 184.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Được đấy, được đấy."
+   "vi": "Được đấy, được đấy.",
+   "idx": 74,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 184.4,
    "zh_end": 186.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Mày còn chức năng nào khác không?"
+   "vi": "Mày còn chức năng nào khác không?",
+   "idx": 75,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 186.5,
    "zh_end": 188.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Giờ Tý đêm nay tao toi rồi,"
+   "vi": "Giờ Tý đêm nay tao toi rồi,",
+   "idx": 76,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 188.8,
    "zh_end": 191.5,
    "speaker": "auto",
    "en": "",
-   "vi": "chắc chẳng kịp đi thu tín đồ đâu."
+   "vi": "chắc chẳng kịp đi thu tín đồ đâu.",
+   "idx": 77,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 191.7,
    "zh_end": 195.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Ký chủ có thể trảm yêu trừ ma để nhận thưởng tu vi."
+   "vi": "Ký chủ có thể trảm yêu trừ ma để nhận thưởng tu vi.",
+   "idx": 78,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 195.5,
    "zh_end": 196.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Yêu ma cảnh giới càng cao,"
+   "vi": "Yêu ma cảnh giới càng cao,",
+   "idx": 79,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 196.7,
    "zh_end": 198.2,
    "speaker": "auto",
    "en": "",
-   "vi": "thưởng tu vi càng hậu hĩnh."
+   "vi": "thưởng tu vi càng hậu hĩnh.",
+   "idx": 80,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 198.3,
    "zh_end": 200.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Nhưng tao làm gì có tu vi!"
+   "vi": "Nhưng tao làm gì có tu vi!",
+   "idx": 81,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 200.1,
    "zh_end": 202.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Thứ quỷ đó tao đâu có đánh lại!"
+   "vi": "Thứ quỷ đó tao đâu có đánh lại!",
+   "idx": 82,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 203.5,
    "zh_end": 205.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Gói quà tân thủ đang được phát."
+   "vi": "Gói quà tân thủ đang được phát.",
+   "idx": 83,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 208.1,
    "zh_end": 209.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Chúc mừng ký chủ nhận được Thái Cực Phất Trần."
+   "vi": "Chúc mừng ký chủ nhận được Thái Cực Phất Trần.",
+   "idx": 84,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 209.9,
    "zh_end": 211.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Phất trần một quét,"
+   "vi": "Phất trần một quét,",
+   "idx": 85,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 211.1,
    "zh_end": 212.5,
    "speaker": "auto",
    "en": "",
-   "vi": "uế vật sạch trơn."
+   "vi": "uế vật sạch trơn.",
+   "idx": 86,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 212.9,
    "zh_end": 215.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Chúc mừng ký chủ nhận được Tiên Thiên Chính Khí."
+   "vi": "Chúc mừng ký chủ nhận được Tiên Thiên Chính Khí.",
+   "idx": 87,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 215.1,
    "zh_end": 216.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Một khí trong người,"
+   "vi": "Một khí trong người,",
+   "idx": 88,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 216.2,
    "zh_end": 217.6,
    "speaker": "auto",
    "en": "",
-   "vi": "công thủ vẹn toàn."
+   "vi": "công thủ vẹn toàn.",
+   "idx": 89,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 217.9,
    "zh_end": 220.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Chúc mừng ký chủ nhận được Ngũ Lôi Chính Pháp."
+   "vi": "Chúc mừng ký chủ nhận được Ngũ Lôi Chính Pháp.",
+   "idx": 90,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 220.0,
    "zh_end": 221.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Ngũ lôi giáng thế,"
+   "vi": "Ngũ lôi giáng thế,",
+   "idx": 91,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 221.1,
    "zh_end": 222.3,
    "speaker": "auto",
    "en": "",
-   "vi": "tà ma diệt sạch."
+   "vi": "tà ma diệt sạch.",
+   "idx": 92,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 222.5,
    "zh_end": 223.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Có dung hợp ngay bây giờ không?"
+   "vi": "Có dung hợp ngay bây giờ không?",
+   "idx": 93,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 223.6,
    "zh_end": 224.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Hệ thống,"
+   "vi": "Hệ thống,",
+   "idx": 94,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 224.8,
    "zh_end": 226.1,
    "speaker": "auto",
    "en": "",
-   "vi": "dung hợp cho tao!"
+   "vi": "dung hợp cho tao!",
+   "idx": 95,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 240.4,
    "zh_end": 242.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Đạo gia thành công rồi!"
+   "vi": "Đạo gia thành công rồi!",
+   "idx": 96,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 242.2,
    "zh_end": 244.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Ha ha ha ha ha ha!"
+   "vi": "Ha ha ha ha ha ha!",
+   "idx": 97,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 245.0,
    "zh_end": 246.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Chưa tới giờ Tý,"
+   "vi": "Chưa tới giờ Tý,",
+   "idx": 98,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 246.5,
    "zh_end": 249.5,
    "speaker": "auto",
    "en": "",
-   "vi": "thứ quỷ đó đã nóng lòng tìm tới cửa rồi."
+   "vi": "thứ quỷ đó đã nóng lòng tìm tới cửa rồi.",
+   "idx": 99,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 249.5,
    "zh_end": 250.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Tới đúng lúc lắm!"
+   "vi": "Tới đúng lúc lắm!",
+   "idx": 100,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 250.7,
    "zh_end": 254.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Mượn sáu mươi năm thanh xuân của tao thì cũng nên trả lại đi!"
+   "vi": "Mượn sáu mươi năm thanh xuân của tao thì cũng nên trả lại đi!",
+   "idx": 101,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 262.4,
    "zh_end": 263.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Cái thứ mượn thọ nguyên của tao,"
+   "vi": "Cái thứ mượn thọ nguyên của tao,",
+   "idx": 102,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 264.0,
    "zh_end": 265.4,
    "speaker": "auto",
    "en": "",
-   "vi": "hóa ra là một con cương thi!"
+   "vi": "hóa ra là một con cương thi!",
+   "idx": 103,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 268.0,
    "zh_end": 269.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Ha ha ha ha ha!"
+   "vi": "Ha ha ha ha ha!",
+   "idx": 105,
+   "role": "XUNG"
   },
   {
    "start": 269.4,
    "zh_end": 271.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Anh Xung còn chưa ra tay thật mà,"
+   "vi": "Anh Xung còn chưa ra tay thật mà,",
+   "idx": 106,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 271.4,
    "zh_end": 274.3,
    "speaker": "auto",
    "en": "",
-   "vi": "lão già này đã sợ há hốc mồm rồi!"
+   "vi": "lão già này đã sợ há hốc mồm rồi!",
+   "idx": 107,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 274.3,
    "zh_end": 276.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Đúng là đạo sĩ toàn bọn lừa đảo,"
+   "vi": "Đúng là đạo sĩ toàn bọn lừa đảo,",
+   "idx": 108,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 276.0,
    "zh_end": 278.1,
    "speaker": "auto",
    "en": "",
-   "vi": "ngày nào cũng chỉ giỏi giả thần giả quỷ."
+   "vi": "ngày nào cũng chỉ giỏi giả thần giả quỷ.",
+   "idx": 109,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 278.2,
    "zh_end": 279.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Đụng phải thứ đáng sợ thật,"
+   "vi": "Đụng phải thứ đáng sợ thật,",
+   "idx": 110,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 279.9,
    "zh_end": 281.4,
    "speaker": "auto",
    "en": "",
-   "vi": "thì sợ hơn ai hết!"
+   "vi": "thì sợ hơn ai hết!",
+   "idx": 111,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 281.4,
    "zh_end": 283.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Anh Xung, dọa lão già này mạnh tay vào!"
+   "vi": "Anh Xung, dọa lão già này mạnh tay vào!",
+   "idx": 112,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 283.8,
    "zh_end": 284.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Dọa cho lão tè ra quần!"
+   "vi": "Dọa cho lão tè ra quần!",
+   "idx": 113,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 285.0,
    "zh_end": 287.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Em tặng anh mấy quả tên lửa trợ hứng đây!"
+   "vi": "Em tặng anh mấy quả tên lửa trợ hứng đây!",
+   "idx": 114,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 287.4,
    "zh_end": 288.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Fan đua nhau cổ vũ,"
+   "vi": "Fan đua nhau cổ vũ,",
+   "idx": 115,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 288.8,
    "zh_end": 290.6,
    "speaker": "auto",
    "en": "",
-   "vi": "quà tặng ào ào kéo tới."
+   "vi": "quà tặng ào ào kéo tới.",
+   "idx": 116,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 290.6,
    "zh_end": 292.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Đỗ Xung hưng phấn nhảy về phía trước."
+   "vi": "Đỗ Xung hưng phấn nhảy về phía trước.",
+   "idx": 117,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 292.4,
    "zh_end": 295.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Hắn thích nhất là nhìn người khác bị dọa khóc cha gọi mẹ."
+   "vi": "Hắn thích nhất là nhìn người khác bị dọa khóc cha gọi mẹ.",
+   "idx": 118,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 295.2,
    "zh_end": 296.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Vừa câu được view,"
+   "vi": "Vừa câu được view,",
+   "idx": 119,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 296.4,
    "zh_end": 297.5,
    "speaker": "auto",
    "en": "",
-   "vi": "vừa gặt được quà."
+   "vi": "vừa gặt được quà.",
+   "idx": 120,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 297.5,
    "zh_end": 299.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Còn người bị hại ra sao,"
+   "vi": "Còn người bị hại ra sao,",
+   "idx": 121,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 299.0,
    "zh_end": 300.1,
    "speaker": "auto",
    "en": "",
-   "vi": "hắn chẳng bao giờ quan tâm."
+   "vi": "hắn chẳng bao giờ quan tâm.",
+   "idx": 122,
+   "role": "DẪN TRUYỆN"
   },
   {
    "start": 303.0,
    "zh_end": 304.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Yêu ma quỷ quái thế giới này"
+   "vi": "Yêu ma quỷ quái thế giới này",
+   "idx": 123,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 304.9,
    "zh_end": 307.2,
    "speaker": "auto",
    "en": "",
-   "vi": "đều coi thường đạo sĩ vậy à?"
+   "vi": "đều coi thường đạo sĩ vậy à?",
+   "idx": 124,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 307.3,
    "zh_end": 310.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Một con cương thi vừa gặp đã đòi xử tao,"
+   "vi": "Một con cương thi vừa gặp đã đòi xử tao,",
+   "idx": 125,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 310.3,
    "zh_end": 311.8,
    "speaker": "auto",
    "en": "",
-   "vi": "đúng là khinh người quá đáng!"
+   "vi": "đúng là khinh người quá đáng!",
+   "idx": 126,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 312.2,
    "zh_end": 313.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Chết cho bần đạo!"
+   "vi": "Chết cho bần đạo!",
+   "idx": 127,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 319.1,
    "zh_end": 320.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Bốp bốp!"
+   "vi": "Bốp bốp!",
+   "idx": 128,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 323.0,
    "zh_end": 324.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Sao con cương thi này chẳng hề hấn gì?"
+   "vi": "Sao con cương thi này chẳng hề hấn gì?",
+   "idx": 129,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 324.6,
    "zh_end": 325.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Hệ thống,"
+   "vi": "Hệ thống,",
+   "idx": 130,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 325.6,
    "zh_end": 328.6,
    "speaker": "auto",
    "en": "",
-   "vi": "cái Thái Cực Phất Trần mày đưa không phải hàng giả đấy chứ?"
+   "vi": "cái Thái Cực Phất Trần mày đưa không phải hàng giả đấy chứ?",
+   "idx": 131,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 328.6,
    "zh_end": 330.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Ha ha ha ha ha!"
+   "vi": "Ha ha ha ha ha!",
+   "idx": 132,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 330.0,
    "zh_end": 331.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Cười chết mất!"
+   "vi": "Cười chết mất!",
+   "idx": 133,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 331.2,
    "zh_end": 332.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Lão đạo sĩ này"
+   "vi": "Lão đạo sĩ này",
+   "idx": 134,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 332.0,
    "zh_end": 334.5,
    "speaker": "auto",
    "en": "",
-   "vi": "không lẽ coi cái chổi lông gà là pháp khí đấy à?"
+   "vi": "không lẽ coi cái chổi lông gà là pháp khí đấy à?",
+   "idx": 135,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 334.5,
    "zh_end": 337.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Kể cả pháp khí thật cũng đâu thu nổi cương thi giả!"
+   "vi": "Kể cả pháp khí thật cũng đâu thu nổi cương thi giả!",
+   "idx": 136,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 337.9,
    "zh_end": 339.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Ngơ luôn rồi chứ gì?"
+   "vi": "Ngơ luôn rồi chứ gì?",
+   "idx": 137,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 339.0,
    "zh_end": 340.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Đầu óc ong ong rồi đúng không?"
+   "vi": "Đầu óc ong ong rồi đúng không?",
+   "idx": 138,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 340.7,
    "zh_end": 342.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Lão thần côn này buồn cười thật,"
+   "vi": "Lão thần côn này buồn cười thật,",
+   "idx": 139,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 342.3,
    "zh_end": 344.3,
    "speaker": "auto",
    "en": "",
-   "vi": "cầm cái đồ chơi rách quất cương thi,"
+   "vi": "cầm cái đồ chơi rách quất cương thi,",
+   "idx": 140,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 344.3,
    "zh_end": 345.6,
    "speaker": "auto",
    "en": "",
-   "vi": "lão nghĩ cái gì vậy?"
+   "vi": "lão nghĩ cái gì vậy?",
+   "idx": 141,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 345.6,
    "zh_end": 347.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Định gãi ngứa cho cương thi à?"
+   "vi": "Định gãi ngứa cho cương thi à?",
+   "idx": 142,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 349.8,
    "zh_end": 350.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Nghiệt súc!"
+   "vi": "Nghiệt súc!",
+   "idx": 143,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 350.8,
    "zh_end": 352.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Mày khinh người quá đáng!"
+   "vi": "Mày khinh người quá đáng!",
+   "idx": 144,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 353.2,
    "zh_end": 354.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Thiên Cương liệt trận,"
+   "vi": "Thiên Cương liệt trận,",
+   "idx": 145,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 354.1,
    "zh_end": 355.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Bắc Đẩu treo cao,"
+   "vi": "Bắc Đẩu treo cao,",
+   "idx": 146,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 355.0,
    "zh_end": 356.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Lôi Bộ giáng uy,"
+   "vi": "Lôi Bộ giáng uy,",
+   "idx": 147,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 356.0,
    "zh_end": 357.0,
    "speaker": "auto",
    "en": "",
-   "vi": "vạn tà quy phục,"
+   "vi": "vạn tà quy phục,",
+   "idx": 148,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 357.0,
    "zh_end": 357.9,
    "speaker": "auto",
    "en": "",
-   "vi": "càn khôn mượn pháp,"
+   "vi": "càn khôn mượn pháp,",
+   "idx": 149,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 357.9,
    "zh_end": 358.8,
    "speaker": "auto",
    "en": "",
-   "vi": "chính khí cuồn cuộn,"
+   "vi": "chính khí cuồn cuộn,",
+   "idx": 150,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 358.8,
    "zh_end": 359.6,
    "speaker": "auto",
    "en": "",
-   "vi": "yêu ma hiện hình,"
+   "vi": "yêu ma hiện hình,",
+   "idx": 151,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 361.4,
    "zh_end": 363.9,
    "speaker": "auto",
    "en": "",
-   "vi": "cấp cấp như luật lệnh!"
+   "vi": "cấp cấp như luật lệnh!",
+   "idx": 152,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 367.0,
    "zh_end": 368.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Tôi vừa thấy cái gì vậy?"
+   "vi": "Tôi vừa thấy cái gì vậy?",
+   "idx": 153,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 368.7,
    "zh_end": 372.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Lôi pháp! Tôi vừa thấy có người thi triển lôi pháp!"
+   "vi": "Lôi pháp! Tôi vừa thấy có người thi triển lôi pháp!",
+   "idx": 154,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 372.4,
    "zh_end": 374.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Đây chẳng phải chương trình troll người à?"
+   "vi": "Đây chẳng phải chương trình troll người à?",
+   "idx": 155,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 374.7,
    "zh_end": 376.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Sao thành bom tấn huyền huyễn rồi?"
+   "vi": "Sao thành bom tấn huyền huyễn rồi?",
+   "idx": 156,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 376.7,
    "zh_end": 379.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Hẹn là đi bóc phốt mà?"
+   "vi": "Hẹn là đi bóc phốt mà?",
+   "idx": 157,
+   "role": "BÌNH LUẬN"
   },
   {
    "start": 379.4,
    "zh_end": 381.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Chuyện gì thế này?"
+   "vi": "Chuyện gì thế này?",
+   "idx": 158,
+   "role": "XUNG"
   },
   {
    "start": 382.2,
    "zh_end": 384.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Không! Đạo trưởng dừng tay!"
+   "vi": "Không! Đạo trưởng dừng tay!",
+   "idx": 159,
+   "role": "XUNG"
   },
   {
    "start": 384.4,
    "zh_end": 386.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Hiểu lầm! Đây là hiểu lầm!"
+   "vi": "Hiểu lầm! Đây là hiểu lầm!",
+   "idx": 160,
+   "role": "XUNG"
   },
   {
    "start": 388.8,
    "zh_end": 390.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Ha ha ha ha ha!"
+   "vi": "Ha ha ha ha ha!",
+   "idx": 161,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 391.1,
    "zh_end": 393.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Không hổ là đại thần thông đỉnh cấp Thiên Sư Phủ!"
+   "vi": "Không hổ là đại thần thông đỉnh cấp Thiên Sư Phủ!",
+   "idx": 162,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 393.7,
    "zh_end": 395.9,
    "speaker": "auto",
    "en": "",
-   "vi": "Con cương thi miễn nhiễm cả Thái Cực Phất Trần,"
+   "vi": "Con cương thi miễn nhiễm cả Thái Cực Phất Trần,",
+   "idx": 163,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 395.9,
    "zh_end": 398.1,
    "speaker": "auto",
    "en": "",
-   "vi": "vậy mà bị tao giây một phát!"
+   "vi": "vậy mà bị tao giây một phát!",
+   "idx": 164,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 398.2,
    "zh_end": 401.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Mà sao hình như tao nghe con cương thi đó kêu hiểu lầm?"
+   "vi": "Mà sao hình như tao nghe con cương thi đó kêu hiểu lầm?",
+   "idx": 165,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 401.5,
    "zh_end": 403.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Thần thông này đỉnh thật,"
+   "vi": "Thần thông này đỉnh thật,",
+   "idx": 166,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 403.8,
    "zh_end": 406.0,
    "speaker": "auto",
    "en": "",
-   "vi": "dọa cương thi sợ tới mức biết nói luôn!"
+   "vi": "dọa cương thi sợ tới mức biết nói luôn!",
+   "idx": 167,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 406.0,
    "zh_end": 410.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Chúc mừng ký chủ nhận được điểm danh vọng +1 +1 +1 +1 +1."
+   "vi": "Chúc mừng ký chủ nhận được điểm danh vọng +1 +1 +1 +1 +1.",
+   "idx": 168,
+   "role": "HỆ THỐNG",
+   "gender": "f"
   },
   {
    "start": 411.0,
    "zh_end": 412.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Chuyện gì vậy?"
+   "vi": "Chuyện gì vậy?",
+   "idx": 169,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 412.7,
    "zh_end": 415.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Giết cương thi chẳng phải được thưởng tu vi sao?"
+   "vi": "Giết cương thi chẳng phải được thưởng tu vi sao?",
+   "idx": 170,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 415.8,
    "zh_end": 418.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Sao lại thành cộng điểm danh vọng?"
+   "vi": "Sao lại thành cộng điểm danh vọng?",
+   "idx": 171,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 419.2,
    "zh_end": 421.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Ở đâu ra mùi thịt nướng thế này?"
+   "vi": "Ở đâu ra mùi thịt nướng thế này?",
+   "idx": 172,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 424.9,
    "zh_end": 427.5,
    "speaker": "auto",
    "en": "",
-   "vi": "Thằng này không phải là streamer giả làm cương thi,"
+   "vi": "Thằng này không phải là streamer giả làm cương thi,",
+   "idx": 173,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 427.5,
    "zh_end": 430.1,
    "speaker": "auto",
    "en": "",
-   "vi": "chuyên chạy tới dọa tao để câu view đấy chứ?"
+   "vi": "chuyên chạy tới dọa tao để câu view đấy chứ?",
+   "idx": 174,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 430.4,
    "zh_end": 432.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Thế chẳng phải ngu hết thuốc chữa à?"
+   "vi": "Thế chẳng phải ngu hết thuốc chữa à?",
+   "idx": 175,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 432.1,
    "zh_end": 434.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Vì view cái gì cũng dám làm."
+   "vi": "Vì view cái gì cũng dám làm.",
+   "idx": 176,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 434.4,
    "zh_end": 437.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Ha ha ha!"
+   "vi": "Ha ha ha!",
+   "idx": 177,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 437.4,
    "zh_end": 439.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Đạo trưởng thơm quá đi…"
+   "vi": "Đạo trưởng thơm quá đi…",
+   "idx": 178,
+   "role": "QUỶ"
   },
   {
    "start": 439.6,
    "zh_end": 441.1,
    "speaker": "auto",
    "en": "",
-   "vi": "Ta sắp hết thời gian rồi,"
+   "vi": "Ta sắp hết thời gian rồi,",
+   "idx": 179,
+   "role": "QUỶ"
   },
   {
    "start": 441.1,
    "zh_end": 443.9,
    "speaker": "auto",
    "en": "",
-   "vi": "đành phiền ngươi cho ta mượn thêm một mạng nữa."
+   "vi": "đành phiền ngươi cho ta mượn thêm một mạng nữa.",
+   "idx": 180,
+   "role": "QUỶ"
   },
   {
    "start": 443.9,
    "zh_end": 446.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Sắp hết thời gian thì mau đi chết đi,"
+   "vi": "Sắp hết thời gian thì mau đi chết đi,",
+   "idx": 181,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 446.6,
    "zh_end": 448.2,
    "speaker": "auto",
    "en": "",
-   "vi": "suốt ngày mượn mạng người khác,"
+   "vi": "suốt ngày mượn mạng người khác,",
+   "idx": 182,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 448.2,
    "zh_end": 449.9,
    "speaker": "auto",
    "en": "",
-   "vi": "mày đúng là mặt dày!"
+   "vi": "mày đúng là mặt dày!",
+   "idx": 183,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 450.0,
    "zh_end": 450.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Thiên Cương liệt trận,"
+   "vi": "Thiên Cương liệt trận,",
+   "idx": 184,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 450.8,
    "zh_end": 451.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Bắc Đẩu treo cao,"
+   "vi": "Bắc Đẩu treo cao,",
+   "idx": 185,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 451.8,
    "zh_end": 452.7,
    "speaker": "auto",
    "en": "",
-   "vi": "Lôi Bộ giáng uy,"
+   "vi": "Lôi Bộ giáng uy,",
+   "idx": 186,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 452.7,
    "zh_end": 453.7,
    "speaker": "auto",
    "en": "",
-   "vi": "vạn tà quy phục,"
+   "vi": "vạn tà quy phục,",
+   "idx": 187,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 453.7,
    "zh_end": 454.6,
    "speaker": "auto",
    "en": "",
-   "vi": "càn khôn mượn pháp,"
+   "vi": "càn khôn mượn pháp,",
+   "idx": 188,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 454.6,
    "zh_end": 455.6,
    "speaker": "auto",
    "en": "",
-   "vi": "chính khí cuồn cuộn,"
+   "vi": "chính khí cuồn cuộn,",
+   "idx": 189,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 455.6,
    "zh_end": 456.4,
    "speaker": "auto",
    "en": "",
-   "vi": "yêu ma hiện hình!"
+   "vi": "yêu ma hiện hình!",
+   "idx": 190,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 457.5,
    "zh_end": 459.3,
    "speaker": "auto",
    "en": "",
-   "vi": "Lôi… lôi pháp?!"
+   "vi": "Lôi… lôi pháp?!",
+   "idx": 191,
+   "role": "QUỶ"
   },
   {
    "start": 459.4,
    "zh_end": 461.8,
    "speaker": "auto",
    "en": "",
-   "vi": "Mày… rốt cuộc mày là ai?!"
+   "vi": "Mày… rốt cuộc mày là ai?!",
+   "idx": 192,
+   "role": "QUỶ"
   },
   {
    "start": 461.9,
    "zh_end": 463.4,
    "speaker": "auto",
    "en": "",
-   "vi": "Tao là bố mày!"
+   "vi": "Tao là bố mày!",
+   "idx": 193,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 463.6,
    "zh_end": 465.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Ngũ Lôi Chính Pháp,"
+   "vi": "Ngũ Lôi Chính Pháp,",
+   "idx": 194,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 465.2,
    "zh_end": 466.8,
    "speaker": "auto",
    "en": "",
-   "vi": "chết cho đạo gia!"
+   "vi": "chết cho đạo gia!",
+   "idx": 195,
+   "role": "ĐẠO SĨ"
   },
   {
    "start": 466.8,
    "zh_end": 468.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Áaaa…!"
+   "vi": "Áaaa…!",
+   "idx": 196,
+   "role": "QUỶ"
   },
   {
    "start": 475.4,
    "zh_end": 478.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Ai đã giết Đoản Thọ Quỷ?"
+   "vi": "Ai đã giết Đoản Thọ Quỷ?",
+   "idx": 197,
+   "role": "MA VƯƠNG"
   },
   {
    "start": 478.2,
    "zh_end": 480.2,
    "speaker": "auto",
    "en": "",
-   "vi": "Rốt cuộc đã xảy ra chuyện gì?"
+   "vi": "Rốt cuộc đã xảy ra chuyện gì?",
+   "idx": 198,
+   "role": "MA VƯƠNG"
   },
   {
    "start": 480.2,
    "zh_end": 483.6,
    "speaker": "auto",
    "en": "",
-   "vi": "Lẽ nào trong đạo quán đó có pháp khí đặc biệt?"
+   "vi": "Lẽ nào trong đạo quán đó có pháp khí đặc biệt?",
+   "idx": 199,
+   "role": "MA VƯƠNG"
   },
   {
    "start": 483.8,
    "zh_end": 486.0,
    "speaker": "auto",
    "en": "",
-   "vi": "Tối mai cho âm binh đi một chuyến,"
+   "vi": "Tối mai cho âm binh đi một chuyến,",
+   "idx": 200,
+   "role": "MA VƯƠNG"
   },
   {
    "start": 486.2,
    "zh_end": 489.2,
    "speaker": "auto",
    "en": "",
-   "vi": "xem rốt cuộc là chuyện gì."
+   "vi": "xem rốt cuộc là chuyện gì.",
+   "idx": 201,
+   "role": "MA VƯƠNG"
   }
  ],
- "rev": 1
+ "rev": 2,
+ "hold": true
 }

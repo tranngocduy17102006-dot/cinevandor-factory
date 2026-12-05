@@ -24,7 +24,7 @@ jobs:
             list="${{ github.event.inputs.job }}"
           else
             list=""
-            for d in jobs/*/; do d=${d%/}; [ -f "out/$(basename $d)/report.json" ] || list="$list $d"; done
+            for d in jobs/*/; do d=${d%/}; grep -q '"hold": true' "$d/job.json" && continue; [ -f "out/$(basename $d)/report.json" ] || list="$list $d"; done
           fi
           json=$(python3 -c "import sys,json;print(json.dumps(sys.argv[1:]))" $list)
           echo "dirs=$json" >> $GITHUB_OUTPUT
@@ -62,7 +62,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core espeak-ng
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q demucs==4.0.1 soundfile requests edge-tts chatterbox-tts speechbrain scikit-learn --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q demucs==4.0.1 soundfile requests edge-tts faster-whisper chatterbox-tts speechbrain scikit-learn --extra-index-url https://download.pytorch.org/whl/cpu
           pip install -q vieneu || pip install -q vieneu --extra-index-url https://pnnbao97.github.io/llama-cpp-python-v0.3.16/cpu/
           # extra tools for the AI team (each optional: the pipeline falls back if one fails to install);
           # the constraints keep them from changing the torch/numpy versions the voice models need
