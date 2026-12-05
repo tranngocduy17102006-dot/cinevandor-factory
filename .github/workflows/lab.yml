@@ -26,7 +26,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_AIP_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ_AIP_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER_AIP_KEY }}
-        run: python lab/voice_bakeoff.py
+        run: python lab/prep_batch.py
       - name: Save
         if: always()
         run: |
