@@ -1,0 +1,214 @@
+{
+ "viewers": [
+  {
+   "who": "13-year-old boy, anime fan, watches on phone",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "01:28 đoạn mua mạng 7 ngày hơi sượng",
+    "02:48 giọng nhân vật lúc đầu hơi nhỏ",
+    "07:34 đoạn cuối bị lướt nhanh quá"
+   ]
+  },
+  {
+   "who": "16-year-old girl, loves romance and cute characters",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 7,
+    "overall": 6
+   },
+   "issues": [
+    "01:32 đoạn kết quả tới tới hơi kỳ",
+    "03:19 giọng nữ đoạn đầu chưa ngọt lắm",
+    "07:23 đoạn thơ nghe chưa thực sự mượt"
+   ]
+  },
+  {
+   "who": "19-year-old university student, harsh critic of AI dubs",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 4,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "00:03 phát âm đoạn đầu còn cứng",
+    "01:50 nhịp thoại bị lệch khẩu hình nhiều",
+    "05:32 chất giọng AI nghe còn rõ ở đoạn giữa"
+   ]
+  },
+  {
+   "who": "24-year-old gamer, likes jokes and memes",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 8,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 9,
+    "audio_mix": 8,
+    "overall": 8
+   },
+   "issues": [
+    "01:29 đoạn mua mạng cười nhưng hơi cụt",
+    "04:52 câu đùa về tên lửa lỡ nhịp xíu",
+    "07:48 câu chửi đổng cuối phim chưa tới"
+   ]
+  },
+  {
+   "who": "28-year-old office worker watching at lunch",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "01:46 đoạn đối thoại sư phụ hơi dài dòng",
+    "03:50 nhạc nền át giọng thoại vài chỗ",
+    "07:09 đoạn giải thích lôi pháp hơi nhanh"
+   ]
+  },
+  {
+   "who": "33-year-old mother half-listening while cooking",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:10 đoạn đầu âm thanh to nhỏ thất thường",
+    "02:11 câu thoại bị lấn át bởi tiếng động",
+    "06:15 đoạn pháp thuật nghe hơi chói tai"
+   ]
+  },
+  {
+   "who": "40-year-old man who rarely watches anime",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 7,
+    "overall": 6
+   },
+   "issues": [
+    "01:36 thuật ngữ đạo giáo dịch chưa chuẩn",
+    "04:13 nhịp cảm xúc nhân vật lên xuống lạ",
+    "05:39 đoạn so sánh pháp khí hơi gượng"
+   ]
+  },
+  {
+   "who": "55-year-old grandfather, slow listener",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "01:05 nhân vật nói nhanh quá khó nghe kịp",
+    "02:40 đoạn thơ cổ bị nuốt chữ vài chỗ",
+    "06:48 đoạn cuối nói lướt qua ý chính"
+   ]
+  },
+  {
+   "who": "professional dubbing director",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 6,
+    "audio_mix": 7,
+    "overall": 6
+   },
+   "issues": [
+    "01:14 sắc thái biểu cảm chưa khớp hình",
+    "03:24 nhịp ngắt câu trong đoạn cao trào sai",
+    "05:25 sự chuyển biến cảm xúc bị hẫng"
+   ]
+  },
+  {
+   "who": "professional sound engineer",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:46 tiếng động nền lấn át giọng thoại",
+    "03:53 âm lượng lúc cao lúc thấp bất thường",
+    "05:22 hiệu ứng sấm sét bị vỡ tiếng nhẹ"
+   ]
+  },
+  {
+   "who": "YouTube retention analyst",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:30 đoạn mở đầu chưa đủ sức hút mạnh",
+    "03:00 khúc giữa có đoạn nhịp bị chậm lại",
+    "05:10 đoạn chuyển cảnh kéo dài quá lâu"
+   ]
+  },
+  {
+   "who": "native speaker who checks grammar and pronunciation",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:15 phát âm dấu hỏi nặng hơi dính",
+    "01:21 ngữ điệu câu cảm thán chưa tự nhiên",
+    "04:20 cách dùng từ lóng đôi chỗ chưa chuẩn"
+   ]
+  }
+ ],
+ "averages": {
+  "emotion": 6.67,
+  "voice_match": 6.42,
+  "lip_timing_feel": 6.0,
+  "script_fun_natural": 6.83,
+  "audio_mix": 6.83,
+  "overall": 6.42
+ },
+ "top_fixes": [
+  "Cân bằng lại âm lượng giữa nhạc nền và giọng thoại để không bị át tiếng.",
+  "Khắc phục lỗi nuốt chữ ở các đoạn thoại nhanh và cao trào.",
+  "Điều chỉnh lại nhịp ngắt câu của diễn viên lồng tiếng cho khớp với khẩu hình nhân vật.",
+  "Làm mượt các đoạn chuyển tiếp cảm xúc tránh bị hẫng giữa các phân cảnh.",
+  "Kiểm tra lại chất lượng âm thanh ở các phân cảnh sấm sét để tránh bị vỡ tiếng.",
+  "Tinh chỉnh lại bản dịch ở các thuật ngữ đạo giáo cho gần gũi và tự nhiên hơn.",
+  "Tăng cường độ nhấn nhá cho các câu thoại hài hước để bắt tai khán giả trẻ hơn.",
+  "Rà soát lại tốc độ đọc ở các đoạn độc thoại dài để người lớn tuổi dễ theo dõi."
+ ]
+}

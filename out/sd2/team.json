@@ -1,0 +1,3531 @@
+{
+ "separator": "bs-roformer",
+ "speakers": {
+  "0": {
+   "lines": 18,
+   "f0": 106,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd2/cast/spk0.wav"
+  },
+  "1": {
+   "lines": 17,
+   "f0": 279,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk1.wav"
+  },
+  "2": {
+   "lines": 56,
+   "f0": 252,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk2.wav"
+  },
+  "3": {
+   "lines": 36,
+   "f0": 314,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk3.wav"
+  },
+  "4": {
+   "lines": 2,
+   "f0": 289,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk4.wav"
+  },
+  "5": {
+   "lines": 2,
+   "f0": 330,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk5.wav"
+  },
+  "6": {
+   "lines": 2,
+   "f0": 268,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk6.wav"
+  },
+  "7": {
+   "lines": 8,
+   "f0": 188,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd2/cast/spk7.wav"
+  },
+  "8": {
+   "lines": 2,
+   "f0": 195,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd2/cast/spk8.wav"
+  },
+  "9": {
+   "lines": 1,
+   "f0": 260,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk9.wav"
+  },
+  "10": {
+   "lines": 5,
+   "f0": 302,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk10.wav"
+  },
+  "11": {
+   "lines": 12,
+   "f0": 263,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk11.wav"
+  },
+  "12": {
+   "lines": 1,
+   "f0": 258,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk12.wav"
+  },
+  "13": {
+   "lines": 3,
+   "f0": 221,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd2/cast/spk13.wav"
+  },
+  "14": {
+   "lines": 10,
+   "f0": 211,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd2/cast/spk14.wav"
+  },
+  "15": {
+   "lines": 1,
+   "f0": 308,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk15.wav"
+  },
+  "16": {
+   "lines": 14,
+   "f0": 146,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd2/cast/spk16.wav"
+  },
+  "17": {
+   "lines": 3,
+   "f0": 213,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sd2/cast/spk17.wav"
+  },
+  "18": {
+   "lines": 2,
+   "f0": 294,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk18.wav"
+  },
+  "19": {
+   "lines": 1,
+   "f0": 327,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk19.wav"
+  },
+  "20": {
+   "lines": 1,
+   "f0": 239,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk20.wav"
+  },
+  "21": {
+   "lines": 1,
+   "f0": 364,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sd2/cast/spk21.wav"
+  }
+ },
+ "line_speaker": {
+  "0": 14,
+  "1": 14,
+  "2": 14,
+  "3": 13,
+  "4": 13,
+  "5": 13,
+  "6": 17,
+  "7": 17,
+  "8": 17,
+  "9": 14,
+  "10": 14,
+  "11": 14,
+  "12": 14,
+  "13": 14,
+  "14": 14,
+  "15": 14,
+  "16": 2,
+  "17": 2,
+  "18": 2,
+  "19": 2,
+  "20": 2,
+  "21": 2,
+  "22": 0,
+  "23": 0,
+  "24": 18,
+  "25": 11,
+  "26": 11,
+  "27": 11,
+  "28": 11,
+  "29": 11,
+  "30": 0,
+  "31": 0,
+  "32": 0,
+  "33": 11,
+  "34": 11,
+  "35": 11,
+  "36": 11,
+  "37": 0,
+  "38": 0,
+  "39": 0,
+  "40": 0,
+  "41": 0,
+  "42": 0,
+  "43": 18,
+  "44": 11,
+  "45": 11,
+  "46": 11,
+  "47": 0,
+  "48": 0,
+  "49": 2,
+  "50": 2,
+  "51": 2,
+  "52": 2,
+  "53": 2,
+  "54": 10,
+  "55": 3,
+  "56": 3,
+  "57": 3,
+  "58": 2,
+  "59": 2,
+  "60": 2,
+  "61": 2,
+  "62": 2,
+  "63": 3,
+  "64": 3,
+  "65": 3,
+  "66": 3,
+  "67": 3,
+  "68": 3,
+  "69": 3,
+  "70": 3,
+  "71": 2,
+  "72": 2,
+  "73": 2,
+  "74": 2,
+  "75": 3,
+  "76": 3,
+  "77": 3,
+  "78": 2,
+  "79": 2,
+  "80": 3,
+  "81": 3,
+  "82": 3,
+  "83": 3,
+  "84": 3,
+  "85": 3,
+  "86": 3,
+  "87": 3,
+  "88": 3,
+  "89": 3,
+  "90": 3,
+  "91": 2,
+  "92": 2,
+  "93": 6,
+  "94": 5,
+  "95": 2,
+  "96": 2,
+  "97": 2,
+  "98": 2,
+  "99": 2,
+  "100": 2,
+  "101": 8,
+  "102": 1,
+  "103": 1,
+  "104": 3,
+  "105": 3,
+  "106": 3,
+  "107": 3,
+  "108": 1,
+  "109": 1,
+  "110": 1,
+  "111": 7,
+  "112": 7,
+  "113": 7,
+  "114": 7,
+  "115": 7,
+  "116": 7,
+  "117": 7,
+  "118": 7,
+  "119": 2,
+  "120": 2,
+  "121": 2,
+  "122": 2,
+  "123": 2,
+  "124": 6,
+  "125": 2,
+  "126": 2,
+  "127": 2,
+  "128": 8,
+  "129": 1,
+  "130": 1,
+  "131": 1,
+  "132": 1,
+  "133": 1,
+  "134": 1,
+  "135": 3,
+  "136": 3,
+  "137": 3,
+  "138": 3,
+  "139": 4,
+  "140": 2,
+  "141": 16,
+  "142": 16,
+  "143": 16,
+  "144": 16,
+  "145": 16,
+  "146": 16,
+  "147": 16,
+  "148": 5,
+  "149": 1,
+  "150": 1,
+  "151": 1,
+  "152": 1,
+  "153": 1,
+  "154": 12,
+  "155": 1,
+  "156": 19,
+  "157": 15,
+  "158": 2,
+  "159": 2,
+  "160": 2,
+  "161": 2,
+  "162": 2,
+  "163": 2,
+  "164": 3,
+  "165": 2,
+  "166": 2,
+  "167": 2,
+  "168": 2,
+  "169": 2,
+  "170": 2,
+  "171": 2,
+  "172": 2,
+  "173": 10,
+  "174": 3,
+  "175": 21,
+  "176": 3,
+  "177": 2,
+  "178": 2,
+  "179": 2,
+  "180": 16,
+  "181": 16,
+  "182": 16,
+  "183": 16,
+  "184": 16,
+  "185": 16,
+  "186": 16,
+  "187": 10,
+  "188": 10,
+  "189": 4,
+  "190": 20,
+  "191": 9,
+  "192": 10,
+  "193": 0,
+  "194": 0,
+  "195": 0,
+  "196": 0,
+  "197": 0
+ },
+ "notes": {
+  "0": {
+   "i": 0,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Call out loudly to the group"
+  },
+  "1": {
+   "i": 1,
+   "emotion": "smug",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Speak with arrogant confidence"
+  },
+  "2": {
+   "i": 2,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Demand attention aggressively"
+  },
+  "3": {
+   "i": 3,
+   "emotion": "surprised",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout in extreme shock"
+  },
+  "4": {
+   "i": 4,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Yell with disbelief and frustration"
+  },
+  "5": {
+   "i": 5,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Scold with irritation"
+  },
+  "6": {
+   "i": 6,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Demand better behavior angrily"
+  },
+  "7": {
+   "i": 7,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Threaten with annoyance"
+  },
+  "8": {
+   "i": 8,
+   "emotion": "angry",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Give a sharp warning"
+  },
+  "9": {
+   "i": 9,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Reassure calmly"
+  },
+  "10": {
+   "i": 10,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain with frustration"
+  },
+  "11": {
+   "i": 11,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Rant aggressively to the crowd"
+  },
+  "12": {
+   "i": 12,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Show fierce determination"
+  },
+  "13": {
+   "i": 13,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Command with authority"
+  },
+  "14": {
+   "i": 14,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Call out battle instructions"
+  },
+  "15": {
+   "i": 15,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "State the final goal firmly"
+  },
+  "16": {
+   "i": 16,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Crying out in shock"
+  },
+  "17": {
+   "i": 17,
+   "emotion": "sad",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Mournful realization"
+  },
+  "18": {
+   "i": 18,
+   "emotion": "sad",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Regretful monologue"
+  },
+  "19": {
+   "i": 19,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Furious realization"
+  },
+  "20": {
+   "i": 20,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Curse out in absolute rage"
+  },
+  "21": {
+   "i": 21,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Furious command"
+  },
+  "22": {
+   "i": 22,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Furious outburst"
+  },
+  "23": {
+   "i": 23,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Condemn the master"
+  },
+  "24": {
+   "i": 24,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout in pain"
+  },
+  "25": {
+   "i": 25,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Defend master angrily"
+  },
+  "26": {
+   "i": 26,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Refuse to yield"
+  },
+  "27": {
+   "i": 27,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Defiant threat"
+  },
+  "28": {
+   "i": 28,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Stern warning"
+  },
+  "29": {
+   "i": 29,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Threaten consequences"
+  },
+  "30": {
+   "i": 30,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout instructions"
+  },
+  "31": {
+   "i": 31,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Furious threat"
+  },
+  "32": {
+   "i": 32,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Declare fate"
+  },
+  "33": {
+   "i": 33,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Yell in anger"
+  },
+  "34": {
+   "i": 34,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Dismiss angrily"
+  },
+  "35": {
+   "i": 35,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Scold mockingly"
+  },
+  "36": {
+   "i": 36,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Crying out in despair"
+  },
+  "37": {
+   "i": 37,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Plead desperately"
+  },
+  "38": {
+   "i": 38,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Speak with grave solemnity"
+  },
+  "39": {
+   "i": 39,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Give an order fiercely"
+  },
+  "40": {
+   "i": 40,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Command with strength"
+  },
+  "41": {
+   "i": 41,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Hand over responsibility sternly"
+  },
+  "42": {
+   "i": 42,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Scream in shock and disbelief"
+  },
+  "43": {
+   "i": 43,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Ream out with fury"
+  },
+  "44": {
+   "i": 44,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Scold harshly"
+  },
+  "45": {
+   "i": 45,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain bitterly"
+  },
+  "46": {
+   "i": 46,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Speak with deep reverence"
+  },
+  "47": {
+   "i": 47,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "State a solemn fact"
+  },
+  "48": {
+   "i": 48,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Praise the master"
+  },
+  "49": {
+   "i": 49,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout in frustration"
+  },
+  "50": {
+   "i": 50,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Deny angrily"
+  },
+  "51": {
+   "i": 51,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Argue fiercely"
+  },
+  "52": {
+   "i": 52,
+   "emotion": "sad",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Plead with sorrow"
+  },
+  "53": {
+   "i": 53,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Instruct solemnly"
+  },
+  "54": {
+   "i": 54,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "State a grave outcome"
+  },
+  "55": {
+   "i": 55,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Warn seriously"
+  },
+  "56": {
+   "i": 56,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Explain consequences"
+  },
+  "57": {
+   "i": 57,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Continue warning"
+  },
+  "58": {
+   "i": 58,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Emphasize danger"
+  },
+  "59": {
+   "i": 59,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "State the fatal condition"
+  },
+  "60": {
+   "i": 60,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout in disbelief"
+  },
+  "61": {
+   "i": 61,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Reject the idea"
+  },
+  "62": {
+   "i": 62,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express annoyance"
+  },
+  "63": {
+   "i": 63,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Give a solemn assurance"
+  },
+  "64": {
+   "i": 64,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Complete the vow"
+  },
+  "65": {
+   "i": 65,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout with immense fury"
+  },
+  "66": {
+   "i": 66,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Furious outburst"
+  },
+  "67": {
+   "i": 67,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express rage"
+  },
+  "68": {
+   "i": 68,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Yell with defiance"
+  },
+  "69": {
+   "i": 69,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout with frustration"
+  },
+  "70": {
+   "i": 70,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain loudly"
+  },
+  "71": {
+   "i": 71,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Threaten mockingly"
+  },
+  "72": {
+   "i": 72,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Speak with heavy solemnity"
+  },
+  "73": {
+   "i": 73,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Continue solemn speech"
+  },
+  "74": {
+   "i": 74,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Finalize the instruction"
+  },
+  "75": {
+   "i": 75,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout in sudden fury"
+  },
+  "76": {
+   "i": 76,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Rant angrily"
+  },
+  "77": {
+   "i": 77,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express deep frustration"
+  },
+  "78": {
+   "i": 78,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Demand an explanation"
+  },
+  "79": {
+   "i": 79,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Threaten aggressively"
+  },
+  "80": {
+   "i": 80,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Scold with irritation"
+  },
+  "81": {
+   "i": 81,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Speak with grave authority"
+  },
+  "82": {
+   "i": 82,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Reassure solemnly"
+  },
+  "83": {
+   "i": 83,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Deliver a solemn promise"
+  },
+  "84": {
+   "i": 84,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Speak with heavy conviction"
+  },
+  "85": {
+   "i": 85,
+   "emotion": "serious",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "Continue the oath"
+  },
+  "86": {
+   "i": 86,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Shout in shock"
+  },
+  "87": {
+   "i": 87,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain loudly about hardship"
+  },
+  "88": {
+   "i": 88,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about unfairness"
+  },
+  "89": {
+   "i": 89,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express deep grievance"
+  },
+  "90": {
+   "i": 90,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about treatment"
+  },
+  "91": {
+   "i": 91,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Argue unfairly"
+  },
+  "92": {
+   "i": 92,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about burden"
+  },
+  "93": {
+   "i": 93,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Speak with robotic cheer"
+  },
+  "94": {
+   "i": 94,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Announce system status"
+  },
+  "95": {
+   "i": 95,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Give a cheerful briefing"
+  },
+  "96": {
+   "i": 96,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Explain system features"
+  },
+  "97": {
+   "i": 97,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Detail the reward system"
+  },
+  "98": {
+   "i": 98,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Encourage the listener"
+  },
+  "99": {
+   "i": 99,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain with irritation"
+  },
+  "100": {
+   "i": 100,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express doubt"
+  },
+  "101": {
+   "i": 101,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about lack of time"
+  },
+  "102": {
+   "i": 102,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about workload"
+  },
+  "103": {
+   "i": 103,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the ghost"
+  },
+  "104": {
+   "i": 104,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express fear and anger"
+  },
+  "105": {
+   "i": 105,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain loudly"
+  },
+  "106": {
+   "i": 106,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Argue back"
+  },
+  "107": {
+   "i": 107,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about lack of help"
+  },
+  "108": {
+   "i": 108,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express fatigue"
+  },
+  "109": {
+   "i": 109,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain further"
+  },
+  "110": {
+   "i": 110,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about rewards"
+  },
+  "111": {
+   "i": 111,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express dissatisfaction"
+  },
+  "112": {
+   "i": 112,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about requirements"
+  },
+  "113": {
+   "i": 113,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Argue against system"
+  },
+  "114": {
+   "i": 114,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the task"
+  },
+  "115": {
+   "i": 115,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express final frustration"
+  },
+  "116": {
+   "i": 116,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about difficulty"
+  },
+  "117": {
+   "i": 117,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain bitterly"
+  },
+  "118": {
+   "i": 118,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain to the end"
+  },
+  "119": {
+   "i": 119,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about lack of time"
+  },
+  "120": {
+   "i": 120,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about mission"
+  },
+  "121": {
+   "i": 121,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about system rules"
+  },
+  "122": {
+   "i": 122,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express disbelief"
+  },
+  "123": {
+   "i": 123,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about cultivation"
+  },
+  "124": {
+   "i": 124,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about danger"
+  },
+  "125": {
+   "i": 125,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Speak with robotic cheer"
+  },
+  "126": {
+   "i": 126,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Deliver cheerful system message"
+  },
+  "127": {
+   "i": 127,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Announce rewards"
+  },
+  "128": {
+   "i": 128,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Describe reward effects"
+  },
+  "129": {
+   "i": 129,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Detail enlightenment reward"
+  },
+  "130": {
+   "i": 130,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Announce qi gain"
+  },
+  "131": {
+   "i": 131,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Detail reward benefits"
+  },
+  "132": {
+   "i": 132,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Describe skill rewards"
+  },
+  "133": {
+   "i": 133,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Announce skill name"
+  },
+  "134": {
+   "i": 134,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Describe skill function"
+  },
+  "135": {
+   "i": 135,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Detail mirror defense"
+  },
+  "136": {
+   "i": 136,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Describe integration process"
+  },
+  "137": {
+   "i": 137,
+   "emotion": "happy",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Announce integration step"
+  },
+  "138": {
+   "i": 138,
+   "emotion": "happy",
+   "intensity": 0.8,
+   "gender": "f",
+   "age": "child",
+   "delivery": "Complete reward announcement"
+  },
+  "139": {
+   "i": 139,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Scream in victory and relief"
+  },
+  "140": {
+   "i": 140,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Laugh hysterically with relief"
+  },
+  "141": {
+   "i": 141,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Laugh wildly"
+  },
+  "142": {
+   "i": 142,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Continue laughing"
+  },
+  "143": {
+   "i": 143,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Laugh out loud"
+  },
+  "144": {
+   "i": 144,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Laugh heartily"
+  },
+  "145": {
+   "i": 145,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Laugh with joy"
+  },
+  "146": {
+   "i": 146,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Laugh uncontrollably"
+  },
+  "147": {
+   "i": 147,
+   "emotion": "shout",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Final laugh in relief"
+  },
+  "148": {
+   "i": 148,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about fear"
+  },
+  "149": {
+   "i": 149,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express disbelief at survival"
+  },
+  "150": {
+   "i": 150,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the ghost weapon"
+  },
+  "151": {
+   "i": 151,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express relief through anger"
+  },
+  "152": {
+   "i": 152,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the ghost"
+  },
+  "153": {
+   "i": 153,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express lingering fear"
+  },
+  "154": {
+   "i": 154,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the weapon"
+  },
+  "155": {
+   "i": 155,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain to ghost"
+  },
+  "156": {
+   "i": 156,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express annoyance at weapon"
+  },
+  "157": {
+   "i": 157,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about helper"
+  },
+  "158": {
+   "i": 158,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the helper's tone"
+  },
+  "159": {
+   "i": 159,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express dissatisfaction with helper"
+  },
+  "160": {
+   "i": 160,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about lack of help"
+  },
+  "161": {
+   "i": 161,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Rant about helper's uselessness"
+  },
+  "162": {
+   "i": 162,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about helper's attitude"
+  },
+  "163": {
+   "i": 163,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express annoyance at helper"
+  },
+  "164": {
+   "i": 164,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain bitterly about helper"
+  },
+  "165": {
+   "i": 165,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about helper again"
+  },
+  "166": {
+   "i": 166,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Rant about helper's behavior"
+  },
+  "167": {
+   "i": 167,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Express final annoyance at helper"
+  },
+  "168": {
+   "i": 168,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about food"
+  },
+  "169": {
+   "i": 169,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about food taste"
+  },
+  "170": {
+   "i": 170,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the meal"
+  },
+  "171": {
+   "i": 171,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about eating habits"
+  },
+  "172": {
+   "i": 172,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about digestion"
+  },
+  "173": {
+   "i": 173,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain loudly about meal"
+  },
+  "174": {
+   "i": 174,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about cooking"
+  },
+  "175": {
+   "i": 175,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about ingredients"
+  },
+  "176": {
+   "i": 176,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about preparation"
+  },
+  "177": {
+   "i": 177,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the cook"
+  },
+  "178": {
+   "i": 178,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about being forced to eat"
+  },
+  "179": {
+   "i": 179,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the portion"
+  },
+  "180": {
+   "i": 180,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about taste"
+  },
+  "181": {
+   "i": 181,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about smell"
+  },
+  "182": {
+   "i": 182,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about texture"
+  },
+  "183": {
+   "i": 183,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about digestion"
+  },
+  "184": {
+   "i": 184,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about stomach"
+  },
+  "185": {
+   "i": 185,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about fullness"
+  },
+  "186": {
+   "i": 186,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the meal ending"
+  },
+  "187": {
+   "i": 187,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about eating speed"
+  },
+  "188": {
+   "i": 188,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about forced feeding"
+  },
+  "189": {
+   "i": 189,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about digestion"
+  },
+  "190": {
+   "i": 190,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about fullness"
+  },
+  "191": {
+   "i": 191,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the food"
+  },
+  "192": {
+   "i": 192,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the meal finishing"
+  },
+  "193": {
+   "i": 193,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the food smell"
+  },
+  "194": {
+   "i": 194,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the smell"
+  },
+  "195": {
+   "i": 195,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain loudly about smell"
+  },
+  "196": {
+   "i": 196,
+   "emotion": "angry",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the source"
+  },
+  "197": {
+   "i": 197,
+   "emotion": "angry",
+   "intensity": 0.9,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "Complain about the food quality"
+  }
+ },
+ "script": [
+  {
+   "start": 3.7,
+   "en": "",
+   "vi": "Cả nhà ơi, nhìn tôi hóa trang cương thi có giống không?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 7.2,
+   "en": "",
+   "vi": "Tối nay tôi sẽ tới Thanh Phong Quán,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 9.1,
+   "en": "",
+   "vi": "bóc phốt lão đạo sĩ giả thần giả quỷ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 12.2,
+   "en": "",
+   "vi": "Hóa trang cương thi đi dọa đạo sĩ?!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 14.4,
+   "en": "",
+   "vi": "Ai nghĩ ra kiểu bóc phốt này vậy?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 16.6,
+   "en": "",
+   "vi": "Kích thích quá đấy!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 18.8,
+   "en": "",
+   "vi": "Streamer bớt bớt lại đi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 20.6,
+   "en": "",
+   "vi": "Lỡ đụng phải đạo trưởng thật",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 22.2,
+   "en": "",
+   "vi": "là bị thu luôn đấy nhé!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 23.5,
+   "en": "",
+   "vi": "Yên tâm đi cả nhà,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 24.8,
+   "en": "",
+   "vi": "thời buổi này làm gì còn đạo sĩ thật!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 27.3,
+   "en": "",
+   "vi": "Chuyến này anh đi là để bóc phốt cho anh em!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 30.6,
+   "en": "",
+   "vi": "Hôm nay không dọa lão ta tè ra quần,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 32.1,
+   "en": "",
+   "vi": "thì phải dọa tới mức tiêu chảy!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 33.3,
+   "en": "",
+   "vi": "Cả nhà theo bước chân tôi nhé,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 35.6,
+   "en": "",
+   "vi": "mục tiêu: Thanh Phong Quán!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 44.7,
+   "en": "",
+   "vi": "Mới có sáu ngày,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 47.1,
+   "en": "",
+   "vi": "mà tôi già thêm sáu mươi tuổi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 49.9,
+   "en": "",
+   "vi": "Tiền mua mạng bảy ngày ở thế giới này tà môn quá!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 55.1,
+   "en": "",
+   "vi": "Không có gì bất ngờ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 57.2,
+   "en": "",
+   "vi": "thì đêm nay giờ Tý thứ đó sẽ tới đòi mạng tôi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 64.5,
+   "en": "",
+   "vi": "Sư phụ, con bị người hại chết rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 71.5,
+   "en": "",
+   "vi": "Đồ nhi, vi sư sắp tọa hóa rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 75.2,
+   "en": "",
+   "vi": "Trọng trách chấn hưng Thanh Phong Quán giao cho con đấy.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 79.3,
+   "en": "",
+   "vi": "Hả?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 80.4,
+   "en": "",
+   "vi": "Ban ngày thầy chẳng vừa thay khách hành hương",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 82.3,
+   "en": "",
+   "vi": "nhận cái tiền mua mạng bảy ngày đó,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 84.1,
+   "en": "",
+   "vi": "còn tuyên bố cứng với quỷ mua mạng tới cùng mà?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 86.3,
+   "en": "",
+   "vi": "Kết quả mới tới tối,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 87.6,
+   "en": "",
+   "vi": "thầy đã sắp ngủm rồi?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 89.9,
+   "en": "",
+   "vi": "Là lão đạo học nghệ không tinh,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 92.2,
+   "en": "",
+   "vi": "bị quỷ mua mạng mượn mất thọ nguyên.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 95.0,
+   "en": "",
+   "vi": "Đồ nhi, báo thù cho thầy!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 98.3,
+   "en": "",
+   "vi": "Sư phụ, đến thầy còn không đánh lại nó,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 101.4,
+   "en": "",
+   "vi": "thầy bảo con đi báo thù,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 102.6,
+   "en": "",
+   "vi": "khác gì đi nộp mạng?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 103.9,
+   "en": "",
+   "vi": "Giờ con cắt đứt quan hệ thầy trò còn kịp không?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 107.0,
+   "en": "",
+   "vi": "Đồ nhi, con không trốn được đâu.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 109.9,
+   "en": "",
+   "vi": "Thanh Phong Quán chỉ còn thầy với con.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 112.8,
+   "en": "",
+   "vi": "Thầy chết rồi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 114.1,
+   "en": "",
+   "vi": "quỷ mua mạng chắc chắn sẽ bám lấy con.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 116.7,
+   "en": "",
+   "vi": "Nếu không diệt được nó,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 118.6,
+   "en": "",
+   "vi": "thì giờ Tý bảy ngày sau là ngày giỗ của con.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 122.9,
+   "en": "",
+   "vi": "Cái gì?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 124.1,
+   "en": "",
+   "vi": "Thầy học nghệ không tinh thì thôi đi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 126.7,
+   "en": "",
+   "vi": "còn đi chọc vào thứ đó làm gì?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 128.4,
+   "en": "",
+   "vi": "Hại con phải chôn theo thầy!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 130.3,
+   "en": "",
+   "vi": "Đồ nhi bảo trọng,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 132.9,
+   "en": "",
+   "vi": "vi sư đi đây.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 139.2,
+   "en": "",
+   "vi": "Xuyên không tới thế giới yêu ma hoành hành này nửa năm rồi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 143.1,
+   "en": "",
+   "vi": "ngón tay vàng không cho,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 145.2,
+   "en": "",
+   "vi": "hệ thống cũng không cho.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 147.3,
+   "en": "",
+   "vi": "Thà để thứ quỷ đó giết,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 149.7,
+   "en": "",
+   "vi": "chẳng thà tôi tự kết liễu cho xong.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 151.7,
+   "en": "",
+   "vi": "Ting!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 152.5,
+   "en": "",
+   "vi": "Phát hiện ký chủ sắp ngủm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 154.5,
+   "en": "",
+   "vi": "Hệ thống Chấn Hưng Đạo Giáo",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 156.0,
+   "en": "",
+   "vi": "bắt đầu liên kết.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 157.5,
+   "en": "",
+   "vi": "Hệ thống?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 158.7,
+   "en": "",
+   "vi": "Đúng là hệ thống thật!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 160.1,
+   "en": "",
+   "vi": "Thống tử ơi, cuối cùng mày cũng tới!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 163.3,
+   "en": "",
+   "vi": "Mày mà tới muộn chút nữa là tao toi rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 165.2,
+   "en": "",
+   "vi": "Mau nói xem mày có chức năng gì?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 167.8,
+   "en": "",
+   "vi": "Phát hiện đạo môn thế giới này suy tàn,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 169.7,
+   "en": "",
+   "vi": "tà ma hoành hành.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 171.4,
+   "en": "",
+   "vi": "Ký chủ cần dưới sự trợ giúp của hệ thống,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 173.6,
+   "en": "",
+   "vi": "phát dương văn hóa Đạo giáo,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 175.1,
+   "en": "",
+   "vi": "chấn hưng huy hoàng Đạo giáo.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 176.7,
+   "en": "",
+   "vi": "Ký chủ mỗi thu được một tín đồ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 178.6,
+   "en": "",
+   "vi": "sẽ nhận được điểm danh vọng tương ứng.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 181.0,
+   "en": "",
+   "vi": "Điểm danh vọng dùng để quay thưởng.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 182.9,
+   "en": "",
+   "vi": "Được đấy, được đấy.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 184.4,
+   "en": "",
+   "vi": "Mày còn chức năng nào khác không?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 186.5,
+   "en": "",
+   "vi": "Giờ Tý đêm nay tao toi rồi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 188.8,
+   "en": "",
+   "vi": "chắc chẳng kịp đi thu tín đồ đâu.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 191.7,
+   "en": "",
+   "vi": "Ký chủ có thể trảm yêu trừ ma để nhận thưởng tu vi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 195.5,
+   "en": "",
+   "vi": "Yêu ma cảnh giới càng cao,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 196.7,
+   "en": "",
+   "vi": "thưởng tu vi càng hậu hĩnh.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 198.3,
+   "en": "",
+   "vi": "Nhưng tao làm gì có tu vi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 200.1,
+   "en": "",
+   "vi": "Thứ quỷ đó tao đâu có đánh lại!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 203.5,
+   "en": "",
+   "vi": "Gói quà tân thủ đang được phát.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 208.1,
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được Thái Cực Phất Trần.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 209.9,
+   "en": "",
+   "vi": "Phất trần một quét,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 211.1,
+   "en": "",
+   "vi": "uế vật sạch trơn.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 212.9,
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được Tiên Thiên Chính Khí.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 215.1,
+   "en": "",
+   "vi": "Một khí trong người,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 216.2,
+   "en": "",
+   "vi": "công thủ vẹn toàn.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 217.9,
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được Ngũ Lôi Chính Pháp.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 220.0,
+   "en": "",
+   "vi": "Ngũ lôi giáng thế,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 221.1,
+   "en": "",
+   "vi": "tà ma diệt sạch.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 222.5,
+   "en": "",
+   "vi": "Có dung hợp ngay bây giờ không?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 223.6,
+   "en": "",
+   "vi": "Hệ thống,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 224.8,
+   "en": "",
+   "vi": "dung hợp cho tao!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 240.4,
+   "en": "",
+   "vi": "Đạo gia thành công rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 242.2,
+   "en": "",
+   "vi": "Ha ha ha ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 245.0,
+   "en": "",
+   "vi": "Chưa tới giờ Tý,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 246.5,
+   "en": "",
+   "vi": "thứ quỷ đó đã nóng lòng tìm tới cửa rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 249.5,
+   "en": "",
+   "vi": "Tới đúng lúc lắm!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 250.7,
+   "en": "",
+   "vi": "Mượn sáu mươi năm thanh xuân của tao thì cũng nên trả lại đi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 262.4,
+   "en": "",
+   "vi": "Cái thứ mượn thọ nguyên của tao,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 264.0,
+   "en": "",
+   "vi": "hóa ra là một con cương thi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 268.0,
+   "en": "",
+   "vi": "Ha ha ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 269.4,
+   "en": "",
+   "vi": "Anh Xung còn chưa ra tay thật mà,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 271.4,
+   "en": "",
+   "vi": "lão già này đã sợ há hốc mồm rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 274.3,
+   "en": "",
+   "vi": "Đúng là đạo sĩ toàn bọn lừa đảo,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 276.0,
+   "en": "",
+   "vi": "ngày nào cũng chỉ giỏi giả thần giả quỷ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 278.2,
+   "en": "",
+   "vi": "Đụng phải thứ đáng sợ thật,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 279.9,
+   "en": "",
+   "vi": "thì sợ hơn ai hết!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 281.4,
+   "en": "",
+   "vi": "Anh Xung, dọa lão già này mạnh tay vào!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 283.8,
+   "en": "",
+   "vi": "Dọa cho lão tè ra quần!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 285.0,
+   "en": "",
+   "vi": "Em tặng anh mấy quả tên lửa trợ hứng đây!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 287.4,
+   "en": "",
+   "vi": "Fan đua nhau cổ vũ,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 288.8,
+   "en": "",
+   "vi": "quà tặng ào ào kéo tới.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 290.6,
+   "en": "",
+   "vi": "Đỗ Xung hưng phấn nhảy về phía trước.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 292.4,
+   "en": "",
+   "vi": "Hắn thích nhất là nhìn người khác bị dọa khóc cha gọi mẹ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 295.2,
+   "en": "",
+   "vi": "Vừa câu được view,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 296.4,
+   "en": "",
+   "vi": "vừa gặt được quà.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 297.5,
+   "en": "",
+   "vi": "Còn người bị hại ra sao,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 299.0,
+   "en": "",
+   "vi": "hắn chẳng bao giờ quan tâm.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 303.0,
+   "en": "",
+   "vi": "Yêu ma quỷ quái thế giới này",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 304.9,
+   "en": "",
+   "vi": "đều coi thường đạo sĩ vậy à?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 307.3,
+   "en": "",
+   "vi": "Một con cương thi vừa gặp đã đòi xử tao,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 310.3,
+   "en": "",
+   "vi": "đúng là khinh người quá đáng!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 312.2,
+   "en": "",
+   "vi": "Chết cho bần đạo!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 319.1,
+   "en": "",
+   "vi": "Bốp bốp!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 323.0,
+   "en": "",
+   "vi": "Sao con cương thi này chẳng hề hấn gì?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 324.6,
+   "en": "",
+   "vi": "Hệ thống,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 325.6,
+   "en": "",
+   "vi": "cái Thái Cực Phất Trần mày đưa không phải hàng giả đấy chứ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 328.6,
+   "en": "",
+   "vi": "Ha ha ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 330.0,
+   "en": "",
+   "vi": "Cười chết mất!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 331.2,
+   "en": "",
+   "vi": "Lão đạo sĩ này",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 332.0,
+   "en": "",
+   "vi": "không lẽ coi cái chổi lông gà là pháp khí đấy à?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 334.5,
+   "en": "",
+   "vi": "Kể cả pháp khí thật cũng đâu thu nổi cương thi giả!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 337.9,
+   "en": "",
+   "vi": "Ngơ luôn rồi chứ gì?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 339.0,
+   "en": "",
+   "vi": "Đầu óc ong ong rồi đúng không?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 340.7,
+   "en": "",
+   "vi": "Lão thần côn này buồn cười thật,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 342.3,
+   "en": "",
+   "vi": "cầm cái đồ chơi rách quất cương thi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 344.3,
+   "en": "",
+   "vi": "lão nghĩ cái gì vậy?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 345.6,
+   "en": "",
+   "vi": "Định gãi ngứa cho cương thi à?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 349.8,
+   "en": "",
+   "vi": "Nghiệt súc!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 350.8,
+   "en": "",
+   "vi": "Mày khinh người quá đáng!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 353.2,
+   "en": "",
+   "vi": "Thiên Cương liệt trận,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 354.1,
+   "en": "",
+   "vi": "Bắc Đẩu treo cao,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 355.0,
+   "en": "",
+   "vi": "Lôi Bộ giáng uy,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 356.0,
+   "en": "",
+   "vi": "vạn tà quy phục,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 357.0,
+   "en": "",
+   "vi": "càn khôn mượn pháp,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 357.9,
+   "en": "",
+   "vi": "chính khí cuồn cuộn,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 358.8,
+   "en": "",
+   "vi": "yêu ma hiện hình,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 361.4,
+   "en": "",
+   "vi": "cấp cấp như luật lệnh!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 367.0,
+   "en": "",
+   "vi": "Tôi vừa thấy cái gì vậy?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 368.7,
+   "en": "",
+   "vi": "Lôi pháp! Tôi vừa thấy có người thi triển lôi pháp!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 372.4,
+   "en": "",
+   "vi": "Đây chẳng phải chương trình troll người à?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 374.7,
+   "en": "",
+   "vi": "Sao thành bom tấn huyền huyễn rồi?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 376.7,
+   "en": "",
+   "vi": "Hẹn là đi bóc phốt mà?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 379.4,
+   "en": "",
+   "vi": "Chuyện gì thế này?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 382.2,
+   "en": "",
+   "vi": "Không! Đạo trưởng dừng tay!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 384.4,
+   "en": "",
+   "vi": "Hiểu lầm! Đây là hiểu lầm!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 388.8,
+   "en": "",
+   "vi": "Ha ha ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 391.1,
+   "en": "",
+   "vi": "Không hổ là đại thần thông đỉnh cấp Thiên Sư Phủ!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 393.7,
+   "en": "",
+   "vi": "Con cương thi miễn nhiễm cả Thái Cực Phất Trần,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 395.9,
+   "en": "",
+   "vi": "vậy mà bị tao giây một phát!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 398.2,
+   "en": "",
+   "vi": "Mà sao hình như tao nghe con cương thi đó kêu hiểu lầm?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 401.5,
+   "en": "",
+   "vi": "Thần thông này đỉnh thật,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 403.8,
+   "en": "",
+   "vi": "dọa cương thi sợ tới mức biết nói luôn!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 406.0,
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được điểm danh vọng +1 +1 +1 +1 +1.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 411.0,
+   "en": "",
+   "vi": "Chuyện gì vậy?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 412.7,
+   "en": "",
+   "vi": "Giết cương thi chẳng phải được thưởng tu vi sao?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 415.8,
+   "en": "",
+   "vi": "Sao lại thành cộng điểm danh vọng?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 419.2,
+   "en": "",
+   "vi": "Ở đâu ra mùi thịt nướng thế này?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 424.9,
+   "en": "",
+   "vi": "Thằng này không phải là streamer giả làm cương thi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 427.5,
+   "en": "",
+   "vi": "chuyên chạy tới dọa tao để câu view đấy chứ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 430.4,
+   "en": "",
+   "vi": "Thế chẳng phải ngu hết thuốc chữa à?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 432.1,
+   "en": "",
+   "vi": "Vì view cái gì cũng dám làm.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 434.4,
+   "en": "",
+   "vi": "Ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 437.4,
+   "en": "",
+   "vi": "Đạo trưởng thơm quá đi…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 439.6,
+   "en": "",
+   "vi": "Ta sắp hết thời gian rồi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 441.1,
+   "en": "",
+   "vi": "đành phiền ngươi cho ta mượn thêm một mạng nữa.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 443.9,
+   "en": "",
+   "vi": "Sắp hết thời gian thì mau đi chết đi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 446.6,
+   "en": "",
+   "vi": "suốt ngày mượn mạng người khác,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 448.2,
+   "en": "",
+   "vi": "mày đúng là mặt dày!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 450.0,
+   "en": "",
+   "vi": "Thiên Cương liệt trận,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 450.8,
+   "en": "",
+   "vi": "Bắc Đẩu treo cao,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 451.8,
+   "en": "",
+   "vi": "Lôi Bộ giáng uy,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 452.7,
+   "en": "",
+   "vi": "vạn tà quy phục,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 453.7,
+   "en": "",
+   "vi": "càn khôn mượn pháp,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 454.6,
+   "en": "",
+   "vi": "chính khí cuồn cuộn,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 455.6,
+   "en": "",
+   "vi": "yêu ma hiện hình!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 457.5,
+   "en": "",
+   "vi": "Lôi… lôi pháp?!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 459.4,
+   "en": "",
+   "vi": "Mày… rốt cuộc mày là ai?!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 461.9,
+   "en": "",
+   "vi": "Tao là bố mày!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 463.6,
+   "en": "",
+   "vi": "Ngũ Lôi Chính Pháp,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 465.2,
+   "en": "",
+   "vi": "chết cho đạo gia!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 466.8,
+   "en": "",
+   "vi": "Áaaa…!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 475.4,
+   "en": "",
+   "vi": "Ai đã giết Đoản Thọ Quỷ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 478.2,
+   "en": "",
+   "vi": "Rốt cuộc đã xảy ra chuyện gì?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 480.2,
+   "en": "",
+   "vi": "Lẽ nào trong đạo quán đó có pháp khí đặc biệt?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 483.8,
+   "en": "",
+   "vi": "Tối mai cho âm binh đi một chuyến,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 486.2,
+   "en": "",
+   "vi": "xem rốt cuộc là chuyện gì.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  }
+ ]
+}
