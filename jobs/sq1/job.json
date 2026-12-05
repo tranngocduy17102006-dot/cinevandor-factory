@@ -1,0 +1,1252 @@
+{
+ "episode": "sq1",
+ "video": "video.mp4",
+ "duration": 293.72,
+ "engines": {
+  "vi": "human"
+ },
+ "edge_voices": {
+  "vi": {
+   "auto": "vi-VN-NamMinhNeural|+4%|+0Hz"
+  }
+ },
+ "lip_timing": true,
+ "lead_in": 0.15,
+ "keep_laughs": false,
+ "team": {
+  "rewrite": false,
+  "peak_limit": 0
+ },
+ "sub_band": [
+  614,
+  80
+ ],
+ "hook": {
+  "start": 62.9,
+  "end": 65.80000000000001
+ },
+ "lines": [
+  {
+   "start": 0.5,
+   "zh_end": 2.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thằng xuyên không này rốt cuộc ăn ở kiểu gì mà hên thế?",
+   "idx": 0,
+   "role": "DẪN TRUYỆN",
+   "gender": "m"
+  },
+  {
+   "start": 2.7,
+   "zh_end": 3.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vừa mới bước chân vào Thiên Nguyên Cung,",
+   "idx": 1,
+   "role": "DẪN TRUYỆN",
+   "gender": "m"
+  },
+  {
+   "start": 3.7,
+   "zh_end": 6.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đã được cung chủ nội môn đòi nhận làm đệ tử chân truyền!",
+   "idx": 2,
+   "role": "DẪN TRUYỆN",
+   "gender": "m"
+  },
+  {
+   "start": 6.9,
+   "zh_end": 7.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vũ Nhu.",
+   "idx": 3,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 7.7,
+   "zh_end": 9.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đứa đứng nhất đại hội ngoại môn lần này,",
+   "idx": 4,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 9.9,
+   "zh_end": 11.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "bổn cung sẽ đích thân nhận làm đồ đệ.",
+   "idx": 5,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 11.8,
+   "zh_end": 13.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Con đi đưa nó tới đây.",
+   "idx": 6,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 13.3,
+   "zh_end": 14.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vâng, sư tôn.",
+   "idx": 7,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 15.3,
+   "zh_end": 18.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sao sư tôn lại chọn đúng Dương Lăng Thần nhỉ?",
+   "idx": 8,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 18.3,
+   "zh_end": 20.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chẳng lẽ là họ hàng xa của sư tôn?",
+   "idx": 9,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 24.9,
+   "zh_end": 26.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tôi xin tuyên bố, kể từ hôm nay,",
+   "idx": 10,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 26.9,
+   "zh_end": 28.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "người đứng nhất đại hội ngoại môn,",
+   "idx": 11,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 28.1,
+   "zh_end": 30.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dương Lăng Thần, chính là người của Lâm Yên Vân tôi!",
+   "idx": 12,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 30.7,
+   "zh_end": 32.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mong các vị sư huynh sư đệ",
+   "idx": 13,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 32.2,
+   "zh_end": 34.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "sau này đừng tới làm phiền cuộc sống của bọn tôi nữa.",
+   "idx": 14,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 34.9,
+   "zh_end": 36.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dương Lăng Thần là thằng nào thế?",
+   "idx": 15,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 36.6,
+   "zh_end": 37.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chưa thấy bao giờ.",
+   "idx": 16,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 37.8,
+   "zh_end": 39.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nội môn làm gì có ai tên vậy.",
+   "idx": 17,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 40.0,
+   "zh_end": 41.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mù à?",
+   "idx": 18,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 41.1,
+   "zh_end": 42.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bảng thông báo ghi to đùng đấy thôi,",
+   "idx": 19,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 42.2,
+   "zh_end": 43.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đứng nhất đại hội ngoại môn.",
+   "idx": 20,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 43.9,
+   "zh_end": 45.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Rốt cuộc là thằng đàn ông kiểu gì",
+   "idx": 21,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 45.5,
+   "zh_end": 47.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "mà lọt được vào mắt xanh của Lâm Yên Vân?",
+   "idx": 22,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 47.9,
+   "zh_end": 51.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dựa vào đâu mà một thằng mới lên nội môn",
+   "idx": 23,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 51.0,
+   "zh_end": 53.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "lại dám độc chiếm nữ thần của tao?",
+   "idx": 24,
+   "role": "ĐỆ TỬ",
+   "gender": "m"
+  },
+  {
+   "start": 56.5,
+   "zh_end": 58.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh yêu, phải chăm tu luyện vào đấy nhé.",
+   "idx": 25,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 58.8,
+   "zh_end": 60.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lỡ có ai quấy rối em,",
+   "idx": 26,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 60.2,
+   "zh_end": 62.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "anh phải đứng ra như một người đàn ông đấy.",
+   "idx": 27,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 63.1,
+   "zh_end": 64.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thằng nào dám quấy rối em?",
+   "idx": 28,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 64.2,
+   "zh_end": 65.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh bẻ gãy tứ chi nó luôn.",
+   "idx": 29,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 66.1,
+   "zh_end": 67.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh nói đấy nhé.",
+   "idx": 30,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 67.5,
+   "zh_end": 68.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hễ có ai quấy rối em,",
+   "idx": 31,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 68.8,
+   "zh_end": 70.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "em sẽ bảo hắn",
+   "idx": 32,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 70.1,
+   "zh_end": 71.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dương Lăng Thần",
+   "idx": 33,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 71.0,
+   "zh_end": 71.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "là người đàn ông của em.",
+   "idx": 34,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 72.4,
+   "zh_end": 74.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Em không định rước cả đống rắc rối về cho anh đấy chứ?",
+   "idx": 35,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 74.8,
+   "zh_end": 75.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cái đó khó nói lắm.",
+   "idx": 36,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 75.9,
+   "zh_end": 77.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bổn tiểu thư xinh như hoa,",
+   "idx": 37,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 77.5,
+   "zh_end": 79.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đi đâu chẳng có ruồi nhặng bu quanh.",
+   "idx": 38,
+   "role": "YÊN VÂN",
+   "gender": "f"
+  },
+  {
+   "start": 80.0,
+   "zh_end": 81.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thôi được, đứa nào dám quấy em,",
+   "idx": 39,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 81.7,
+   "zh_end": 82.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cứ việc khai tên anh ra.",
+   "idx": 40,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 82.5,
+   "zh_end": 84.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh đây đếch sợ phiền phức.",
+   "idx": 41,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 86.6,
+   "zh_end": 88.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ủa, cô Lâm, sao cô lại tới đây?",
+   "idx": 42,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 88.5,
+   "zh_end": 90.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dương Lăng Thần, theo ta lên Thiên Nguyên Phong.",
+   "idx": 43,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 90.4,
+   "zh_end": 91.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cung chủ muốn gặp ngươi.",
+   "idx": 44,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 91.9,
+   "zh_end": 93.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cung chủ muốn gặp tôi á?",
+   "idx": 45,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 93.5,
+   "zh_end": 94.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nhầm người rồi chứ?",
+   "idx": 46,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 94.4,
+   "zh_end": 95.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tôi có làm gì đâu nhỉ?",
+   "idx": 47,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 95.9,
+   "zh_end": 96.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ngươi chẳng làm gì cả.",
+   "idx": 48,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 96.8,
+   "zh_end": 98.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Là cung chủ muốn nhận ngươi làm đệ tử.",
+   "idx": 49,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 98.4,
+   "zh_end": 99.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mau đi thôi.",
+   "idx": 50,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 99.9,
+   "zh_end": 101.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cung chủ nhận tôi làm đệ tử?!",
+   "idx": 51,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 101.8,
+   "zh_end": 104.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bớt lắm mồm, mau theo bổn cô nương.",
+   "idx": 52,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 104.4,
+   "zh_end": 106.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cho tôi dắt theo Tuyết Tình được không?",
+   "idx": 53,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 106.8,
+   "zh_end": 108.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cô ấy cũng chọn Thiên Nguyên Phong.",
+   "idx": 54,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 108.5,
+   "zh_end": 110.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thôi được, hai người theo ta.",
+   "idx": 55,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 110.4,
+   "zh_end": 113.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh ơi, sao cung chủ lại nhận anh làm đệ tử thế?",
+   "idx": 56,
+   "role": "TUYẾT TÌNH",
+   "gender": "f"
+  },
+  {
+   "start": 113.6,
+   "zh_end": 114.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cái này anh cũng chịu.",
+   "idx": 57,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 120.7,
+   "zh_end": 123.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dương Lăng Thần, anh từng gặp cung chủ rồi phải không?",
+   "idx": 58,
+   "role": "TUYẾT TÌNH",
+   "gender": "f"
+  },
+  {
+   "start": 123.8,
+   "zh_end": 124.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh cũng không biết nữa.",
+   "idx": 59,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 125.5,
+   "zh_end": 127.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Gặp cung chủ rồi khắc biết.",
+   "idx": 61,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 132.3,
+   "zh_end": 134.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sư tôn, Dương Lăng Thần đã tới.",
+   "idx": 63,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 134.5,
+   "zh_end": 135.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lui xuống đi.",
+   "idx": 64,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 135.9,
+   "zh_end": 136.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vâng, sư tôn.",
+   "idx": 65,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 137.2,
+   "zh_end": 139.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đệ tử Dương Lăng Thần tham kiến cung chủ.",
+   "idx": 66,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 141.6,
+   "zh_end": 143.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dương Lăng Thần, kể từ hôm nay,",
+   "idx": 68,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 143.6,
+   "zh_end": 144.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "ngươi chính là đệ tử quan môn của bổn cung.",
+   "idx": 69,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 144.9,
+   "zh_end": 146.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ngươi có ý kiến gì không?",
+   "idx": 70,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 146.7,
+   "zh_end": 148.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Không… không có ý kiến ạ!",
+   "idx": 71,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 148.3,
+   "zh_end": 149.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đệ tử Dương Lăng Thần bái kiến sư tôn!",
+   "idx": 72,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 149.9,
+   "zh_end": 151.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lại gần đây chút,",
+   "idx": 73,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 151.7,
+   "zh_end": 152.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "để bổn cung ngắm cho kỹ nào.",
+   "idx": 74,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 152.9,
+   "zh_end": 154.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vâng, sư tôn.",
+   "idx": 75,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 158.1,
+   "zh_end": 159.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bổn cung có ăn thịt ngươi đâu mà sợ.",
+   "idx": 76,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 159.7,
+   "zh_end": 161.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ngẩng đầu lên.",
+   "idx": 77,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 198.5,
+   "zh_end": 200.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ừm… cũng có vài phần nhan sắc đấy.",
+   "idx": 80,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 204.3,
+   "zh_end": 205.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đây là Thiên Nguyên Kiếm Điển,",
+   "idx": 81,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 205.6,
+   "zh_end": 206.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cầm về mà luyện.",
+   "idx": 82,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 207.0,
+   "zh_end": 207.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Con cảm ơn sư tôn ạ!",
+   "idx": 83,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 208.1,
+   "zh_end": 209.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cho ngươi một tháng.",
+   "idx": 84,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 209.6,
+   "zh_end": 210.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nếu luyện không thành,",
+   "idx": 85,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 210.7,
+   "zh_end": 212.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thì cũng chẳng cần ở lại đây nữa.",
+   "idx": 86,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 212.8,
+   "zh_end": 215.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Có đệ tử, sư tôn.",
+   "idx": 87,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 216.4,
+   "zh_end": 220.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cho Thần nhi ở Thúy Vân Hiên Các.",
+   "idx": 88,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 220.6,
+   "zh_end": 221.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vâng, sư tôn.",
+   "idx": 89,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 221.8,
+   "zh_end": 225.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chuyện bổn cung nhận Thần nhi làm đồ đệ, tạm thời đừng để lộ ra ngoài.",
+   "idx": 90,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 225.2,
+   "zh_end": 227.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lui cả đi.",
+   "idx": 91,
+   "role": "CUNG CHỦ",
+   "gender": "f"
+  },
+  {
+   "start": 229.7,
+   "zh_end": 230.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lăng Thần sư đệ,",
+   "idx": 92,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 230.3,
+   "zh_end": 232.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "có phải đệ quen sư tôn từ trước không?",
+   "idx": 93,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 232.2,
+   "zh_end": 233.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Không có ạ.",
+   "idx": 94,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 233.8,
+   "zh_end": 235.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đúng là đệ chưa từng gặp sư tôn.",
+   "idx": 95,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 235.6,
+   "zh_end": 236.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đây là lần đầu tiên ta thấy",
+   "idx": 96,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 236.8,
+   "zh_end": 238.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "sư tôn để tâm tới một đệ tử mới như vậy.",
+   "idx": 97,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 238.9,
+   "zh_end": 240.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ngần ấy năm nay,",
+   "idx": 98,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 240.0,
+   "zh_end": 242.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "sư tôn chỉ nhận mỗi mình ta làm đệ tử thôi đấy.",
+   "idx": 99,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 242.3,
+   "zh_end": 243.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lăng Thần sư đệ,",
+   "idx": 100,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 243.2,
+   "zh_end": 244.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "sư tôn thương đệ thật,",
+   "idx": 101,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 244.4,
+   "zh_end": 246.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "ban luôn cả Thúy Vân Hiên Các cho đệ.",
+   "idx": 102,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 246.9,
+   "zh_end": 248.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thúy Vân Hiên Các đặc biệt lắm à?",
+   "idx": 103,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 248.6,
+   "zh_end": 251.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thúy Vân Hiên Các tuy không phải một ngọn núi riêng,",
+   "idx": 104,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 251.1,
+   "zh_end": 253.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "nhưng lại là nơi đặc biệt nhất chủ phong Thiên Nguyên.",
+   "idx": 105,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 253.6,
+   "zh_end": 255.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ở đó yên tĩnh, linh khí lại dồi dào,",
+   "idx": 106,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 255.8,
+   "zh_end": 257.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cực kỳ hợp để tu luyện.",
+   "idx": 107,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 257.8,
+   "zh_end": 258.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thế thì tuyệt quá.",
+   "idx": 108,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 258.7,
+   "zh_end": 259.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đệ khoái nhất là yên tĩnh.",
+   "idx": 109,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 259.6,
+   "zh_end": 260.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hề hề hề hề.",
+   "idx": 110,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 260.8,
+   "zh_end": 262.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "À phải rồi, Lăng Thần sư đệ,",
+   "idx": 111,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 262.2,
+   "zh_end": 265.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "sắp tới đệ coi chừng gặp rắc rối to đấy.",
+   "idx": 112,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 265.7,
+   "zh_end": 267.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Rắc rối? Rắc rối gì cơ?",
+   "idx": 113,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 267.5,
+   "zh_end": 269.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Yên Vân tỷ đã tuyên bố với thiên hạ",
+   "idx": 114,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 269.3,
+   "zh_end": 270.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đệ là người đàn ông của cô ấy.",
+   "idx": 115,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 271.2,
+   "zh_end": 272.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tuyên bố thì tuyên bố chứ,",
+   "idx": 116,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 272.3,
+   "zh_end": 273.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "có gì mà rắc rối?",
+   "idx": 117,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 273.8,
+   "zh_end": 275.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đệ có biết Yên Vân tỷ là ai không?",
+   "idx": 118,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 275.9,
+   "zh_end": 277.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cái này đệ không rõ lắm.",
+   "idx": 119,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 277.6,
+   "zh_end": 279.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chẳng lẽ cô ấy có thân phận gì đặc biệt?",
+   "idx": 120,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 279.6,
+   "zh_end": 281.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Yên Vân tỷ là đệ nhất mỹ nhân của Thiên Nguyên Cung,",
+   "idx": 121,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 281.7,
+   "zh_end": 283.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "lại còn là một trong Tứ Đại Thánh Nữ.",
+   "idx": 122,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 283.7,
+   "zh_end": 285.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nên đám người theo đuổi cô ấy",
+   "idx": 123,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 285.3,
+   "zh_end": 287.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "phải nói là rải khắp cả Thiên Nguyên Cung.",
+   "idx": 124,
+   "role": "VŨ NHU",
+   "gender": "f"
+  },
+  {
+   "start": 287.5,
+   "zh_end": 289.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đám đó sẽ không kéo tới tìm đệ gây sự chứ?",
+   "idx": 125,
+   "role": "LĂNG THẦN",
+   "gender": "m"
+  },
+  {
+   "start": 290.2,
+   "zh_end": 291.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đệ nghĩ sao?",
+   "idx": 126,
+   "role": "VŨ NHU",
+   "gender": "f"
+  }
+ ],
+ "hold": true,
+ "rev": 1
+}
