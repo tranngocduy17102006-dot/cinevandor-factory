@@ -1,0 +1,1417 @@
+{
+ "episode": "sd2",
+ "video": "video.mp4",
+ "duration": 489.17,
+ "engines": {
+  "vi": "team"
+ },
+ "edge_voices": {
+  "vi": {
+   "auto": "vi-VN-NamMinhNeural|+4%|+0Hz"
+  }
+ },
+ "lip_timing": true,
+ "lead_in": 0.15,
+ "keep_laughs": false,
+ "team": {
+  "rewrite": false,
+  "peak_limit": 14
+ },
+ "sub_band": [
+  530,
+  46
+ ],
+ "hook": {
+  "start": 461.59999999999997,
+  "end": 467.40000000000003
+ },
+ "lines": [
+  {
+   "start": 3.7,
+   "zh_end": 7.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cả nhà ơi, nhìn tôi hóa trang cương thi có giống không?"
+  },
+  {
+   "start": 7.2,
+   "zh_end": 9.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tối nay tôi sẽ tới Thanh Phong Quán,"
+  },
+  {
+   "start": 9.1,
+   "zh_end": 11.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "bóc phốt lão đạo sĩ giả thần giả quỷ!"
+  },
+  {
+   "start": 12.2,
+   "zh_end": 14.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hóa trang cương thi đi dọa đạo sĩ?!"
+  },
+  {
+   "start": 14.4,
+   "zh_end": 16.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ai nghĩ ra kiểu bóc phốt này vậy?"
+  },
+  {
+   "start": 16.6,
+   "zh_end": 18.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Kích thích quá đấy!"
+  },
+  {
+   "start": 18.8,
+   "zh_end": 20.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Streamer bớt bớt lại đi!"
+  },
+  {
+   "start": 20.6,
+   "zh_end": 22.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lỡ đụng phải đạo trưởng thật"
+  },
+  {
+   "start": 22.2,
+   "zh_end": 23.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "là bị thu luôn đấy nhé!"
+  },
+  {
+   "start": 23.5,
+   "zh_end": 24.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Yên tâm đi cả nhà,"
+  },
+  {
+   "start": 24.8,
+   "zh_end": 27.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thời buổi này làm gì còn đạo sĩ thật!"
+  },
+  {
+   "start": 27.3,
+   "zh_end": 30.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chuyến này anh đi là để bóc phốt cho anh em!"
+  },
+  {
+   "start": 30.6,
+   "zh_end": 32.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hôm nay không dọa lão ta tè ra quần,"
+  },
+  {
+   "start": 32.1,
+   "zh_end": 33.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thì phải dọa tới mức tiêu chảy!"
+  },
+  {
+   "start": 33.3,
+   "zh_end": 35.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cả nhà theo bước chân tôi nhé,"
+  },
+  {
+   "start": 35.6,
+   "zh_end": 36.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "mục tiêu: Thanh Phong Quán!"
+  },
+  {
+   "start": 44.7,
+   "zh_end": 47.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mới có sáu ngày,"
+  },
+  {
+   "start": 47.1,
+   "zh_end": 49.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "mà tôi già thêm sáu mươi tuổi."
+  },
+  {
+   "start": 49.9,
+   "zh_end": 55.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tiền mua mạng bảy ngày ở thế giới này tà môn quá!"
+  },
+  {
+   "start": 55.1,
+   "zh_end": 57.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Không có gì bất ngờ,"
+  },
+  {
+   "start": 57.2,
+   "zh_end": 62.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thì đêm nay giờ Tý thứ đó sẽ tới đòi mạng tôi."
+  },
+  {
+   "start": 64.5,
+   "zh_end": 68.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sư phụ, con bị người hại chết rồi!"
+  },
+  {
+   "start": 71.5,
+   "zh_end": 75.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đồ nhi, vi sư sắp tọa hóa rồi."
+  },
+  {
+   "start": 75.2,
+   "zh_end": 79.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Trọng trách chấn hưng Thanh Phong Quán giao cho con đấy."
+  },
+  {
+   "start": 79.3,
+   "zh_end": 80.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hả?"
+  },
+  {
+   "start": 80.4,
+   "zh_end": 82.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ban ngày thầy chẳng vừa thay khách hành hương"
+  },
+  {
+   "start": 82.3,
+   "zh_end": 84.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "nhận cái tiền mua mạng bảy ngày đó,"
+  },
+  {
+   "start": 84.1,
+   "zh_end": 86.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "còn tuyên bố cứng với quỷ mua mạng tới cùng mà?"
+  },
+  {
+   "start": 86.3,
+   "zh_end": 87.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Kết quả mới tới tối,"
+  },
+  {
+   "start": 87.6,
+   "zh_end": 88.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thầy đã sắp ngủm rồi?"
+  },
+  {
+   "start": 89.9,
+   "zh_end": 92.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Là lão đạo học nghệ không tinh,"
+  },
+  {
+   "start": 92.2,
+   "zh_end": 94.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "bị quỷ mua mạng mượn mất thọ nguyên."
+  },
+  {
+   "start": 95.0,
+   "zh_end": 97.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đồ nhi, báo thù cho thầy!"
+  },
+  {
+   "start": 98.3,
+   "zh_end": 101.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sư phụ, đến thầy còn không đánh lại nó,"
+  },
+  {
+   "start": 101.4,
+   "zh_end": 102.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thầy bảo con đi báo thù,"
+  },
+  {
+   "start": 102.6,
+   "zh_end": 103.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "khác gì đi nộp mạng?"
+  },
+  {
+   "start": 103.9,
+   "zh_end": 107.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Giờ con cắt đứt quan hệ thầy trò còn kịp không?"
+  },
+  {
+   "start": 107.0,
+   "zh_end": 109.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đồ nhi, con không trốn được đâu."
+  },
+  {
+   "start": 109.9,
+   "zh_end": 112.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thanh Phong Quán chỉ còn thầy với con."
+  },
+  {
+   "start": 112.8,
+   "zh_end": 114.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thầy chết rồi,"
+  },
+  {
+   "start": 114.1,
+   "zh_end": 116.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "quỷ mua mạng chắc chắn sẽ bám lấy con."
+  },
+  {
+   "start": 116.7,
+   "zh_end": 118.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nếu không diệt được nó,"
+  },
+  {
+   "start": 118.6,
+   "zh_end": 122.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thì giờ Tý bảy ngày sau là ngày giỗ của con."
+  },
+  {
+   "start": 122.9,
+   "zh_end": 123.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cái gì?"
+  },
+  {
+   "start": 124.1,
+   "zh_end": 126.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thầy học nghệ không tinh thì thôi đi,"
+  },
+  {
+   "start": 126.7,
+   "zh_end": 128.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "còn đi chọc vào thứ đó làm gì?"
+  },
+  {
+   "start": 128.4,
+   "zh_end": 130.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hại con phải chôn theo thầy!"
+  },
+  {
+   "start": 130.3,
+   "zh_end": 132.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đồ nhi bảo trọng,"
+  },
+  {
+   "start": 132.9,
+   "zh_end": 135.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "vi sư đi đây."
+  },
+  {
+   "start": 139.2,
+   "zh_end": 143.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Xuyên không tới thế giới yêu ma hoành hành này nửa năm rồi,"
+  },
+  {
+   "start": 143.1,
+   "zh_end": 145.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "ngón tay vàng không cho,"
+  },
+  {
+   "start": 145.2,
+   "zh_end": 147.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "hệ thống cũng không cho."
+  },
+  {
+   "start": 147.3,
+   "zh_end": 149.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thà để thứ quỷ đó giết,"
+  },
+  {
+   "start": 149.7,
+   "zh_end": 151.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chẳng thà tôi tự kết liễu cho xong."
+  },
+  {
+   "start": 151.7,
+   "zh_end": 152.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ting!"
+  },
+  {
+   "start": 152.5,
+   "zh_end": 154.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Phát hiện ký chủ sắp ngủm,"
+  },
+  {
+   "start": 154.5,
+   "zh_end": 156.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hệ thống Chấn Hưng Đạo Giáo"
+  },
+  {
+   "start": 156.0,
+   "zh_end": 157.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "bắt đầu liên kết."
+  },
+  {
+   "start": 157.5,
+   "zh_end": 158.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hệ thống?"
+  },
+  {
+   "start": 158.7,
+   "zh_end": 160.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đúng là hệ thống thật!"
+  },
+  {
+   "start": 160.1,
+   "zh_end": 163.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thống tử ơi, cuối cùng mày cũng tới!"
+  },
+  {
+   "start": 163.3,
+   "zh_end": 165.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mày mà tới muộn chút nữa là tao toi rồi."
+  },
+  {
+   "start": 165.2,
+   "zh_end": 167.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mau nói xem mày có chức năng gì?"
+  },
+  {
+   "start": 167.8,
+   "zh_end": 169.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Phát hiện đạo môn thế giới này suy tàn,"
+  },
+  {
+   "start": 169.7,
+   "zh_end": 171.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "tà ma hoành hành."
+  },
+  {
+   "start": 171.4,
+   "zh_end": 173.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ký chủ cần dưới sự trợ giúp của hệ thống,"
+  },
+  {
+   "start": 173.6,
+   "zh_end": 175.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "phát dương văn hóa Đạo giáo,"
+  },
+  {
+   "start": 175.1,
+   "zh_end": 176.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chấn hưng huy hoàng Đạo giáo."
+  },
+  {
+   "start": 176.7,
+   "zh_end": 178.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ký chủ mỗi thu được một tín đồ,"
+  },
+  {
+   "start": 178.6,
+   "zh_end": 180.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "sẽ nhận được điểm danh vọng tương ứng."
+  },
+  {
+   "start": 181.0,
+   "zh_end": 182.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Điểm danh vọng dùng để quay thưởng."
+  },
+  {
+   "start": 182.9,
+   "zh_end": 184.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Được đấy, được đấy."
+  },
+  {
+   "start": 184.4,
+   "zh_end": 186.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mày còn chức năng nào khác không?"
+  },
+  {
+   "start": 186.5,
+   "zh_end": 188.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Giờ Tý đêm nay tao toi rồi,"
+  },
+  {
+   "start": 188.8,
+   "zh_end": 191.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chắc chẳng kịp đi thu tín đồ đâu."
+  },
+  {
+   "start": 191.7,
+   "zh_end": 195.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ký chủ có thể trảm yêu trừ ma để nhận thưởng tu vi."
+  },
+  {
+   "start": 195.5,
+   "zh_end": 196.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Yêu ma cảnh giới càng cao,"
+  },
+  {
+   "start": 196.7,
+   "zh_end": 198.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thưởng tu vi càng hậu hĩnh."
+  },
+  {
+   "start": 198.3,
+   "zh_end": 200.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nhưng tao làm gì có tu vi!"
+  },
+  {
+   "start": 200.1,
+   "zh_end": 202.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thứ quỷ đó tao đâu có đánh lại!"
+  },
+  {
+   "start": 203.5,
+   "zh_end": 205.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Gói quà tân thủ đang được phát."
+  },
+  {
+   "start": 208.1,
+   "zh_end": 209.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được Thái Cực Phất Trần."
+  },
+  {
+   "start": 209.9,
+   "zh_end": 211.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Phất trần một quét,"
+  },
+  {
+   "start": 211.1,
+   "zh_end": 212.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "uế vật sạch trơn."
+  },
+  {
+   "start": 212.9,
+   "zh_end": 215.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được Tiên Thiên Chính Khí."
+  },
+  {
+   "start": 215.1,
+   "zh_end": 216.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Một khí trong người,"
+  },
+  {
+   "start": 216.2,
+   "zh_end": 217.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "công thủ vẹn toàn."
+  },
+  {
+   "start": 217.9,
+   "zh_end": 220.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được Ngũ Lôi Chính Pháp."
+  },
+  {
+   "start": 220.0,
+   "zh_end": 221.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ngũ lôi giáng thế,"
+  },
+  {
+   "start": 221.1,
+   "zh_end": 222.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "tà ma diệt sạch."
+  },
+  {
+   "start": 222.5,
+   "zh_end": 223.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Có dung hợp ngay bây giờ không?"
+  },
+  {
+   "start": 223.6,
+   "zh_end": 224.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hệ thống,"
+  },
+  {
+   "start": 224.8,
+   "zh_end": 226.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "dung hợp cho tao!"
+  },
+  {
+   "start": 240.4,
+   "zh_end": 242.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đạo gia thành công rồi!"
+  },
+  {
+   "start": 242.2,
+   "zh_end": 244.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ha ha ha ha ha ha!"
+  },
+  {
+   "start": 245.0,
+   "zh_end": 246.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chưa tới giờ Tý,"
+  },
+  {
+   "start": 246.5,
+   "zh_end": 249.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thứ quỷ đó đã nóng lòng tìm tới cửa rồi."
+  },
+  {
+   "start": 249.5,
+   "zh_end": 250.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tới đúng lúc lắm!"
+  },
+  {
+   "start": 250.7,
+   "zh_end": 254.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mượn sáu mươi năm thanh xuân của tao thì cũng nên trả lại đi!"
+  },
+  {
+   "start": 262.4,
+   "zh_end": 263.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cái thứ mượn thọ nguyên của tao,"
+  },
+  {
+   "start": 264.0,
+   "zh_end": 265.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "hóa ra là một con cương thi!"
+  },
+  {
+   "start": 268.0,
+   "zh_end": 269.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ha ha ha ha ha!"
+  },
+  {
+   "start": 269.4,
+   "zh_end": 271.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh Xung còn chưa ra tay thật mà,"
+  },
+  {
+   "start": 271.4,
+   "zh_end": 274.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "lão già này đã sợ há hốc mồm rồi!"
+  },
+  {
+   "start": 274.3,
+   "zh_end": 276.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đúng là đạo sĩ toàn bọn lừa đảo,"
+  },
+  {
+   "start": 276.0,
+   "zh_end": 278.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "ngày nào cũng chỉ giỏi giả thần giả quỷ."
+  },
+  {
+   "start": 278.2,
+   "zh_end": 279.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đụng phải thứ đáng sợ thật,"
+  },
+  {
+   "start": 279.9,
+   "zh_end": 281.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thì sợ hơn ai hết!"
+  },
+  {
+   "start": 281.4,
+   "zh_end": 283.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Anh Xung, dọa lão già này mạnh tay vào!"
+  },
+  {
+   "start": 283.8,
+   "zh_end": 284.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Dọa cho lão tè ra quần!"
+  },
+  {
+   "start": 285.0,
+   "zh_end": 287.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Em tặng anh mấy quả tên lửa trợ hứng đây!"
+  },
+  {
+   "start": 287.4,
+   "zh_end": 288.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Fan đua nhau cổ vũ,"
+  },
+  {
+   "start": 288.8,
+   "zh_end": 290.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "quà tặng ào ào kéo tới."
+  },
+  {
+   "start": 290.6,
+   "zh_end": 292.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đỗ Xung hưng phấn nhảy về phía trước."
+  },
+  {
+   "start": 292.4,
+   "zh_end": 295.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hắn thích nhất là nhìn người khác bị dọa khóc cha gọi mẹ."
+  },
+  {
+   "start": 295.2,
+   "zh_end": 296.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vừa câu được view,"
+  },
+  {
+   "start": 296.4,
+   "zh_end": 297.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "vừa gặt được quà."
+  },
+  {
+   "start": 297.5,
+   "zh_end": 299.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Còn người bị hại ra sao,"
+  },
+  {
+   "start": 299.0,
+   "zh_end": 300.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "hắn chẳng bao giờ quan tâm."
+  },
+  {
+   "start": 303.0,
+   "zh_end": 304.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Yêu ma quỷ quái thế giới này"
+  },
+  {
+   "start": 304.9,
+   "zh_end": 307.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đều coi thường đạo sĩ vậy à?"
+  },
+  {
+   "start": 307.3,
+   "zh_end": 310.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Một con cương thi vừa gặp đã đòi xử tao,"
+  },
+  {
+   "start": 310.3,
+   "zh_end": 311.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đúng là khinh người quá đáng!"
+  },
+  {
+   "start": 312.2,
+   "zh_end": 313.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chết cho bần đạo!"
+  },
+  {
+   "start": 319.1,
+   "zh_end": 320.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bốp bốp!"
+  },
+  {
+   "start": 323.0,
+   "zh_end": 324.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sao con cương thi này chẳng hề hấn gì?"
+  },
+  {
+   "start": 324.6,
+   "zh_end": 325.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hệ thống,"
+  },
+  {
+   "start": 325.6,
+   "zh_end": 328.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cái Thái Cực Phất Trần mày đưa không phải hàng giả đấy chứ?"
+  },
+  {
+   "start": 328.6,
+   "zh_end": 330.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ha ha ha ha ha!"
+  },
+  {
+   "start": 330.0,
+   "zh_end": 331.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Cười chết mất!"
+  },
+  {
+   "start": 331.2,
+   "zh_end": 332.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lão đạo sĩ này"
+  },
+  {
+   "start": 332.0,
+   "zh_end": 334.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "không lẽ coi cái chổi lông gà là pháp khí đấy à?"
+  },
+  {
+   "start": 334.5,
+   "zh_end": 337.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Kể cả pháp khí thật cũng đâu thu nổi cương thi giả!"
+  },
+  {
+   "start": 337.9,
+   "zh_end": 339.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ngơ luôn rồi chứ gì?"
+  },
+  {
+   "start": 339.0,
+   "zh_end": 340.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đầu óc ong ong rồi đúng không?"
+  },
+  {
+   "start": 340.7,
+   "zh_end": 342.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lão thần côn này buồn cười thật,"
+  },
+  {
+   "start": 342.3,
+   "zh_end": 344.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cầm cái đồ chơi rách quất cương thi,"
+  },
+  {
+   "start": 344.3,
+   "zh_end": 345.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "lão nghĩ cái gì vậy?"
+  },
+  {
+   "start": 345.6,
+   "zh_end": 347.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Định gãi ngứa cho cương thi à?"
+  },
+  {
+   "start": 349.8,
+   "zh_end": 350.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nghiệt súc!"
+  },
+  {
+   "start": 350.8,
+   "zh_end": 352.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mày khinh người quá đáng!"
+  },
+  {
+   "start": 353.2,
+   "zh_end": 354.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thiên Cương liệt trận,"
+  },
+  {
+   "start": 354.1,
+   "zh_end": 355.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bắc Đẩu treo cao,"
+  },
+  {
+   "start": 355.0,
+   "zh_end": 356.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lôi Bộ giáng uy,"
+  },
+  {
+   "start": 356.0,
+   "zh_end": 357.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "vạn tà quy phục,"
+  },
+  {
+   "start": 357.0,
+   "zh_end": 357.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "càn khôn mượn pháp,"
+  },
+  {
+   "start": 357.9,
+   "zh_end": 358.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chính khí cuồn cuộn,"
+  },
+  {
+   "start": 358.8,
+   "zh_end": 359.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "yêu ma hiện hình,"
+  },
+  {
+   "start": 361.4,
+   "zh_end": 363.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cấp cấp như luật lệnh!"
+  },
+  {
+   "start": 367.0,
+   "zh_end": 368.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tôi vừa thấy cái gì vậy?"
+  },
+  {
+   "start": 368.7,
+   "zh_end": 372.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lôi pháp! Tôi vừa thấy có người thi triển lôi pháp!"
+  },
+  {
+   "start": 372.4,
+   "zh_end": 374.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đây chẳng phải chương trình troll người à?"
+  },
+  {
+   "start": 374.7,
+   "zh_end": 376.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sao thành bom tấn huyền huyễn rồi?"
+  },
+  {
+   "start": 376.7,
+   "zh_end": 379.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hẹn là đi bóc phốt mà?"
+  },
+  {
+   "start": 379.4,
+   "zh_end": 381.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chuyện gì thế này?"
+  },
+  {
+   "start": 382.2,
+   "zh_end": 384.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Không! Đạo trưởng dừng tay!"
+  },
+  {
+   "start": 384.4,
+   "zh_end": 386.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hiểu lầm! Đây là hiểu lầm!"
+  },
+  {
+   "start": 388.8,
+   "zh_end": 390.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ha ha ha ha ha!"
+  },
+  {
+   "start": 391.1,
+   "zh_end": 393.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Không hổ là đại thần thông đỉnh cấp Thiên Sư Phủ!"
+  },
+  {
+   "start": 393.7,
+   "zh_end": 395.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Con cương thi miễn nhiễm cả Thái Cực Phất Trần,"
+  },
+  {
+   "start": 395.9,
+   "zh_end": 398.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "vậy mà bị tao giây một phát!"
+  },
+  {
+   "start": 398.2,
+   "zh_end": 401.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mà sao hình như tao nghe con cương thi đó kêu hiểu lầm?"
+  },
+  {
+   "start": 401.5,
+   "zh_end": 403.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thần thông này đỉnh thật,"
+  },
+  {
+   "start": 403.8,
+   "zh_end": 406.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "dọa cương thi sợ tới mức biết nói luôn!"
+  },
+  {
+   "start": 406.0,
+   "zh_end": 410.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chúc mừng ký chủ nhận được điểm danh vọng +1 +1 +1 +1 +1."
+  },
+  {
+   "start": 411.0,
+   "zh_end": 412.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chuyện gì vậy?"
+  },
+  {
+   "start": 412.7,
+   "zh_end": 415.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Giết cương thi chẳng phải được thưởng tu vi sao?"
+  },
+  {
+   "start": 415.8,
+   "zh_end": 418.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sao lại thành cộng điểm danh vọng?"
+  },
+  {
+   "start": 419.2,
+   "zh_end": 421.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ở đâu ra mùi thịt nướng thế này?"
+  },
+  {
+   "start": 424.9,
+   "zh_end": 427.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thằng này không phải là streamer giả làm cương thi,"
+  },
+  {
+   "start": 427.5,
+   "zh_end": 430.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chuyên chạy tới dọa tao để câu view đấy chứ?"
+  },
+  {
+   "start": 430.4,
+   "zh_end": 432.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thế chẳng phải ngu hết thuốc chữa à?"
+  },
+  {
+   "start": 432.1,
+   "zh_end": 434.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vì view cái gì cũng dám làm."
+  },
+  {
+   "start": 434.4,
+   "zh_end": 437.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ha ha ha!"
+  },
+  {
+   "start": 437.4,
+   "zh_end": 439.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đạo trưởng thơm quá đi…"
+  },
+  {
+   "start": 439.6,
+   "zh_end": 441.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ta sắp hết thời gian rồi,"
+  },
+  {
+   "start": 441.1,
+   "zh_end": 443.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đành phiền ngươi cho ta mượn thêm một mạng nữa."
+  },
+  {
+   "start": 443.9,
+   "zh_end": 446.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sắp hết thời gian thì mau đi chết đi,"
+  },
+  {
+   "start": 446.6,
+   "zh_end": 448.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "suốt ngày mượn mạng người khác,"
+  },
+  {
+   "start": 448.2,
+   "zh_end": 449.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "mày đúng là mặt dày!"
+  },
+  {
+   "start": 450.0,
+   "zh_end": 450.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thiên Cương liệt trận,"
+  },
+  {
+   "start": 450.8,
+   "zh_end": 451.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bắc Đẩu treo cao,"
+  },
+  {
+   "start": 451.8,
+   "zh_end": 452.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lôi Bộ giáng uy,"
+  },
+  {
+   "start": 452.7,
+   "zh_end": 453.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "vạn tà quy phục,"
+  },
+  {
+   "start": 453.7,
+   "zh_end": 454.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "càn khôn mượn pháp,"
+  },
+  {
+   "start": 454.6,
+   "zh_end": 455.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chính khí cuồn cuộn,"
+  },
+  {
+   "start": 455.6,
+   "zh_end": 456.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "yêu ma hiện hình!"
+  },
+  {
+   "start": 457.5,
+   "zh_end": 459.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lôi… lôi pháp?!"
+  },
+  {
+   "start": 459.4,
+   "zh_end": 461.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mày… rốt cuộc mày là ai?!"
+  },
+  {
+   "start": 461.9,
+   "zh_end": 463.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tao là bố mày!"
+  },
+  {
+   "start": 463.6,
+   "zh_end": 465.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ngũ Lôi Chính Pháp,"
+  },
+  {
+   "start": 465.2,
+   "zh_end": 466.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chết cho đạo gia!"
+  },
+  {
+   "start": 466.8,
+   "zh_end": 468.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Áaaa…!"
+  },
+  {
+   "start": 475.4,
+   "zh_end": 478.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ai đã giết Đoản Thọ Quỷ?"
+  },
+  {
+   "start": 478.2,
+   "zh_end": 480.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Rốt cuộc đã xảy ra chuyện gì?"
+  },
+  {
+   "start": 480.2,
+   "zh_end": 483.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Lẽ nào trong đạo quán đó có pháp khí đặc biệt?"
+  },
+  {
+   "start": 483.8,
+   "zh_end": 486.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tối mai cho âm binh đi một chuyến,"
+  },
+  {
+   "start": 486.2,
+   "zh_end": 489.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "xem rốt cuộc là chuyện gì."
+  }
+ ],
+ "rev": 1
+}
