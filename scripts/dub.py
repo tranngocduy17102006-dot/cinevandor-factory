@@ -423,6 +423,10 @@ def main(job_dir):
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
         peaks_left = job.get("team", {}).get("peak_limit", 25) if job.get("team") else 0
         mos, gains = {}, {}
+        gem_cast, gem_fail = None, 0
+        genders_guess = {}
+        for j, l in enumerate(lines):
+            genders_guess.setdefault(spk.get(j, -1), l.get("gender", "m"))
         for i, ln in enumerate(lines):
             raw = work / f"{lang}_{i:03d}.mp3"
             if eng == "team":
@@ -436,6 +440,41 @@ def main(job_dir):
                 try:
                     if ref is None:
                         raise ValueError("no voice sample for this line")
+                    if lang == "vi" and job["team"].get("voice") == "gemini" and gem_fail < 4 and ai.has_gemini():
+                        if gem_cast is None:
+                            info = {}
+                            for j in range(len(lines)):
+                                cj = spk.get(j, -1)
+                                if cj not in info:
+                                    info[cj] = {"gender": lines[j].get("gender") or genders_guess.get(cj, "m"),
+                                                "age": (notes.get(j, {}) or {}).get("age", "young")}
+                            ages = {}
+                            for j, nj in notes.items():
+                                ages.setdefault(spk.get(j, -1), []).append(str((nj or {}).get("age", "young")).lower())
+                            for cj, a in ages.items():
+                                if cj in info:
+                                    info[cj]["age"] = "old" if sum(x in ("old", "elderly", "senior") for x in a) > len(a) / 2 else "young"
+                            gem_cast = tvoices.cast(info)
+                            print("gemini cast:", gem_cast, info, flush=True)
+                            used["cast"] = {str(k): v for k, v in gem_cast.items()}
+                        cj = spk.get(i, -1)
+                        win = (ln.get("zh_end", ln["start"] + 2) - ln["start"])
+                        try:
+                            tvoices.gemini_line(ln[lang], gem_cast.get(cj, "Puck"), note, gender,
+                                                "old" if str(note.get("age", "")).lower() in ("old", "elderly") else "young", raw, win)
+                            gem_fail = 0
+                            used.setdefault(lang, "gemini-tts cast (one voice per character)")
+                            if job["team"].get("quality_check", True):
+                                from team import quality
+                                q = quality.score(raw)
+                                if q is not None:
+                                    mos[i] = round(q, 2)
+                            raise StopIteration
+                        except StopIteration:
+                            raise
+                        except Exception as e:
+                            gem_fail += 1
+                            print(f"WARNING gemini line {i} failed ({gem_fail}): {str(e)[:160]}", flush=True)
                     if peaks_left > 0 and note.get("emotion") in tvoices.PEAK and inten >= 0.75 and ai.has_gemini():
                         pk = work / f"{lang}_{i:03d}_peak.wav"
                         tvoices.peak(lang, ln[lang], note, gender, pk)
@@ -460,6 +499,8 @@ def main(job_dir):
                                     raw, q = alt, q2
                             if q is not None:
                                 mos[i] = round(q, 2)
+                except StopIteration:
+                    pass
                 except Exception as e:
                     print(f"WARNING team voice fell back to edge for line {i}: {e}", flush=True)
                     spec = FEMALE[lang] if gender == "f" else job.get("edge_voices", {}).get(lang, {}).get(ln["speaker"]) or \

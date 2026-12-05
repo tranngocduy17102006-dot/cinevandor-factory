@@ -35,3 +35,32 @@ def peak(lang, text, note, gender, dest):
     else:
         style = f"as a young {'woman' if gender == 'f' else 'man'}, {emo}, {note.get('delivery', '')}".rstrip(", ")
     return ai.gemini_tts(None, GEMINI_VOICE[(lang, gender)], dest, expect=text, style=style)
+
+
+# --- Gemini cast: every line spoken by a native-sounding Gemini voice, one distinct voice per character ---
+POOL = {"m": {"young": ["Puck", "Fenrir", "Iapetus", "Enceladus", "Achird"], "old": ["Gacrux", "Algenib", "Charon", "Orus"]},
+        "f": {"young": ["Leda", "Zephyr", "Kore", "Despina"], "old": ["Sulafat", "Aoede", "Vindemiatrix"]}}
+EMO_VI = {"shout": "hét lớn", "angry": "giận dữ", "afraid": "sợ hãi run rẩy", "crying": "nghẹn ngào", "sad": "buồn bã",
+          "surprised": "sửng sốt", "happy": "vui vẻ", "excited": "hào hứng", "calm": "bình thản", "smug": "tự mãn",
+          "sarcastic": "mỉa mai", "whisper": "thì thầm", "neutral": "tự nhiên"}
+
+
+def cast(speaker_info):
+    """speaker_info: {cluster: {"gender": "m"/"f", "age": "old"/"young"}} in order of first line -> {cluster: voice}."""
+    used, out = set(), {}
+    for c, info in speaker_info.items():
+        g = info.get("gender", "m") if info.get("gender") in ("m", "f") else "m"
+        age = "old" if str(info.get("age", "")).lower() in ("old", "elderly", "senior", "middle", "middle-aged") else "young"
+        pool = POOL[g][age] + POOL[g]["young" if age == "old" else "old"]
+        v = next((x for x in pool if x not in used), pool[0])
+        used.add(v); out[c] = v
+    return out
+
+
+def gemini_line(text, voice, note, gender, age, dest, budget_s=None):
+    emo = note.get("emotion", "neutral") or "neutral"
+    who = ("an old " if age == "old" else "a young ") + ("woman" if gender == "f" else "man")
+    pace = ", speaking briskly" if budget_s and len(text) / max(budget_s, 0.3) > 13 else ""
+    style = (f"in natural Vietnamese with a Hanoi (Northern) accent, as {who}, {EMO_VI.get(emo, emo)}"
+             f"{', ' + note['delivery'] if note.get('delivery') else ''}{pace}")
+    return ai.gemini_tts(None, voice, dest, expect=text, style=style)
