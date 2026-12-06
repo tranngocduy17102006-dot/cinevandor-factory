@@ -3,7 +3,7 @@
  "video": "video.mp4",
  "duration": 293.72,
  "engines": {
-  "vi": "human"
+  "vi": "vieneu_cast"
  },
  "edge_voices": {
   "vi": {
@@ -1247,6 +1247,19 @@
    "gender": "f"
   }
  ],
- "hold": true,
- "rev": 1
+ "rev": 2,
+ "cast": {
+  "LĂNG THẦN": "Adam bựa",
+  "DẪN TRUYỆN": "Thiện Minh",
+  "ĐỆ TỬ": "Hải Đăng",
+  "CUNG CHỦ": "Ngọc Linh",
+  "VŨ NHU": "Trúc Ly",
+  "YÊN VÂN": "Ngọc Huyền",
+  "TUYẾT TÌNH": "Đoan Trang",
+  "_m": "Phạm Tuyên",
+  "_f": "Quỳnh Anh"
+ },
+ "voice_fx": {
+  "pitch": 0.8
+ }
 }

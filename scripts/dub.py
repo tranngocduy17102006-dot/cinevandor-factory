@@ -419,7 +419,7 @@ def main(job_dir):
     report, f0s = {}, {}
     for lang in [l for l in ("en", "vi") if l in job.get("engines", {"en": 1, "vi": 1})]:
         eng = engines.get(lang, engine)
-        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team", "human") else {}
+        voices = job["edge_voices" if eng.startswith("edge") else "voices"][lang] if eng not in ("chatterbox", "team", "human", "vieneu_cast") else {}
         hum = {}
         if eng == "human":  # the user's own recordings, matched to lines and styled per character
             from team import human
@@ -518,6 +518,27 @@ def main(job_dir):
                             conv = raw.with_name(raw.stem + "_vc.wav"); chatterbox_vc(raw, ref, conv); raw = conv
                         except Exception:
                             pass
+            elif eng == "vieneu_cast":  # one native Vietnamese preset voice per character role
+                genders[i] = ln.get("gender", "m")
+                cast_map = job.get("cast", {})
+                vname = cast_map.get(ln.get("role", ""), cast_map.get("_f" if genders[i] == "f" else "_m", "Adam bựa"))
+                raw = work / f"{lang}_{i:03d}.wav"
+                try:
+                    from team import voices as tvoices
+                    tvoices.vieneu_preset(ln[lang], vname, raw)
+                    used.setdefault(lang, "VieNeu preset cast: " + ", ".join(f"{k}={v}" for k, v in cast_map.items()))
+                    pfx = job.get("voice_fx", {})
+                    if pfx.get("pitch") and HAS_RUBBERBAND:
+                        styled = work / f"{lang}_{i:03d}_fx.wav"
+                        run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af",
+                             f"rubberband=pitch={2 ** (pfx['pitch'] / 12):.4f}:formant=preserved", styled])
+                        raw = styled
+                except Exception as e:
+                    print(f"WARNING vieneu_cast line {i}: {e}", flush=True)
+                    raw = work / f"{lang}_{i:03d}.mp3"
+                    if edge_tts(ln[lang], "vi-VN-HoaiMyNeural|+4%|+0Hz" if genders[i] == "f" else "vi-VN-NamMinhNeural|+4%|+0Hz", raw) is None:
+                        skipped.append(i)
+                        continue
             elif eng == "human":
                 genders[i] = ln.get("gender", "m")
                 if i in hum:

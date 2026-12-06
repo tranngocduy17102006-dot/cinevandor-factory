@@ -64,3 +64,14 @@ def gemini_line(text, voice, note, gender, age, dest, budget_s=None):
     style = (f"in natural Vietnamese with a Hanoi (Northern) accent, as {who}, {EMO_VI.get(emo, emo)}"
              f"{', ' + note['delivery'] if note.get('delivery') else ''}{pace}")
     return ai.gemini_tts(None, voice, dest, expect=text, style=style)
+
+
+def vieneu_preset(text, voice_name, dest, temperature=0.9):
+    """Native Vietnamese preset voice (no cloning), e.g. 'Adam bựa', 'Trúc Ly'."""
+    if "vi" not in _M:
+        from vieneu import Vieneu
+        _M["vi"] = Vieneu()
+    m = _M["vi"]
+    audio = m.infer(text, voice=voice_name, temperature=temperature)
+    m.save(audio, str(dest))
+    return dest
