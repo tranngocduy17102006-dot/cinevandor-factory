@@ -257,3 +257,28 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Merge**: CHƯA (chưa có lượt thử nào; điểm hội đồng không đổi vì không chạy). Có thể merge an toàn sau khi người dùng chạy thử 1 lần (file mới, không đụng pipeline).
 
 **Lần sau nên thử**: (1) khi Actions reset: bật `level_voices:true` cho job team (1 lượt); (2) nếu người dùng đã cài Kaggle: đọc log notebook đầu tiên, sửa lỗi cài; thử bật GPU T4 cho Chatterbox (đổi device="cpu" → tự chọn cuda) để rút ngắn ~35 phút EN; (3) Shorts dọc (pyautoflip/FunClip).
+
+## 2026-12-07 — ĐÃ MERGE tuỳ chọn `smart_mix` (giảm nhạc nền đúng dải tiếng nói) + thước đo khách quan `speech_clarity`
+
+**Tình trạng**: kho đã chuyển CÔNG KHAI (06/12, phiên khác) → GitHub Actions không còn giới hạn phút. Run sq1 trên main 06/12 OK.
+
+**Ưu tiên từ hội đồng**: lần đầu tiên trong mọi review (sq1 6.9, sd2 6.42, teamtest) top_fixes #1 đều là "nhạc nền/tiếng động át giọng".
+
+**Phát hiện**
+1. V-TTS / valtec-tts (https://github.com/tronghieuit/v-tts) — TTS tiếng Việt nhẹ, clone 3–10 s, CPU RTF 0.24–0.48. Giấy phép CC BY-NC 4.0 → BỎ (không dùng thương mại).
+2. Audio8-TTS (Edge0) — bản 0.1B ONNX CPU: giấy phép cộng đồng (miễn phí thương mại cho doanh thu < 2 triệu USD), 11 ngôn ngữ, KHÔNG tiếng Việt, không điều khiển cảm xúc. Bản 0.6B "Realistic Air" Apache-2.0 có tiếng Việt nhưng CER 28% và cần GPU CUDA → BỎ. https://huggingface.co/Edge0/audio8-TTS-0.1B-ONNX-INT8 · https://explainx.ai/blog/edge0-audio8-tts-realistic-air-0-6b-open-voice-cloning-23-languages-apache-2-0-2026
+3. API miễn phí (free-llm.com, 11/2026, nguồn thứ cấp): từ 01/12 Google chuyển gemini-2.5-flash → 3.5 Flash-Lite; Mistral bỏ gói miễn phí; OpenRouter thêm/bớt vài model :free. Nhà máy dùng gemini-3.5-flash/-lite, 3.8-flash-tts → không bị ảnh hưởng (sq1 06/12 chạy OK). https://free-llm.com/guides/free-llm-apis-november-2026-what-changed
+4. YouTube (TechCrunch 23/09/2026): Ask Studio (AI góp ý tiêu đề/thumbnail), Dynamic Thumbnails (tải nhiều thumbnail, YouTube tự chọn); A/B 3 bản cắt Shorts từ 2027; lồng tiếng tự động chỉ cho livestream (thí điểm 2027). https://techcrunch.com/2026/09/23/youtube-adds-new-creator-tools-like-video-a-b-testing-dynamic-thumbnails-and-live-dubbing/
+
+**Thử nghiệm** (nhánh `improve/2026-12-07-smart-mix`)
+- `"smart_mix": true` trong job.json: nhạc nền nén nhẹ đỉnh (acompressor), tách 3 dải bằng acrossover (300 Hz / 4 kHz); dải giữa (nơi có tiếng nói) bị ép mạnh khi có thoại (ratio 16), dải trầm/cao ép nhẹ → giữ không khí trận đánh mà vẫn nghe rõ lời. Lỗi → tự về cách trộn cũ. Mặc định TẮT.
+- `speech_clarity` trong report.json (mọi job): chênh lệch dB giữa giọng và nền trong dải 300–4000 Hz ở từng câu (median, 10% tệ nhất, số câu < 6 dB); khi bật smart_mix còn đo luôn cách cũ để so sánh.
+- Thử cục bộ (nhiễu hồng tổng hợp): dải tiếng nói +4.4 dB so với cách cũ.
+- Run 47685150632 (OK, ~62 phút, jobs/teamtest + level_voices + smart_mix; run 47685121275 tự huỷ để thêm phép đo): EN 100% Chatterbox, VI 100% VieNeu, 0 câu bỏ, EN 2 câu trễ, VI 0. Không lỗi mới trong log.
+  - Hội đồng: EN overall **6.33** (trước 6.17; audio_mix 6.92 vs 6.33), VI **5.7** (trước 5.8; audio_mix 5.8). Trung bình 6.02 vs 5.99 → đạt.
+  - speech_clarity: EN median 33.6 dB (cách cũ 33.3), VI 32.8 (cũ 32.3), 10% tệ nhất VI 26.7 (cũ 25.4); 0 câu dưới 6 dB.
+- **Phát hiện quan trọng**: trên đoạn 90 s này, nền đã nhỏ hơn giọng ~33 dB trong dải tiếng nói (tách giọng xoá gần hết tiếng gốc quanh thoại) mà hội đồng VẪN kêu "giảm nhạc nền". ⇒ Lời phàn nàn này của hội đồng Gemini có thể là "câu mặc định", không phản ánh đo đạc. Điểm thấp thật sự: voice_match (EN 5.75, VI 5.3) và emotion (5.8–6.2).
+
+**Merge**: ĐÃ merge vào main (0833a0b, [skip ci]). Chỉ đổi scripts/dub.py; không đụng out/ jobs/ tập thật.
+
+**Lần sau nên thử**: (1) đọc speech_clarity của tập thật kế tiếp (có cảnh đánh nhau) — nếu có câu < 10 dB thì bật smart_mix cho tập đó; (2) chuyển trọng tâm sang voice_match/emotion: mẫu giọng clone quá ngắn (log: "Reference audio is only 0.8 s") → ghép nhiều câu cùng nhân vật thành mẫu 3–8 s; (3) sửa prompt hội đồng: đưa số speech_clarity cho reviewer để nó không phàn nàn chung chung; (4) Shorts dọc (pyautoflip/FunClip).
