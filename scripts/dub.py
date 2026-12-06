@@ -711,6 +711,13 @@ def main(job_dir):
             run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[a]", mix])
             mix_mode = "classic(fallback)"
         clarity = speech_clarity(inputs, filt, timeline, work / f"clarity_{lang}", job["duration"])
+        if clarity is not None and mix_mode == "smart":  # same lines through the classic mix, for comparison
+            cf = [f"[0:a]volume={job.get('bg_volume', 0.7 if lvl else 0.85)}[bg]"] + [f for f in filt if "adelay" in f]
+            cf += [f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]", "[vm]asplit=2[vk][vo]",
+                   "[bg][vk]sidechaincompress=" + ("threshold=0.015:ratio=8:attack=10:release=400:makeup=1" if lvl
+                                                   else "threshold=0.03:ratio=5:attack=15:release=350:makeup=1") + "[bgd]",
+                   "[bgd][vo]amix=inputs=2:normalize=0[a]"]
+            clarity["classic_would_be"] = speech_clarity(inputs, cf, timeline, work / f"clarity_c_{lang}", job["duration"])
         # 3) final video
         final = out_dir / f"{job['episode']}_{lang}.mp4"
         run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a",
