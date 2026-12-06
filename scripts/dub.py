@@ -57,6 +57,39 @@ def level_clip(src, dst, target_db=-20.0):
         return None
 
 
+def speech_clarity(inputs, filt, timeline, tmp, dur):
+    """Objective check of the mix: voice level minus (ducked) background level while someone speaks, in dB.
+    Higher = easier to hear the dialogue. Returns None when it cannot be measured (never breaks the job)."""
+    try:
+        import numpy as np
+        if not filt or not filt[-1].startswith("[bgd][vo]"):
+            return None
+        tmp.mkdir(parents=True, exist_ok=True)
+        g = filt[:-1] + [f"[bgd]atrim=end={dur:.2f},highpass=f=300,lowpass=f=4000,aformat=sample_rates=16000:channel_layouts=mono[b]",
+                         f"[vo]atrim=end={dur:.2f},highpass=f=300,lowpass=f=4000,aformat=sample_rates=16000:channel_layouts=mono[v]"]
+        subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(g),
+                        "-map", "[b]", "-f", "f32le", str(tmp / "b.raw"),
+                        "-map", "[v]", "-f", "f32le", str(tmp / "v.raw")], check=True)
+        b = np.fromfile(tmp / "b.raw", dtype=np.float32)
+        v = np.fromfile(tmp / "v.raw", dtype=np.float32)
+        snr = []
+        for st, en, _ in timeline:
+            i, j = int(st * 16000), int(en * 16000)
+            if j - i < 1600 or j > min(len(b), len(v)):
+                continue
+            pv, pb = float(np.mean(v[i:j] ** 2)), float(np.mean(b[i:j] ** 2))
+            if pv > 1e-9:
+                snr.append(10 * np.log10(pv / max(pb, 1e-9)))
+        if not snr:
+            return None
+        snr = np.array(snr)
+        return {"median_db": round(float(np.median(snr)), 1), "worst10_db": round(float(np.percentile(snr, 10)), 1),
+                "lines_under_6db": int((snr < 6).sum()), "lines": len(snr)}
+    except Exception as e:
+        print(f"WARNING speech clarity not measured: {e}", flush=True)
+        return None
+
+
 def tts(text, voice, model, lang, dest, fallback):
     if not KEY:
         raise SystemExit("Repo secret ELEVENLABS_API_KEY is empty: add it in Settings > Secrets and variables > Actions")
@@ -629,7 +662,20 @@ def main(job_dir):
             ms = int(st * 1000)
             filt.append(f"[{k}:a]adelay={ms}|{ms}[v{k}]")
         vmix = "".join(f"[v{k}]" for k in range(1, len(clips) + 1))
-        if job.get("duck", True) and clips:
+        smart = bool(job.get("smart_mix")) and job.get("duck", True) and bool(clips)
+        if smart:  # speech-band ducking + tamed SFX peaks (audience panel: "music/fight noise drowns the voices")
+            filt[0] = (f"[0:a]volume={job.get('bg_volume', 0.75)},"
+                       "acompressor=threshold=0.1:ratio=3:attack=5:release=250:makeup=1[bg]")
+            filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
+            filt.append("[vm]asplit=4[vk1][vk2][vk3][vo]")
+            filt.append("[bg]acrossover=split=300 4000:order=4th[blo][bmid][bhi]")
+            # the 300 Hz-4 kHz band carries speech intelligibility: duck it hard; keep bass rumble and sparkle
+            filt.append("[bmid][vk1]sidechaincompress=threshold=0.006:ratio=16:attack=8:release=350:makeup=1[dmid]")
+            filt.append("[blo][vk2]sidechaincompress=threshold=0.02:ratio=3:attack=15:release=400:makeup=1[dlo]")
+            filt.append("[bhi][vk3]sidechaincompress=threshold=0.02:ratio=4:attack=10:release=400:makeup=1[dhi]")
+            filt.append("[dlo][dmid][dhi]amix=inputs=3:normalize=0[bgd]")
+            filt.append("[bgd][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
+        elif job.get("duck", True) and clips:
             filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
             filt.append("[vm]asplit=2[vk][vo]")
             duck = ("threshold=0.015:ratio=8:attack=10:release=400:makeup=1" if lvl
@@ -649,7 +695,22 @@ def main(job_dir):
             run(["ffmpeg", "-y", "-v", "error", *vin, "-filter_complex", ";".join(vfc), "-map", "[v]",
                  "-ac", "1", "-ar", "24000", str(out_dir / f"{job['episode']}_{lang}_voice.flac")])
         mix = work / f"mix_{lang}.wav"
-        run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[a]", mix])
+        try:
+            run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[a]", mix])
+            mix_mode = "smart" if smart else "classic"
+        except Exception as e:
+            if not smart:
+                raise
+            print(f"WARNING smart_mix failed ({e}); falling back to the classic mix", flush=True)
+            filt = [f"[0:a]volume={job.get('bg_volume', 0.7 if lvl else 0.85)}[bg]"] + \
+                   [f for f in filt if f.startswith("[") and "adelay" in f]
+            filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
+            filt.append("[vm]asplit=2[vk][vo]")
+            filt.append("[bg][vk]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350:makeup=1[bgd]")
+            filt.append("[bgd][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+            run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[a]", mix])
+            mix_mode = "classic(fallback)"
+        clarity = speech_clarity(inputs, filt, timeline, work / f"clarity_{lang}", job["duration"])
         # 3) final video
         final = out_dir / f"{job['episode']}_{lang}.mp4"
         run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a",
@@ -677,6 +738,7 @@ def main(job_dir):
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],
                         "genders": genders, "f0": {k: round(v) for k, v in f0s.items()},
+                        "mix": mix_mode, "speech_clarity": clarity,
                         "naturalness_mos": mos if eng == "team" else None,
                         "voice_gain_db": gains or None}
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
