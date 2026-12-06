@@ -1,0 +1,214 @@
+{
+ "viewers": [
+  {
+   "who": "13-year-old boy, anime fan, watches on phone",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:43 Tiếng thét ở đoạn 43 nghe hơi cộc.",
+    "02:00 Âm thanh chém nhau đôi chỗ hơi to lấn át giọng nói.",
+    "04:21 Cười hì hì cuối đoạn nghe hơi giả trân."
+   ]
+  },
+  {
+   "who": "16-year-old girl, loves romance and cute characters",
+   "scores": {
+    "emotion": 9,
+    "voice_match": 8,
+    "lip_timing_feel": 8,
+    "script_fun_natural": 9,
+    "audio_mix": 8,
+    "overall": 8
+   },
+   "issues": [
+    "01:34 Công chúa đoạn này gạ gẫm nghe hơi buồn cười.",
+    "04:06 Sư Tôn thương đệ tử nghe ngọt nhưng cảm giác hơi sến.",
+    "04:31 Yến Vân Tỉ tỏ tình với Thiên Hạ nghe hơi nhanh."
+   ]
+  },
+  {
+   "who": "19-year-old university student, harsh critic of AI dubs",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 4,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 6,
+    "overall": 5
+   },
+   "issues": [
+    "00:08 Giọng đọc đoạn đầu có vẻ đều đều thiếu cảm xúc.",
+    "01:18 Điệu bộ đoạn này khớp khẩu hình chưa thật sự mượt.",
+    "02:30 Đạntheo dõi thắc mắc của Lăng Thần chưa được tự nhiên lắm."
+   ]
+  },
+  {
+   "who": "24-year-old gamer, likes jokes and memes",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 7,
+    "lip_timing_feel": 8,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 8
+   },
+   "issues": [
+    "01:06 Từ 'dám quấy rối em' nghe hơi gượng gạo.",
+    "02:41 Tiếng đấm bốc ở nền hơi át lời thoại.",
+    "04:29 Chữ 'rắc rối' lặp lại nghe hơi chói tai."
+   ]
+  },
+  {
+   "who": "28-year-old office worker watching at lunch",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 7
+   },
+   "issues": [
+    "00:23 Tiếng gầm thét đầu phim hơi lớn so với mức trung bình.",
+    "01:58 Hiệu ứng âm thanh lúc đánh nhau át mất lời thoại nhân vật.",
+    "03:22 Tiếng nhạc nền có lúc hơi lấn át giọng nói."
+   ]
+  },
+  {
+   "who": "33-year-old mother half-listening while cooking",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:54 Lời thoại của nhân vật thỉnh thoảng hơi nhanh quá.",
+    "02:04 Âm thanh chiến đấu át tiếng nói làm khó nghe.",
+    "03:32 Nhạc luyện tập lặp lại đôi chỗ hơi nhàm chán."
+   ]
+  },
+  {
+   "who": "40-year-old man who rarely watches anime",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:38 Cốt truyện giải thích đoạn Dương Lăng Thần hơi rườm rà.",
+    "01:23 Giọng nhân vật nam đôi lúc bị ngang.",
+    "03:40 Đoạn ở Thúy Vân Hiên giải thích hơi nhanh khó bắt kịp."
+   ]
+  },
+  {
+   "who": "55-year-old grandfather, slow listener",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 6,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:15 Tốc độ thoại nhanh quá làm tôi hơi khó theo kịp.",
+    "01:10 Nhịp độ chuyển cảnh quá nhanh.",
+    "02:26 Giọng đọc lúc xưng hô chưa đủ rõ ràng."
+   ]
+  },
+  {
+   "who": "professional dubbing director",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:05 Cần thêm ngữ điệu cao trào hơn ở đoạn mở đầu.",
+    "01:44 Sắc thái cảm xúc của sư tôn khi thu nhận đệ tử chưa rõ.",
+    "03:54 Phản ứng của đệ tử mới gặp Sư Tôn cần tự nhiên hơn."
+   ]
+  },
+  {
+   "who": "professional sound engineer",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 7
+   },
+   "issues": [
+    "00:23 Tiếng động cơ và gầm thét hơi quá tải.",
+    "01:59 Cân bằng âm thanh giữa nhạc nền và lời thoại chưa tốt.",
+    "02:40 Âm thanh đánh đấm át tiếng thoại chính."
+   ]
+  },
+  {
+   "who": "YouTube retention analyst",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:00 Mở đầu chưa thực sự giật gân để giữ chân người xem.",
+    "01:30 Nhịp đoạn giữa hơi chậm có thể làm giảm tương tác.",
+    "03:35 Chuyển cảnh đoạn cuối cần mượt hơn."
+   ]
+  },
+  {
+   "who": "native speaker who checks grammar and pronunciation",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 8,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 8,
+    "overall": 8
+   },
+   "issues": [
+    "00:52 Phát âm từ 'đội môn' đôi chỗ chưa chuẩn xác.",
+    "02:15 Ngữ điệu câu hỏi ở phút 2:15 chưa tự nhiên.",
+    "04:08 Cách ngắt nghỉ câu thoại của Thiên Vân Hiên hơi gượng."
+   ]
+  }
+ ],
+ "averages": {
+  "emotion": 7.1,
+  "voice_match": 6.8,
+  "lip_timing_feel": 6.7,
+  "script_fun_natural": 7.3,
+  "audio_mix": 6.8,
+  "overall": 6.9
+ },
+ "top_fixes": [
+  "Giảm âm lượng tiếng động nền ở các phân cảnh chiến đấu để không át lời thoại.",
+  "Điều chỉnh tốc độ đọc ở các đoạn thoại nhanh để người xem lớn tuổi dễ theo dõi.",
+  "Tăng cường thêm sắc thái biểu cảm cho giọng lồng tiếng của các nhân vật chính.",
+  "Khớp lại khẩu hình miệng và thời điểm phát ra âm thanh của nhân vật ở vài đoạn.",
+  "Làm mượt mà hơn các đoạn chuyển cảnh giữa các phân đoạn hội thoại.",
+  "Kiểm tra lại phát âm và ngữ điệu ở những câu hỏi và câu cảm thán.",
+  "Giữ mức âm lượng tổng thể đồng đều giữa các đoạn mở đầu và giữa phim.",
+  "Viết lại kịch bản thoại ở các phân đoạn hài hước để thêm phần tự nhiên."
+ ]
+}
