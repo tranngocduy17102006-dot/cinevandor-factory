@@ -129,7 +129,7 @@ def _merge_tiny(spk, cents, dur, work, median_f0, min_ref, max_dist=0.8, max_df0
                       f"(cos dist {bd:.2f}, f0 {f0(best):.0f})", flush=True)
                 for i in spk:
                     if spk[i] == c:
-                        spk[i] = best
+                        spk[i] = int(best)
                 cents[best] = (cents[best] * n_o + cents[c] * n_c) / (n_o + n_c)
                 del cents[c]
                 changed = True
