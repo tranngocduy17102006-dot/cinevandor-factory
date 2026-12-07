@@ -282,3 +282,23 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Merge**: ĐÃ merge vào main (0833a0b, [skip ci]). Chỉ đổi scripts/dub.py; không đụng out/ jobs/ tập thật.
 
 **Lần sau nên thử**: (1) đọc speech_clarity của tập thật kế tiếp (có cảnh đánh nhau) — nếu có câu < 10 dB thì bật smart_mix cho tập đó; (2) chuyển trọng tâm sang voice_match/emotion: mẫu giọng clone quá ngắn (log: "Reference audio is only 0.8 s") → ghép nhiều câu cùng nhân vật thành mẫu 3–8 s; (3) sửa prompt hội đồng: đưa số speech_clarity cho reviewer để nó không phàn nàn chung chung; (4) Shorts dọc (pyautoflip/FunClip).
+
+## 2026-12-08 — Thử gộp "nhân vật tí hon" để mẫu giọng clone dài hơn: KHÔNG đạt; phát hiện lỗi làm đầy ổ đĩa ở phép đo speech_clarity (đã sửa, chưa merge)
+
+**Ưu tiên**: hội đồng 07/12 chấm thấp nhất voice_match (EN 5.75, VI 5.3); log có "Reference audio is only 0.8 s".
+
+**Phát hiện**
+1. KorvaTTS (dogenthq) — https://huggingface.co/dogenthq/KorvaTTS · Apache-2.0 (mã phỏng theo Supertonic MIT), tiếng Việt + chêm tiếng Anh, ONNX CPU, ~99M. KHÔNG clone giọng (10 giọng có sẵn), không điều khiển cảm xúc → kém VieNeu cho lồng tiếng. Bỏ qua.
+2. OmniVoice-Vietnamese (termanteus) — https://huggingface.co/termanteus/omnivoice-vietnamese · clone zero-shot (cần ref_text), 0.6B; giấy phép trọng số không ghi, dữ liệu huấn luyện CC-BY-NC-SA ("research only"), ví dụ chỉ CUDA → BỎ.
+3. Xoá phụ đề cứng: vẫn là video-subtitle-remover (đã thử 28/11). Không có gì mới.
+
+**Thử nghiệm** (nhánh `improve/2026-12-08-ref-merge`; tuỳ chọn `"team": {"min_ref_sec": 3}`: cụm người nói có < 3 s thoại được gộp vào nhân vật gần nhất nếu khoảng cách embedding ≤ 0.8 và cao độ lệch ≤ 45 Hz; report thêm `ref_sec`; mặc định TẮT; lỗi → giữ cụm cũ)
+- Run 47890212507 (THẤT BẠI): gộp chạy đúng ("merged tiny speaker 2 (0.8s, f0 224) into 0 (cos dist 0.70, f0 198)") nhưng ghi team.json lỗi int64 → sửa int().
+- Run 47896323385 (THẤT BẠI sau 85 phút): EN xong (100% Chatterbox), hội đồng EN overall **5.42** (voice_match 5.25) — THẤP HƠN lần trước 6.33 (voice_match 5.75). VI: lồng xong nhưng phép đo `speech_clarity` (thêm 07/12) chạy 32 phút, ghi ~100 GB → hết đĩa runner → không ghép được video VI. Cảnh báo "Reference audio is only 0.8 s" vẫn còn (câu 22 VI) → không đến từ mẫu nhân vật; có thể VieNeu tự cắt lặng mẫu.
+- Đánh giá: gộp làm một nhân vật nữ mất giọng riêng (hội đồng kêu "khó phân biệt nhân vật"); điểm giảm 0.9 (đúng biên nhiễu) nhưng không có dấu hiệu tốt hơn → KHÔNG merge, giữ nhánh.
+
+**Sửa lỗi quan trọng** (nhánh `improve/2026-12-08-clarity-timeout`, commit fd9d8f0 [skip ci], CHƯA chạy): `speech_clarity` thêm giới hạn `-t <thời lượng>` cho từng đầu ra, timeout max(300 s, 4×thời lượng), xoá file .raw sau khi đo. Thử cục bộ: luồng apad vô hạn dừng đúng 8 s. Lỗi này nằm trên MAIN (07/12) và có thể làm hỏng tập thật dài → cần chạy thử 1 lượt rồi merge sớm.
+
+**Merge**: CHƯA (cả 2). Đã dùng 2/2 lượt hôm nay.
+
+**Lần sau nên thử (ưu tiên cao nhất)**: chạy `improve/2026-12-08-clarity-timeout` với jobs/teamtest (level_voices + smart_mix) → nếu xong cả EN+VI, không lỗi, điểm ≥ ~5.9 thì merge ngay. Sau đó: tìm nguồn cảnh báo 0.8 s trong VieNeu (in độ dài mẫu trước khi gọi); voice_match: thử mẫu nhân vật chọn câu "sạch" nhất theo UTMOSv2 thay vì câu dài nhất.
