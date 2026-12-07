@@ -68,8 +68,9 @@ def speech_clarity(inputs, filt, timeline, tmp, dur):
         g = filt[:-1] + [f"[bgd]atrim=end={dur:.2f},highpass=f=300,lowpass=f=4000,aformat=sample_rates=16000:channel_layouts=mono[b]",
                          f"[vo]atrim=end={dur:.2f},highpass=f=300,lowpass=f=4000,aformat=sample_rates=16000:channel_layouts=mono[v]"]
         subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(g),
-                        "-map", "[b]", "-f", "f32le", str(tmp / "b.raw"),
-                        "-map", "[v]", "-f", "f32le", str(tmp / "v.raw")], check=True)
+                        "-map", "[b]", "-t", f"{dur:.2f}", "-f", "f32le", str(tmp / "b.raw"),
+                        "-map", "[v]", "-t", f"{dur:.2f}", "-f", "f32le", str(tmp / "v.raw")],
+                       check=True, timeout=max(300, 4 * dur))  # 07/12: once ran 32 min and filled the disk (~100 GB)
         b = np.fromfile(tmp / "b.raw", dtype=np.float32)
         v = np.fromfile(tmp / "v.raw", dtype=np.float32)
         snr = []
@@ -86,8 +87,14 @@ def speech_clarity(inputs, filt, timeline, tmp, dur):
         return {"median_db": round(float(np.median(snr)), 1), "worst10_db": round(float(np.percentile(snr, 10)), 1),
                 "lines_under_6db": int((snr < 6).sum()), "lines": len(snr)}
     except Exception as e:
-        print(f"WARNING speech clarity not measured: {e}", flush=True)
+        print(f"WARNING speech clarity not measured: {str(e)[:300]}", flush=True)
         return None
+    finally:
+        for f in ("b.raw", "v.raw"):
+            try:
+                (tmp / f).unlink()
+            except Exception:
+                pass
 
 
 def tts(text, voice, model, lang, dest, fallback):
