@@ -41,7 +41,7 @@ def ina_gender(wav_paths):
         return None
 
 
-def cast(vocals, lines, work, median_f0, threshold=0.7):
+def cast(vocals, lines, work, median_f0, threshold=0.7, min_ref=0.0):
     import torch, torchaudio
     from speechbrain.inference.speaker import EncoderClassifier
     from sklearn.cluster import AgglomerativeClustering
@@ -66,6 +66,11 @@ def cast(vocals, lines, work, median_f0, threshold=0.7):
                                   linkage="average").fit_predict(E)
     spk = {i: int(c) for i, c in zip(idx, lab)}
     cents = {c: E[lab == c].mean(0) for c in set(lab)}
+    if min_ref > 0:
+        try:
+            spk, cents = _merge_tiny(spk, cents, dur, work, median_f0, min_ref)
+        except Exception as e:  # any problem: keep the original clusters
+            print("WARNING tiny-speaker merge skipped:", e, flush=True)
     for i, ln in enumerate(lines):  # short lines: nearest character by time (neighbouring line) as a fallback
         if i not in spk:
             near = min(idx, key=lambda j: abs(lines[j]["start"] - ln["start"]))
@@ -87,6 +92,46 @@ def cast(vocals, lines, work, median_f0, threshold=0.7):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-t", "8",
                         "-ac", "1", "-ar", "24000", str(ref)], check=True)
         fem = ina_gender([work / f"l{i:03d}.wav" for i in mine[:8]])
-        speakers[c] = {"lines": len(mine), "f0": round(f0), "female_share": None if fem is None else round(fem, 2),
+        speakers[c] = {"lines": len(mine), "ref_sec": round(min(total, 8.0), 2), "f0": round(f0), "female_share": None if fem is None else round(fem, 2),
                        "gender": "f" if f0 >= 190 else "m", "ref": str(ref)}
     return spk, speakers
+
+
+def _merge_tiny(spk, cents, dur, work, median_f0, min_ref, max_dist=0.8, max_df0=45.0):
+    """A 'character' heard for less than min_ref seconds gives the voice cloner a 0.5-1 s sample, which
+    clones badly (VieNeu/Chatterbox want 3-8 s). Fold such a cluster into the most similar bigger
+    character when the embeddings are close (cosine distance <= max_dist, just above the 0.7 clustering
+    cut) and the pitch agrees (same voice register). Otherwise keep it as its own character."""
+    def total(c):
+        return sum(dur[i] for i in spk if spk[i] == c)
+    def f0(c):
+        v = [median_f0(work / f"l{i:03d}.wav") for i in spk if spk[i] == c]
+        v = [x for x in v if x > 0]
+        return float(np.median(v)) if v else 0.0
+    changed = True
+    while changed and len(cents) > 1:
+        changed = False
+        for c in sorted(cents, key=total):
+            if total(c) >= min_ref:
+                continue
+            fc = f0(c)
+            best, bd = None, 9.0
+            for o in cents:
+                if o == c or total(o) < min_ref:
+                    continue
+                d = 1.0 - float(np.dot(cents[c], cents[o]) / (np.linalg.norm(cents[c]) * np.linalg.norm(cents[o]) + 1e-9))
+                fo = f0(o)
+                if d < bd and (fc <= 0 or fo <= 0 or abs(fc - fo) <= max_df0):
+                    best, bd = o, d
+            if best is not None and bd <= max_dist:
+                n_c, n_o = sum(1 for i in spk if spk[i] == c), sum(1 for i in spk if spk[i] == best)
+                print(f"casting: merged tiny speaker {c} ({total(c):.1f}s, f0 {fc:.0f}) into {best} "
+                      f"(cos dist {bd:.2f}, f0 {f0(best):.0f})", flush=True)
+                for i in spk:
+                    if spk[i] == c:
+                        spk[i] = best
+                cents[best] = (cents[best] * n_o + cents[c] * n_c) / (n_o + n_c)
+                del cents[c]
+                changed = True
+                break
+    return spk, cents

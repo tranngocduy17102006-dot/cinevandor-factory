@@ -394,7 +394,8 @@ def main(job_dir):
         from team import ai, casting, listener, writer, reviewer
         from team import voices as tvoices
         try:
-            spk, speakers = casting.cast(vocals, job["lines"], work, median_f0)
+            spk, speakers = casting.cast(vocals, job["lines"], work, median_f0,
+                                          min_ref=float(job["team"].get("min_ref_sec", 0) or 0))
         except Exception as e:
             print("WARNING casting skipped:", e, flush=True)
         if ai.has_gemini():
