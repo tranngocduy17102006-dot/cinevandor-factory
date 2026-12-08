@@ -302,3 +302,24 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Merge**: CHƯA (cả 2). Đã dùng 2/2 lượt hôm nay.
 
 **Lần sau nên thử (ưu tiên cao nhất)**: chạy `improve/2026-12-08-clarity-timeout` với jobs/teamtest (level_voices + smart_mix) → nếu xong cả EN+VI, không lỗi, điểm ≥ ~5.9 thì merge ngay. Sau đó: tìm nguồn cảnh báo 0.8 s trong VieNeu (in độ dài mẫu trước khi gọi); voice_match: thử mẫu nhân vật chọn câu "sạch" nhất theo UTMOSv2 thay vì câu dài nhất.
+
+## 2026-12-09 — ĐÃ MERGE sửa lỗi `speech_clarity` làm đầy ổ đĩa (phép đo có giới hạn thời lượng + timeout + xoá file tạm)
+
+**Ưu tiên**: lỗi trên main từ 07/12 (phép đo `speech_clarity` có lần chạy 32 phút, ghi ~100 GB, làm hỏng ghép video VI) — có thể làm sập tập thật dài.
+
+**Phát hiện**
+1. Qwen3-TTS-12Hz-1.7B-Vi (beyoru) — https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi · Apache-2.0 (kế thừa Qwen3-TTS Base), tiếng Việt + Anh, clone zero-shot vài giây mẫu (có chế độ chỉ x-vector, không cần ref_text). Thẻ model chỉ có ví dụ CUDA + flash-attention, ~2B tham số, không ghi tốc độ CPU, không điều khiển cảm xúc. Ứng viên đáng thử nếu có GPU (Kaggle T4); trên CPU runner GitHub có lẽ quá chậm. Chưa thử.
+2. danhcao/v-omnivoice — https://huggingface.co/danhcao/v-omnivoice · Apache-2.0 nhưng bộ mã hoá âm thanh theo "Boson Higgs Audio 2 Community License" (giấy phép riêng), dữ liệu huấn luyện không ghi giấy phép; 0.6B, clone 3–10 s, ví dụ chỉ CUDA, không cảm xúc. → Giấy phép không rõ ràng cho phần tạo nội dung → BỎ.
+3. qwen3-tts (gabriele-mastrapasqua) — https://github.com/gabriele-mastrapasqua/qwen3-tts · MIT, engine C chạy CPU cho Qwen3-TTS (0.6B int8 RTF ~0.7 trên M1), có --emotion/--instruct cho 1.7B. Không có tiếng Việt (10 ngôn ngữ gốc) → có thể dùng cho EN có cảm xúc thay Chatterbox (dự án đã ngừng). Chưa thử; giấy phép trọng số Qwen3-TTS cần xác minh.
+4. Xoá phụ đề cứng: không có gì mới ngoài video-subtitle-remover.
+
+**Thử nghiệm** (nhánh `improve/2026-12-09-clarity-fix` = main d13cd8d + commit sửa của nhánh 08/12; jobs/teamtest với level_voices + smart_mix, cùng cấu hình 07/12)
+- Run 48129962621: THÀNH CÔNG (~41 phút tổng, Dub 34 phút — nhanh hơn 62 phút ngày 07/12). EN 100% Chatterbox clone, VI 100% VieNeu clone, 0 câu bỏ, EN 1 câu trễ, VI 0. Không có lỗi mới trong log (chỉ cảnh báo cũ: ina bỏ qua, "Reference audio 0.7–0.8 s" ở 2 câu VI của nhân vật chỉ có 1 câu).
+- speech_clarity đo xong cả 2 ngôn ngữ, không đầy đĩa: EN median 35.3 dB (cách cũ 34.5), VI 33.3 (cũ 33.7), 10% tệ nhất VI 28.8 (cũ 27.3).
+- Hội đồng: EN overall **6.0** (lần thử trước 08/12: 5.42; 07/12: 6.33), VI **5.4** (07/12: 5.7; 08/12 không có). Sửa lỗi này không đổi âm thanh nên chênh lệch là nhiễu của hội đồng (±0.9 như đã ghi). So với lần thử trước liền kề (08/12, EN 5.42) là cao hơn → đạt điều kiện.
+
+**Merge**: ĐÃ merge vào main (11e833b, [skip ci]); chỉ đổi scripts/dub.py; đã xoá jobs/teamtest và trả out/teamtest về bản main trước khi merge. Hôm nay dùng 1/2 lượt.
+
+**Lần sau nên thử**: (1) câu của nhân vật chỉ có 1 câu (mẫu 0.7–0.8 s): VI dùng giọng VieNeu có sẵn cùng giới tính + Chatterbox-VC sang mẫu gốc (giống "vieneu+vcline" đã thắng 03/12) thay vì clone mẫu quá ngắn; (2) hội đồng nhiễu lớn → chấm 2 lần lấy trung bình hoặc temperature thấp; (3) Qwen3-TTS-Vi trên Kaggle GPU; (4) Shorts dọc (pyautoflip/FunClip).
+
+**Nguồn**: https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi · https://huggingface.co/danhcao/v-omnivoice · https://github.com/gabriele-mastrapasqua/qwen3-tts · https://github.com/YaoFANGUK/video-subtitle-remover
