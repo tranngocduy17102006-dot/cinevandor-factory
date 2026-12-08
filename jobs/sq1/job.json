@@ -1247,7 +1247,7 @@
    "gender": "f"
   }
  ],
- "rev": 2,
+ "rev": 3,
  "cast": {
   "LĂNG THẦN": "Adam bựa",
   "DẪN TRUYỆN": "Thiện Minh",
@@ -1260,6 +1260,7 @@
   "_f": "Quỳnh Anh"
  },
  "voice_fx": {
-  "pitch": 0.8
+  "pitch": 0,
+  "eq": "highpass=f=70,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=-4,equalizer=f=6500:t=q:w=1.5:g=-3,lowpass=f=9500,deesser=i=0.4"
  }
 }

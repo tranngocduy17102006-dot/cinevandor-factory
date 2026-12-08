@@ -561,10 +561,14 @@ def main(job_dir):
                     tvoices.vieneu_preset(ln[lang], vname, raw)
                     used.setdefault(lang, "VieNeu preset cast: " + ", ".join(f"{k}={v}" for k, v in cast_map.items()))
                     pfx = job.get("voice_fx", {})
+                    chain = []
                     if pfx.get("pitch") and HAS_RUBBERBAND:
+                        chain.append(f"rubberband=pitch={2 ** (pfx['pitch'] / 12):.4f}:formant=preserved")
+                    if pfx.get("eq"):
+                        chain.append(pfx["eq"])
+                    if chain:
                         styled = work / f"{lang}_{i:03d}_fx.wav"
-                        run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af",
-                             f"rubberband=pitch={2 ** (pfx['pitch'] / 12):.4f}:formant=preserved", styled])
+                        run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", ",".join(chain), styled])
                         raw = styled
                 except Exception as e:
                     print(f"WARNING vieneu_cast line {i}: {e}", flush=True)
