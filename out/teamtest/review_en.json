@@ -5,29 +5,29 @@
    "scores": {
     "emotion": 7,
     "voice_match": 6,
-    "lip_timing_feel": 7,
-    "script_fun_natural": 8,
-    "audio_mix": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 7,
     "overall": 7
    },
    "issues": [
-    "00:13 - Giọng nhân vật driver nghe hơi chán, không ngầu bằng bản gốc.",
-    "01:05 - Đoạn hét ngạc nhiên nghe cứ như robot chứ không giống thật."
+    "00:19 Giọng nhân vật lúc không muốn đánh nhau nghe hơi trẻ con quá.",
+    "00:46 Đoạn đánh nhau ở giữa hơi nhanh nên xem trên điện thoại khó nhìn."
    ]
   },
   {
    "who": "16-year-old girl, loves romance and cute characters",
    "scores": {
-    "emotion": 6,
-    "voice_match": 5,
-    "lip_timing_feel": 6,
-    "script_fun_natural": 7,
-    "audio_mix": 7,
-    "overall": 6
+    "emotion": 8,
+    "voice_match": 8,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 8,
+    "overall": 8
    },
    "issues": [
-    "00:26 - Mấy đoạn gossip nghe thiếu cảm xúc dễ thương của nhân vật nữ.",
-    "01:19 - Tông giọng lúc nhắc đến calo nghe hơi ngang, không hợp mood."
+    "00:01 Nhân vật gọi nhau bằng 'twig' nghe không có cảm giác lãng mạn gì cả.",
+    "01:20 Thiếu mấy câu thoại thả thính dễ thương cho đúng gu."
    ]
   },
   {
@@ -35,59 +35,58 @@
    "scores": {
     "emotion": 4,
     "voice_match": 4,
-    "lip_timing_feel": 5,
-    "script_fun_natural": 5,
+    "lip_timing_feel": 3,
+    "script_fun_natural": 4,
     "audio_mix": 5,
     "overall": 4
    },
    "issues": [
-    "00:40 - Âm điệu câu nói bị đều quá, rõ ràng là AI đọc chứ không có ngắt nghỉ tự nhiên.",
-    "01:11 - Phản ứng 'curse' bị đơ, ngữ điệu tiếng Anh chưa đạt độ native."
+    "00:10 Cảm xúc của câu thoại cuối đoạn đầu nghe rất máy móc, thiếu tự nhiên.",
+    "00:51 Khớp khẩu hình ở phân cảnh nhân vật tóc đen nói chuyện bị lệch hẳn.",
+    "01:12 Giọng đọc ở đoạn sau nghe cứ đều đều, không có điểm nhấn cảm xúc."
    ]
   },
   {
    "who": "24-year-old gamer, likes jokes and memes",
    "scores": {
-    "emotion": 7,
+    "emotion": 6,
     "voice_match": 6,
     "lip_timing_feel": 6,
-    "script_fun_natural": 8,
-    "audio_mix": 6,
-    "overall": 7
+    "script_fun_natural": 6,
+    "audio_mix": 7,
+    "overall": 6
    },
    "issues": [
-    "00:14 - Chỗ đùa về 'rice bowl factory' đáng lẽ phải lầy lội hơn nữa.",
-    "01:09 - Đang đoạn gay cấn mà nhịp tấu hài bị chậm mất mấy nhịp."
+    "00:36 Đoạn tự nhận là 'vô vọng ở lò rèn' nên chế thêm câu đùa meme thì vui hơn.",
+    "01:03 Biểu cảm 'lagging' ở phút 1:03 diễn đạt chưa tới."
    ]
   },
   {
    "who": "28-year-old office worker watching at lunch",
    "scores": {
-    "emotion": 6,
-    "voice_match": 6,
-    "lip_timing_feel": 7,
-    "script_fun_natural": 6,
-    "audio_mix": 6,
-    "overall": 6
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 7,
+    "overall": 7
    },
    "issues": [
-    "00:28 - Âm thanh nền hơi lấn át giọng nói ở mấy câu thoại dài.",
-    "00:54 - Giọng lẩm bẩm trong miệng nghe không rõ nghĩa lắm."
+    "00:15 Âm lượng nhạc nền hơi lấn át giọng nói lúc đang ăn trưa nghe hơi khó chịu."
    ]
   },
   {
    "who": "33-year-old mother half-listening while cooking",
    "scores": {
-    "emotion": 5,
-    "voice_match": 5,
-    "lip_timing_feel": 6,
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 5,
     "script_fun_natural": 6,
-    "audio_mix": 5,
-    "overall": 5
+    "audio_mix": 6,
+    "overall": 6
    },
    "issues": [
-    "00:04 - Âm lượng các câu thoại không đều nhau, lúc to lúc nhỏ khó nghe.",
-    "00:36 - Tốc độ đọc lúc đầu hơi nhanh so với người nghe không tập trung."
+    "00:26 Giọng nhân vật nói chuyện với nhau lúc nấu ăn nghe hơi nhỏ, khó nghe rõ."
    ]
   },
   {
@@ -101,8 +100,7 @@
     "overall": 5
    },
    "issues": [
-    "00:47 - Cảm giác giọng đọc bị đơn điệu, không phân biệt rõ các nhân vật khác nhau.",
-    "01:23 - Câu thoại cuối bị cụt ngủn, hụt hơi."
+    "00:47 Mấy đoạn giải thích cốt truyện nghe rối rắm, người ít xem anime không hiểu gì."
    ]
   },
   {
@@ -116,38 +114,38 @@
     "overall": 4
    },
    "issues": [
-    "00:09 - Nói nhanh quá, người lớn tuổi không bắt kịp phụ đề và âm thanh.",
-    "01:00 - Tiếng thở hổn hển nghe không tự nhiên, giống tiếng động lạ hơn là diễn xuất."
+    "00:23 Tốc độ thoại ở đoạn này nói nhanh quá, người lớn tuổi nghe không kịp.",
+    "01:13 Âm thanh đôi chỗ bị rè khiến việc theo dõi nội dung khó khăn hơn."
    ]
   },
   {
    "who": "professional dubbing director",
    "scores": {
-    "emotion": 5,
-    "voice_match": 5,
-    "lip_timing_feel": 6,
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 5,
     "script_fun_natural": 6,
     "audio_mix": 6,
-    "overall": 5
+    "overall": 6
    },
    "issues": [
-    "00:19 - Thiếu sự chuyển biến tâm lý rõ rệt giữa các phân đoạn đối thoại.",
-    "00:56 - Diễn xuất bằng giọng nói (vocal acting) thiếu nội lực ở các cảnh cao trào."
+    "00:34 Diễn xuất lồng tiếng ở phân đoạn cầm kiếm chưa thể hiện được sự uy lực.",
+    "01:16 Sự chuyển biến tâm lý của nhân vật chính qua giọng đọc chưa rõ ràng."
    ]
   },
   {
    "who": "professional sound engineer",
    "scores": {
-    "emotion": 6,
-    "voice_match": 6,
+    "emotion": 7,
+    "voice_match": 7,
     "lip_timing_feel": 6,
-    "script_fun_natural": 6,
-    "audio_mix": 5,
-    "overall": 6
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 7
    },
    "issues": [
-    "00:23 - Cân bằng âm lượng (mixing) giữa nhạc nền và giọng thoại chưa tối ưu.",
-    "00:43 - Có tiếng dè nhẹ ở giải tần cao trong các đoạn thoại hét."
+    "00:07 Tiếng động nền ở đoạn đầu bị át bởi tiếng nhạc.",
+    "01:08 Cần cân bằng lại tần số âm thanh giữa giọng thoại và hiệu ứng."
    ]
   },
   {
@@ -155,48 +153,46 @@
    "scores": {
     "emotion": 6,
     "voice_match": 6,
-    "lip_timing_feel": 7,
-    "script_fun_natural": 7,
-    "audio_mix": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 7,
     "overall": 6
    },
    "issues": [
-    "00:01 - Mở đầu đoạn hội thoại chưa đủ sức hút để giữ chân người xem qua 5 giây đầu.",
-    "01:14 - Nhịp độ ở phần cuối bị chậm lại làm giảm tỷ lệ giữ chân."
+    "00:00 Mở đầu chưa thực sự cuốn hút, dễ khiến người xem bấm thoát video ngay."
    ]
   },
   {
    "who": "native speaker who checks grammar and pronunciation",
    "scores": {
-    "emotion": 6,
-    "voice_match": 6,
+    "emotion": 7,
+    "voice_match": 7,
     "lip_timing_feel": 6,
-    "script_fun_natural": 6,
-    "audio_mix": 6,
-    "overall": 6
+    "script_fun_natural": 7,
+    "audio_mix": 7,
+    "overall": 7
    },
    "issues": [
-    "00:32 - Ngữ điệu nhấn nhá (intonation) ở một số từ lóng chưa chuẩn bản xứ.",
-    "01:17 - Phát âm từ 'anime' và một số từ mượn tiếng Nhật còn hơi cứng."
+    "00:13 Phát âm từ 'driver' ở giây 13 nghe hơi cứng và chưa chuẩn bản xứ."
    ]
   }
  ],
  "averages": {
-  "emotion": 5.67,
-  "voice_match": 5.33,
-  "lip_timing_feel": 5.92,
-  "script_fun_natural": 6.33,
-  "audio_mix": 5.67,
-  "overall": 5.75
+  "emotion": 6.17,
+  "voice_match": 6.0,
+  "lip_timing_feel": 5.5,
+  "script_fun_natural": 6.0,
+  "audio_mix": 6.42,
+  "overall": 6.0
  },
  "top_fixes": [
-  "Điều chỉnh lại mức âm lượng giữa nhạc nền và giọng thoại để không bị lấn át.",
-  "Thêm các khoảng ngắt nghỉ tự nhiên vào câu thoại để khắc phục cảm giác máy móc của AI.",
-  "Tăng cường sắc thái cảm xúc và độ nhấn nhá cho các câu thoại cao trào.",
-  "Cải thiện chất lượng lọc tạp âm và chống rè cho các phân đoạn nói lớn.",
-  "Luyện tập phát âm từ lóng và từ mượn theo chuẩn bản xứ Mỹ.",
-  "Đồng bộ hóa nhịp độ đọc ở phần mở đầu để tăng tỷ lệ giữ chân người xem.",
-  "Phân định rõ rệt tông giọng giữa các nhân vật khác nhau để người xem dễ phân biệt.",
-  "Kiểm tra lại thời gian khớp miệng (lip-sync) ở các đoạn thoại nhanh."
+  "Điều chỉnh âm lượng nhạc nền nhỏ lại khoảng 2-3dB ở các đoạn thoại quan trọng để người nghe dễ nghe hơn.",
+  "Khắc phục lỗi lệch khẩu hình (lip-sync) ở các phân cảnh nhân vật nói chuyện nhanh.",
+  "Cải thiện sắc thái biểu cảm trong giọng đọc của các nhân vật chính để tránh cảm giác máy móc.",
+  "Làm chậm nhịp độ hội thoại ở những phân đoạn giải thích cốt truyện cho người xem dễ theo dõi.",
+  "Tinh chỉnh lại bản dịch tiếng Anh ở một số từ lóng để tự nhiên và hợp văn hóa bản xứ hơn.",
+  "Kiểm tra và lọc lại tạp âm, tiếng rè ở nửa sau của video.",
+  "Tạo điểm nhấn thu hút hơn ngay từ 5 giây đầu tiên để giữ chân người xem YouTube.",
+  "Đảm bảo phát âm chuẩn xác hơn đối với các từ ngữ địa phương hoặc tiếng lóng trong kịch bản."
  ]
 }
