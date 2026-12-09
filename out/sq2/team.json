@@ -1,0 +1,1196 @@
+{
+ "separator": "none (original audio kept)",
+ "speakers": {
+  "0": {
+   "lines": 2,
+   "f0": 211,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sq2/cast/spk0.wav"
+  },
+  "1": {
+   "lines": 27,
+   "f0": 183,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sq2/cast/spk1.wav"
+  },
+  "2": {
+   "lines": 21,
+   "f0": 160,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sq2/cast/spk2.wav"
+  },
+  "3": {
+   "lines": 3,
+   "f0": 180,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sq2/cast/spk3.wav"
+  },
+  "4": {
+   "lines": 3,
+   "f0": 291,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sq2/cast/spk4.wav"
+  },
+  "5": {
+   "lines": 1,
+   "f0": 105,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sq2/cast/spk5.wav"
+  },
+  "6": {
+   "lines": 1,
+   "f0": 193,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sq2/cast/spk6.wav"
+  },
+  "7": {
+   "lines": 1,
+   "f0": 140,
+   "female_share": null,
+   "gender": "m",
+   "ref": "work/sq2/cast/spk7.wav"
+  },
+  "8": {
+   "lines": 7,
+   "f0": 246,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sq2/cast/spk8.wav"
+  }
+ },
+ "line_speaker": {
+  "0": 3,
+  "1": 3,
+  "2": 3,
+  "3": 7,
+  "4": 1,
+  "5": 1,
+  "6": 1,
+  "7": 1,
+  "8": 1,
+  "9": 1,
+  "10": 1,
+  "11": 1,
+  "12": 1,
+  "13": 1,
+  "14": 1,
+  "15": 1,
+  "16": 1,
+  "17": 1,
+  "18": 1,
+  "19": 0,
+  "20": 1,
+  "21": 1,
+  "22": 2,
+  "23": 2,
+  "24": 0,
+  "25": 8,
+  "26": 8,
+  "27": 2,
+  "28": 2,
+  "29": 2,
+  "30": 4,
+  "31": 8,
+  "32": 8,
+  "33": 8,
+  "34": 2,
+  "35": 2,
+  "36": 2,
+  "37": 2,
+  "38": 2,
+  "39": 2,
+  "40": 2,
+  "41": 2,
+  "42": 2,
+  "43": 6,
+  "44": 1,
+  "45": 4,
+  "46": 4,
+  "47": 2,
+  "48": 2,
+  "49": 2,
+  "50": 8,
+  "51": 8,
+  "52": 2,
+  "53": 2,
+  "54": 2,
+  "55": 2,
+  "56": 5,
+  "57": 1,
+  "58": 1,
+  "59": 1,
+  "60": 1,
+  "61": 1,
+  "62": 1,
+  "63": 1,
+  "64": 1,
+  "65": 1
+ },
+ "notes": {
+  "0": {
+   "i": 0,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "casual and conversational"
+  },
+  "1": {
+   "i": 1,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "casual narration"
+  },
+  "2": {
+   "i": 2,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "descriptive delivery"
+  },
+  "3": {
+   "i": 3,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "finishing the sentence"
+  },
+  "4": {
+   "i": 4,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "child",
+   "delivery": "puzzled and quiet"
+  },
+  "5": {
+   "i": 5,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "child",
+   "delivery": "curious tone"
+  },
+  "6": {
+   "i": 6,
+   "emotion": "surprised",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "child",
+   "delivery": "confused question"
+  },
+  "7": {
+   "i": 7,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "reminiscing"
+  },
+  "8": {
+   "i": 8,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shocked realization"
+  },
+  "9": {
+   "i": 9,
+   "emotion": "surprised",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shocked recounting"
+  },
+  "10": {
+   "i": 10,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "resigned conclusion"
+  },
+  "11": {
+   "i": 11,
+   "emotion": "angry",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "scolding and aggressive"
+  },
+  "12": {
+   "i": 12,
+   "emotion": "angry",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "reproachful"
+  },
+  "13": {
+   "i": 13,
+   "emotion": "angry",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "accusatory"
+  },
+  "14": {
+   "i": 14,
+   "emotion": "angry",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "commanding"
+  },
+  "15": {
+   "i": 15,
+   "emotion": "surprised",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "sudden gasp"
+  },
+  "16": {
+   "i": 16,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "sudden realization"
+  },
+  "17": {
+   "i": 17,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "curious inquiry"
+  },
+  "18": {
+   "i": 18,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "confused tone"
+  },
+  "19": {
+   "i": 19,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "startled exclamation"
+  },
+  "20": {
+   "i": 20,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "analytical comment"
+  },
+  "21": {
+   "i": 21,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "observational statement"
+  },
+  "22": {
+   "i": 22,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "wise advice"
+  },
+  "23": {
+   "i": 23,
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "teaching tone"
+  },
+  "24": {
+   "i": 24,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "advice conclusion"
+  },
+  "25": {
+   "i": 25,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "explaining method"
+  },
+  "26": {
+   "i": 26,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "continuing explanation"
+  },
+  "27": {
+   "i": 27,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "delivering advice"
+  },
+  "28": {
+   "i": 28,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "serious warning"
+  },
+  "29": {
+   "i": 29,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "instructing carefully"
+  },
+  "30": {
+   "i": 30,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "concluding lesson"
+  },
+  "31": {
+   "i": 31,
+   "emotion": "surprised",
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "startled reaction"
+  },
+  "32": {
+   "i": 32,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "surprised utterance"
+  },
+  "33": {
+   "i": 33,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "confused question"
+  },
+  "34": {
+   "i": 34,
+   "emotion": "surprised",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shouting in shock"
+  },
+  "35": {
+   "i": 35,
+   "emotion": "shout",
+   "intensity": 0.8,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "loud gasp"
+  },
+  "36": {
+   "i": 36,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "disbelief"
+  },
+  "37": {
+   "i": 37,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "astounded realization"
+  },
+  "38": {
+   "i": 38,
+   "emotion": "angry",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "scolding tone"
+  },
+  "39": {
+   "i": 39,
+   "emotion": "angry",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "scolding severely"
+  },
+  "40": {
+   "i": 40,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "serious evaluation"
+  },
+  "41": {
+   "i": 41,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "continuing evaluation"
+  },
+  "42": {
+   "i": 42,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "advising seriously"
+  },
+  "43": {
+   "i": 43,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "serious tone"
+  },
+  "44": {
+   "i": 44,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "formal warning"
+  },
+  "45": {
+   "i": 45,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "explaining rules"
+  },
+  "46": {
+   "i": 46,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "continuing instructions"
+  },
+  "47": {
+   "i": 47,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "finishing thought"
+  },
+  "48": {
+   "i": 48,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "advising method"
+  },
+  "49": {
+   "i": 49,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "elder",
+   "delivery": "concluding advice"
+  },
+  "50": {
+   "i": 50,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "frustrated response"
+  },
+  "51": {
+   "i": 51,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "determined tone"
+  },
+  "52": {
+   "i": 52,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "defiant statement"
+  },
+  "53": {
+   "i": 53,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "confident tone"
+  },
+  "54": {
+   "i": 54,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "assertive claim"
+  },
+  "55": {
+   "i": 55,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "challenging"
+  },
+  "56": {
+   "i": 56,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "mocking laugh"
+  },
+  "57": {
+   "i": 57,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shocked gasp"
+  },
+  "58": {
+   "i": 58,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "quiet observation"
+  },
+  "59": {
+   "i": 59,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "descriptive comment"
+  },
+  "60": {
+   "i": 60,
+   "emotion": "calm",
+   "intensity": 0.3,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "simple statement"
+  },
+  "61": {
+   "i": 61,
+   "emotion": "calm",
+   "intensity": 0.4,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "firm declaration"
+  },
+  "62": {
+   "i": 62,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "sudden exclamation"
+  },
+  "63": {
+   "i": 63,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "startled gasp"
+  },
+  "64": {
+   "i": 64,
+   "emotion": "surprised",
+   "intensity": 0.6,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "panicked yell"
+  },
+  "65": {
+   "i": 65,
+   "emotion": "surprised",
+   "intensity": 0.7,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "shouting in shock"
+  }
+ },
+ "script": [
+  {
+   "start": 0.2,
+   "en": "",
+   "vi": "Vừa xuyên không tới tu tiên giới đã vớ được món hời to,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 2.9,
+   "en": "",
+   "vi": "quả ngọt người ta dày công trồng, bị hắn hái mất luôn!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 10.0,
+   "en": "",
+   "vi": "Mau dìm xác nó xuống!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 12.8,
+   "en": "",
+   "vi": "Vâng, thiếu gia!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 33.3,
+   "en": "",
+   "vi": "Đây là đâu?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 36.6,
+   "en": "",
+   "vi": "Bà nội cha nó,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 37.9,
+   "en": "",
+   "vi": "chuyện quái gì đang xảy ra?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 47.2,
+   "en": "",
+   "vi": "Tao chỉ nhớ vừa nãy đang \"tập thể dục\" với Tiểu Mỹ ngoài công viên,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 50.2,
+   "en": "",
+   "vi": "đúng lúc đến đoạn gay cấn nhất,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 51.6,
+   "en": "",
+   "vi": "trời bỗng giáng xuống một tia sét,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 53.4,
+   "en": "",
+   "vi": "rồi tao bất tỉnh luôn.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 55.2,
+   "en": "",
+   "vi": "Tiểu Mỹ, cái đồ khốn nạn!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 56.6,
+   "en": "",
+   "vi": "Tao chỉ ngất đi một tí,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 57.9,
+   "en": "",
+   "vi": "thế mà mày dám dìm tao xuống đáy sông!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 60.0,
+   "en": "",
+   "vi": "Mày cứ đợi đấy!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 65.7,
+   "en": "",
+   "vi": "Ơ kìa, có người đang quay phim ở đây!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 68.0,
+   "en": "",
+   "vi": "Qua xem thử,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 69.1,
+   "en": "",
+   "vi": "tiện hỏi luôn đây là chỗ nào.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 76.8,
+   "en": "",
+   "vi": "Ối giời, chuyện gì thế này?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 87.0,
+   "en": "",
+   "vi": "Ồ…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 87.7,
+   "en": "",
+   "vi": "Nhan sắc này, cảnh đánh nhau này,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 90.1,
+   "en": "",
+   "vi": "chắc đạo diễn lớn nào đang quay phim cổ trang rồi.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 94.6,
+   "en": "",
+   "vi": "Đông Phương Vân Băng,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 95.4,
+   "en": "",
+   "vi": "giờ có phải thấy ngứa ngáy khắp người khó chịu lắm không?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 98.4,
+   "en": "",
+   "vi": "Hê hê hê…",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 100.0,
+   "en": "",
+   "vi": "Liễu Vô Tà, đồ tiểu nhân đê tiện!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 102.0,
+   "en": "",
+   "vi": "Rốt cuộc ngươi đã hạ độc gì?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 104.2,
+   "en": "",
+   "vi": "Đông Phương cung chủ cứ yên tâm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 106.1,
+   "en": "",
+   "vi": "cũng chẳng phải thuốc gì chết người đâu.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 108.1,
+   "en": "",
+   "vi": "Âm Dương Hợp Hoan Tán, cái tên này chắc nàng từng nghe rồi chứ?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 111.0,
+   "en": "",
+   "vi": "Ha ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 114.5,
+   "en": "",
+   "vi": "Âm Dương Hợp Hoan Tán?!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 115.7,
+   "en": "",
+   "vi": "Liễu Vô Tà, đồ đáng chết,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 117.0,
+   "en": "",
+   "vi": "dám hạ thứ thuốc này với bổn cung!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 120.9,
+   "en": "",
+   "vi": "Đông Phương Vân Băng,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 121.6,
+   "en": "",
+   "vi": "bổn công tử khuyên nàng đừng phản kháng vô ích,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 124.7,
+   "en": "",
+   "vi": "ngoan ngoãn mà nghe lời,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 127.0,
+   "en": "",
+   "vi": "biết đâu còn phải lòng bổn công tử ấy chứ.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 134.2,
+   "en": "",
+   "vi": "Khặc khặc khặc!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 134.9,
+   "en": "",
+   "vi": "Bổn công tử chẳng hơi đâu liều mạng với nàng,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 138.1,
+   "en": "",
+   "vi": "đợi thuốc ngấm,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 139.1,
+   "en": "",
+   "vi": "nàng sẽ phải ngoan ngoãn quỳ xuống",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 141.0,
+   "en": "",
+   "vi": "cầu xin bổn công tử giải độc. Ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 155.0,
+   "en": "",
+   "vi": "Má ơi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 156.0,
+   "en": "",
+   "vi": "Thế này mà là đóng phim á?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 157.6,
+   "en": "",
+   "vi": "Sụp đổ, tao sụp đổ thật rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 164.0,
+   "en": "",
+   "vi": "Ha ha ha ha!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 165.7,
+   "en": "",
+   "vi": "Đông Phương Vân Băng,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 166.8,
+   "en": "",
+   "vi": "chẳng phải nàng lúc nào cũng thanh cao lắm sao?",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 168.4,
+   "en": "",
+   "vi": "Hôm nay bổn công tử nhất định phải bẻ gãy cái kiêu ngạo đó!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 171.6,
+   "en": "",
+   "vi": "Chết tiệt, nếu không trúng phải thứ thuốc này,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 173.8,
+   "en": "",
+   "vi": "Liễu Vô Tà làm sao là đối thủ của ta.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "f"
+  },
+  {
+   "start": 177.9,
+   "en": "",
+   "vi": "Khặc khặc, mỹ nhân đừng vội,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 180.0,
+   "en": "",
+   "vi": "bổn công tử tới \"cứu\" nàng ngay đây.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 181.4,
+   "en": "",
+   "vi": "Nàng sẽ sớm biết thôi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 182.5,
+   "en": "",
+   "vi": "ở bên bổn công tử sung sướng cỡ nào.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 185.6,
+   "en": "",
+   "vi": "Hê hê hê!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 195.9,
+   "en": "",
+   "vi": "Ối giời ơi, giết người rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 201.3,
+   "en": "",
+   "vi": "Người đẹp bình tĩnh!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 202.4,
+   "en": "",
+   "vi": "Tôi chỉ đi ngang qua thôi,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 203.7,
+   "en": "",
+   "vi": "tôi không thấy gì hết,",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 204.3,
+   "en": "",
+   "vi": "tôi thề, tôi tuyệt đối không đi báo quan đâu!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 223.5,
+   "en": "",
+   "vi": "Số tao hên quá rồi!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 225.6,
+   "en": "",
+   "vi": "Người đẹp, có gì từ từ nói chuyện.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 228.0,
+   "en": "",
+   "vi": "Chuyện này không thể trách tôi được nhé.",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  },
+  {
+   "start": 229.5,
+   "en": "",
+   "vi": "Xong việc rồi đừng có giết người diệt khẩu đấy nhé!",
+   "draft_en": null,
+   "draft_vi": null,
+   "gender": "m"
+  }
+ ]
+}
