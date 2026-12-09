@@ -323,3 +323,26 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) câu của nhân vật chỉ có 1 câu (mẫu 0.7–0.8 s): VI dùng giọng VieNeu có sẵn cùng giới tính + Chatterbox-VC sang mẫu gốc (giống "vieneu+vcline" đã thắng 03/12) thay vì clone mẫu quá ngắn; (2) hội đồng nhiễu lớn → chấm 2 lần lấy trung bình hoặc temperature thấp; (3) Qwen3-TTS-Vi trên Kaggle GPU; (4) Shorts dọc (pyautoflip/FunClip).
 
 **Nguồn**: https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi · https://huggingface.co/danhcao/v-omnivoice · https://github.com/gabriele-mastrapasqua/qwen3-tts · https://github.com/YaoFANGUK/video-subtitle-remover
+
+## 2026-12-10 — Thử "giọng mẫu quá ngắn → giọng VieNeu có sẵn + đổi giọng (VC)" và "hội đồng chấm 2 lần lấy trung bình": chạy OK nhưng điểm thấp hơn 0.15 → CHƯA merge
+
+**Ưu tiên**: việc (1) và (2) của "lần sau nên thử" 09/12; top_fixes các tập thật (sd1, sd2, sq1) vẫn lặp "nhạc nền át giọng", "thiếu ngắt nghỉ", "phân vai rõ hơn".
+
+**Phát hiện**
+1. GLM-TTS (zai-org) — https://github.com/zai-org/GLM-TTS · mã Apache-2.0, giấy phép trọng số chưa rõ, clone 3–10 s, điều khiển cảm xúc bằng RL; chỉ Trung + Anh, chỉ có hướng dẫn GPU/NPU → BỎ (không tiếng Việt, không CPU).
+2. VietNormalizer — https://arxiv.org/pdf/2603.04145 (pip `vietnormalizer`, MIT, không phụ thuộc) · chuẩn hoá số, ngày giờ, tiền, %, viết tắt, từ mượn tiếng Anh sang cách đọc Việt (theo từ điển CSV). Có thể giúp lỗi "nuốt chữ/đọc sai thuật ngữ"; cần kiểm VieNeu đã tự chuẩn hoá chưa. Chưa thử.
+3. Không có TTS tiếng Việt/Anh mới đáng thử hơn VieNeu/Chatterbox; không có tin YouTube Shorts mới ngoài thay đổi YPP 01/02/2027 (đã ghi 05/12).
+
+**Thử nghiệm** (nhánh `improve/2026-12-10-short-ref` từ main 11e833b)
+- `"team": {"short_ref_sec": 1.5}`: nhân vật có mẫu giọng < 1.5 s → VI đọc bằng giọng VieNeu có sẵn cùng giới (nam "Phạm Tuyên", nữ "Quỳnh Anh", đổi được qua `short_ref_presets`) rồi Chatterbox-VC sang mẫu gốc; lỗi → clone như cũ. Mặc định TẮT.
+- `"team": {"review_passes": 2}`: hội đồng chấm N lần độc lập, lấy trung bình điểm, gộp top_fixes (lưu `averages_by_pass`). `"review_facts": true` (mặc định tắt, KHÔNG bật trong lượt thử để điểm so sánh được): đưa số đo speech_clarity cho hội đồng.
+- Run 48372917822: THÀNH CÔNG (~55 phút, Dub 46 phút). EN 100% Chatterbox, VI VieNeu + 1 câu (line22) dùng preset→VC; cảnh báo "Reference audio is only 0.8 s" đã hết. 0 câu bỏ, 0 câu trễ cả 2 ngôn ngữ (09/12: EN 1 câu trễ). Không lỗi mới (chỉ ina bỏ qua như cũ).
+- speech_clarity: EN median 35.0 dB, VI 33.0 dB (09/12: 35.3 / 33.3).
+- Hội đồng (trung bình 2 lần): EN **5.95** (09/12: 6.0), VI **5.15** (09/12: 5.4). Trung bình 5.55 < 5.7 → KHÔNG ĐẠT điều kiện merge.
+- Bằng chứng nhiễu: cùng một bản âm thanh, 2 lần chấm VI voice_match 5.4 vs 4.8, overall 5.3 vs 5.0. Chỉ 1/34 câu VI thay đổi nên mức giảm 0.25 gần như chắc chắn là nhiễu, nhưng theo quy tắc vẫn không merge.
+
+**Merge**: CHƯA. Hôm nay dùng 1/2 lượt.
+
+**Lần sau nên thử**: (1) merge riêng phần `review_passes` (không đổi âm thanh, giảm nhiễu) sau khi có thêm 1 lượt; đặt mặc định 2 cho mọi job team; (2) ba lần top_fixes VI nêu "nói chậm, có khoảng ngắt" + "phát âm hỏi/ngã" → thử VietNormalizer trước VieNeu và thêm ngắt 150 ms sau dấu phẩy; (3) Qwen3-TTS-Vi trên Kaggle GPU; (4) Shorts dọc (pyautoflip/FunClip).
+
+**Nguồn**: https://github.com/zai-org/GLM-TTS · https://arxiv.org/pdf/2603.04145 · https://github.com/pnnbao97/VieNeu-TTS
