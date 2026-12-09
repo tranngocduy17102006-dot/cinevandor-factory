@@ -140,13 +140,15 @@ def write_srt(timeline, path):
     pathlib.Path(path).write_text("\n".join(rows), encoding="utf-8")
 
 
-def write_ass(timeline, path, video, cards=(), lang="en", band=None):
+def write_ass(timeline, path, video, cards=(), lang="en", band=None, above=None):
     """Subtitles sit where the partner's burned-in Chinese subtitles were (bottom band)."""
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                           "stream=width,height", "-of", "csv=p=0:s=x", str(video)],
                          capture_output=True, text=True, check=True).stdout.strip()
     w, h = map(int, out.split("x"))
     size, mv = round(h * 0.06), round(h * 0.075)
+    if above:  # leave the original video untouched: sit just above the partner's Chinese subtitle strip
+        size, mv = round(h * 0.058), round(h - above[0] + 4)
     if band:  # sit exactly on the blurred strip that hides the partner's Chinese subtitles
         by, bh = band
         size = max(size, round(bh * 0.72)); mv = max(2, round(h - (by + bh) + (bh - size) / 2 - 2))
@@ -372,7 +374,9 @@ def main(job_dir):
     # 1) background without voices
     run(["ffmpeg", "-y", "-v", "error", "-i", video, "-vn", "-ac", "2", "-ar", "44100", work / "orig.wav"])
     sep_tool = "demucs"
-    if job.get("team") and job["team"].get("separator", "roformer") == "roformer":
+    if job.get("keep_original"):  # voice-over style: keep the original soundtrack (Chinese voices too), duck it under the dub
+        bg, vocals, sep_tool = work / "orig.wav", work / "orig.wav", "none (original audio kept)"
+    elif job.get("team") and job["team"].get("separator", "roformer") == "roformer":
         from team import separator
         bg, vocals, sep_tool = separator.separate(work / "orig.wav", work)
     else:
@@ -737,8 +741,9 @@ def main(job_dir):
         write_srt(timeline, srt)
         if job.get("burn_subtitles", True):
             ass = work / f"{lang}.ass"
-            band = job.get("sub_band")  # [y, h] of the burned-in Chinese subtitle strip, in source pixels
-            write_ass(timeline, ass, video, job.get("cards", []), lang, band)
+            band = job.get("sub_band") if job.get("blur_chinese_subs", True) else None  # [y, h] of the Chinese subtitle strip
+            write_ass(timeline, ass, video, job.get("cards", []), lang, band,
+                      above=job.get("sub_band") if not job.get("blur_chinese_subs", True) else None)
             vf = f"ass={ass}"
             if band:
                 vf = (f"split[a][b];[b]crop=iw:{band[1]}:0:{band[0]},boxblur=lr=12:lp=3:cr=6:cp=3,eq=brightness=-0.08[bl];"

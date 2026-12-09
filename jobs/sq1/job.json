@@ -21,10 +21,6 @@
   614,
   80
  ],
- "hook": {
-  "start": 62.9,
-  "end": 65.80000000000001
- },
  "lines": [
   {
    "start": 0.5,
@@ -1247,7 +1243,7 @@
    "gender": "f"
   }
  ],
- "rev": 3,
+ "rev": 4,
  "cast": {
   "LĂNG THẦN": "Adam bựa",
   "DẪN TRUYỆN": "Thiện Minh",
@@ -1262,5 +1258,7 @@
  "voice_fx": {
   "pitch": 0,
   "eq": "highpass=f=70,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=-4,equalizer=f=6500:t=q:w=1.5:g=-3,lowpass=f=9500,deesser=i=0.4"
- }
+ },
+ "keep_original": true,
+ "blur_chinese_subs": false
 }
