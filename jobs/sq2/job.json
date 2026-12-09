@@ -1,0 +1,703 @@
+{
+ "engines": {
+  "vi": "vieneu_cast"
+ },
+ "edge_voices": {
+  "vi": {
+   "auto": "vi-VN-NamMinhNeural|+4%|+0Hz"
+  }
+ },
+ "lip_timing": true,
+ "lead_in": 0.15,
+ "keep_laughs": false,
+ "team": {
+  "rewrite": false,
+  "peak_limit": 0
+ },
+ "voice_fx": {
+  "pitch": 0,
+  "eq": "highpass=f=70,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=-4,equalizer=f=6500:t=q:w=1.5:g=-3,lowpass=f=9500,deesser=i=0.4"
+ },
+ "keep_original": true,
+ "blur_chinese_subs": false,
+ "episode": "sq2",
+ "video": "video.mp4",
+ "duration": 247.41,
+ "sub_band": [
+  879,
+  102
+ ],
+ "lines": [
+  {
+   "start": 0.2,
+   "zh_end": 2.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vừa xuyên không tới tu tiên giới đã vớ được món hời to,",
+   "idx": 0,
+   "role": "DẪN TRUYỆN",
+   "gender": "m"
+  },
+  {
+   "start": 2.9,
+   "zh_end": 5.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "quả ngọt người ta dày công trồng, bị hắn hái mất luôn!",
+   "idx": 1,
+   "role": "DẪN TRUYỆN",
+   "gender": "m"
+  },
+  {
+   "start": 10.0,
+   "zh_end": 12.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mau dìm xác nó xuống!",
+   "idx": 2,
+   "role": "THIẾU GIA",
+   "gender": "m"
+  },
+  {
+   "start": 12.8,
+   "zh_end": 13.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Vâng, thiếu gia!",
+   "idx": 3,
+   "role": "GIA ĐINH",
+   "gender": "m"
+  },
+  {
+   "start": 33.3,
+   "zh_end": 34.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đây là đâu?",
+   "idx": 4,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 36.6,
+   "zh_end": 37.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bà nội cha nó,",
+   "idx": 5,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 37.9,
+   "zh_end": 38.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chuyện quái gì đang xảy ra?",
+   "idx": 6,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 47.2,
+   "zh_end": 50.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tao chỉ nhớ vừa nãy đang \"tập thể dục\" với Tiểu Mỹ ngoài công viên,",
+   "idx": 7,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 50.2,
+   "zh_end": 51.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đúng lúc đến đoạn gay cấn nhất,",
+   "idx": 8,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 51.6,
+   "zh_end": 53.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "trời bỗng giáng xuống một tia sét,",
+   "idx": 9,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 53.4,
+   "zh_end": 54.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "rồi tao bất tỉnh luôn.",
+   "idx": 10,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 55.2,
+   "zh_end": 56.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tiểu Mỹ, cái đồ khốn nạn!",
+   "idx": 11,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 56.6,
+   "zh_end": 57.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tao chỉ ngất đi một tí,",
+   "idx": 12,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 57.9,
+   "zh_end": 59.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "thế mà mày dám dìm tao xuống đáy sông!",
+   "idx": 13,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 60.0,
+   "zh_end": 61.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Mày cứ đợi đấy!",
+   "idx": 14,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 65.7,
+   "zh_end": 67.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ơ kìa, có người đang quay phim ở đây!",
+   "idx": 15,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 68.0,
+   "zh_end": 68.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Qua xem thử,",
+   "idx": 16,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 69.1,
+   "zh_end": 71.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "tiện hỏi luôn đây là chỗ nào.",
+   "idx": 17,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 76.8,
+   "zh_end": 79.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ối giời, chuyện gì thế này?",
+   "idx": 18,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 87.0,
+   "zh_end": 87.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ồ…",
+   "idx": 19,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 87.7,
+   "zh_end": 90.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nhan sắc này, cảnh đánh nhau này,",
+   "idx": 20,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 90.1,
+   "zh_end": 93.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chắc đạo diễn lớn nào đang quay phim cổ trang rồi.",
+   "idx": 21,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 94.6,
+   "zh_end": 95.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đông Phương Vân Băng,",
+   "idx": 22,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 95.4,
+   "zh_end": 98.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "giờ có phải thấy ngứa ngáy khắp người khó chịu lắm không?",
+   "idx": 23,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 98.4,
+   "zh_end": 99.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hê hê hê…",
+   "idx": 24,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 100.0,
+   "zh_end": 102.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Liễu Vô Tà, đồ tiểu nhân đê tiện!",
+   "idx": 25,
+   "role": "VÂN BĂNG",
+   "gender": "f"
+  },
+  {
+   "start": 102.0,
+   "zh_end": 103.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Rốt cuộc ngươi đã hạ độc gì?",
+   "idx": 26,
+   "role": "VÂN BĂNG",
+   "gender": "f"
+  },
+  {
+   "start": 104.2,
+   "zh_end": 105.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đông Phương cung chủ cứ yên tâm,",
+   "idx": 27,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 106.1,
+   "zh_end": 107.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cũng chẳng phải thuốc gì chết người đâu.",
+   "idx": 28,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 108.1,
+   "zh_end": 111.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Âm Dương Hợp Hoan Tán, cái tên này chắc nàng từng nghe rồi chứ?",
+   "idx": 29,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 111.0,
+   "zh_end": 113.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ha ha ha ha!",
+   "idx": 30,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 114.5,
+   "zh_end": 115.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Âm Dương Hợp Hoan Tán?!",
+   "idx": 32,
+   "role": "VÂN BĂNG",
+   "gender": "f"
+  },
+  {
+   "start": 115.7,
+   "zh_end": 117.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Liễu Vô Tà, đồ đáng chết,",
+   "idx": 33,
+   "role": "VÂN BĂNG",
+   "gender": "f"
+  },
+  {
+   "start": 117.0,
+   "zh_end": 118.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "dám hạ thứ thuốc này với bổn cung!",
+   "idx": 34,
+   "role": "VÂN BĂNG",
+   "gender": "f"
+  },
+  {
+   "start": 120.9,
+   "zh_end": 121.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đông Phương Vân Băng,",
+   "idx": 35,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 121.6,
+   "zh_end": 124.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "bổn công tử khuyên nàng đừng phản kháng vô ích,",
+   "idx": 36,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 124.7,
+   "zh_end": 126.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "ngoan ngoãn mà nghe lời,",
+   "idx": 37,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 127.0,
+   "zh_end": 129.2,
+   "speaker": "auto",
+   "en": "",
+   "vi": "biết đâu còn phải lòng bổn công tử ấy chứ.",
+   "idx": 38,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 134.2,
+   "zh_end": 134.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Khặc khặc khặc!",
+   "idx": 39,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 134.9,
+   "zh_end": 137.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Bổn công tử chẳng hơi đâu liều mạng với nàng,",
+   "idx": 40,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 138.1,
+   "zh_end": 139.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "đợi thuốc ngấm,",
+   "idx": 41,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 139.1,
+   "zh_end": 141.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "nàng sẽ phải ngoan ngoãn quỳ xuống",
+   "idx": 42,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 141.0,
+   "zh_end": 144.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "cầu xin bổn công tử giải độc. Ha ha ha!",
+   "idx": 43,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 155.0,
+   "zh_end": 155.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Má ơi!",
+   "idx": 44,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 156.0,
+   "zh_end": 157.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Thế này mà là đóng phim á?",
+   "idx": 45,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 157.6,
+   "zh_end": 160.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Sụp đổ, tao sụp đổ thật rồi!",
+   "idx": 46,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 164.0,
+   "zh_end": 165.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ha ha ha ha!",
+   "idx": 47,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 165.7,
+   "zh_end": 166.6,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Đông Phương Vân Băng,",
+   "idx": 48,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 166.8,
+   "zh_end": 168.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "chẳng phải nàng lúc nào cũng thanh cao lắm sao?",
+   "idx": 49,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 168.4,
+   "zh_end": 171.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hôm nay bổn công tử nhất định phải bẻ gãy cái kiêu ngạo đó!",
+   "idx": 50,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 171.6,
+   "zh_end": 173.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chết tiệt, nếu không trúng phải thứ thuốc này,",
+   "idx": 51,
+   "role": "VÂN BĂNG",
+   "gender": "f"
+  },
+  {
+   "start": 173.8,
+   "zh_end": 175.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Liễu Vô Tà làm sao là đối thủ của ta.",
+   "idx": 52,
+   "role": "VÂN BĂNG",
+   "gender": "f"
+  },
+  {
+   "start": 177.9,
+   "zh_end": 180.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Khặc khặc, mỹ nhân đừng vội,",
+   "idx": 53,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 180.0,
+   "zh_end": 181.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "bổn công tử tới \"cứu\" nàng ngay đây.",
+   "idx": 54,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 181.4,
+   "zh_end": 182.5,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Nàng sẽ sớm biết thôi,",
+   "idx": 55,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 182.5,
+   "zh_end": 184.9,
+   "speaker": "auto",
+   "en": "",
+   "vi": "ở bên bổn công tử sung sướng cỡ nào.",
+   "idx": 56,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 185.6,
+   "zh_end": 186.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Hê hê hê!",
+   "idx": 57,
+   "role": "LIỄU VÔ TÀ",
+   "gender": "m"
+  },
+  {
+   "start": 195.9,
+   "zh_end": 197.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Ối giời ơi, giết người rồi!",
+   "idx": 58,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 201.3,
+   "zh_end": 202.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Người đẹp bình tĩnh!",
+   "idx": 59,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 202.4,
+   "zh_end": 203.7,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Tôi chỉ đi ngang qua thôi,",
+   "idx": 60,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 203.7,
+   "zh_end": 204.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "tôi không thấy gì hết,",
+   "idx": 61,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 204.3,
+   "zh_end": 207.3,
+   "speaker": "auto",
+   "en": "",
+   "vi": "tôi thề, tôi tuyệt đối không đi báo quan đâu!",
+   "idx": 62,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 223.5,
+   "zh_end": 225.1,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Số tao hên quá rồi!",
+   "idx": 69,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 225.6,
+   "zh_end": 227.8,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Người đẹp, có gì từ từ nói chuyện.",
+   "idx": 70,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 228.0,
+   "zh_end": 229.0,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Chuyện này không thể trách tôi được nhé.",
+   "idx": 71,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  },
+  {
+   "start": 229.5,
+   "zh_end": 231.4,
+   "speaker": "auto",
+   "en": "",
+   "vi": "Xong việc rồi đừng có giết người diệt khẩu đấy nhé!",
+   "idx": 73,
+   "role": "NAM CHÍNH",
+   "gender": "m"
+  }
+ ],
+ "rev": 1,
+ "cast": {
+  "NAM CHÍNH": "Adam bựa",
+  "DẪN TRUYỆN": "Thiện Minh",
+  "LIỄU VÔ TÀ": "Xuân Vĩnh",
+  "VÂN BĂNG": "Ngọc Linh",
+  "THIẾU GIA": "Hải Đăng",
+  "GIA ĐINH": "Minh Đức",
+  "_m": "Phạm Tuyên",
+  "_f": "Trúc Ly"
+ }
+}
