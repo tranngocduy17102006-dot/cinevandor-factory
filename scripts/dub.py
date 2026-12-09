@@ -526,7 +526,26 @@ def main(job_dir):
                         peaks_left -= 1
                         used[f"line{i}"] = "gemini-tts peak -> vc(character)"
                     else:
+                        short_min = float(job["team"].get("short_ref_sec", 0) or 0)
+                        short = False
+                        if lang == "vi" and short_min > 0:
+                            try:
+                                short = duration(ref) < short_min
+                            except Exception:
+                                short = False
+
                         def take(dst):
+                            if lang == "vi" and short:  # sample too short to clone: native preset voice, then VC to the character
+                                try:
+                                    pv = dst.with_name(dst.stem + "_preset.wav")
+                                    pname = job["team"].get("short_ref_presets", {}).get(gender) or \
+                                        ("Quỳnh Anh" if gender == "f" else "Phạm Tuyên")
+                                    tvoices.vieneu_preset(ln[lang], pname, pv)
+                                    chatterbox_vc(pv, ref, dst)
+                                    used[f"line{i}"] = f"vieneu preset {pname} -> vc(short character sample)"
+                                    return
+                                except Exception as e:
+                                    print(f"WARNING short-ref preset line {i} failed, cloning instead: {str(e)[:160]}", flush=True)
                             if lang == "vi":
                                 tvoices.vieneu(ln[lang], ref, dst)
                             else:
@@ -751,7 +770,8 @@ def main(job_dir):
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
         if job.get("team") and ai.has_gemini():
-            rv = reviewer.review(out_dir / f"{job['episode']}_{lang}_final.mp4", lang, out_dir / f"review_{lang}.json")
+            rv = reviewer.review(out_dir / f"{job['episode']}_{lang}_final.mp4", lang, out_dir / f"review_{lang}.json",
+                                 passes=int(job["team"].get("review_passes", 1) or 1), facts={"speech_clarity": clarity} if job["team"].get("review_facts") else None)
             used["audience_panel"] = rv.get("averages") or rv.get("error")
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],
