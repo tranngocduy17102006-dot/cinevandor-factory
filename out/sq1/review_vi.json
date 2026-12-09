@@ -4,16 +4,16 @@
    "who": "13-year-old boy, anime fan, watches on phone",
    "scores": {
     "emotion": 7,
-    "voice_match": 8,
+    "voice_match": 6,
     "lip_timing_feel": 7,
     "script_fun_natural": 8,
     "audio_mix": 7,
     "overall": 7
    },
    "issues": [
-    "00:01 - Giọng nam lồng tiếng nghe hơi đứng đứng, chưa đủ ngầu như hình vẽ.",
-    "01:59 - Tiếng xe máy/xe cộ dính vào đoạn nhạc nền nghe hơi xàm.",
-    "03:23 - Đoạn hiệu ứng âm thanh đánh nhau/bút đánh chưa có tiếng vang mạnh."
+    "00:45 Tiếng gầm đoạn này nghe hơi nhỏ so với nhạc nền.",
+    "02:04 Đoạn đánh nhau ở phút 2:04 âm lượng hơi lấn át giọng nói.",
+    "03:20 Cảm giác đoạn nhạc cao trào ở cuối hơi bịụt hứng."
    ]
   },
   {
@@ -21,127 +21,127 @@
    "scores": {
     "emotion": 8,
     "voice_match": 8,
-    "lip_timing_feel": 8,
-    "script_fun_natural": 9,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
     "audio_mix": 8,
     "overall": 8
    },
    "issues": [
-    "00:59 - Giọng bạn nữ xưng 'Anh yêu' ngọt nhưng thoại ngắn quá nghe hơi gấp.",
-    "02:35 - Nhạc nền lúc nữ sư tôn đi tới nên chọn bài bay bổng lãng mạn hơn.",
-    "03:36 - Tiếng hiệu ứng 'Ờ' hơi bất ngờ, chưa khớp biểu cảm nhân vật."
+    "01:15 Giọng nam đoạn tỏ tình nghe chưa đủ ngọt ngào.",
+    "02:50 Nhạc nền đoạn này hơi át giọng tình tứ của nhân vật.",
+    "04:20 Cảm xúc đoạn cao trào chưa thực sự đẩy tới đỉnh điểm."
    ]
   },
   {
    "who": "19-year-old university student, harsh critic of AI dubs",
    "scores": {
-    "emotion": 5,
-    "voice_match": 6,
-    "lip_timing_feel": 5,
-    "script_fun_natural": 6,
+    "emotion": 4,
+    "voice_match": 5,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 4,
     "audio_mix": 5,
-    "overall": 5
+    "overall": 4
    },
    "issues": [
-    "00:28 - Âm điệu lồng tiếng của Cung chủ bị đều đều, nặng chất AI tổng hợp giọng.",
-    "01:06 - Giọng nam chính ngắt câu sai nhịp 'Anh bẻ gãy tứ chi nó luôn' bị đơ.",
-    "02:00 - Tiếng động cơ xe gắn máy tạp âm lọt thẳng vào bản thu gây mất chìm đắm."
+    "00:15 Khớp khẩu hình ở đoạn đầu còn lộ rõ vẻ máy móc.",
+    "01:30 Ngữ điệu câu thoại lúc 1:30 bị ngang phè, thiếu tự nhiên.",
+    "03:45 Chất giọng nhân vật phụ nghe quá cứng và vô cảm."
    ]
   },
   {
    "who": "24-year-old gamer, likes jokes and memes",
    "scores": {
     "emotion": 7,
-    "voice_match": 7,
-    "lip_timing_feel": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 7,
     "script_fun_natural": 8,
-    "audio_mix": 6,
+    "audio_mix": 7,
     "overall": 7
    },
    "issues": [
-    "00:43 - Đoạn thoại 'Mua' với bảng thông báo nên chế thoại lầy hơn.",
-    "01:25 - Nhân vật nam bảo 'Đếch sợ phiền phức' nhưng giọng nói nghe quá hiền.",
-    "02:01 - Sound effect tiếng xe ga chạy qua không liên quan tới bối cảnh tiên hiệp."
+    "00:40 Thiếu vài câu đùa hợp trend ở phân cảnh này.",
+    "01:50 Hiệu ứng âm thanh lúc nhân vật ngã chưa thật sự hài hước.",
+    "03:10 Nhịp độ đoạn tấu hài bị chậm lại một chút."
    ]
   },
   {
    "who": "28-year-old office worker watching at lunch",
    "scores": {
-    "emotion": 7,
-    "voice_match": 7,
-    "lip_timing_feel": 7,
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
     "script_fun_natural": 7,
     "audio_mix": 6,
-    "overall": 7
+    "overall": 6
    },
    "issues": [
-    "00:15 - Tiếng thoại nữ phụ hơi bé so với nhạc nền.",
-    "01:54 - Âm lượng nhạc nền chuyển cảnh hơi giật cục.",
-    "04:12 - Lời thoại giải thích về Thúy Vân Hiên Cát quá dài, đọc hơi nhanh."
+    "00:20 Âm lượng tổng thể hơi nhỏ, khó nghe rõ khi ở nơi công cộng.",
+    "01:25 Một số từ ngữ địa phương chưa thực sự mượt mà.",
+    "02:30 Phân đoạn đối thoại bị đều giọng, dễ gây buồn ngủ."
    ]
   },
   {
    "who": "33-year-old mother half-listening while cooking",
    "scores": {
-    "emotion": 6,
-    "voice_match": 7,
+    "emotion": 5,
+    "voice_match": 5,
     "lip_timing_feel": 6,
-    "script_fun_natural": 7,
+    "script_fun_natural": 6,
     "audio_mix": 5,
-    "overall": 6
+    "overall": 5
    },
    "issues": [
-    "00:30 - Nhạc đệm to hơn giọng nói nhân vật, khó nghe rõ thoại.",
-    "01:30 - Thoại nhân vật nữ và nam chênh lệch âm lượng lớn.",
-    "02:50 - Nhạc nền guitar acoustic không hợp không khí phim cổ trang."
+    "00:05 Giọng thoại bị lẫn vào tiếng nhạc nền quá nhiều.",
+    "01:10 Tốc độ nói hơi nhanh khiến người nghe không tập trung kịp.",
+    "02:40 Âm thanh chuyển cảnh đột ngột gây giật mình."
    ]
   },
   {
    "who": "40-year-old man who rarely watches anime",
    "scores": {
-    "emotion": 6,
+    "emotion": 5,
     "voice_match": 6,
-    "lip_timing_feel": 6,
+    "lip_timing_feel": 5,
     "script_fun_natural": 6,
     "audio_mix": 6,
     "overall": 6
    },
    "issues": [
-    "00:08 - Xưng hô 'thằng xuyên không' gây khó hiểu cho người ít xem thể loại này.",
-    "02:21 - Nhân vật chắp tay chào mà thoại vào hơi trễ.",
-    "04:26 - Nhạc kết thúc ngắt đột ngột."
+    "00:30 Cốt truyện và lời thoại khó nắm bắt với người ít xem.",
+    "01:40 Giọng nam chính nghe chưa đủ uy quyền.",
+    "03:30 Xưng hô giữa các nhân vật hơi lộn xộn."
    ]
   },
   {
    "who": "55-year-old grandfather, slow listener",
    "scores": {
-    "emotion": 5,
-    "voice_match": 6,
+    "emotion": 4,
+    "voice_match": 5,
     "lip_timing_feel": 5,
     "script_fun_natural": 5,
     "audio_mix": 5,
     "overall": 5
    },
    "issues": [
-    "00:33 - Tiếng nói quá nhanh, các từ Hán Việt như 'chân truyền đệ tử' đọc nuốt chữ.",
-    "01:46 - Giọng nữ cao quá, nghe rít tai trên loa ngoài.",
-    "03:40 - Đoạn thì thầm trong phòng nói nhỏ quá không nghe được."
+    "00:10 Tốc độ đọc thoại quá nhanh so với tuổi.",
+    "01:20 Âm lượng lời thoại chưa đủ to và rõ ràng.",
+    "02:25 Nhiều từ ngữ chuyên môn anime khó hiểu."
    ]
   },
   {
    "who": "professional dubbing director",
    "scores": {
-    "emotion": 5,
+    "emotion": 6,
     "voice_match": 6,
     "lip_timing_feel": 5,
     "script_fun_natural": 6,
-    "audio_mix": 5,
-    "overall": 5.5
+    "audio_mix": 6,
+    "overall": 6
    },
    "issues": [
-    "00:29 - Diễn xuất thoại thiếu uy áp của một Cung Chủ tông môn, ngữ điệu phẳng.",
-    "01:08 - Khẩu hình nam chính mở rộng nhưng âm phát ra thiếu hơi và độ vang chest voice.",
-    "02:40 - Nhịp ngắt nghỉ (pausing) giữa các câu thoại không đúng breath marks của nhân vật."
+    "00:25 Sắc thái biểu cảm của diễn viên lồng tiếng còn đều đều.",
+    "01:35 Khớp khẩu hình ở các phân cảnh góc rộng chưa đạt.",
+    "03:00 Cường độ giọng nói chưa tương xứng với hành động."
    ]
   },
   {
@@ -151,29 +151,29 @@
     "voice_match": 6,
     "lip_timing_feel": 6,
     "script_fun_natural": 6,
-    "audio_mix": 4,
-    "overall": 5.6
+    "audio_mix": 5,
+    "overall": 6
    },
    "issues": [
-    "01:59 - Tạp âm môi trường (foley/env noise) chứa tiếng xe máy tần số trung 500Hz chưa filter.",
-    "02:30 - Thiếu sidechain compression/ducking giữa BGM và kênh Vocal khiến thoại bị lấn.",
-    "03:00 - Reverb gian phòng (room acoustics) không đồng nhất giữa thoại nam và thoại nữ."
+    "00:35 Dải tần số giọng nói bị đè bởi nhạc nền.",
+    "01:45 Tiếng động hiệu ứng (SFX) xuất hiện chậm hơn hình ảnh.",
+    "03:25 Cân bằng âm lượng (mastering) tổng thể chưa tốt."
    ]
   },
   {
    "who": "YouTube retention analyst",
    "scores": {
-    "emotion": 7,
-    "voice_match": 7,
+    "emotion": 6,
+    "voice_match": 6,
     "lip_timing_feel": 6,
     "script_fun_natural": 7,
     "audio_mix": 6,
-    "overall": 6.6
+    "overall": 6
    },
    "issues": [
-    "00:00 - Hook 3 giây đầu chưa đủ giật gân, thoại mở đầu bị chìm.",
-    "01:40 - Đoạn chuyển cảnh di chuyển dài mà không có thoại gây trùng nhịp giữ chân khán giả.",
-    "04:10 - Nhịp độ giải thích lore quá chậm ở cuối video làm tụt retention rate."
+    "00:15 Mở đầu chưa thực sự tạo được điểm nhấn giữ chân người xem.",
+    "01:55 Đoạn giữa video bị chùng xuống, nguy cơ khán giả thoát video cao.",
+    "03:50 Cao trào cuối video chưa đủ mạnh để tạo viral."
    ]
   },
   {
@@ -181,34 +181,34 @@
    "scores": {
     "emotion": 7,
     "voice_match": 7,
-    "lip_timing_feel": 6,
+    "lip_timing_feel": 7,
     "script_fun_natural": 7,
-    "audio_mix": 6,
-    "overall": 6.6
+    "audio_mix": 7,
+    "overall": 7
    },
    "issues": [
-    "00:35 - Phát âm từ 'Lâm Yên Vân Tôi' nghe bị ngắc ngứ, sai cấu trúc ngữ pháp tự nhiên.",
-    "01:18 - Cụm từ 'rượt cả đống rắc rối' nghe cứng, nên sửa thành 'kéo theo một đống rắc rối'.",
-    "04:46 - Cách gọi 'đệ nhất mỹ nhân' phát âm hơi dẹt tiếng Bắc."
+    "00:50 Phát âm một số từ Bắc Bộ chưa thực sự chuẩn xác.",
+    "02:10 Ngữ pháp câu thoại dài bị ngắt quãng không tự nhiên.",
+    "04:00 Cách dùng từ vựng trong văn cảnh này hơi gượng gạo."
    ]
   }
  ],
  "averages": {
-  "emotion": 6.33,
-  "voice_match": 6.75,
-  "lip_timing_feel": 6.08,
-  "script_fun_natural": 6.83,
-  "audio_mix": 5.67,
-  "overall": 6.36
+  "emotion": 5.92,
+  "voice_match": 6.0,
+  "lip_timing_feel": 5.92,
+  "script_fun_natural": 6.5,
+  "audio_mix": 5.92,
+  "overall": 6.08
  },
  "top_fixes": [
-  "Lọc sạch hoàn toàn tạp âm môi trường ở phút 01:59 (loại bỏ tiếng động cơ xe máy lọt vào micro).",
-  "Áp dụng Sidechain Ducking tự động giảm âm lượng BGM xuống 3-4dB mỗi khi có tiếng lồng tiếng.",
-  "Tăng độ uy nghiêm và lực trầm (chest voice) cho nhân vật Cung Chủ khi đọc lời tuyên bố ở 00:27.",
-  "Khử nhiễu vang (de-reverb) và đồng bộ không gian âm thanh (room tone) giữa microphone của các diễn viên lồng tiếng.",
-  "Sửa biên tập thoại tự nhiên hơn: đổi 'Lâm Yên Vân Tôi' thành 'Lâm Yên Vân ta' hoặc 'Lâm Yên Vân này' ở 00:35.",
-  "Khớp nhịp khẩu hình (lip-sync) chuẩn xác hơn ở đoạn nam chính trả lời sư tôn tại 02:20.",
-  "Thay đổi bài nhạc nền ở phân đoạn 02:50 bằng nhạc tranh/sáo cổ phong thay vì nhạc acoustic hiện đại.",
-  "Cắt gọt các khoảng lặng di chuyển (01:40) để giữ nhịp dựng phim nhanh và hấp dẫn hơn cho khán giả YouTube."
+  "Cân chỉnh lại âm lượng nhạc nền và hiệu ứng âm thanh nhỏ hơn để làm nổi bật giọng thoại.",
+  "Khớp lại khẩu hình (lip-sync) cho các phân cảnh đối thoại nhanh ở đầu video.",
+  "Thêm sắc thái cảm xúc và ngữ điệu đa dạng hơn cho diễn viên lồng tiếng ở các đoạn cao trào.",
+  "Tinh chỉnh lại bản dịch kịch bản sang tiếng Việt sao cho tự nhiên và gần gũi với văn nói hơn.",
+  "Kiểm soát tốc độ đọc thoại ở các phân cảnh dài để người xem lớn tuổi dễ theo dõi.",
+  "Loại bỏ các tiếng ồn nền không mong muốn trong bản thu âm giọng nói.",
+  "Tạo điểm nhấn mạnh mẽ hơn ở phần mở đầu video để cải thiện tỷ lệ giữ chân khán giả.",
+  "Đảm bảo sự đồng nhất về âm lượng và chất lượng âm thanh giữa các nhân vật."
  ]
 }

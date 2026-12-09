@@ -1,300 +1,314 @@
 {
- "separator": "bs-roformer",
+ "separator": "none (original audio kept)",
  "speakers": {
   "0": {
-   "lines": 3,
-   "f0": 258,
+   "lines": 70,
+   "f0": 288,
    "female_share": null,
    "gender": "f",
    "ref": "work/sq1/cast/spk0.wav"
   },
   "1": {
-   "lines": 32,
+   "lines": 28,
    "f0": 160,
    "female_share": null,
    "gender": "m",
    "ref": "work/sq1/cast/spk1.wav"
   },
   "2": {
-   "lines": 70,
-   "f0": 296,
+   "lines": 10,
+   "f0": 153,
    "female_share": null,
-   "gender": "f",
+   "gender": "m",
    "ref": "work/sq1/cast/spk2.wav"
   },
   "3": {
-   "lines": 1,
-   "f0": 276,
+   "lines": 3,
+   "f0": 222,
    "female_share": null,
-   "gender": "f",
+   "gender": "m",
    "ref": "work/sq1/cast/spk3.wav"
   },
   "4": {
-   "lines": 2,
-   "f0": 210,
+   "lines": 1,
+   "f0": 198,
    "female_share": null,
    "gender": "m",
    "ref": "work/sq1/cast/spk4.wav"
   },
   "5": {
-   "lines": 3,
-   "f0": 171,
+   "lines": 1,
+   "f0": 222,
    "female_share": null,
    "gender": "m",
    "ref": "work/sq1/cast/spk5.wav"
   },
   "6": {
-   "lines": 10,
-   "f0": 151,
+   "lines": 3,
+   "f0": 172,
    "female_share": null,
    "gender": "m",
    "ref": "work/sq1/cast/spk6.wav"
+  },
+  "7": {
+   "lines": 3,
+   "f0": 372,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sq1/cast/spk7.wav"
+  },
+  "8": {
+   "lines": 2,
+   "f0": 199,
+   "female_share": null,
+   "gender": "f",
+   "ref": "work/sq1/cast/spk8.wav"
   }
  },
  "line_speaker": {
-  "0": 6,
-  "1": 6,
-  "2": 6,
-  "4": 2,
-  "5": 2,
-  "6": 2,
-  "7": 2,
-  "8": 2,
-  "9": 2,
-  "10": 2,
+  "0": 2,
+  "1": 2,
+  "2": 2,
+  "4": 0,
+  "5": 0,
+  "6": 0,
+  "7": 7,
+  "8": 0,
+  "9": 0,
+  "10": 0,
   "11": 0,
-  "12": 2,
-  "13": 2,
-  "14": 2,
-  "15": 6,
-  "16": 6,
-  "17": 6,
-  "18": 5,
-  "19": 5,
-  "20": 5,
-  "21": 6,
-  "22": 6,
-  "23": 6,
-  "24": 6,
-  "25": 2,
-  "26": 2,
-  "27": 2,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 2,
+  "16": 2,
+  "17": 2,
+  "18": 6,
+  "19": 6,
+  "20": 6,
+  "21": 2,
+  "22": 2,
+  "23": 2,
+  "24": 2,
+  "25": 0,
+  "26": 0,
+  "27": 0,
   "28": 1,
   "29": 1,
-  "30": 2,
-  "31": 2,
-  "32": 2,
-  "33": 2,
+  "30": 0,
+  "31": 0,
+  "32": 0,
+  "33": 0,
   "34": 0,
   "35": 1,
-  "36": 2,
-  "37": 2,
-  "38": 2,
+  "36": 0,
+  "37": 0,
+  "38": 0,
   "39": 1,
   "40": 1,
   "41": 1,
   "42": 1,
-  "43": 2,
-  "44": 2,
+  "43": 0,
+  "44": 0,
   "45": 1,
   "46": 1,
   "47": 1,
-  "48": 2,
-  "49": 2,
-  "50": 2,
+  "48": 0,
+  "49": 0,
+  "50": 0,
   "51": 1,
-  "52": 2,
+  "52": 0,
   "53": 1,
   "54": 1,
-  "55": 2,
-  "56": 2,
+  "55": 0,
+  "56": 0,
   "57": 1,
-  "58": 2,
+  "58": 0,
   "59": 1,
   "60": 1,
-  "61": 2,
-  "62": 2,
-  "63": 2,
+  "61": 0,
+  "62": 0,
+  "63": 7,
   "64": 1,
-  "65": 2,
-  "66": 2,
-  "67": 2,
+  "65": 0,
+  "66": 0,
+  "67": 0,
   "68": 1,
   "69": 1,
-  "70": 2,
+  "70": 0,
   "71": 0,
-  "72": 4,
-  "73": 2,
-  "74": 2,
-  "75": 2,
-  "76": 2,
-  "77": 2,
+  "72": 8,
+  "73": 0,
+  "74": 0,
+  "75": 0,
+  "76": 0,
+  "77": 0,
   "78": 1,
-  "79": 2,
-  "80": 2,
-  "81": 2,
-  "82": 4,
-  "83": 2,
-  "84": 2,
-  "85": 2,
-  "86": 2,
-  "87": 2,
-  "88": 2,
+  "79": 0,
+  "80": 0,
+  "81": 0,
+  "82": 8,
+  "83": 0,
+  "84": 7,
+  "85": 0,
+  "86": 0,
+  "87": 0,
+  "88": 0,
   "89": 1,
   "90": 1,
-  "91": 2,
-  "92": 2,
-  "93": 2,
-  "94": 2,
-  "95": 2,
-  "96": 2,
-  "97": 2,
+  "91": 0,
+  "92": 0,
+  "93": 0,
+  "94": 0,
+  "95": 0,
+  "96": 0,
+  "97": 0,
   "98": 1,
-  "99": 2,
-  "100": 2,
-  "101": 2,
-  "102": 2,
-  "103": 1,
+  "99": 0,
+  "100": 0,
+  "101": 0,
+  "102": 0,
+  "103": 3,
   "104": 1,
-  "105": 1,
-  "106": 2,
-  "107": 2,
-  "108": 1,
-  "109": 2,
-  "110": 2,
-  "111": 1,
+  "105": 3,
+  "106": 0,
+  "107": 0,
+  "108": 3,
+  "109": 0,
+  "110": 0,
+  "111": 4,
   "112": 1,
-  "113": 2,
+  "113": 0,
   "114": 1,
   "115": 1,
-  "116": 2,
-  "117": 2,
-  "118": 2,
-  "119": 2,
+  "116": 0,
+  "117": 0,
+  "118": 0,
+  "119": 0,
   "120": 1,
-  "121": 3,
-  "3": 2
+  "121": 5,
+  "3": 0
  },
  "notes": {
   "0": {
    "i": 0,
    "emotion": "calm",
    "intensity": 0.3,
-   "gender": "f",
+   "gender": "m",
    "age": "adult",
-   "delivery": "narrating a backstory with a mysterious tone"
+   "delivery": "narrator speaking calmly in the background"
   },
   "1": {
    "i": 1,
    "emotion": "calm",
    "intensity": 0.4,
-   "gender": "f",
+   "gender": "m",
    "age": "adult",
-   "delivery": "explaining plot details smoothly"
+   "delivery": "narrator speaking calmly"
   },
   "2": {
    "i": 2,
    "emotion": "calm",
-   "intensity": 0.3,
-   "gender": "f",
+   "intensity": 0.4,
+   "gender": "m",
    "age": "adult",
-   "delivery": "continuing narration with curiosity"
+   "delivery": "narrator continuing the story"
   },
   "3": {
    "i": 3,
-   "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
    "age": "adult",
-   "delivery": "speaking softly and thoughtfully"
+   "delivery": "speaking seriously"
   },
   "4": {
    "i": 4,
-   "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
+   "emotion": "serious",
+   "intensity": 0.6,
+   "gender": "m",
    "age": "adult",
-   "delivery": "delivering instructions calmly"
+   "delivery": "giving orders seriously"
   },
   "5": {
    "i": 5,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "giving a task to another person"
+   "age": "teen",
+   "delivery": "speaking in a calm, slightly confused tone"
   },
   "6": {
    "i": 6,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "responding with acknowledgment"
+   "age": "teen",
+   "delivery": "speaking normally"
   },
   "7": {
    "i": 7,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "surprised",
+   "intensity": 0.7,
    "gender": "f",
-   "age": "adult",
-   "delivery": "expressing a question with curiosity"
+   "age": "teen",
+   "delivery": "surprised and questioning"
   },
   "8": {
    "i": 8,
-   "emotion": "calm",
-   "intensity": 0.3,
+   "emotion": "surprised",
+   "intensity": 0.7,
    "gender": "f",
-   "age": "adult",
-   "delivery": "pondering out loud inquisitively"
+   "age": "teen",
+   "delivery": "expressing disbelief"
   },
   "9": {
    "i": 9,
    "emotion": "calm",
-   "intensity": 0.3,
-   "gender": "f",
+   "intensity": 0.5,
+   "gender": "m",
    "age": "adult",
-   "delivery": "speculating about a mysterious person"
+   "delivery": "broadcasting an announcement"
   },
   "10": {
    "i": 10,
    "emotion": "calm",
-   "intensity": 0.5,
-   "gender": "f",
+   "intensity": 0.4,
+   "gender": "m",
    "age": "adult",
-   "delivery": "making a solemn announcement with authority"
+   "delivery": "narrator speaking"
   },
   "11": {
    "i": 11,
    "emotion": "calm",
    "intensity": 0.4,
-   "gender": "f",
+   "gender": "m",
    "age": "adult",
-   "delivery": "revealing an important name"
+   "delivery": "narrator speaking"
   },
   "12": {
    "i": 12,
    "emotion": "calm",
    "intensity": 0.5,
-   "gender": "f",
+   "gender": "m",
    "age": "adult",
-   "delivery": "stating a personal conviction firmly"
+   "delivery": "narrator speaking"
   },
   "13": {
    "i": 13,
    "emotion": "calm",
    "intensity": 0.4,
-   "gender": "f",
+   "gender": "m",
    "age": "adult",
-   "delivery": "giving a warning about a future threat"
+   "delivery": "narrator speaking"
   },
   "14": {
    "i": 14,
    "emotion": "calm",
    "intensity": 0.4,
-   "gender": "f",
+   "gender": "m",
    "age": "adult",
-   "delivery": "concluding a warning seriously"
+   "delivery": "narrator speaking"
   },
   "15": {
    "i": 15,
@@ -302,15 +316,15 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "expressing skepticism and questioning"
+   "delivery": "narrator speaking"
   },
   "16": {
    "i": 16,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "asking incredulously"
+   "delivery": "narrator speaking"
   },
   "17": {
    "i": 17,
@@ -318,15 +332,15 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "reasoning logically about the situation"
+   "delivery": "narrator speaking"
   },
   "18": {
    "i": 18,
-   "emotion": "smug",
-   "intensity": 0.5,
+   "emotion": "calm",
+   "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "speaking with confidence and pride"
+   "delivery": "narrator speaking"
   },
   "19": {
    "i": 19,
@@ -334,7 +348,7 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "stating facts matter-of-factly"
+   "delivery": "narrator speaking"
   },
   "20": {
    "i": 20,
@@ -342,7 +356,7 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "asking a rhetorical question"
+   "delivery": "narrator speaking"
   },
   "21": {
    "i": 21,
@@ -350,15 +364,15 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "expressing genuine bewilderment"
+   "delivery": "narrator speaking"
   },
   "22": {
    "i": 22,
    "emotion": "calm",
-   "intensity": 0.5,
+   "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "praising someone's backing"
+   "delivery": "narrator speaking"
   },
   "23": {
    "i": 23,
@@ -366,7 +380,7 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "questioning someone's status and motives"
+   "delivery": "narrator speaking"
   },
   "24": {
    "i": 24,
@@ -374,55 +388,55 @@
    "intensity": 0.4,
    "gender": "m",
    "age": "adult",
-   "delivery": "demanding an explanation for audacity"
+   "delivery": "narrator speaking"
   },
   "25": {
    "i": 25,
    "emotion": "angry",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "f",
    "age": "teen",
-   "delivery": "issuing a strict warning with annoyance"
+   "delivery": "speaking with annoyance"
   },
   "26": {
    "i": 26,
    "emotion": "angry",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "f",
    "age": "teen",
-   "delivery": "demanding action defensively"
+   "delivery": "speaking angrily"
   },
   "27": {
    "i": 27,
    "emotion": "angry",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "f",
    "age": "teen",
-   "delivery": "giving a threat with attitude"
+   "delivery": "speaking angrily"
   },
   "28": {
    "i": 28,
    "emotion": "angry",
    "intensity": 0.7,
-   "gender": "m",
+   "gender": "f",
    "age": "teen",
-   "delivery": "speaking back defiantly"
+   "delivery": "speaking angrily"
   },
   "29": {
    "i": 29,
    "emotion": "angry",
    "intensity": 0.7,
-   "gender": "m",
+   "gender": "f",
    "age": "teen",
-   "delivery": "making a bold threat"
+   "delivery": "speaking angrily"
   },
   "30": {
    "i": 30,
    "emotion": "angry",
-   "intensity": 0.6,
+   "intensity": 0.7,
    "gender": "f",
    "age": "teen",
-   "delivery": "stating a warning firmly"
+   "delivery": "speaking angrily"
   },
   "31": {
    "i": 31,
@@ -430,7 +444,7 @@
    "intensity": 0.7,
    "gender": "f",
    "age": "teen",
-   "delivery": "making a bold claim about someone"
+   "delivery": "speaking angrily"
   },
   "32": {
    "i": 32,
@@ -438,719 +452,719 @@
    "intensity": 0.7,
    "gender": "f",
    "age": "teen",
-   "delivery": "mentioning a specific person's name with disdain"
+   "delivery": "speaking angrily"
   },
   "33": {
    "i": 33,
-   "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "warning someone cautiously"
+   "emotion": "angry",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "teen",
+   "delivery": "speaking angrily"
   },
   "34": {
    "i": 34,
-   "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
-   "age": "adult",
-   "delivery": "finishing a cautious thought"
+   "emotion": "angry",
+   "intensity": 0.7,
+   "gender": "f",
+   "age": "teen",
+   "delivery": "speaking angrily"
   },
   "35": {
    "i": 35,
-   "emotion": "calm",
-   "intensity": 0.5,
+   "emotion": "angry",
+   "intensity": 0.7,
    "gender": "f",
    "age": "teen",
-   "delivery": "describing someone's stubborn habits"
+   "delivery": "speaking angrily"
   },
   "36": {
    "i": 36,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
-   "age": "teen",
-   "delivery": "making an assertive statement"
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "37": {
    "i": 37,
    "emotion": "calm",
    "intensity": 0.5,
-   "gender": "f",
-   "age": "teen",
-   "delivery": "dismissing a threat bravely"
+   "gender": "m",
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "38": {
    "i": 38,
    "emotion": "calm",
    "intensity": 0.5,
-   "gender": "f",
-   "age": "teen",
-   "delivery": "defying someone with confidence"
+   "gender": "m",
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "39": {
    "i": 39,
    "emotion": "surprised",
    "intensity": 0.6,
    "gender": "m",
-   "age": "teen",
-   "delivery": "reacting to someone's sudden appearance"
+   "age": "adult",
+   "delivery": "speaking with surprise"
   },
   "40": {
    "i": 40,
-   "emotion": "calm",
-   "intensity": 0.4,
+   "emotion": "surprised",
+   "intensity": 0.6,
    "gender": "m",
-   "age": "teen",
-   "delivery": "questioning an unexpected arrival"
+   "age": "adult",
+   "delivery": "speaking with surprise"
   },
   "41": {
    "i": 41,
    "emotion": "calm",
    "intensity": 0.5,
-   "gender": "f",
-   "age": "teen",
-   "delivery": "explaining the reason for being there"
+   "gender": "m",
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "42": {
    "i": 42,
-   "emotion": "surprised",
-   "intensity": 0.7,
-   "gender": "m",
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "expressing shock at an unexpected proposal"
+   "delivery": "speaking casually"
   },
   "43": {
    "i": 43,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "rejecting a proposal with confusion"
+   "delivery": "speaking casually"
   },
   "44": {
    "i": 44,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "stating innocence"
+   "delivery": "speaking casually"
   },
   "45": {
    "i": 45,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "clarifying no wrongdoing"
+   "delivery": "speaking casually"
   },
   "46": {
    "i": 46,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
    "age": "teen",
-   "delivery": "stating a directive clearly"
+   "delivery": "speaking casually"
   },
   "47": {
    "i": 47,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
    "age": "teen",
-   "delivery": "telling someone to leave"
+   "delivery": "speaking casually"
   },
   "48": {
    "i": 48,
-   "emotion": "surprised",
-   "intensity": 0.8,
-   "gender": "m",
+   "emotion": "calm",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "reacting in disbelief and shock"
+   "delivery": "speaking casually"
   },
   "49": {
    "i": 49,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
    "age": "teen",
-   "delivery": "giving a prompt command"
+   "delivery": "speaking casually"
   },
   "50": {
    "i": 50,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
    "age": "teen",
-   "delivery": "instructing someone to follow"
+   "delivery": "speaking casually"
   },
   "51": {
    "i": 51,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "asking a question about the plan"
+   "delivery": "speaking casually"
   },
   "52": {
    "i": 52,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
-   "age": "teen",
-   "delivery": "explaining a selection process"
+   "intensity": 0.5,
+   "gender": "m",
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "53": {
    "i": 53,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "expressing confusion about the situation"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "54": {
    "i": 54,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
    "age": "teen",
-   "delivery": "confirming a detail"
+   "delivery": "speaking casually"
   },
   "55": {
    "i": 55,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
    "age": "teen",
-   "delivery": "asserting someone's ignorance playfully"
+   "delivery": "speaking casually"
   },
   "56": {
    "i": 56,
    "emotion": "calm",
    "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "expressing utter confusion"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "57": {
    "i": 57,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "questioning a troubling statement"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "58": {
    "i": 58,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "asking a question curiously"
+   "delivery": "speaking casually"
   },
   "59": {
    "i": 59,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "making a simple inquiry"
+   "delivery": "speaking casually"
   },
   "60": {
    "i": 60,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "greeting formally"
+   "delivery": "speaking casually"
   },
   "61": {
    "i": 61,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "speaking respectfully"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "62": {
    "i": 62,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "making a formal statement"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "63": {
    "i": 63,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "acknowledging respectfully"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "64": {
    "i": 64,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "offering a polite greeting"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "65": {
    "i": 65,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "speaking respectfully to a superior"
+   "delivery": "speaking casually"
   },
   "66": {
    "i": 66,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "asking a formal question"
+   "delivery": "speaking casually"
   },
   "67": {
    "i": 67,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "responding formally"
+   "delivery": "speaking casually"
   },
   "68": {
    "i": 68,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "offering a polite address"
+   "delivery": "speaking casually"
   },
   "69": {
    "i": 69,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "speaking with respect"
+   "delivery": "speaking casually"
   },
   "70": {
    "i": 70,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "asking a polite question"
+   "delivery": "speaking casually"
   },
   "71": {
    "i": 71,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "responding with acknowledgment"
+   "delivery": "speaking casually"
   },
   "72": {
    "i": 72,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "speaking with submission"
+   "delivery": "speaking casually"
   },
   "73": {
    "i": 73,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "asking a question respectfully"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "74": {
    "i": 74,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "responding to a question"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "75": {
    "i": 75,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "asking a question with curiosity"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "76": {
    "i": 76,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "responding honestly"
+   "delivery": "speaking casually"
   },
   "77": {
    "i": 77,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "making a realization"
+   "delivery": "speaking casually"
   },
   "78": {
    "i": 78,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "asking a question"
+   "delivery": "speaking casually"
   },
   "79": {
    "i": 79,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "responding to an inquiry"
+   "delivery": "speaking casually"
   },
   "80": {
    "i": 80,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "making a statement"
+   "delivery": "speaking casually"
   },
   "81": {
    "i": 81,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "giving an instruction"
+   "delivery": "speaking casually"
   },
   "82": {
    "i": 82,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "acknowledging an instruction"
+   "delivery": "speaking casually"
   },
   "83": {
    "i": 83,
    "emotion": "calm",
    "intensity": 0.5,
-   "gender": "m",
+   "gender": "f",
    "age": "teen",
-   "delivery": "speaking formally during a ceremony"
+   "delivery": "singing softly"
   },
   "84": {
    "i": 84,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "giving a short response"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "85": {
    "i": 85,
    "emotion": "calm",
    "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "speaking formally and respectfully"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "86": {
    "i": 86,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "responding to a formal instruction"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "87": {
    "i": 87,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "giving a short acknowledgment"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "88": {
    "i": 88,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "speaking respectfully"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "89": {
    "i": 89,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "giving a polite instruction"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "90": {
    "i": 90,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "responding with affirmation"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "91": {
    "i": 91,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "speaking softly"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "92": {
    "i": 92,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "continuing with a gentle tone"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "93": {
    "i": 93,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "whispering softly"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "94": {
    "i": 94,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "singing softly in the background"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "95": {
    "i": 95,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "continuing to sing softly"
+   "delivery": "speaking casually"
   },
   "96": {
    "i": 96,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "singing melodically"
+   "delivery": "speaking casually"
   },
   "97": {
    "i": 97,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "singing with emotion"
+   "delivery": "speaking casually"
   },
   "98": {
    "i": 98,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "singing a soft verse"
+   "delivery": "singing softly"
   },
   "99": {
    "i": 99,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
    "delivery": "singing softly"
   },
   "100": {
    "i": 100,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "singing a gentle melody"
+   "delivery": "singing softly"
   },
   "101": {
    "i": 101,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "continuing the song"
+   "delivery": "singing softly"
   },
   "102": {
    "i": 102,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "singing a verse"
+   "delivery": "singing softly"
   },
   "103": {
    "i": 103,
    "emotion": "calm",
-   "intensity": 0.3,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
    "delivery": "singing softly"
   },
   "104": {
    "i": 104,
    "emotion": "calm",
-   "intensity": 0.3,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "humming a tune"
+   "delivery": "singing softly"
   },
   "105": {
    "i": 105,
    "emotion": "calm",
-   "intensity": 0.3,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "singing the final notes"
+   "delivery": "singing softly"
   },
   "106": {
    "i": 106,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "speaking thoughtfully"
+   "age": "teen",
+   "delivery": "speaking casually"
   },
   "107": {
    "i": 107,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "explaining something with care"
+   "age": "teen",
+   "delivery": "speaking casually"
   },
   "108": {
    "i": 108,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
+   "intensity": 0.5,
+   "gender": "m",
    "age": "adult",
-   "delivery": "giving advice"
+   "delivery": "speaking casually"
   },
   "109": {
    "i": 109,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
+   "intensity": 0.5,
+   "gender": "m",
    "age": "adult",
-   "delivery": "expressing an encouraging thought"
+   "delivery": "speaking casually"
   },
   "110": {
    "i": 110,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
+   "intensity": 0.5,
+   "gender": "m",
    "age": "adult",
-   "delivery": "stating a conclusion"
+   "delivery": "speaking casually"
   },
   "111": {
    "i": 111,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "giving a short confirmation"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "112": {
    "i": 112,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "confirming with respect"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "113": {
    "i": 113,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "expressing a gentle emotion"
+   "age": "teen",
+   "delivery": "speaking casually"
   },
   "114": {
    "i": 114,
    "emotion": "calm",
-   "intensity": 0.3,
-   "gender": "m",
+   "intensity": 0.5,
+   "gender": "f",
    "age": "teen",
-   "delivery": "laughing lightly"
+   "delivery": "speaking casually"
   },
   "115": {
    "i": 115,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "speaking in a mystical tone"
+   "age": "teen",
+   "delivery": "speaking casually"
   },
   "116": {
    "i": 116,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "explaining lore"
+   "age": "teen",
+   "delivery": "speaking casually"
   },
   "117": {
    "i": 117,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "f",
-   "age": "adult",
-   "delivery": "describing a location"
+   "age": "teen",
+   "delivery": "speaking casually"
   },
   "118": {
    "i": 118,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
+   "intensity": 0.5,
+   "gender": "m",
    "age": "adult",
-   "delivery": "continuing description"
+   "delivery": "speaking casually"
   },
   "119": {
    "i": 119,
    "emotion": "calm",
-   "intensity": 0.4,
-   "gender": "f",
+   "intensity": 0.5,
+   "gender": "m",
    "age": "adult",
-   "delivery": "finishing the explanation"
+   "delivery": "speaking casually"
   },
   "120": {
    "i": 120,
    "emotion": "calm",
-   "intensity": 0.4,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "responding with understanding"
+   "age": "adult",
+   "delivery": "speaking casually"
   },
   "121": {
    "i": 121,
    "emotion": "calm",
-   "intensity": 0.3,
+   "intensity": 0.5,
    "gender": "m",
-   "age": "teen",
-   "delivery": "making a lighthearted remark"
+   "age": "adult",
+   "delivery": "speaking casually"
   }
  },
  "script": [
@@ -1736,7 +1750,7 @@
    "vi": "Vâng, sư tôn.",
    "draft_en": null,
    "draft_vi": null,
-   "gender": "m"
+   "gender": "f"
   },
   {
    "start": 158.1,
@@ -1816,7 +1830,7 @@
    "vi": "Có đệ tử, sư tôn.",
    "draft_en": null,
    "draft_vi": null,
-   "gender": "m"
+   "gender": "f"
   },
   {
    "start": 216.4,
