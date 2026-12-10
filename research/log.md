@@ -346,3 +346,27 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) merge riêng phần `review_passes` (không đổi âm thanh, giảm nhiễu) sau khi có thêm 1 lượt; đặt mặc định 2 cho mọi job team; (2) ba lần top_fixes VI nêu "nói chậm, có khoảng ngắt" + "phát âm hỏi/ngã" → thử VietNormalizer trước VieNeu và thêm ngắt 150 ms sau dấu phẩy; (3) Qwen3-TTS-Vi trên Kaggle GPU; (4) Shorts dọc (pyautoflip/FunClip).
 
 **Nguồn**: https://github.com/zai-org/GLM-TTS · https://arxiv.org/pdf/2603.04145 · https://github.com/pnnbao97/VieNeu-TTS
+
+## 2026-12-11 — ĐÃ MERGE: VieNeu "cười/thở dài" theo cảm xúc (`vi_nonverbal`, mặc định TẮT) + hội đồng chấm N lần lấy trung bình (`review_passes`)
+
+**Ưu tiên**: cảm xúc (ưu tiên số 1 của người dùng); top_fixes sq2 (05/12→10/12): "tăng sắc thái cảm xúc", "phát âm", "lướt chữ". Việc (1) và (2) của "lần sau nên thử" 10/12.
+
+**Phát hiện**
+1. VieNeu-TTS v3 Turbo có thẻ phi ngôn ngữ thử nghiệm `[cười]`, `[thở dài]`, `[hắng giọng]` viết thẳng vào câu (Apache-2.0; v4 đóng, chỉ qua API vieneu.io). https://github.com/pnnbao97/VieNeu-TTS
+   - Lab run 48615393636 (lab/vieneu_tags.py, kết quả lab/out/vieneu_tags/result.json): thẻ KHÔNG bị đọc thành chữ (Whisper không nghe thấy "cười"; `[thở dài]` ra tiếng thở, Whisper ghi "Xai."), mỗi thẻ thêm ~0.64 s. Thẻ giữa câu cũng không bị đọc.
+   - VieNeu đã tự chuẩn hoá số (dùng sea-g2p): "Năm 2026… 99%… 3 ngày" đọc đúng ⇒ **VietNormalizer (MIT) không cần** — bỏ.
+2. ZeroTTS (zeroweight-ai; bản sao danhcao/Pragmaticl) — TTS tiếng Việt ONNX CPU 202M, MIT, RTF 0.5 CPU, nhưng "Voice cloning is not available in this release", không cảm xúc → BỎ. https://huggingface.co/danhcao/ZeroTTS
+3. Tin YouTube: không có gì mới ngoài thay đổi YPP 2027 (đã ghi).
+
+**Thử nghiệm** (nhánh `improve/2026-12-11-vieneu-tags` từ main c3712ce)
+- `"team": {"vi_nonverbal": true}`: câu VI có cảm xúc smug/sarcastic/happy (cường độ ≥ 0.6) → thêm `[cười]`; sad (≥ 0.4) → `[thở dài]`; tối đa `nonverbal_limit` (12) câu/tập; lỗi → đọc câu thường. Ghi `lineN_nonverbal` vào report.
+- `"team": {"review_passes": 2}` (lấy từ nhánh 10/12, không đổi âm thanh): chấm 2 lần độc lập, trung bình điểm, gộp top_fixes; `review_facts` (tắt).
+- Run 48619223207 (jobs/teamtest + level_voices + smart_mix + review_passes 2 + vi_nonverbal): THÀNH CÔNG, ~67 phút (Dub 60 phút). EN 100% Chatterbox, VI VieNeu; 2 câu VI có `[cười]` (line4, line19). 0 câu bỏ; 1 câu trễ mỗi ngôn ngữ (line27, 0.34/0.41 s — không phải câu có thẻ). Log: không lỗi mới (chỉ ina bỏ qua, "Reference audio 0.7–0.8 s" như cũ).
+- speech_clarity: EN median 33.4 dB, VI 33.6 dB, 0 câu < 6 dB.
+- Hội đồng (TB 2 lần): EN **6.35** (10/12: 5.95), VI **5.15** (10/12: 5.15; emotion 5.1). TB 5.75 ≥ 5.55 → ĐẠT. Thành thật: EN không bị thay đổi nên +0.4 là nhiễu; VI chỉ 2 câu đổi → chưa chứng minh được thẻ cười làm tăng điểm cảm xúc.
+
+**Merge**: ĐÃ merge vào main (30a4fce, [skip ci]): scripts/dub.py, team/voices.py, team/reviewer.py + lab/vieneu_tags.py, lab/out/vieneu_tags/result.json. Đã xoá jobs/teamtest, trả out/teamtest và lab.yml về bản main. Cả 2 tuỳ chọn mặc định TẮT; muốn dùng cho tập thật thêm vào job.json `"team": {..., "vi_nonverbal": true, "review_passes": 2}`. Hôm nay dùng 1/2 lượt dub.
+
+**Lần sau nên thử**: (1) đo trên tập thật dài (sq3) có bật vi_nonverbal — xem số câu có thẻ và điểm emotion VI; (2) VI vẫn thấp nhất ở voice_match (4.9) → thử chọn mẫu clone theo UTMOSv2/độ sạch thay vì câu dài nhất; (3) writer: để LLM tự chèn `[cười]`/`[thở dài]` đúng chỗ thay vì luật theo cảm xúc; (4) Shorts dọc (pyautoflip/FunClip).
+
+**Nguồn**: https://github.com/pnnbao97/VieNeu-TTS · https://huggingface.co/danhcao/ZeroTTS · https://pypi.org/project/vietnormalizer/
