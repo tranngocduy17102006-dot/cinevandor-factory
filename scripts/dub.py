@@ -470,6 +470,7 @@ def main(job_dir):
             hum = human.prepare(job_dir, lines, work, HAS_RUBBERBAND)
         clips, used, prev_end, skipped, timeline, genders = [], {}, 0.0, [], [], {}
         peaks_left = job.get("team", {}).get("peak_limit", 25) if job.get("team") else 0
+        tags_left = [int(job.get("team", {}).get("nonverbal_limit", 12)) if job.get("team") else 0]  # VieNeu [cười]/[thở dài]
         mos, gains = {}, {}
         gem_cast, gem_fail = None, 0
         genders_guess = {}
@@ -532,6 +533,16 @@ def main(job_dir):
                     else:
                         def take(dst):
                             if lang == "vi":
+                                tag = tvoices.nonverbal_tag(note, ln[lang]) if job["team"].get("vi_nonverbal") \
+                                    and tags_left[0] > 0 else None
+                                if tag:  # VieNeu laughs/sighs before the line; any error -> the plain line as before
+                                    try:
+                                        tvoices.vieneu(f"{tag} {ln[lang]}", ref, dst)
+                                        tags_left[0] -= 1
+                                        used[f"line{i}_nonverbal"] = tag
+                                        return
+                                    except Exception as e:
+                                        print(f"WARNING nonverbal tag line {i} failed: {str(e)[:160]}", flush=True)
                                 tvoices.vieneu(ln[lang], ref, dst)
                             else:
                                 tvoices.chatterbox(ln[lang], ref, dst, inten)
@@ -756,7 +767,8 @@ def main(job_dir):
         run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-c:a", "libmp3lame", "-b:a", "160k",
              out_dir / f"{job['episode']}_{lang}_audio.mp3"])
         if job.get("team") and ai.has_gemini():
-            rv = reviewer.review(out_dir / f"{job['episode']}_{lang}_final.mp4", lang, out_dir / f"review_{lang}.json")
+            rv = reviewer.review(out_dir / f"{job['episode']}_{lang}_final.mp4", lang, out_dir / f"review_{lang}.json",
+                                 passes=int(job["team"].get("review_passes", 1) or 1), facts={"speech_clarity": clarity} if job["team"].get("review_facts") else None)
             used["audience_panel"] = rv.get("averages") or rv.get("error")
         report[lang] = {"windows": wins, "engine": eng, "voices_used": used, "skipped_lines": skipped,
                         "overruns": [{"line": i, "over_s": o} for i, (_, _, o) in enumerate(clips) if o > 0.3],

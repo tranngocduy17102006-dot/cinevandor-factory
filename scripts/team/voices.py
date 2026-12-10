@@ -17,6 +17,24 @@ def vieneu(text, ref, dest):
     return dest
 
 
+# VieNeu v3 Turbo understands a few non-verbal tags written straight into the text (experimental upstream feature)
+NONVERBAL = {"smug": "[cười]", "sarcastic": "[cười]", "happy": "[cười]", "sad": "[thở dài]"}
+
+
+def nonverbal_tag(note, text, min_intensity=0.6):
+    """Tag to put in front of a Vietnamese line so VieNeu laughs/sighs before it, or None."""
+    emo = (note or {}).get("emotion")
+    tag = NONVERBAL.get(emo)
+    if not tag or "[" in text:
+        return None
+    try:
+        inten = float((note or {}).get("intensity", 0.5) or 0.5)
+    except Exception:
+        inten = 0.5
+    need = min_intensity if tag == "[cười]" else min_intensity - 0.2  # sighs fit sad lines more often than laughs fit happy ones
+    return tag if inten >= need else None
+
+
 def chatterbox(text, ref, dest, intensity):
     import torchaudio
     if "en" not in _M:
