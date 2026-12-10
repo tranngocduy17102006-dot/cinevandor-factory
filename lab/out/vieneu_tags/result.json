@@ -1,0 +1,82 @@
+{
+ "vieneu_version": "?",
+ "package_hits": [
+  "_v3_turbo_engine/inference_v3_turbo.py:sea-g2p",
+  "_v3_turbo_engine/modeling_v3_turbo.py:sea-g2p",
+  "_v3_turbo_engine/onnx_denoiser.py:normaliz",
+  "_v3_turbo_engine/speaker/onnx_extractor.py:normaliz",
+  "base.py:normaliz",
+  "base.py:sea_g2p",
+  "core_xpu.py:normaliz",
+  "fast.py:normaliz",
+  "remote.py:normaliz",
+  "standard.py:normaliz",
+  "turbo.py:normaliz",
+  "utils.py:normaliz",
+  "v3nano.py:normaliz",
+  "v3turbo.py:normaliz"
+ ],
+ "voices": [
+  "('⭐ Adam bựa — Nam · Bắc · Phong cách tự nhiên', 'Adam bựa')",
+  "('⭐ Trúc Ly — Nữ · Bắc · Phong cách tự nhiên', 'Trúc Ly')",
+  "('⭐ Thiện Minh — Nam · Bắc · Phong cách kể chuyện', 'Thiện Minh')",
+  "('⭐ Mai Anh — Nữ · Bắc · Phong cách tin tức', 'Mai Anh')",
+  "('⭐ Hải Đăng — Nam · Bắc · Phong cách tự nhiên', 'Hải Đăng')",
+  "('⭐ Thùy Dung — Nữ · Nam · Phong cách tin tức', 'Thùy Dung')",
+  "('⭐ Thiền Tâm Đức — Nam · Bắc · Phong cách kể chuyện', 'Thiền Tâm Đức')",
+  "('⭐ Ngọc Huyền — Nữ · Bắc · Giọng đọc tự nhiên', 'Ngọc Huyền')",
+  "('⭐ Quang Sơn — Nam · Trung · Phong cách tự nhiên', 'Quang Sơn')",
+  "('⭐ Ngọc Trân — Nữ · Trung · Phong cách tự nhiên', 'Ngọc Trân')",
+  "('Minh Đức — Nam · Bắc · Phong cách tin tức', 'Minh Đức')",
+  "('Phạm Tuyên — Nam · Bắc · Phong cách tự nhiên', 'Phạm Tuyên')",
+  "('Thái Sơn — Nam · Nam · Phong cách kể chuyện', 'Thái Sơn')",
+  "('Xuân Vĩnh — Nam · Bắc · Phong cách tự nhiên', 'Xuân Vĩnh')",
+  "('Thanh Bình — Nam · Bắc · Phong cách kể chuyện', 'Thanh Bình')",
+  "('Ngọc Linh — Nữ · Bắc · Phong cách kể chuyện', 'Ngọc Linh')",
+  "('Đoan Trang — Nữ · Bắc · Phong cách tự nhiên', 'Đoan Trang')",
+  "('Thục Đoan — Nữ · Nam · Phong cách kể chuyện', 'Thục Đoan')",
+  "('Minh Triết — Nam · Nam · Phong cách tin tức', 'Minh Triết')",
+  "('Mỹ Duyên — Nữ · Nam · Phong cách đọc truyện', 'Mỹ Duyên')",
+  "('Quỳnh Anh — Nữ · Bắc · Phong cách đọc truyện', 'Quỳnh Anh')",
+  "('Đức Trí — Nam · Nam · Phong cách đọc truyện', 'Đức Trí')",
+  "('Kim Thanh — Nữ · Nam · Phong cách đọc truyện', 'Kim Thanh')",
+  "('Adam — Nam · Nam · Giọng đọc tự nhiên', 'Adam')",
+  "('Quốc Tuấn — Nam · Bắc · Phong cách tự nhiên', 'Quốc Tuấn')"
+ ],
+ "plain_laugh": {
+  "text": "Ha, ngươi tưởng ta sợ sao? Đúng là nực cười.",
+  "dur": 2.48,
+  "asr": "Ha! Mươi trưởng ta sợ sao? Đúng là được cười!",
+  "tag_read_aloud": null
+ },
+ "tag_laugh": {
+  "text": "[cười] Ha, ngươi tưởng ta sợ sao? Đúng là nực cười.",
+  "dur": 3.12,
+  "asr": "Ha, người tưởng ta sợ sao? Đúng là nợt cười.",
+  "tag_read_aloud": true
+ },
+ "plain_sigh": {
+  "text": "Thôi được rồi, ta sẽ đi cùng ngươi.",
+  "dur": 1.84,
+  "asr": "Thôi được rồi, và sẽ đi cùng người.",
+  "tag_read_aloud": null
+ },
+ "tag_sigh": {
+  "text": "[thở dài] Thôi được rồi, ta sẽ đi cùng ngươi.",
+  "dur": 2.48,
+  "asr": "Xai. Thôi được rồi. Ta sẽ đi cùng người.",
+  "tag_read_aloud": false
+ },
+ "tag_mid": {
+  "text": "Ngươi nói thật à? [cười] Vậy thì ta chờ xem.",
+  "dur": 2.64,
+  "asr": "Người nói thật à. Vậy thì ta chờ xem.",
+  "tag_read_aloud": false
+ },
+ "numbers": {
+  "text": "Năm 2026, hắn đã luyện 99% công lực, cách đây 3 ngày.",
+  "dur": 4.8,
+  "asr": "năm 2026 hán đã lượt 99% công lực cách đây 3 ngày.",
+  "tag_read_aloud": null
+ }
+}
