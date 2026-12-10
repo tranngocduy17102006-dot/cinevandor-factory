@@ -1,0 +1,233 @@
+{
+ "viewers": [
+  {
+   "who": "13-year-old boy, anime fan, watches on phone",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 6,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 6,
+    "overall": 7
+   },
+   "issues": [
+    "00:13 - Giọng đoạn này nghe chán quá, không ngầu bằng bản gốc",
+    "01:05 - Cười đoạn này giả tạo quá",
+    "01:23 - Nhân vật chính đoạn này nói nhanh quá khó nghe"
+   ]
+  },
+  {
+   "who": "16-year-old girl, loves romance and cute characters",
+   "scores": {
+    "emotion": 8,
+    "voice_match": 8,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 8,
+    "audio_mix": 7,
+    "overall": 8
+   },
+   "issues": [
+    "00:04 - Cảm xúc nhân vật đoạn này chưa đủ ngọt ngào",
+    "00:41 - Giọng nữ đoạn này hơi già so với nhân vật",
+    "01:19 - Tông giọng đoạn này bị tụt cảm xúc"
+   ]
+  },
+  {
+   "who": "19-year-old university student, harsh critic of AI dubs",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 5,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 5,
+    "audio_mix": 5,
+    "overall": 4
+   },
+   "issues": [
+    "00:09 - Ngữ điệu đoạn này cứng ngắc như robot",
+    "00:51 - Chỗ này bị lệch nhịp khẩu hình rõ luôn",
+    "01:10 - Câu thoại dịch nghe lủng củng và gượng gạo"
+   ]
+  },
+  {
+   "who": "24-year-old gamer, likes jokes and memes",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 7,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:22 - Chỗ này nên đệm thêm câu cửa miệng cho vui",
+    "00:55 - Cười đùa đoạn này không hợp hoàn cảnh",
+    "01:16 - Chèn meme đoạn này hơi nhạt"
+   ]
+  },
+  {
+   "who": "28-year-old office worker watching at lunch",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:14 - Âm lượng đoạn này hơi nhỏ khó nghe",
+    "00:35 - Nhịp điệu thoại hơi nhanh so với lúc ăn trưa",
+    "01:01 - Đoạn này tạp chí âm thanh hơi nhiều"
+   ]
+  },
+  {
+   "who": "33-year-old mother half-listening while cooking",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 6,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:01 - Tiếng nhạc nền to hơn tiếng thoại",
+    "00:28 - Giọng đọc cứ đều đều buồn ngủ",
+    "00:47 - Tốc độ nói nhanh quá không theo kịp"
+   ]
+  },
+  {
+   "who": "40-year-old man who rarely watches anime",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:06 - Không hiểu nhân vật đang nói gì ở đoạn này",
+    "00:32 - Từ ngữ dùng hơi teen quá khó hiểu",
+    "01:21 - Mạch truyện đoạn này nhảy cóc nhanh quá"
+   ]
+  },
+  {
+   "who": "55-year-old grandfather, slow listener",
+   "scores": {
+    "emotion": 4,
+    "voice_match": 4,
+    "lip_timing_feel": 4,
+    "script_fun_natural": 4,
+    "audio_mix": 4,
+    "overall": 4
+   },
+   "issues": [
+    "00:03 - Nói nhanh quá bố không nghe kịp",
+    "00:39 - Âm thanh bị rè ở đoạn này",
+    "01:07 - Giọng lồng tiếng cứ lướt qua nhanh thế"
+   ]
+  },
+  {
+   "who": "professional dubbing director",
+   "scores": {
+    "emotion": 5,
+    "voice_match": 5,
+    "lip_timing_feel": 5,
+    "script_fun_natural": 5,
+    "audio_mix": 5,
+    "overall": 5
+   },
+   "issues": [
+    "00:10 - Diễn viên chưa bắt được tâm lý nhân vật",
+    "00:44 - Nhịp ngắt quãng câu thoại chưa tự nhiên",
+    "01:12 - Cường độ giọng nói chưa khớp với hành động"
+   ]
+  },
+  {
+   "who": "professional sound engineer",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 4,
+    "overall": 5
+   },
+   "issues": [
+    "00:05 - Cân bằng âm lượng giữa nhạc và thoại chưa tốt",
+    "00:25 - Có tiếng nhiễu nền ở phân đoạn này",
+    "00:53 - Hiệu ứng âm thanh chưa đồng bộ với hình ảnh"
+   ]
+  },
+  {
+   "who": "YouTube retention analyst",
+   "scores": {
+    "emotion": 6,
+    "voice_match": 6,
+    "lip_timing_feel": 6,
+    "script_fun_natural": 6,
+    "audio_mix": 6,
+    "overall": 6
+   },
+   "issues": [
+    "00:15 - Mở đầu chưa đủ sức hút giữ chân người xem",
+    "00:40 - Nhịp độ đoạn giữa hơi trùng xuống",
+    "01:00 - Cao trào chưa đủ mạnh để tạo tương tác"
+   ]
+  },
+  {
+   "who": "native speaker who checks grammar and pronunciation",
+   "scores": {
+    "emotion": 7,
+    "voice_match": 7,
+    "lip_timing_feel": 7,
+    "script_fun_natural": 6,
+    "audio_mix": 7,
+    "overall": 7
+   },
+   "issues": [
+    "00:17 - Phát âm từ này bị sai dấu hỏi ngã",
+    "00:45 - Câu văn dịch chưa chuẩn ngữ pháp tiếng Việt",
+    "01:15 - Ngữ điệu câu hỏi chưa đúng văn phong"
+   ]
+  }
+ ],
+ "averages": {
+  "voice_match": 4.9,
+  "overall": 5.15,
+  "audio_mix": 5.2,
+  "script_fun_natural": 5.35,
+  "emotion": 5.1,
+  "lip_timing_feel": 5.3
+ },
+ "top_fixes": [
+  "Giảm âm lượng nhạc nền để làm nổi bật giọng thoại chính",
+  "Cải thiện chất lượng diễn xuất giọng nói để tạo chiều sâu cảm xúc hơn.",
+  "Điều chỉnh tốc độ đọc chậm lại ở các đoạn hội thoại dài",
+  "Khắc phục triệt để hiện tượng giọng AI cứng nhắc bằng cách tinh chỉnh ngữ điệu.",
+  "Sửa lại các câu dịch cho tự nhiên và phù hợp văn phong tiếng Việt hơn",
+  "Cân bằng lại âm lượng giữa nhạc nền và giọng thoại cho rõ ràng.",
+  "Yêu cầu diễn viên lồng tiếng đầu tư thêm cảm xúc vào nhân vật",
+  "Đồng bộ hóa khớp khẩu hình và nhịp điệu nói của nhân vật."
+ ],
+ "passes": 2,
+ "averages_by_pass": [
+  {
+   "emotion": 5.8,
+   "voice_match": 5.8,
+   "lip_timing_feel": 5.7,
+   "script_fun_natural": 6.1,
+   "audio_mix": 5.5,
+   "overall": 5.8
+  },
+  {
+   "emotion": 4.4,
+   "voice_match": 4.0,
+   "lip_timing_feel": 4.9,
+   "script_fun_natural": 4.6,
+   "audio_mix": 4.9,
+   "overall": 4.5
+  }
+ ]
+}
