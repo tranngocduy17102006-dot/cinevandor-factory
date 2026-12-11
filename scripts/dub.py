@@ -383,6 +383,8 @@ def main(job_dir):
                 inst, voc, tool = separator.separate(work / "orig.wav", work)
                 if pathlib.Path(inst).exists() and pathlib.Path(voc).exists():
                     bg, stem_vocals = inst, voc
+                    if job.get("stem_clean_refs", True):  # casting, emotion listener, lip windows, clone refs hear clean voices
+                        vocals = voc
                     sep_tool = f"original kept, voices ducked separately ({tool})"
             except Exception as e:
                 print("WARNING stem_duck separation failed, keeping the classic voice-over mix:", e, flush=True)
