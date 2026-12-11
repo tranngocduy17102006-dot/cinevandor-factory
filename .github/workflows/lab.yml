@@ -20,15 +20,13 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-          pip install -q requests numpy soundfile
-          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "audio-separator[cpu]" || echo "audio-separator not installed"
+          pip install -q requests
       - name: Run
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_AIP_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ_AIP_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER_AIP_KEY }}
-        run: python lab/stem_duck_ab.py
+        run: python lab/prep_batch.py
       - name: Save
         if: always()
         run: |
