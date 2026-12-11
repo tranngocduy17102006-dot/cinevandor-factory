@@ -374,8 +374,18 @@ def main(job_dir):
     # 1) background without voices
     run(["ffmpeg", "-y", "-v", "error", "-i", video, "-vn", "-ac", "2", "-ar", "44100", work / "orig.wav"])
     sep_tool = "demucs"
+    stem_vocals = None  # keep_original + stem_duck: original voices on their own track, ducked hard under the dub
     if job.get("keep_original"):  # voice-over style: keep the original soundtrack (Chinese voices too), duck it under the dub
         bg, vocals, sep_tool = work / "orig.wav", work / "orig.wav", "none (original audio kept)"
+        if job.get("stem_duck"):  # audience panel (sq1/sq2): "the original audio drowns the Vietnamese voice"
+            try:
+                from team import separator
+                inst, voc, tool = separator.separate(work / "orig.wav", work)
+                if pathlib.Path(inst).exists() and pathlib.Path(voc).exists():
+                    bg, stem_vocals = inst, voc
+                    sep_tool = f"original kept, voices ducked separately ({tool})"
+            except Exception as e:
+                print("WARNING stem_duck separation failed, keeping the classic voice-over mix:", e, flush=True)
     elif job.get("team") and job["team"].get("separator", "roformer") == "roformer":
         from team import separator
         bg, vocals, sep_tool = separator.separate(work / "orig.wav", work)
@@ -689,7 +699,19 @@ def main(job_dir):
             filt.append(f"[{k}:a]adelay={ms}|{ms}[v{k}]")
         vmix = "".join(f"[v{k}]" for k in range(1, len(clips) + 1))
         smart = bool(job.get("smart_mix")) and job.get("duck", True) and bool(clips)
-        if smart:  # speech-band ducking + tamed SFX peaks (audience panel: "music/fight noise drowns the voices")
+        stem = stem_vocals is not None and job.get("duck", True) and bool(clips)
+        if stem:  # music/SFX ducked gently, original (Chinese) voices ducked ~20 dB only while the dub speaks
+            smart = False
+            ov = len(clips) + 1
+            inputs += ["-i", str(stem_vocals)]
+            filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
+            filt.append("[vm]asplit=3[vk1][vk2][vo]")
+            filt.append(f"[{ov}:a]volume={job.get('orig_voice_volume', 0.9)}[ov]")
+            filt.append("[ov][vk1]sidechaincompress=threshold=0.004:ratio=20:attack=5:release=300:makeup=1[ovd]")
+            filt.append("[bg][vk2]sidechaincompress=threshold=0.03:ratio=4:attack=15:release=350:makeup=1[bgi]")
+            filt.append("[bgi][ovd]amix=inputs=2:normalize=0[bgd]")
+            filt.append("[bgd][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        elif smart:  # speech-band ducking + tamed SFX peaks (audience panel: "music/fight noise drowns the voices")
             filt[0] = (f"[0:a]volume={job.get('bg_volume', 0.75)},"
                        "acompressor=threshold=0.1:ratio=3:attack=5:release=250:makeup=1[bg]")
             filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
@@ -723,11 +745,14 @@ def main(job_dir):
         mix = work / f"mix_{lang}.wav"
         try:
             run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[a]", mix])
-            mix_mode = "smart" if smart else "classic"
+            mix_mode = "stem_duck" if stem else ("smart" if smart else "classic")
         except Exception as e:
-            if not smart:
+            if not (smart or stem):
                 raise
-            print(f"WARNING smart_mix failed ({e}); falling back to the classic mix", flush=True)
+            print(f"WARNING {'stem_duck' if stem else 'smart_mix'} failed ({e}); falling back to the classic mix", flush=True)
+            if stem:  # back to the untouched original soundtrack
+                inputs = ["-i", str(work / "orig.wav")] + inputs[2:-2]
+                stem = False
             filt = [f"[0:a]volume={job.get('bg_volume', 0.7 if lvl else 0.85)}[bg]"] + \
                    [f for f in filt if f.startswith("[") and "adelay" in f]
             filt.append(f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]")
@@ -744,6 +769,13 @@ def main(job_dir):
                                                    else "threshold=0.03:ratio=5:attack=15:release=350:makeup=1") + "[bgd]",
                    "[bgd][vo]amix=inputs=2:normalize=0[a]"]
             clarity["classic_would_be"] = speech_clarity(inputs, cf, timeline, work / f"clarity_c_{lang}", job["duration"])
+        if clarity is not None and mix_mode == "stem_duck":  # what the old voice-over mix would have measured
+            cin = ["-i", str(work / "orig.wav")] + inputs[2:-2]
+            cf = [f"[0:a]volume={job.get('bg_volume', 0.85)}[bg]"] + [f for f in filt if "adelay" in f]
+            cf += [f"{vmix}amix=inputs={len(clips)}:normalize=0,apad[vm]", "[vm]asplit=2[vk][vo]",
+                   "[bg][vk]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350:makeup=1[bgd]",
+                   "[bgd][vo]amix=inputs=2:normalize=0[a]"]
+            clarity["classic_would_be"] = speech_clarity(cin, cf, timeline, work / f"clarity_c_{lang}", job["duration"])
         # 3) final video
         final = out_dir / f"{job['episode']}_{lang}.mp4"
         run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a",
