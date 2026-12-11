@@ -370,3 +370,25 @@ Mỗi lần chạy: ngày, đã tìm gì, đã thử gì, số liệu, đánh gi
 **Lần sau nên thử**: (1) đo trên tập thật dài (sq3) có bật vi_nonverbal — xem số câu có thẻ và điểm emotion VI; (2) VI vẫn thấp nhất ở voice_match (4.9) → thử chọn mẫu clone theo UTMOSv2/độ sạch thay vì câu dài nhất; (3) writer: để LLM tự chèn `[cười]`/`[thở dài]` đúng chỗ thay vì luật theo cảm xúc; (4) Shorts dọc (pyautoflip/FunClip).
 
 **Nguồn**: https://github.com/pnnbao97/VieNeu-TTS · https://huggingface.co/danhcao/ZeroTTS · https://pypi.org/project/vietnormalizer/
+
+## 2026-12-12 — ĐÃ MERGE: `stem_duck` cho kiểu lồng tiếng giữ âm thanh gốc (keep_original) — giọng Trung tách riêng và hạ ~20 dB khi giọng Việt nói
+
+**Ưu tiên**: top_fixes của các tập thật sq1/sq2 (kênh Việt) đứng đầu lần nào cũng là "nhạc nền/âm thanh gốc át giọng thoại". Phát hiện: tập thật sq dùng `keep_original` (giữ nguyên tiếng gốc, kể cả giọng Trung) với cách hạ âm cả khối (threshold 0.03, ratio 5) — các cải tiến smart_mix/level_voices trước đây KHÔNG áp dụng cho đường này. Thêm nữa, ở keep_original, phân vai/nghe cảm xúc/căn khẩu hình/mẫu clone đều dùng bản trộn có nhạc.
+
+**Phát hiện (nghiên cứu)**
+1. ViZipvoice (anphunl) — https://huggingface.co/anphunl/ViZipvoice · Apache-2.0 (tinh chỉnh từ k2-fsa/ZipVoice), ~6500 giờ Việt + 500 giờ Anh, clone zero-shot (cần mẫu + lời mẫu), không điều khiển cảm xúc, không ghi tốc độ CPU. Ứng viên đáng thử so với VieNeu (lab riêng). Chưa thử.
+2. V-TTS (tronghieuit) — https://github.com/tronghieuit/valtec-tts · CC BY-NC 4.0 → BỎ (NC).
+3. NeuTTS-2e (Neuphonic, bản sao ngoctham) — https://huggingface.co/ngoctham/neutts-2e · tiếng Anh, 6 cảm xúc, chạy CPU, nhưng chỉ 4 giọng cố định (không clone), giấy phép "other" → BỎ.
+
+**Thử nghiệm** (nhánh `improve/2026-12-12-stem-duck` từ main 30a4fce)
+- `"stem_duck": true` (chỉ khi `keep_original`): BS-RoFormer tách tiếng gốc thành nhạc/SFX + giọng gốc; nhạc hạ nhẹ (ratio 4), giọng gốc hạ mạnh (threshold 0.004, ratio 20, ~-20 dB) chỉ khi có giọng lồng, ngoài lúc đó nghe nguyên bản. `stem_clean_refs` (mặc định bật khi stem_duck chạy): phân vai, nghe cảm xúc, cửa sổ khẩu hình, mẫu clone dùng giọng đã tách sạch. Lỗi tách/trộn → về cách cũ (orig.wav). report ghi `mix: "stem_duck"` + `speech_clarity.classic_would_be`.
+- jobs/teamtest chỉ VI, keep_original + stem_duck + level_voices + review_passes 2.
+- Run 48847196563 (chưa có stem_clean_refs): THÀNH CÔNG ~33 phút. speech_clarity VI median **20.0 dB** (cách cũ trên cùng câu: **2.7 dB**), câu < 6 dB: 5/34 (cũ 27/34). Hội đồng VI overall **5.38** (lần thử trước 11/12: VI 5.15).
+- Run 48855210516 (+ stem_clean_refs): THÀNH CÔNG ~38 phút. clarity median **19.9 dB** (cũ 3.2), 10% tệ nhất 6.8 dB (cũ 0.5), câu < 6 dB 3/34 (cũ 26/34); 0 câu bỏ, 0 câu trễ (run trước 1); UTMOSv2 TB 2.33 (run trước 2.13). Hội đồng VI overall **5.50** (2 lần: 5.6/5.4; emotion 5.45, voice_match 5.35, audio_mix 5.65). Không lỗi mới (chỉ ina bỏ qua, "Reference audio 0.8 s", cảnh báo mel của Chatterbox-VC).
+- Lab A/B trên tập thật sq2 (lab/stem_duck_ab.py, chỉ đọc jobs/sq2 + out/sq2): BỊ TREO ở bước tách giọng (pip kéo torch 2.15 bản CUDA thay vì pin như dub.yml) → huỷ sau ~100 phút, không có kết quả. Lần sau: cài audio-separator với `-c` ràng buộc torch 2.6 CPU như dub.yml.
+
+**Merge**: ĐÃ merge vào main (b0dc1b4, [skip ci]): scripts/dub.py + lab/stem_duck_ab.py. Đã xoá jobs/teamtest, trả out/teamtest và lab.yml về bản main. Mặc định TẮT; muốn dùng cho tập thật kiểu sq thêm vào job.json `"stem_duck": true` (âm thanh gốc vẫn giữ, chỉ giọng Trung nhỏ đi khi có lời Việt). Hôm nay dùng 2/2 lượt dub (+1 lab hỏng ~100 phút). Phút Actions từ 06/12 ước ~700/2000.
+
+**Lần sau nên thử**: (1) chạy lại lab A/B sq2 (đã sửa cài đặt) để có điểm hội đồng trên tập thật; (2) ViZipvoice vs VieNeu trong lab (giọng Bắc, cảm xúc, tốc độ CPU); (3) writer tự chèn `[cười]`/`[thở dài]`; (4) Shorts dọc.
+
+**Nguồn**: https://huggingface.co/anphunl/ViZipvoice · https://github.com/tronghieuit/valtec-tts · https://huggingface.co/ngoctham/neutts-2e · https://github.com/nomadkaraoke/python-audio-separator
